@@ -1692,7 +1692,7 @@
       "id": "osha-1910-184",
       "designation": "OSHA 1910.184",
       "title": "Slings",
-      "edition_status": "Current CFR; incorporates ASTM A391-65 by reference; eCFR federal text verified December 2026 (research_notes/OSHA/); note State Plans may impose stricter rules; verified user-supplied WLL chart (6x19/6x36 EIPS IWRC wire rope slings, Certified Slings table, 5:1 design factor per ASME B30.9) December 2026",
+      "edition_status": "Current CFR; incorporates ASTM A391-65 by reference; eCFR federal text verified December 2026 (research_notes/OSHA/); note State Plans may impose stricter rules; verified user-supplied WLL chart (6x19/6x36 EIPS IWRC wire rope slings, Certified Slings table, 5:1 design factor per ASME B30.9) December 2026; verified multi-leg bridle capacities (60/45/30°) and care fine-print from the vendor's live load-limits page December 2026",
       "tier": "Core",
       "tier_raw": "Core (law)",
       "etcp_official": false,
@@ -4354,6 +4354,55 @@
       "module_ids": [
         "module-5-hardware-inspection"
       ]
+    },
+    {
+      "id": "card-bridle-angles-01",
+      "standard_id": "osha-1910-184",
+      "designation": "Multi-Leg Bridle Capacities (Certified Slings)",
+      "front": "How do multi-leg bridle capacities scale with the horizontal sling angle, and where do the LAF numbers come from?",
+      "tags": [
+        "m-b",
+        "bridle",
+        "sling-angles",
+        "laf",
+        "vendor-chart"
+      ],
+      "back": "The two-leg columns run **60 degrees = LAF 1.73, 45 degrees = 1.41, 30 degrees = 1.0** times the single-leg vertical WLL.\nChart anchors: 1/4 in two-leg = 1.1/0.92/0.65 t; **1/2 in two-leg = 4.4/3.6/2.5 t; 5/8 in = 6.8/5.5/3.9 t; 3/4 in = 9.7/7.9/5.6 t**.\nThe pattern is pure trigonometry: each leg carries W / (2 x sin(angle from horizontal)), so the capacity of the bridle = vertical WLL x 2 x sin(angle).\nThe same three angles repeat across the 2-leg, 3-leg, and 4-leg columns of the chart.",
+      "module_ids": [
+        "module-5-hardware-inspection"
+      ]
+    },
+    {
+      "id": "card-bridle-angles-02",
+      "standard_id": "osha-1910-184",
+      "designation": "Multi-Leg Bridle Capacities (Certified Slings)",
+      "front": "What does the chart's fine print say about off-chart angles, steep bridles, and basket geometry?",
+      "tags": [
+        "m-b",
+        "sling-angles",
+        "fine-print",
+        "vendor-chart"
+      ],
+      "back": "**Off-chart angles**: use the rated load for the **next lower angle** column, or have a qualified person calculate it.\n**Under 30 degrees horizontal**: not recommended - and at 30 degrees the bridle capacity equals a **single vertical leg** (the legs carry the full load each).\n**Basket geometry**: capacity assumes a **D/d ratio of at least 25:1**.\n**Choker**: the angle of choke shall be **120 degrees or greater**.\n**Eye pin rule**: pin diameter no larger than **one half the natural eye length** or not less than the nominal sling diameter.",
+      "module_ids": [
+        "module-5-hardware-inspection"
+      ]
+    },
+    {
+      "id": "card-bridle-angles-03",
+      "standard_id": "osha-1910-184",
+      "designation": "Multi-Leg Bridle Capacities (Certified Slings)",
+      "front": "Why does the chart rate 4-leg bridles higher than 2-leg, and what assumption is behind it?",
+      "tags": [
+        "m-b",
+        "bridle",
+        "four-leg",
+        "load-distribution"
+      ],
+      "back": "More legs share the load: 5/8 in at **60 degrees runs 6.8 t two-leg vs 14 t four-leg** (about double), and 3-leg sits between at 10 t.\nThe printed multi-leg numbers assume the load divides according to the geometry shown - but real four-leg lifts rarely share equally, which is why many charts and inspectors treat a 4-leg bridle's capacity with the same caution as a 2-leg bridle carrying a non-symmetric load.\nExam habit: read the chart columns as geometry-driven factors (60/45/30) and never assume all four legs pull their share.",
+      "module_ids": [
+        "module-5-hardware-inspection"
+      ]
     }
   ],
   "icoper": {
@@ -5830,6 +5879,55 @@
         "swivel"
       ],
       "back": "The chart rates shank and swivel hooks at a **4-1/2 to 1 design factor** while eye hooks run **5 to 1**.\nSo the same nominal size carries less on an eye hook than on a swivel hook: 3/8 in = 2 t carbon either way, but 1 in = **20 t shank/swivel** vs the eye-hook row's 20 t carbon at 1 in (check the column, never the size alone).\nThroat opening and the deformation indicator (A-A) are listed per size so a bent hook can be spotted against its original dimensions.",
+      "module_ids": [
+        "module-5-hardware-inspection"
+      ]
+    },
+    {
+      "id": "card-bridle-angles-01",
+      "standard_id": "osha-1910-184",
+      "designation": "Multi-Leg Bridle Capacities (Certified Slings)",
+      "front": "How do multi-leg bridle capacities scale with the horizontal sling angle, and where do the LAF numbers come from?",
+      "tags": [
+        "m-b",
+        "bridle",
+        "sling-angles",
+        "laf",
+        "vendor-chart"
+      ],
+      "back": "The two-leg columns run **60 degrees = LAF 1.73, 45 degrees = 1.41, 30 degrees = 1.0** times the single-leg vertical WLL.\nChart anchors: 1/4 in two-leg = 1.1/0.92/0.65 t; **1/2 in two-leg = 4.4/3.6/2.5 t; 5/8 in = 6.8/5.5/3.9 t; 3/4 in = 9.7/7.9/5.6 t**.\nThe pattern is pure trigonometry: each leg carries W / (2 x sin(angle from horizontal)), so the capacity of the bridle = vertical WLL x 2 x sin(angle).\nThe same three angles repeat across the 2-leg, 3-leg, and 4-leg columns of the chart.",
+      "module_ids": [
+        "module-5-hardware-inspection"
+      ]
+    },
+    {
+      "id": "card-bridle-angles-02",
+      "standard_id": "osha-1910-184",
+      "designation": "Multi-Leg Bridle Capacities (Certified Slings)",
+      "front": "What does the chart's fine print say about off-chart angles, steep bridles, and basket geometry?",
+      "tags": [
+        "m-b",
+        "sling-angles",
+        "fine-print",
+        "vendor-chart"
+      ],
+      "back": "**Off-chart angles**: use the rated load for the **next lower angle** column, or have a qualified person calculate it.\n**Under 30 degrees horizontal**: not recommended - and at 30 degrees the bridle capacity equals a **single vertical leg** (the legs carry the full load each).\n**Basket geometry**: capacity assumes a **D/d ratio of at least 25:1**.\n**Choker**: the angle of choke shall be **120 degrees or greater**.\n**Eye pin rule**: pin diameter no larger than **one half the natural eye length** or not less than the nominal sling diameter.",
+      "module_ids": [
+        "module-5-hardware-inspection"
+      ]
+    },
+    {
+      "id": "card-bridle-angles-03",
+      "standard_id": "osha-1910-184",
+      "designation": "Multi-Leg Bridle Capacities (Certified Slings)",
+      "front": "Why does the chart rate 4-leg bridles higher than 2-leg, and what assumption is behind it?",
+      "tags": [
+        "m-b",
+        "bridle",
+        "four-leg",
+        "load-distribution"
+      ],
+      "back": "More legs share the load: 5/8 in at **60 degrees runs 6.8 t two-leg vs 14 t four-leg** (about double), and 3-leg sits between at 10 t.\nThe printed multi-leg numbers assume the load divides according to the geometry shown - but real four-leg lifts rarely share equally, which is why many charts and inspectors treat a 4-leg bridle's capacity with the same caution as a 2-leg bridle carrying a non-symmetric load.\nExam habit: read the chart columns as geometry-driven factors (60/45/30) and never assume all four legs pull their share.",
       "module_ids": [
         "module-5-hardware-inspection"
       ]
@@ -11338,6 +11436,146 @@
       ],
       "answerIndex": 3,
       "explanation": "The chart directs using screw pin or bolt type shackles to collect (gather) slings at a master link - and forbids side loading round pin shackles."
+    },
+    {
+      "id": "mcx-4701",
+      "domain": "M-B",
+      "topic": "Bridle angles",
+      "question": "A 1/2 in wire rope sling rates 2.5 t as a single vertical leg. Per the Certified Slings chart, what capacity do TWO legs at a 60 degree horizontal angle provide?",
+      "options": [
+        "3.6 t",
+        "About 4.4 t",
+        "2.5 t",
+        "5.1 t"
+      ],
+      "answerIndex": 1,
+      "explanation": "Two legs at 60 degrees horizontal: LAF about 1.73, so 2.5 t x 1.73 = about 4.4 t. The chart lists the two-leg 60 degree column directly so you do not have to compute it."
+    },
+    {
+      "id": "mcx-4702",
+      "domain": "M-B",
+      "topic": "Bridle angles",
+      "question": "Per the Certified Slings chart, what is the capacity of a two-leg bridle at a 45 degree horizontal angle using slings rated 2.5 t vertical each?",
+      "options": [
+        "About 3.6 t for the bridle",
+        "5 t for the bridle",
+        "2.5 t total",
+        "7.1 t"
+      ],
+      "answerIndex": 0,
+      "explanation": "Two legs at 45 degrees: each carries W / (2 x sin 45), so the bridle capacity = vertical WLL x 1.41. The chart's 45 degree column is exactly that multiplier applied."
+    },
+    {
+      "id": "mcx-4703",
+      "domain": "M-B",
+      "topic": "Bridle angles",
+      "question": "Per the vendor fine print, what does a two-leg bridle set at a 30 degree HORIZONTAL angle carry?",
+      "options": [
+        "Twice the vertical leg",
+        "Half the vertical leg",
+        "Nothing - it is prohibited",
+        "The same as a single vertical leg"
+      ],
+      "answerIndex": 3,
+      "explanation": "The chart note states: the capacity of a bridle at a 30 degree horizontal is the same as a single vertical leg. Each leg carries the full load. Anything shallower than 30 degrees horizontal is not recommended."
+    },
+    {
+      "id": "mcx-4704",
+      "domain": "M-B",
+      "topic": "Sling angles",
+      "question": "Your bridle sits at an angle BETWEEN the chart's columns, say 52 degrees. What does the vendor fine print direct?",
+      "options": [
+        "Use the next higher column for safety",
+        "Guess based on experience",
+        "Use the rated load for the next LOWER angle column, or have a qualified person calculate it",
+        "Interpolate between columns"
+      ],
+      "answerIndex": 2,
+      "explanation": "The fine print: for sling angles other than those shown, use the rated load for the next lower angle, or a qualified person shall calculate the rated load. Never interpolate upward."
+    },
+    {
+      "id": "mcx-4705",
+      "domain": "M-B",
+      "topic": "Sling angles",
+      "question": "Per the vendor load-limits page, what is the strict recommendation for horizontal sling angles?",
+      "options": [
+        "Angles below 60 are prohibited",
+        "Angles of less than 30 degrees are not recommended",
+        "Below 15 degrees is fine",
+        "Any angle works with enough legs"
+      ],
+      "answerIndex": 1,
+      "explanation": "The chart: horizontal sling angles of less than 30 degrees are not recommended. Steeper legs concentrate load per leg; the LAF climbs steeply as the bridle flattens."
+    },
+    {
+      "id": "mcx-4706",
+      "domain": "M-B",
+      "topic": "Slings",
+      "question": "Per the load-limits fine print, what basket-hitch geometry assumption sits behind the listed basket capacities?",
+      "options": [
+        "A minimum D/d ratio of 25:1 around the load",
+        "Any D/d ratio",
+        "A D/d ratio of 10:1",
+        "The D/d ratio does not apply to baskets"
+      ],
+      "answerIndex": 0,
+      "explanation": "Basket hitch capacity is based on a minimum D/d ratio of 25:1. Tight D/d around a small load bends the rope and drops the real capacity below the chart."
+    },
+    {
+      "id": "mcx-4707",
+      "domain": "M-B",
+      "topic": "Slings",
+      "question": "Per the load-limits fine print, what is the required choke angle for a choker hitch?",
+      "options": [
+        "90 degrees or greater",
+        "60 degrees or greater",
+        "No minimum",
+        "120 degrees or greater"
+      ],
+      "answerIndex": 3,
+      "explanation": "The fine print: for a choker hitch, the angle of choke shall be 120 degrees or greater. Tight choke angles (small angle of choke) concentrate load and crush the rope at the bite."
+    },
+    {
+      "id": "mcx-4708",
+      "domain": "M-B",
+      "topic": "Slings",
+      "question": "Per the fine print, what limits the pin diameter used to form a wire rope sling eye?",
+      "options": [
+        "Any pin that fits",
+        "Pin diameter at least twice the rope diameter",
+        "Pin diameter no larger than one half the natural eye length, or not less than the nominal sling diameter",
+        "Pin must equal the rope diameter exactly"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ratings assume a pin no larger than half the natural eye length, or not less than the nominal sling diameter. An oversized pin stretches the eye and bends the rope over a wrong-radius saddle, changing the real capacity."
+    },
+    {
+      "id": "mcx-4709",
+      "domain": "M-B",
+      "topic": "Bridle angles",
+      "question": "Per the chart's multi-leg columns, what capacity do FOUR legs at 60 degrees provide with 5/8 in slings rated 6.8 t two-leg?",
+      "options": [
+        "10 t",
+        "14 t",
+        "6.8 t",
+        "28 t"
+      ],
+      "answerIndex": 1,
+      "explanation": "The four-leg column at 60 degrees lists 14 t for 5/8 in. Note the exam caution: real four-leg lifts rarely share equally across all legs - many inspectors rate a four-leg with two-leg caution, but the chart's own geometric rating is 14 t."
+    },
+    {
+      "id": "mcx-4710",
+      "domain": "M-B",
+      "topic": "Bridle angles",
+      "question": "Why does the chart give three-leg bridles MORE capacity than two-leg, but LESS than twice it, at the same angle and size?",
+      "options": [
+        "The third leg carries nothing",
+        "Three legs are stronger than four",
+        "It is a printing simplification",
+        "Three legs share the load unevenly - the chart assumes the third adds efficiency but not a full share"
+      ],
+      "answerIndex": 3,
+      "explanation": "Chart example: 5/8 in at 60 degrees: two-leg 6.8 t, three-leg 10 t, four-leg 14 t. Three legs gain about 1.5x because exact load-sharing across three points is geometrically indeterminate - the same indeterminacy logic the exam applies to indeterminate rigging systems."
     }
   ],
   "formulas": {
