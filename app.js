@@ -1379,4 +1379,9 @@ if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
 buildQueue();
 updateKnownStat();
 const start = location.hash.replace("#", "");
-if (["study", "lessons", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "formulas"].includes(start)) showView(start);
+showView(["study", "lessons", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "formulas"].includes(start) ? start : "lessons");
+// The back button, bookmarks, and in-page links route through hash changes.
+addEventListener("hashchange", () => {
+  const name = location.hash.replace("#", "");
+  if (["study", "lessons", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "formulas"].includes(name)) showView(name);
+});
