@@ -9,7 +9,7 @@ The ready-to-upload package is **`etcp-arena-site.zip`** (one level up, next to 
 3. **Upload the files**: on the new repo page, click the link **"uploading an existing file"**. Extract the zip, then drag **all of its contents** (index.html, app.js, data.js, styles.css, tokens.css, sw.js, manifest.webmanifest, the 6 icon files, the data folder, .nojekyll, README.md) into the upload area. Click **Commit changes**.
 4. **Turn on Pages**: repository **Settings** > **Pages** (left sidebar) > under "Build and deployment", set Source = **Deploy from a branch**, Branch = **main**, Folder = **/ (root)**. Click **Save**.
 5. **Wait 1-2 minutes.** The site appears at:
-   `https://<your-username>.github.io/arena-rigging-study/`
+   `https://pbcardosi.github.io/arena-rigging-study/`
 6. **On your Android phone**: open that URL in Chrome. Sign in once to nothing — the app just loads. Then Chrome menu (three dots) > **Add to Home screen** > **Install**.
 
 ## That's it

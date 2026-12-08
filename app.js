@@ -125,7 +125,16 @@ document.addEventListener("click", (e) => {
     else if (action === "open") $("#backup-import").click();
     else if (action === "reset") resetAllData();
     else if (action === "print") window.print();
-    else if (action === "exit") { window.close(); }
+    else if (action === "exit") {
+      // Browsers only let script-close tabs that were script-opened. On phones
+      // (especially installed PWAs) Exit is handled by the OS, so explain.
+      window.close();
+      setTimeout(() => {
+        if (!document.hidden) {
+          window.alert("Your browser manages closing this app: use the back button or the recent-apps switcher. All progress is already saved.");
+        }
+      }, 300);
+    }
   }
 }, true);
 document.addEventListener("keydown", (e) => {
