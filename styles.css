@@ -302,12 +302,19 @@ input[type="search"], select {
 
 /* WLL charts page */
 .charts-list { display: grid; gap: var(--space-4); }
-.chart-block { background: var(--surface-soft); border: 1px solid var(--line); border-radius: var(--radius-small); padding: var(--space-3); }
+.chart-block { min-width: 0; background: var(--surface-soft); border: 1px solid var(--line); border-radius: var(--radius-small); padding: var(--space-3); }
 .chart-block h3 { margin: 0 0 var(--space-1); font-size: 1.05rem; }
 .chart-source { color: var(--muted); font-size: 0.85rem; margin: 0 0 var(--space-2); }
-.chart-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin-bottom: var(--space-2); }
+.chart-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; touch-action: pan-x pan-y; overscroll-behavior-x: contain; max-width: 100%; margin-bottom: var(--space-2); }
 .chart-scroll table { border-collapse: collapse; font-size: 0.85rem; min-width: 32rem; background: var(--surface); }
 .chart-scroll th, .chart-scroll td { border: 1px solid var(--line); padding: 0.3rem 0.55rem; text-align: left; white-space: nowrap; }
 .chart-scroll thead th { background: var(--surface-soft); font-size: 0.8rem; letter-spacing: 0.02em; }
 .chart-rules { margin: 0; padding-left: 1.1rem; font-size: 0.9rem; color: var(--ink); }
 .chart-rules li { margin-bottom: 0.25rem; }
+
+/* phones: tighter chart type so narrow tables fit without swiping */
+@media (max-width: 480px) {
+  .chart-block { padding: var(--space-2); }
+  .chart-scroll table { min-width: 0; font-size: 0.72rem; }
+  .chart-scroll th, .chart-scroll td { padding: 0.22rem 0.32rem; }
+}
