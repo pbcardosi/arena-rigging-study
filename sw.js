@@ -1,7 +1,7 @@
 /* Service worker for the ETCP Arena Rigging study app.
    Cache-first app shell with runtime caching for everything fetched later.
    Registration is guarded in app.js: this file only loads over http(s), never file://. */
-const CACHE = "etcp-arena-study-v3";
+const CACHE = "etcp-arena-study-v4";
 const ASSETS = [
   "index.html",
   "app.js",
@@ -36,12 +36,29 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
+  const url = new URL(event.request.url);
+  const isNavigation = event.request.mode === "navigate" ||
+    url.pathname.endsWith("index.html") || url.pathname.endsWith("/");
+  if (isNavigation) {
+    // Online: always fetch the latest page files so updates are never stale.
+    // Offline: fall back to the cached shell.
+    event.respondWith(
+      fetch(event.request)
+        .then((resp) => {
+          const copy = resp.clone();
+          caches.open(CACHE).then((cache) => cache.put(event.request, copy)).catch(() => {});
+          return resp;
+        })
+        .catch(() => caches.match("index.html"))
+    );
+    return;
+  }
   event.respondWith(
     caches.match(event.request).then((hit) => {
       if (hit) return hit;
       return fetch(event.request)
         .then((resp) => {
-          if (resp && resp.ok && new URL(event.request.url).origin === location.origin) {
+          if (resp && resp.ok && url.origin === location.origin) {
             const copy = resp.clone();
             caches.open(CACHE).then((cache) => cache.put(event.request, copy)).catch(() => {});
           }
