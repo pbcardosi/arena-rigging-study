@@ -68,7 +68,7 @@ console.log("ok lessons: sub-domain coverage, reader wired, progress backed up")
 const manifest = JSON.parse(readFileSync(join(appDir, "manifest.webmanifest"), "utf8"));
 if (!manifest.start_url || manifest.display !== "standalone") fail("manifest missing start_url or display");
 if (manifest.icons?.some((i) => i.type === "image/svg+xml")) fail("manifest still references hand-drawn svg icons");
-if (!html.includes('href="icon-192.png"')) fail("index.html header icon not switched to the approved art");
+if (!/href="icon-192\.png(\?v=\d+)?"/.test(html)) fail("index.html header icon not switched to the approved art");
 if (!html.includes('href="styles.css?v=')) fail("index.html styles are not cache-versioned");
 const stylesCss = readFileSync(join(appDir, "styles.css"), "utf8");
 if (!stylesCss.includes("[hidden] { display: none !important; }")) fail("styles.css missing [hidden] display guard (dropdown would render permanently)");
@@ -80,7 +80,7 @@ for (const f of ["icon-192.png", "icon-512.png", "icon-maskable-192.png", "icon-
   if (readFileSync(join(appDir, f)).length < 300) fail(`missing or empty icon ${f}`);
 }
 if (!html.includes('rel="apple-touch-icon"')) fail("index.html missing apple-touch-icon link");
-if (!html.includes('href="favicon.ico"')) fail("index.html missing favicon link");
+if (!/href="favicon\.ico(\?v=\d+)?"/.test(html)) fail("index.html missing favicon link");
 console.log("ok pwa: manifest + service worker + guarded registration + icons");
 // Backup / restore lives in the app menu (brand icon). Items: save/open/print/reset/exit.
 for (const id of ["app-menu", "app-menu-btn", "backup-import"]) {

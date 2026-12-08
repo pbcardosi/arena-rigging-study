@@ -1,12 +1,14 @@
 # -*- coding: utf-8 -*-
 """Generates every raster icon target from the approved AI-rendered master art
-(icon-candidate-3.jpg). Run: python scripts/gen-icons.py
+(icon-candidate-4.jpg - approved 2026-12: book risen up behind the shackle,
+pages visible through the bow opening; replaces icon-candidate-3.jpg).
+Run: python scripts/gen-icons.py
 """
 import os
 from PIL import Image
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.join(BASE, "..", "icon-candidate-3.jpg")
+SRC = os.path.join(BASE, "..", "icon-candidate-4.jpg")
 ACCENT = (184, 74, 8)
 
 def out_dir(name):
