@@ -1692,7 +1692,7 @@
       "id": "osha-1910-184",
       "designation": "OSHA 1910.184",
       "title": "Slings",
-      "edition_status": "Current CFR; incorporates ASTM A391-65 by reference; eCFR federal text verified December 2026 (research_notes/OSHA/); note State Plans may impose stricter rules",
+      "edition_status": "Current CFR; incorporates ASTM A391-65 by reference; eCFR federal text verified December 2026 (research_notes/OSHA/); note State Plans may impose stricter rules; verified user-supplied WLL chart (6x19/6x36 EIPS IWRC wire rope slings, Certified Slings table, 5:1 design factor per ASME B30.9) December 2026",
       "tier": "Core",
       "tier_raw": "Core (law)",
       "etcp_official": false,
@@ -4272,6 +4272,39 @@
       "module_ids": [
         "module-4-installation-sequence"
       ]
+    },
+    {
+      "id": "card-sling-wll-01",
+      "standard_id": "osha-1910-184",
+      "designation": "Wire Rope Sling WLL Chart",
+      "front": "What WLL factors does the trade chart apply to 6x19/6x36 EIPS IWRC wire rope slings, and what design factor sits behind it?",
+      "tags": [
+        "osha",
+        "m-b",
+        "slings",
+        "wire-rope",
+        "capacity-chart"
+      ],
+      "back": "Wire rope slings **6x19 / 6x36 EIPS IWRC, mechanical splice**, based on a **5:1 design factor** per ASME B30.9.\n**Vertical hitch**: 1/4\" = 0.65 t (1,300 lb) through 3/4\" = 5.6 t (11,200 lb)\n**Choker hitch**: about **75% of vertical** (5:1 chart: 0.74/0.65)\n**Basket hitch (vertical legs)**: about **200% of vertical** (1.3/0.65)\nThe same chart pairs every diameter across the three hitches, so capacity lookups stay in one column family.",
+      "module_ids": [
+        "module-5-hardware-inspection"
+      ]
+    },
+    {
+      "id": "card-sling-wll-02",
+      "standard_id": "osha-1910-184",
+      "designation": "Wire Rope Sling WLL Chart",
+      "front": "How do vertical, choker, and basket capacities relate in a wire rope sling chart?",
+      "tags": [
+        "osha",
+        "m-b",
+        "slings",
+        "hitch-factors"
+      ],
+      "back": "**Vertical** = full rating. **Choker** = about **75%** of vertical (the choke bends the rope at the fitting). **Basket at 90 degrees (vertical legs)** = about **200%** of vertical (the load is shared by two vertical legs, each carrying half).\nChart example: a 3/8\" sling at 1.4 t vertical rates about 1.1 t choker and 2.9 t basket.\nExam habit: identify the hitch first, then read the matching column - never mix rows.",
+      "module_ids": [
+        "module-5-hardware-inspection"
+      ]
     }
   ],
   "icoper": {
@@ -5668,6 +5701,39 @@
       "back": "**Show stop with delay** (8.1): only where weather is **continuously monitored and assessed by a professional meteorologist** during the stop.\n**Wind resume** (8.2.1): wind below the trigger thresholds for **at least 30 minutes**, or meteorologist approval.\n**Lightning resume** (8.2.2): **30 minutes with no new strikes within the alert radius**, or meteorologist approval per NOAA's Lightning Safety Toolkit for Outdoor Venues.\n**Monitoring** (6.2): on-site monitoring required; **high-precision lightning monitoring** within the plan radius; **anemometers located per ANSI E1.21**; off-site monitoring talks to on-site staff in real time.\n**Heat** (9): heatstroke and dehydration evaluated with the **WBGT hazard table in Annex C**.",
       "module_ids": [
         "module-4-installation-sequence"
+      ]
+    },
+    {
+      "id": "card-sling-wll-01",
+      "standard_id": "osha-1910-184",
+      "designation": "Wire Rope Sling WLL Chart",
+      "front": "What WLL factors does the trade chart apply to 6x19/6x36 EIPS IWRC wire rope slings, and what design factor sits behind it?",
+      "tags": [
+        "osha",
+        "m-b",
+        "slings",
+        "wire-rope",
+        "capacity-chart"
+      ],
+      "back": "Wire rope slings **6x19 / 6x36 EIPS IWRC, mechanical splice**, based on a **5:1 design factor** per ASME B30.9.\n**Vertical hitch**: 1/4\" = 0.65 t (1,300 lb) through 3/4\" = 5.6 t (11,200 lb)\n**Choker hitch**: about **75% of vertical** (5:1 chart: 0.74/0.65)\n**Basket hitch (vertical legs)**: about **200% of vertical** (1.3/0.65)\nThe same chart pairs every diameter across the three hitches, so capacity lookups stay in one column family.",
+      "module_ids": [
+        "module-5-hardware-inspection"
+      ]
+    },
+    {
+      "id": "card-sling-wll-02",
+      "standard_id": "osha-1910-184",
+      "designation": "Wire Rope Sling WLL Chart",
+      "front": "How do vertical, choker, and basket capacities relate in a wire rope sling chart?",
+      "tags": [
+        "osha",
+        "m-b",
+        "slings",
+        "hitch-factors"
+      ],
+      "back": "**Vertical** = full rating. **Choker** = about **75%** of vertical (the choke bends the rope at the fitting). **Basket at 90 degrees (vertical legs)** = about **200%** of vertical (the load is shared by two vertical legs, each carrying half).\nChart example: a 3/8\" sling at 1.4 t vertical rates about 1.1 t choker and 2.9 t basket.\nExam habit: identify the hitch first, then read the matching column - never mix rows.",
+      "module_ids": [
+        "module-5-hardware-inspection"
       ]
     }
   ],
@@ -10950,6 +11016,118 @@
       ],
       "answerIndex": 0,
       "explanation": "ES1.7 section 9: heatstroke and dehydration risks shall be evaluated using the WBGT (wet bulb globe temperature) hazard table in Annex C."
+    },
+    {
+      "id": "mcx-4501",
+      "domain": "M-B",
+      "topic": "Sling capacity",
+      "question": "A chart applies a 5:1 design factor to 6x19 EIPS IWRC wire rope. A 1/4\" sling rates 0.65 tons vertical. What does the 5:1 factor make the rated capacity versus breaking strength?",
+      "options": [
+        "Rated capacity is five times the breaking strength",
+        "The factor applies only to chokers",
+        "It doubles the capacity for baskets",
+        "Rated capacity is one fifth of the breaking strength"
+      ],
+      "answerIndex": 3,
+      "explanation": "Design factor 5:1 means the breaking strength is five times the rated (working) capacity - the safety margin between the rated WLL and failure. The chart's whole vertical column is the working half of that ratio."
+    },
+    {
+      "id": "mcx-4502",
+      "domain": "M-B",
+      "topic": "Sling capacity",
+      "question": "Per the trade chart, a 1/2\" wire rope sling rates 2.5 tons vertical. What size basket hitch (vertical legs) capacity does the same chart apply?",
+      "options": [
+        "3.8 tons",
+        "10.2 tons",
+        "5.1 tons",
+        "2.5 tons"
+      ],
+      "answerIndex": 2,
+      "explanation": "A basket hitch with vertical legs doubles the vertical rating: 2.5 t becomes about 5.1 t for the 1/2\" sling. The doubled value is NOT the same diameter row - basket strengths scale up one size family."
+    },
+    {
+      "id": "mcx-4503",
+      "domain": "M-B",
+      "topic": "Sling capacity",
+      "question": "A 1/4\" wire rope sling rates 1,300 lb vertical. What choker capacity does the chart give, and what fraction is that?",
+      "options": [
+        "2,600 lb - the choker gains capacity",
+        "About 960 lb, roughly three quarters of vertical",
+        "1,300 lb - chokers do not derate",
+        "650 lb - exactly half"
+      ],
+      "answerIndex": 1,
+      "explanation": "Choker hitches derate to about 75% of vertical: the chart lists 0.48 t (960 lb) against the 1,300 lb vertical for the 1/4\" sling."
+    },
+    {
+      "id": "mcx-4504",
+      "domain": "M-B",
+      "topic": "Sling capacity",
+      "question": "A load of 7,500 lb must be lifted in a vertical wire rope sling. Per the chart, which listed diameter is the smallest that carries it?",
+      "options": [
+        "5/8\" (3.9 t = 7,800 lb)",
+        "1/2\" (2.5 t = 5,000 lb)",
+        "7/16\" (1.9 t = 3,800 lb)",
+        "3/4\" (5.6 t = 11,200 lb)"
+      ],
+      "answerIndex": 0,
+      "explanation": "Vertical capacity climbs 1,300 / 2,000 / 2,800 / 3,800 / 5,000 / 7,800 lb across the chart: the 11,200 lb 3/4\" row already covers 7,500 lb, but the 5/8\" row at 7,800 lb is the smallest listed diameter that carries the load."
+    },
+    {
+      "id": "mcx-4505",
+      "domain": "M-B",
+      "topic": "Sling capacity",
+      "question": "A 3/8\" wire rope sling rates 1.4 tons vertical. What choker capacity does a 5:1 chart list?",
+      "options": [
+        "1.4 tons",
+        "2.9 tons",
+        "0.7 tons",
+        "About 1.1 tons"
+      ],
+      "answerIndex": 3,
+      "explanation": "Choker = about 75% of vertical: 1.4 t becomes about 1.1 t. The basket of the same sling runs about 2.9 t with vertical legs."
+    },
+    {
+      "id": "mcx-4506",
+      "domain": "M-B",
+      "topic": "Sling capacity",
+      "question": "Per the chart, what basket capacity (vertical legs) does a 5/8\" sling rated 3.9 t vertical carry?",
+      "options": [
+        "2.9 tons",
+        "15.6 tons",
+        "About 7.8 tons",
+        "3.9 tons"
+      ],
+      "answerIndex": 2,
+      "explanation": "Basket hitch with vertical legs doubles the vertical rating: 3.9 t vertical becomes about 7.8 t basket. The 15.6 t figure double-counts the doubling."
+    },
+    {
+      "id": "mcx-4507",
+      "domain": "M-B",
+      "topic": "Sling construction",
+      "question": "The chart covers 6x19 / 6x36 EIPS IWRC wire rope. What does IWRC mean, and why does it matter for capacity?",
+      "options": [
+        "It means the rope is immune to broken wires",
+        "Independent wire rope core - it resists crushing and heat better, supporting the rope's rated strength",
+        "Inside wire recycling core",
+        "International wire rope code"
+      ],
+      "answerIndex": 1,
+      "explanation": "IWRC = independent wire rope core: a small steel rope at the center that supports the strands, resists crushing and heat. EIPS = extra improved plow steel, the strength grade. Charts rate EIPS IWRC constructions."
+    },
+    {
+      "id": "mcx-4508",
+      "domain": "M-B",
+      "topic": "Sling construction",
+      "question": "What does a mechanical splice mean on a wire rope sling, per the chart header?",
+      "options": [
+        "The eyes are formed with pressed/swaged sleeves rather than hand-tucked braided strands",
+        "The sling is knotted at the eye",
+        "The sling was repaired with tape",
+        "The rope was welded"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mechanical splice = the eye is formed with a pressed (swaged) metal sleeve. Hand-tucked (braided) splice slings are a different construction with their own derates - never mix chart rows across splice types."
     }
   ],
   "formulas": {
