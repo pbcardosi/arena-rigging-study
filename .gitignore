@@ -1,0 +1,16 @@
+# OS junk
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editor junk
+*.swp
+*~
+
+# Python
+__pycache__/
+*.pyc
+
+# Process artifacts
+scripts/tmp-*
+*.log

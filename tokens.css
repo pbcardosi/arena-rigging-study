@@ -1,0 +1,65 @@
+/* Hallmark stamp: utilitarian technical · work screen · paper and ink tokens, one burnt-orange signal · source: etcp-arena-app-data */
+:root {
+  --bg: #f7f5f0;
+  --surface: #fffdf7;
+  --surface-soft: #efece4;
+  --ink: #1d1f22;
+  --muted: #5b5f66;
+  --line: #d9d2c4;
+  --accent: #b84a08;
+  --accent-ink: #fff8ef;
+  --accent-soft: #fbeadc;
+  --steel: #33565e;
+  --steel-soft: #e3ecec;
+  --flag-bg: #fdf0d5;
+  --flag-line: #c99a2e;
+  --correct-bg: #eaf8eb;
+  --correct-line: #2ecc71;
+  --correct-ink: #1e7a32;
+  --incorrect-bg: #fde2e2;
+  --incorrect-line: #e74c3c;
+  --incorrect-ink: #a92424;
+  --fail-ink: #c0392b;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --radius: 10px;
+  --radius-small: 6px;
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --container: 72rem;\n  --menu-shadow: 0 10px 24px rgba(29, 31, 34, 0.18);
+}
+
+/* Follow the OS/browser system theme automatically. Light is the default above;
+   dark only redefines the colour tokens, so every component follows with no JS. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #16171a;
+    --surface: #202228;
+    --surface-soft: #2b2e35;
+    --ink: #f1ede2;
+    --muted: #bcb5a4;
+    --line: #454138;
+    --accent: #e07a2e;
+    --accent-ink: #241304;
+    --accent-soft: #3a2612;
+    --steel: #93c4cf;
+    --steel-soft: #21363c;
+    --flag-bg: #3d2f0e;
+    --flag-line: #d9a441;
+    --correct-bg: #1f4228;
+    --correct-line: #4a9e5a;
+    --correct-ink: #8fd4a0;
+    --incorrect-bg: #4a1e16;
+    --incorrect-line: #c65a48;
+    --incorrect-ink: #f2a99c;
+    --fail-ink: #e88a7a;
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+  }
+}

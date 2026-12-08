@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f5f0">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#16171a">
+<title>ETCP Arena Rigging Study Aid</title>
+<meta name="description" content="Study modules, flashcards, and a searchable standards library for the ETCP Arena Rigging certification exam.">
+<link rel="stylesheet" href="tokens.css?v=8">
+<link rel="stylesheet" href="styles.css?v=12">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-row">
+    <div class="header-brand">
+      <button type="button" id="app-menu-btn" class="menu-btn" aria-haspopup="true" aria-expanded="false" aria-controls="app-menu" aria-label="App menu">
+        <img src="icon-192.png" alt="" width="24" height="24">
+      </button>
+      <a class="wordmark" href="#study">Arena Rigging Study Aid</a>
+    </div>
+    <nav aria-label="Study groups">
+      <button type="button" data-group="learn" aria-haspopup="true" aria-expanded="false">Learn</button>
+      <button type="button" data-group="drill" aria-haspopup="true" aria-expanded="false">Drill</button>
+      <button type="button" data-group="test" aria-haspopup="true" aria-expanded="false">Test</button>
+      <button type="button" data-group="reference" aria-haspopup="true" aria-expanded="false">Reference</button>
+    </nav>
+    <div class="header-spacer" aria-hidden="true"></div>
+  </div>
+  <div id="app-menu" class="app-menu" hidden>
+    <button type="button" data-menu="save">Save backup</button>
+    <button type="button" data-menu="open">Open backup</button>
+    <button type="button" data-menu="print">Print this view</button>
+    <button type="button" data-menu="reset">Reset all data</button>
+    <button type="button" data-menu="exit">Exit</button>
+  </div>
+  <div id="group-menu" class="app-menu" hidden></div>
+  <input type="file" id="backup-import" accept="application/json,.json" hidden>
+</header>
+<main class="container">
+  <section class="hero" id="top">
+    <h1>Learning Arena Rigging, standard by standard.</h1>
+    <p class="hero-sentence">Work the six modules, flip the cards, look up any standard.</p>
+    <div class="hero-actions">
+      <button type="button" class="button-primary" data-start-session>Start flashcards</button>
+      <button type="button" class="button-link" data-go="library">Browse the library</button>
+    </div>
+    <p class="hero-stats">
+      <span><strong data-stat="standards">83</strong> standards</span>
+      <span><strong>150</strong> scored exam questions</span>
+      <span><strong data-stat="modules">6</strong> modules</span>
+      <span><strong data-stat="known">0</strong> cards marked known</span>
+    </p>
+  </section>
+
+  <section data-panel="study" aria-label="Study modules">
+    <div class="section-head">
+      <h2>Modules</h2>
+      <p>Weighted to the exam outline. A standard can appear in more than one module.</p>
+    </div>
+    <div class="module-grid" id="module-grid"></div>
+    <noscript>
+      <p>Enable JavaScript to study here, or open <a href="data/standards.json">the standards data</a> directly.</p>
+    </noscript>
+  </section>
+
+  <section data-panel="lessons" aria-label="Lessons" hidden>
+    <div class="section-head" id="lessons-head">
+      <h2>Lessons</h2>
+      <p>One lesson per scored sub-domain. Read the lesson, then drill the matching domain.</p>
+    </div>
+    <div class="lessons-list" id="lessons-list"></div>
+    <article class="lesson-reader" id="lesson-reader" hidden>
+      <div class="lesson-reader-head">
+        <button type="button" class="button-ghost" id="lesson-back">All lessons</button>
+        <span class="module-meta" id="lesson-reader-meta"></span>
+      </div>
+      <h2 class="lesson-title" id="lesson-title"></h2>
+      <p class="lesson-intro" id="lesson-intro"></p>
+      <div id="lesson-sections"></div>
+      <div class="lesson-keys">
+        <h3>Key numbers</h3>
+        <ul id="lesson-keys"></ul>
+      </div>
+      <div class="card-actions">
+        <button type="button" class="button-primary" id="lesson-mark-read">Mark lesson read</button>
+        <button type="button" class="button-ghost" id="lesson-drill">Drill this domain in MCQ</button>
+        <button type="button" class="button-ghost" id="lesson-flashcards">Module flashcards</button>
+      </div>
+    </article>
+  </section>
+
+  <section data-panel="flashcards" aria-label="Flashcards" hidden>
+    <div class="section-head">
+      <h2>Flashcards</h2>
+      <p>Recognition cards from the standards table. Unverified cards are flagged, never hidden silently.</p>
+    </div>
+
+    <div class="srs-strip" id="srs-strip">
+      <span class="srs-due" id="srs-due" aria-live="polite"></span>
+      <button type="button" class="button-primary" id="srs-start">Review due cards</button>
+      <button type="button" class="button-ghost" id="srs-exit" hidden>Exit review</button>
+    </div>
+
+    <form class="card-controls" id="session-controls">
+      <label>Module
+        <select id="session-module"></select>
+      </label>
+      <label class="check-label">
+        <input type="checkbox" id="session-hide-unverified">
+        Hide unverified cards
+      </label>
+      <label class="check-label">
+        <input type="checkbox" id="session-learning-only">
+        Still learning only
+      </label>
+      <button type="button" class="button-ghost" id="session-shuffle">Shuffle</button>
+    </form>
+
+    <p class="session-progress-text" id="session-progress-text" aria-live="polite"></p>
+    <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+
+    <article class="flashcard" id="flashcard">
+      <p class="flashcard-tags" id="card-tags"></p>
+      <h3 class="flashcard-front" id="card-front"></h3>
+      <div class="flashcard-back" id="card-back" hidden></div>
+      <p class="flashcard-flag" id="card-flag" hidden>Needs re-verification before use as a scored item.</p>
+      <p class="flashcard-source" id="card-source"></p>
+    </article>
+
+    <div class="card-actions">
+      <button type="button" class="button-ghost" id="card-prev">Previous</button>
+      <button type="button" class="button-primary" id="card-flip">Show answer</button>
+      <button type="button" class="button-ghost" id="card-next">Next</button>
+    </div>
+    <div class="card-actions" id="browse-mark-row">
+      <button type="button" class="button-known" id="card-known">Mark known</button>
+      <button type="button" class="button-ghost" id="card-learning">Still learning</button>
+    </div>
+    <div class="card-actions srs-rating" id="srs-rating-row" hidden>
+      <button type="button" class="button-ghost srs-again" id="srs-rate-again">Again<span class="srs-when" id="srs-when-again"></span></button>
+      <button type="button" class="button-ghost srs-hard" id="srs-rate-hard">Hard<span class="srs-when" id="srs-when-hard"></span></button>
+      <button type="button" class="button-primary" id="srs-rate-good">Good<span class="srs-when" id="srs-when-good"></span></button>
+      <button type="button" class="button-known srs-easy" id="srs-rate-easy">Easy<span class="srs-when" id="srs-when-easy"></span></button>
+    </div>
+    <p class="hint">Keyboard: space flips, arrow keys browse, 1 to 4 grade during review. Progress is saved in this browser only.</p>
+  </section>
+
+  <section data-panel="library" aria-label="Standards library" hidden>
+    <div class="section-head">
+      <h2>Library</h2>
+      <p>Every standard in the app data, with tier, edition status, and source.</p>
+    </div>
+    <form class="library-controls" id="library-controls">
+      <label>Search
+        <input type="search" id="library-search" placeholder="E1.2, hoist, truss, shackle…">
+      </label>
+      <label>Tier
+        <select id="library-tier">
+          <option value="">All tiers</option>
+          <option>Core</option>
+          <option>Core-adjacent</option>
+          <option>Peripheral</option>
+          <option>Reference</option>
+          <option>Draft</option>
+        </select>
+      </label>
+      <label>Module
+        <select id="library-module"></select>
+      </label>
+      <label class="check-label">
+        <input type="checkbox" id="library-official-only">
+        ETCP-official only
+      </label>
+      <label class="check-label">
+        <input type="checkbox" id="library-unverified-only">
+        Needs re-verification only
+      </label>
+    </form>
+    <p class="result-count" id="library-count" aria-live="polite"></p>
+    <div class="library-list" id="library-list"></div>
+  </section>
+
+  <section data-panel="icoper" aria-label="ICOPER code of practice" hidden>
+    <div class="section-head">
+      <h2>ICOPER</h2>
+      <p>International Code of Practice for Entertainment Rigging, version 2.0 (April 2022). Paraphrased study summaries by section, mapped to the ETCP exam. Read the ESTA/PLASA document itself for authoritative wording, and apply local regulations where they differ.</p>
+    </div>
+    <div class="icoper-meta" id="icoper-meta"></div>
+    <div class="conflict-list" id="icoper-list"></div>
+  </section>
+
+  <section data-panel="mcq" aria-label="Multiple choice questions" hidden>
+    <div class="section-head">
+      <h2>Multiple Choice Practice</h2>
+      <p>ETCP-style multiple choice questions across all exam domains.</p>
+    </div>
+
+    <div class="mcq-controls" id="mcq-controls" hidden>
+      <label>Domain
+        <select id="mcq-domain">
+          <option value="all">All domains</option>
+          <option value="P-A">Planning &amp; Engineering: Formulas &amp; Forces</option>
+          <option value="P-B">Planning &amp; Engineering: General Principles</option>
+          <option value="P-C">Planning &amp; Engineering: Drawing &amp; Schedules</option>
+          <option value="I-A">Installation: Layout &amp; Electrical</option>
+          <option value="I-B">Installation: Rigging Attachments</option>
+          <option value="I-C">Installation: Operations</option>
+          <option value="M-A">Materials &amp; Equipment: Personnel Access</option>
+          <option value="M-B">Materials &amp; Equipment: Rigging Materials</option>
+        </select>
+      </label>
+      <div class="mcq-stats" id="mcq-stats"></div>
+    </div>
+
+    <article class="mcq-card" id="mcq-card" hidden>
+      <div class="mcq-question" id="mcq-question"></div>
+      <div class="mcq-options" id="mcq-options"></div>
+      <div class="mcq-feedback" id="mcq-feedback"></div>
+    </article>
+
+    <article class="quiz-result-card" id="mcq-summary" hidden>
+      <div class="quiz-score-big" id="mcq-score-big"></div>
+      <p class="quiz-score-note" id="mcq-summary-note"></p>
+      <div class="card-actions">
+        <button type="button" class="button-primary" id="mcq-again">Drill again</button>
+        <button type="button" class="button-ghost" id="mcq-redrill-misses" hidden>Redrill my misses</button>
+      </div>
+      <div class="quiz-review" id="mcq-summary-list"></div>
+    </article>
+
+    <div class="card-actions" id="mcq-nav">
+      <button type="button" class="button-ghost" id="mcq-prev">Previous</button>
+      <button type="button" class="button-primary" id="mcq-check">Check answer</button>
+      <button type="button" class="button-ghost" id="mcq-next">Next</button>
+    </div>
+    <p class="hint">Read the question carefully, select your answer, then check to see if you're correct.</p>
+  </section>
+
+  <section data-panel="quiz" aria-label="Timed quiz" hidden>
+    <div class="section-head">
+      <h2>Timed Practice Quizzes</h2>
+      <p>The full exam mirrors ETCP domain weights with a 3-hour timer. Practice tests are 50 questions each with instant feedback. Demo scores only; the real cut score is set by Angoff study and is not published.</p>
+    </div>
+
+    <div class="quiz-config" id="quiz-config">
+      <div class="quiz-cards">
+        <article class="module-card quiz-start-card">
+          <h3>Full Exam Simulation</h3>
+          <p class="module-meta">150 questions, 3 hours, graded at the end</p>
+          <button type="button" class="button-primary" data-quiz-start="exam">Start full exam</button>
+        </article>
+        <article class="module-card quiz-start-card">
+          <h3>Practice Test 1</h3>
+          <p class="module-meta">50 questions, untimed, instant feedback</p>
+          <button type="button" class="button-primary" data-quiz-start="practice1">Start practice 1</button>
+        </article>
+        <article class="module-card quiz-start-card">
+          <h3>Practice Test 2</h3>
+          <p class="module-meta">50 questions, untimed, instant feedback</p>
+          <button type="button" class="button-primary" data-quiz-start="practice2">Start practice 2</button>
+        </article>
+      </div>
+      <div class="quiz-history" id="quiz-history" hidden>
+        <h3>Progress history</h3>
+        <div id="quiz-hist-list"></div>
+        <p class="quiz-hist-note" id="quiz-hist-note"></p>
+        <button type="button" class="button-primary" id="quiz-drill-weak" hidden>Drill weakest domain</button>
+      </div>
+      <p class="hint">Demo scoring: pass threshold shown for study purposes only (69%). ETCP's real passing point is set by Angoff study and statistical equating.</p>
+    </div>
+
+    <div id="quiz-running" hidden>
+      <div class="quiz-topbar">
+        <div class="quiz-progress" id="quiz-progress"></div>
+        <div class="quiz-topbar-controls">
+          <button type="button" class="button-ghost quiz-small-btn" id="quiz-palette-btn" hidden>Questions</button>
+          <button type="button" class="button-ghost quiz-small-btn" id="quiz-flag" hidden>Flag</button>
+        </div>
+        <div class="quiz-timer" id="quiz-timer" role="timer" aria-live="off">--:--:--</div>
+      </div>
+      <progress class="quiz-progress-track" id="quiz-progress-bar" max="100" value="0"></progress>
+      <div class="quiz-palette" id="quiz-palette" hidden></div>
+      <article class="quiz-card">
+        <div class="quiz-question" id="quiz-question"></div>
+        <div class="mcq-options" id="quiz-options"></div>
+        <div class="mcq-feedback" id="quiz-feedback" hidden></div>
+      </article>
+      <div class="card-actions">
+        <button type="button" class="button-ghost" id="quiz-prev">Previous</button>
+        <button type="button" class="button-ghost" id="quiz-check" hidden>Check answer</button>
+        <button type="button" class="button-ghost" id="quiz-next">Next</button>
+        <button type="button" class="button-primary" id="quiz-finish">Finish</button>
+      </div>
+    </div>
+
+    <div id="quiz-results" hidden>
+      <article class="quiz-result-card">
+        <div class="quiz-score-big" id="quiz-score-big"></div>
+        <p class="quiz-score-note" id="quiz-score-note"></p>
+        <div class="quiz-domain-table" id="quiz-domain-table"></div>
+        <div class="card-actions">
+          <button type="button" class="button-primary" id="quiz-review-btn">Review answers</button>
+          <button type="button" class="button-ghost" id="quiz-exit-btn">Exit to quiz menu</button>
+        </div>
+        <div class="quiz-review" id="quiz-review" hidden></div>
+      </article>
+    </div>
+  </section>
+
+  <section data-panel="about" aria-label="About this study aid" hidden>
+    <div class="section-head">
+      <h2>About this study aid</h2>
+      <p>ETCP Arena Rigging certification preparation, built from verified source material.</p>
+    </div>
+    <div class="about-body" id="about-body">
+      <p>This is a study aid for the ETCP Arena Rigging certification exam. Everything it teaches traces to verified source material: ANSI standards texts supplied for verification, US federal regulation text pulled live from eCFR, and the official ETCP Certified Rigger Formula Table. Copyright-restricted standards are paraphrased; public-domain US regulations are quoted with paragraph numbers.</p>
+      <p>Spaced repetition runs the review schedule; wrong answers become review cards automatically; every quiz, drill, and lesson contributes to it. Your progress is stored in this browser only: <strong>Save backup</strong> and <strong>Open backup</strong> in the app menu move it between devices.</p>
+      <p>Exam realism is simulated, not official: pass thresholds are labeled as demo values, and the real ETCP cut score is set by Angoff study and is not published.</p>
+      <p class="about-stamp" id="about-stamp"></p>
+      <div class="about-counts" id="about-counts"></div>
+    </div>
+  </section>
+
+  <section data-panel="formulas" aria-label="Certified Rigger formula table" hidden>
+    <div class="section-head">
+      <h2>Certified Rigger Formula Table</h2>
+      <p>The official ETCP table provided to aid candidates, revised 01/2010. Print button follows.</p>
+      <button type="button" class="button-primary" id="formulas-print">Print this table</button>
+    </div>
+    <div id="formulas-list"></div>
+  </section>
+
+  <section data-panel="conflicts" aria-label="Conflicts and gaps" hidden>
+    <div class="section-head">
+      <h2>Conflicts and gaps</h2>
+      <p>Where sources disagree, the card shows both numbers and the rule the app teaches. Read these before writing scored questions.</p>
+    </div>
+    <div class="conflict-list" id="conflict-list"></div>
+  </section>
+</main>
+<footer class="app-footer">
+  <p id="library-stamp"></p>
+  <p class="footer-note">Study aid for the ETCP Arena Rigging certification. Not affiliated with ETCP or ESTA; standards are paraphrased with sources cited in the Library and the verification checklist.</p>
+</footer>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <p>Arena Rigging Study Aid</p>
+    <p>Paraphrased scopes only. Verify editions and fixed numbers in current publisher listings before publishing scored items.</p>
+  </div>
+</footer>
+
+<script src="data.js?v=7"></script>
+<script src="app.js?v=14"></script>
+</body>
+</html>

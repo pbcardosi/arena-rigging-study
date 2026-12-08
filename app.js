@@ -1,0 +1,1374 @@
+"use strict";
+/* ETCP Arena Rigging study app — vanilla JS, no build step.
+   Data comes from data.js (window.APP_DATA), generated from
+   ../etcp-arena-app-data/standards.json by scripts/build-data.mjs. */
+
+const STORE_KEY = "etcp-arena-progress-v1";
+const data = window.APP_DATA;
+if (!data) throw new Error("APP_DATA missing — run: node scripts/build-data.mjs");
+
+const $ = (s) => document.querySelector(s);
+const $$ = (s) => [...document.querySelectorAll(s)];
+const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) =>
+  ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+// Format flashcard back text: **bold**, line breaks, bullet points
+const formatCard = (text) => {
+  if (!text) return "";
+  let html = esc(text);
+  // Bold markers: **bold**
+  html = html.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+  // Line breaks
+  html = html.replace(/\n/g, "<br>");
+  return html;
+};
+
+/* ---------- progress (localStorage, best-effort) ---------- */
+let progress = {};
+try { progress = JSON.parse(localStorage.getItem(STORE_KEY) || "{}") || {}; } catch { progress = {}; }
+function saveProgress() {
+  try { localStorage.setItem(STORE_KEY, JSON.stringify(progress)); } catch { /* private mode */ }
+  updateKnownStat();
+}
+function updateKnownStat() {
+  const el = $("[data-stat='known']");
+  if (el) el.textContent = String(Object.values(progress).filter((v) => v === "known").length);
+}
+
+/* ---------- backup / restore ---------- */
+const BACKUP_KEYS = {
+  [STORE_KEY]: "object",
+  "etcp-arena-srs-v1": "object",
+  "etcp-arena-mistakes-v1": "object",
+  "etcp-arena-history-v1": "array",
+  "etcp-arena-lessons-v1": "object",
+};
+function buildBackup() {
+  const data = {};
+  for (const key of Object.keys(BACKUP_KEYS)) {
+    try { data[key] = JSON.parse(localStorage.getItem(key) || "null"); } catch { data[key] = null; }
+  }
+  return JSON.stringify({ app: "etcp-arena-study", version: 1, exportedAt: new Date().toISOString(), data }, null, 1);
+}
+function exportBackup() {
+  const blob = new Blob([buildBackup()], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  const d = new Date();
+  const stamp = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  a.href = url;
+  a.download = "etcp-arena-backup-" + stamp + ".json";
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+}
+// Restore from a backup string. Writes the known keys, leaves unknown keys alone,
+// and returns a summary for display (caller reloads the page afterwards).
+function importBackup(text) {
+  let parsed;
+  try { parsed = JSON.parse(text); } catch { return { ok: false, error: "That file is not valid JSON." }; }
+  if (!parsed || typeof parsed !== "object" || parsed.app !== "etcp-arena-study" || typeof parsed.data !== "object") {
+    return { ok: false, error: "That file is not an ETCP Arena Study backup." };
+  }
+  if (parsed.version !== 1) {
+    return { ok: false, error: "Unsupported backup version (" + parsed.version + ")." };
+  }
+  const summary = {};
+  for (const key of Object.keys(BACKUP_KEYS)) {
+    if (!(key in parsed.data) || parsed.data[key] === null || parsed.data[key] === undefined) continue;
+    const type = BACKUP_KEYS[key];
+    const val = parsed.data[key];
+    const typeOk = type === "object" ? (typeof val === "object" && !Array.isArray(val)) : Array.isArray(val);
+    if (!typeOk) return { ok: false, error: "Unexpected shape for " + key + "; nothing was changed." };
+    const payload = JSON.stringify(val);
+    const sizeOk = payload.length <= 4_000_000; // stay well under the 5 MB localStorage cap
+    if (!sizeOk) return { ok: false, error: "Backup entry too large for this browser (" + key + ")." };
+    try { localStorage.setItem(key, payload); } catch { return { ok: false, error: "Saving failed (private mode or storage full)." }; }
+    summary[key] = type === "array" ? val.length : Object.keys(val).length;
+  }
+  return { ok: true, summary };
+}
+// App menu wiring. One capture-phase controller owns the menu state; every
+// open/close is idempotent, so duplicated listeners cannot corrupt the state.
+function resetAllData() {
+  if (!window.confirm("Delete ALL saved progress: marks, review schedule, missed-question cards, and quiz history? Consider saving a backup first.")) return;
+  if (!window.confirm("This cannot be undone. Really reset everything?")) return;
+  for (const key of Object.keys(BACKUP_KEYS)) {
+    try { localStorage.removeItem(key); } catch { /* private mode */ }
+  }
+  location.reload();
+}
+document.addEventListener("click", (e) => {
+  const menu = $("#app-menu");
+  if (!menu) return;
+  const onButton = e.target.closest("#app-menu-btn");
+  const inMenu = e.target.closest("#app-menu");
+  if (menu.hidden) {
+    if (onButton) {
+      menu.hidden = false;
+      $("#app-menu-btn").setAttribute("aria-expanded", "true");
+    }
+    return;
+  }
+  if (onButton || !inMenu) {
+    menu.hidden = true;
+    $("#app-menu-btn").setAttribute("aria-expanded", "false");
+    return;
+  }
+  const item = e.target.closest("button[data-menu]");
+  if (item) {
+    menu.hidden = true;
+    $("#app-menu-btn").setAttribute("aria-expanded", "false");
+    const action = item.dataset.menu;
+    if (action === "save") exportBackup();
+    else if (action === "open") $("#backup-import").click();
+    else if (action === "reset") resetAllData();
+    else if (action === "print") window.print();
+    else if (action === "exit") { window.close(); }
+  }
+}, true);
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") {
+    const menu = $("#app-menu");
+    if (menu && !menu.hidden) {
+      menu.hidden = true;
+      $("#app-menu-btn").setAttribute("aria-expanded", "false");
+      return;
+    }
+    const groupMenu = $("#group-menu");
+    if (groupMenu && !groupMenu.hidden) {
+      groupMenu.hidden = true;
+      $$("nav [data-group]").forEach((b) => b.setAttribute("aria-expanded", "false"));
+      return;
+    }
+  }
+  // any alphanumeric/space keypress also dismisses open menus
+  const anyMenu = $("#app-menu") || $("#group-menu");
+  if (anyMenu && !anyMenu.hidden && e.key && e.key !== "Shift" && e.key !== "Control" && e.key !== "Alt" && e.key !== "Meta") {
+    closeAllMenus();
+  }
+}, true);
+// The instant the mouse is pressed (or scrolled) anywhere outside an open menu,
+// close it. Capture phase + pointerdown so no click synthesis is required.
+function closeMenuIfOutside(e) {
+  const menu = $("#app-menu");
+  const groupMenu = $("#group-menu");
+  if (e.target.closest("#app-menu") || e.target.closest("#app-menu-btn")) return;
+  if (e.target.closest("#group-menu") || (e.target.closest("nav [data-group]"))) return;
+  if (menu && !menu.hidden) {
+    menu.hidden = true;
+    $("#app-menu-btn").setAttribute("aria-expanded", "false");
+  }
+  if (groupMenu && !groupMenu.hidden) {
+    groupMenu.hidden = true;
+    $$("nav [data-group]").forEach((b) => b.setAttribute("aria-expanded", "false"));
+  }
+}
+document.addEventListener("pointerdown", closeMenuIfOutside, true);
+document.addEventListener("mousedown", closeMenuIfOutside, true);
+document.addEventListener("wheel", closeMenuIfOutside, { capture: true, passive: true });
+$("#backup-import").addEventListener("change", (e) => {
+  const file = e.target.files && e.target.files[0];
+  e.target.value = "";
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    if (!window.confirm("Importing replaces your saved progress (marks, review schedule, missed-question cards, quiz history) with the backup. Continue?")) return;
+    const result = importBackup(String(reader.result || ""));
+    if (result.ok) { window.alert("Backup imported. The page will reload."); location.reload(); }
+    else window.alert("Import failed: " + result.error);
+  };
+  reader.onerror = () => window.alert("Could not read that file.");
+  reader.readAsText(file);
+});
+
+/* ---------- spaced repetition (SM-2 style schedule, localStorage) ---------- */
+const SRS_KEY = "etcp-arena-srs-v1";
+const DAY = 86400000, MIN = 60000;
+let srs = {};
+try { srs = JSON.parse(localStorage.getItem(SRS_KEY) || "{}") || {}; } catch { srs = {}; }
+function saveSrs() {
+  try { localStorage.setItem(SRS_KEY, JSON.stringify(srs)); } catch { /* private mode */ }
+}
+function srsGet(id) { return srs[id] || null; }
+function ensureSrs(card) {
+  // Seed a schedule entry: unmarked or "learning" cards are due now; a card whose
+  // standard was marked known gets a 7 day head start.
+  if (srs[card.id]) return srs[card.id];
+  const known = progress[card.standard_id] === "known";
+  srs[card.id] = known
+    ? { e: 2.5, ivl: 7, reps: 1, due: Date.now() + 7 * DAY, last: Date.now() }
+    : { e: 2.5, ivl: 0, reps: 0, due: Date.now(), last: Date.now() };
+  saveSrs();
+  return srs[card.id];
+}
+// Rate a card. g: 0 again, 1 hard, 2 good, 3 easy. Returns the new due timestamp.
+function srsRate(card, g) {
+  const c = ensureSrs(card);
+  if (g === 0) {
+    c.e = Math.max(1.3, c.e - 0.2);
+    c.ivl = 0; c.reps = 0;
+    c.due = Date.now() + 10 * MIN;
+  } else if (g === 1) {
+    c.e = Math.max(1.3, c.e - 0.15);
+    c.ivl = c.reps === 0 ? 1 : Math.max(1, Math.round(c.ivl * 1.2));
+    c.reps += 1;
+    c.due = Date.now() + c.ivl * DAY;
+  } else if (g === 2) {
+    c.ivl = c.reps === 0 ? 1 : c.reps === 1 ? 6 : Math.round(c.ivl * c.e);
+    c.reps += 1;
+    c.due = Date.now() + c.ivl * DAY;
+  } else {
+    c.ivl = c.reps === 0 ? 4 : Math.round(c.ivl * c.e * 1.3);
+    c.e = c.e + 0.15;
+    c.reps += 1;
+    c.due = Date.now() + c.ivl * DAY;
+  }
+  c.last = Date.now();
+  saveSrs();
+  return c.due;
+}
+// Preview a rating without committing (shows "next review" on the buttons).
+function srsPreview(card, g) {
+  const backup = JSON.stringify(srs[card.id] || null);
+  const due = srsRate(card, g);
+  if (backup === "null") { delete srs[card.id]; saveSrs(); }
+  else { srs[card.id] = JSON.parse(backup); saveSrs(); }
+  return due - Date.now();
+}
+function srsLabel(card) {
+  const c = srsGet(card.id);
+  if (!c) return "not scheduled";
+  if (c.due <= Date.now()) return c.reps === 0 ? "due now" : `due now, last interval ${c.ivl}d`;
+  const left = Math.ceil((c.due - Date.now()) / DAY);
+  return `scheduled in ${left}d`;
+}
+function countDue() {
+  const dueNow = { total: 0, new_: 0 };
+  let changed = false;
+  for (const card of allReviewCards()) {
+    if (!srs[card.id]) { ensureSrs(card); changed = true; }
+    const c = srs[card.id];
+    if (c.due <= Date.now()) { dueNow.total++; if (c.reps === 0) dueNow.new_++; }
+  }
+  if (changed) saveSrs();
+  return dueNow;
+}
+function renderDueStrip() {
+  const el = $("#srs-due");
+  if (!el) return;
+  const d = countDue();
+  let text = d.total === 0
+    ? "Nothing due. You are caught up."
+    : `${d.total} card${d.total === 1 ? "" : "s"} due now (${d.new_} new`;
+  if (d.total !== 0) {
+    const missDue = Object.keys(mistakes).length;
+    text += missDue ? `, includes quiz misses` : "";
+    text += ")";
+  }
+  el.textContent = text;
+  $("#srs-start").disabled = d.total === 0;
+}
+
+/* ---------- missed-question cards and quiz history (localStorage) ---------- */
+const MISTAKES_KEY = "etcp-arena-mistakes-v1";
+const HISTORY_KEY = "etcp-arena-history-v1";
+let mistakes = {};
+try { mistakes = JSON.parse(localStorage.getItem(MISTAKES_KEY) || "{}") || {}; } catch { mistakes = {}; }
+let quizHistory = [];
+try { quizHistory = JSON.parse(localStorage.getItem(HISTORY_KEY) || "[]") || []; } catch { quizHistory = []; }
+function saveMistakes() { try { localStorage.setItem(MISTAKES_KEY, JSON.stringify(mistakes)); } catch { /* private mode */ } }
+function saveQuizHistory() { try { localStorage.setItem(HISTORY_KEY, JSON.stringify(quizHistory)); } catch { /* private mode */ } }
+function mistakeCards() { return Object.values(mistakes).map((m) => m.card); }
+function allReviewCards() { return data.flashcards.concat(mistakeCards()); }
+// Wrong on an MCQ (drill or quiz) upserts a review card seeded as due now. A repeat
+// miss drags the ease down and re-due's immediately so the question comes back soon.
+function captureMistake(mcq) {
+  if (!mcq) return;
+  const id = "mistake-" + mcq.id;
+  const known = mistakes[id];
+  const wrongCount = (known ? known.wrongCount : 0) + 1;
+  const letter = String.fromCharCode(65 + mcq.answerIndex);
+  const card = {
+    id,
+    mistake: true,
+    wrongCount,
+    designation: "Quiz miss: " + mcq.domain + ", " + mcq.topic,
+    front: mcq.question,
+    back: "**Correct answer: " + letter + ". " + mcq.options[mcq.answerIndex] + "**\n"
+      + "**Explanation:** " + mcq.explanation + "\n"
+      + "Missed " + wrongCount + (wrongCount === 1 ? " time." : " times.")
+      + (known ? " Scheduled reset; it returns in review." : " Added to review sessions."),
+    tags: ["quiz-miss", mcq.domain],
+  };
+  mistakes[id] = { mcqId: mcq.id, wrongCount, card, addedAt: known ? known.addedAt : Date.now() };
+  const prevEase = srs[id] ? srs[id].e : 2.5;
+  srs[id] = { e: Math.max(1.3, prevEase - 0.1), ivl: 0, reps: 0, due: Date.now(), last: Date.now() };
+  saveSrs();
+  saveMistakes();
+}
+
+/* ---------- view switching ---------- */
+const VIEW_GROUPS = {
+  lessons: "learn", study: "learn",
+  flashcards: "drill", mcq: "drill",
+  quiz: "test",
+  library: "reference", formulas: "reference", conflicts: "reference", icoper: "reference",
+};
+const GROUP_CHILDREN = {
+  learn: ["lessons", "study"],
+  drill: ["flashcards", "mcq"],
+  test: ["quiz"],
+  reference: ["library", "formulas", "conflicts", "icoper", "about"],
+};
+const GROUP_LABELS = { study: "Modules", lessons: "Lessons", flashcards: "Flashcards", mcq: "Multiple Choice", quiz: "Exam and practice", library: "Library", formulas: "Formulas", conflicts: "Conflicts", icoper: "ICOPER", about: "About" };
+/* group tabs open a small dropdown of their sections; the header never reflows */
+function closeGroupMenu() {
+  const gm = $("#group-menu");
+  if (!gm || gm.hidden) return;
+  gm.hidden = true;
+  $$("nav [data-group]").forEach((b) => b.setAttribute("aria-expanded", "false"));
+}
+function openGroupMenu(tab) {
+  const gm = $("#group-menu");
+  if (!gm) return;
+  // file menu (from the icon) may be open; close it first
+  const fileMenu = $("#app-menu");
+  if (fileMenu && !fileMenu.hidden) {
+    fileMenu.hidden = true;
+    $("#app-menu-btn").setAttribute("aria-expanded", "false");
+  }
+  const group = tab.dataset.group;
+  gm.innerHTML = GROUP_CHILDREN[group].map((v) =>
+    `<button type="button" data-view="${v}">${esc(GROUP_LABELS[v])}</button>`).join("");
+  gm.dataset.group = group;
+  gm.style.left = tab.offsetLeft + "px";
+  gm.hidden = false;
+  tab.setAttribute("aria-expanded", "true");
+}
+$("#group-menu").addEventListener("click", (e) => {
+  const item = e.target.closest("button[data-view]");
+  if (!item) return;
+  showView(item.dataset.view);
+});
+function showView(name) {
+  $$("[data-panel]").forEach((p) => { p.hidden = p.dataset.panel !== name; });
+  closeGroupMenu();
+  if (location.hash !== `#${name}`) history.replaceState(null, "", `#${name}`);
+  window.scrollTo({ top: 0 });
+  if (name === "mcq") buildMCQQueue();
+  if (name === "flashcards") renderDueStrip();
+  if (name === "quiz") renderQuizHistory();
+  if (name === "about") renderAbout();
+  if (name === "lessons") { if (openLessonId) openLesson(openLessonId); else { $("#lesson-reader").hidden = true; $("#lessons-head").hidden = false; $("#lessons-list").hidden = false; renderLessons(); } }
+}
+function renderAbout() {
+  const el = $("#about-body");
+  if (!el || !data.metadata) return;
+  const lc = data.metadata.library_check || {};
+  const counts = {
+    standards: data.standards.length,
+    flashcards: data.flashcards.length,
+    mcq: data.mcq.length,
+    lessons: data.lessons ? data.lessons.lessons.length : 0,
+  };
+  $("#about-counts").innerHTML = [
+    ["Standards", counts.standards],
+    ["Flashcards", counts.flashcards],
+    ["Multiple choice questions", counts.mcq],
+    ["Lessons", counts.lessons],
+  ].map(([label, n]) => `<div class="about-count"><span>${esc(label)}</span><strong>${n}</strong></div>`).join("");
+  $("#about-stamp").textContent = "Standards checked: " + (lc.checked || "in data")
+    + " · next review: " + (lc.next_review || "tracked");
+}
+$$("nav [data-group]").forEach((b) => b.addEventListener("click", () => {
+  const gm = $("#group-menu");
+  const wasThisGroupOpen = gm && !gm.hidden && gm.dataset.group === b.dataset.group;
+  if (wasThisGroupOpen) { closeGroupMenu(); return; }
+  openGroupMenu(b);
+}));
+$$("[data-go]").forEach((b) => b.addEventListener("click", () => showView(b.dataset.go)));
+$("[data-start-session]").addEventListener("click", () => {
+  setSessionModule("all");
+  showView("flashcards");
+});
+
+/* ---------- modules ---------- */
+const moduleById = new Map(data.modules.map((m) => [m.id, m]));
+function renderModules() {
+  $("#module-grid").innerHTML = data.modules.map((m) => `
+    <article class="module-card">
+      <h3>${esc(m.title)}</h3>
+      <p class="module-meta">${esc(m.exam_weight)} · ${m.standard_count} standards</p>
+      <p class="deck-type">${esc(m.deck_type)}</p>
+      <button type="button" class="button-primary" data-study="${esc(m.id)}">Study this module</button>
+    </article>`).join("");
+  $$("[data-study]").forEach((b) => b.addEventListener("click", () => {
+    setSessionModule(b.dataset.study);
+    showView("flashcards");
+  }));
+}
+
+/* ---------- flashcard session ---------- */
+let queue = [];
+let index = 0;
+let flipped = false;
+let reviewMode = false;
+let reviewStats = { rated: 0, again: 0, started: null };
+
+function buildQueue() {
+  const moduleId = $("#session-module").value;
+  const hideUnverified = $("#session-hide-unverified").checked;
+  const learningOnly = $("#session-learning-only").checked;
+  queue = (reviewMode ? allReviewCards() : data.flashcards).filter((c) => {
+    if (reviewMode && c.mistake) return true; // miscued questions review regardless of module filter
+    if (moduleId !== "all") {
+      // Use card's own module_ids if available (detailed cards), else fall back to standard's
+      const cardModules = c.module_ids || [];
+      const std = data.standards.find((s) => s.id === c.standard_id);
+      const stdModules = std ? std.module_ids : [];
+      const applicableModules = cardModules.length > 0 ? cardModules : stdModules;
+      if (!applicableModules.includes(moduleId)) return false;
+    }
+    if (hideUnverified && c.needs_reverification) return false;
+    if (learningOnly && progress[c.standard_id] !== "learning") return false;
+    if (reviewMode && (!srs[c.id] || srs[c.id].due > Date.now())) return false;
+    return true;
+  });
+  if (reviewMode) queue.sort((a, b) => srs[a.id].due - srs[b.id].due);
+  index = 0;
+  flipped = false;
+  renderCard();
+}
+
+function renderCard() {
+  const card = queue[index];
+  const back = $("#card-back");
+  if (!card) {
+    $("#card-tags").textContent = "";
+    $("#card-front").textContent = reviewMode
+      ? (reviewStats.rated > 0
+        ? `Review complete. ${reviewStats.rated} graded (${reviewStats.again} to see again${reviewStats.retired ? ", " + reviewStats.retired + " mastered and retired" : ""}).`
+        : "Nothing is due right now. Come back later.")
+      : "No cards match these filters.";
+    back.hidden = true;
+    $("#card-flag").hidden = true;
+    $("#card-source").textContent = reviewMode ? "Use Exit review to browse all cards." : "Change the module or clear a filter above.";
+    $("#session-progress-text").textContent = reviewMode && reviewStats.rated > 0
+      ? "All caught up."
+      : "0 cards";
+    $("#card-flip").textContent = "Show answer";
+    $("#card-flip").disabled = true;
+    $("#progress-fill").style.transform = "scaleX(1)";
+    $("#srs-rating-row").hidden = true;
+    updateKnownStat();
+    renderDueStrip();
+    return;
+  }
+  $("#card-flip").disabled = false;
+  $("#card-tags").textContent = card.tags.join(", ");
+  $("#card-front").textContent = flipped ? card.designation : card.front;
+  back.innerHTML = (card.back || "").split(/\n+/).map((line) => readableList(line)).join("");
+  back.hidden = !flipped;
+  $("#card-flag").hidden = !card.needs_reverification;
+  $("#card-source").innerHTML = card.source_url
+    ? `Source: <a href="${esc(card.source_url)}" target="_blank" rel="noreferrer">${esc(card.source_url)}</a>`
+    : "";
+  $("#card-flip").textContent = flipped ? "Back to question" : "Show answer";
+  $("#session-progress-text").textContent = reviewMode
+    ? `${queue.length} card${queue.length === 1 ? "" : "s"} left, ${reviewStats.rated} graded this session, ${progressLabel(card)}`
+    : `Card ${index + 1} of ${queue.length} — ${progressLabel(card)}`;
+  $("#progress-fill").style.transform = reviewMode
+    ? `scaleX(${queue.length ? reviewStats.rated / (reviewStats.rated + queue.length) : 1})`
+    : `scaleX(${(index + 1) / queue.length})`;
+  $("#card-prev").hidden = reviewMode;
+  $("#card-next").hidden = reviewMode;
+  $("#browse-mark-row").hidden = reviewMode;
+  $("#srs-rating-row").hidden = !reviewMode || !flipped;
+  if (reviewMode && flipped) renderRatingPreviews(card);
+  $("#card-prev").disabled = index === 0;
+  $("#card-next").disabled = index >= queue.length - 1;
+}
+function progressLabel(card) {
+  if (card.mistake) {
+    return "quiz miss (missed " + card.wrongCount + (card.wrongCount === 1 ? " time" : " times") + "), " + srsLabel(card);
+  }
+  const v = progress[card.standard_id];
+  const legacy = v === "known" ? "marked known" : v === "learning" ? "still learning" : "not marked yet";
+  return `${legacy}, ${srsLabel(card)}`;
+}
+function renderRatingPreviews(card) {
+  const names = ["again", "hard", "good", "easy"];
+  names.forEach((name, g) => {
+    const el = $(`#srs-when-${name}`);
+    if (!el) return;
+    el.textContent = fmtIn(srsPreview(card, g));
+  });
+}
+function fmtIn(ms) {
+  if (ms < 3600000) return "10m";
+  if (ms < DAY) return `${Math.max(1, Math.round(ms / 3600000))}h`;
+  return `${Math.round(ms / DAY)}d`;
+}
+function flip() { if (queue[index]) { flipped = !flipped; renderCard(); } }
+function move(delta) {
+  const next = Math.min(queue.length - 1, Math.max(0, index + delta));
+  if (next !== index) { index = next; flipped = false; renderCard(); }
+}
+function mark(state) {
+  const card = queue[index];
+  if (!card) return;
+  progress[card.standard_id] = state;
+  saveProgress();
+  // Seed or reset the schedule alongside the binary mark so both views agree.
+  srs[card.id] = state === "known"
+    ? { e: 2.5, ivl: 7, reps: 1, due: Date.now() + 7 * DAY, last: Date.now() }
+    : { e: 2.5, ivl: 0, reps: 0, due: Date.now(), last: Date.now() };
+  saveSrs();
+  if ($("#session-learning-only").checked) buildQueue(); else renderCard();
+}
+function gradeCard(g) {
+  const card = queue[index];
+  if (!card || !reviewMode || !flipped) return;
+  srsRate(card, g);
+  const c = srs[card.id];
+  reviewStats.rated += 1;
+  if (g === 0) reviewStats.again += 1;
+  // Missed-question cards retire once a Good/Easy grade stretches the interval to a
+  // week or more. Miss the same question again later and the drill re-captures it.
+  if (card.mistake && g >= 2 && c.ivl >= 7) {
+    delete mistakes[card.id];
+    delete srs[card.id];
+    saveMistakes();
+    saveSrs();
+    reviewStats.retired = (reviewStats.retired || 0) + 1;
+  }
+  buildQueue();
+  renderDueStrip();
+}
+function startReview() {
+  reviewMode = true;
+  reviewStats = { rated: 0, again: 0, started: Date.now() };
+  $("#srs-start").hidden = true;
+  $("#srs-exit").hidden = false;
+  buildQueue();
+}
+function exitReview() {
+  reviewMode = false;
+  $("#srs-start").hidden = false;
+  $("#srs-exit").hidden = true;
+  buildQueue();
+  renderDueStrip();
+}
+function setSessionModule(id) {
+  $("#session-module").value = id;
+  buildQueue();
+  const m = moduleById.get(id);
+  if (m) $("#session-module").selectedIndex = [...$("#session-module").options]
+    .findIndex((o) => o.value === id);
+}
+function fillModuleSelect(el, { includeAll = false } = {}) {
+  el.innerHTML =
+    (includeAll ? `<option value="all">All modules</option>` : "") +
+    data.modules.map((m) => `<option value="${esc(m.id)}">${esc(m.title)}</option>`).join("");
+}
+$("#card-flip").addEventListener("click", flip);
+$("#card-next").addEventListener("click", () => move(1));
+$("#card-prev").addEventListener("click", () => move(-1));
+$("#card-known").addEventListener("click", () => mark("known"));
+$("#card-learning").addEventListener("click", () => mark("learning"));
+$("#srs-start").addEventListener("click", startReview);
+$("#srs-exit").addEventListener("click", exitReview);
+$("#srs-rate-again").addEventListener("click", () => gradeCard(0));
+$("#srs-rate-hard").addEventListener("click", () => gradeCard(1));
+$("#srs-rate-good").addEventListener("click", () => gradeCard(2));
+$("#srs-rate-easy").addEventListener("click", () => gradeCard(3));
+$("#session-shuffle").addEventListener("click", () => {
+  for (let i = queue.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [queue[i], queue[j]] = [queue[j], queue[i]];
+  }
+  index = 0; flipped = false; renderCard();
+});
+["session-module", "session-hide-unverified", "session-learning-only"].forEach((id) =>
+  document.getElementById(id).addEventListener("change", buildQueue));
+document.addEventListener("keydown", (e) => {
+  if ($("#flashcards")?.hidden) return;
+  const panel = $("[data-panel='flashcards']");
+  if (!panel || panel.hidden) return;
+  if (e.target?.matches?.("input, select, textarea")) return;
+  if (e.key === "Escape" && reviewMode) { e.preventDefault(); exitReview(); return; }
+  const grades = { "1": 0, "2": 1, "3": 2, "4": 3 };
+  if (grades[e.key] !== undefined && reviewMode && flipped) { e.preventDefault(); gradeCard(grades[e.key]); return; }
+  if (e.code === "Space") { e.preventDefault(); flip(); }
+  if (e.key === "ArrowRight" && !reviewMode) move(1);
+  if (e.key === "ArrowLeft" && !reviewMode) move(-1);
+});
+
+
+/* Multiple choice controls */
+$("#mcq-check").addEventListener("click", checkMCQAnswer);
+$("#mcq-prev").addEventListener("click", () => moveMCQ(-1));
+$("#mcq-next").addEventListener("click", () => moveMCQ(1));
+$("#mcq-domain").addEventListener("change", buildMCQQueue);
+
+/* ---------- multiple choice questions ---------- */
+let mcqQueue = [];
+let mcqIndex = 0;
+let mcqAnswered = false;
+let mcqCheckedNow = false;
+let drillResults = []; // { card, chosen, correct } per checked question
+
+function buildMCQQueue() {
+  const domain = $("#mcq-domain").value;
+  mcqQueue = data.mcq.filter((q) => domain === "all" || q.domain === domain);
+  // Shuffle
+  for (let i = mcqQueue.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [mcqQueue[i], mcqQueue[j]] = [mcqQueue[j], mcqQueue[i]];
+  }
+  drillResults = [];
+  mcqIndex = 0;
+  renderMCQ();
+}
+
+function renderMCQ() {
+  $("#mcq-summary").hidden = true;
+  $("#mcq-nav").hidden = false;
+  const card = mcqQueue[mcqIndex];
+  const front = $("#mcq-question");
+  const back = $("#mcq-options");
+  const feedback = $("#mcq-feedback");
+  const checkBtn = $("#mcq-check");
+
+  if (!card) {
+    front.textContent = "No questions match this domain.";
+    back.innerHTML = "";
+    feedback.innerHTML = "";
+    $("#mcq-controls").hidden = true;
+    $("#mcq-card").hidden = true;
+    return;
+  }
+
+  $("#mcq-controls").hidden = false;
+  $("#mcq-card").hidden = false;
+  $("#mcq-stats").textContent = `Question ${mcqIndex + 1} of ${mcqQueue.length} — ${card.topic}`;
+
+  front.textContent = card.question;
+  back.innerHTML = card.options.map((opt, i) => `
+    <label class="mcq-option" data-opt="${i}">
+      <input type="radio" name="mcq-answer" value="${i}">
+      <span class="mcq-letter">${String.fromCharCode(65 + i)}</span>
+      <span class="mcq-text">${esc(opt)}</span>
+    </label>
+  `).join("");
+
+  feedback.innerHTML = "";
+  feedback.className = "mcq-feedback";
+  checkBtn.textContent = "Check answer";
+  checkBtn.disabled = false;
+  mcqCheckedNow = false;
+
+  back.querySelectorAll(".mcq-option").forEach((optEl, i) => {
+    optEl.onclick = () => selectMCQOption(i);
+  });
+}
+
+function selectMCQOption(index) {
+  const options = document.querySelectorAll("#mcq-options .mcq-option");
+  options.forEach((opt, i) => {
+    opt.classList.remove("selected");
+    const inp = opt.querySelector("input");
+    if (inp) { inp.checked = false; inp.disabled = false; }
+  });
+  const selected = document.querySelector(`#mcq-options .mcq-option[data-opt="${index}"]`);
+  if (selected) {
+    selected.classList.add("selected");
+    const inp = selected.querySelector("input");
+    if (inp) inp.checked = true;
+  }
+}
+
+function checkMCQAnswer() {
+  const card = mcqQueue[mcqIndex];
+  const feedback = $("#mcq-feedback");
+  const checkBtn = $("#mcq-check");
+  const options = document.querySelectorAll("#mcq-options .mcq-option");
+  const selectedIndex = parseInt(document.querySelector("#mcq-options input[name='mcq-answer']:checked")?.value ?? "-1");
+
+  // Already graded on this question: the button advances (or shows the summary at the end).
+  if (mcqCheckedNow) {
+    if (mcqIndex === mcqQueue.length - 1) showDrillSummary();
+    else moveMCQ(1);
+    return;
+  }
+
+  if (selectedIndex < 0) {
+    feedback.innerHTML = "Select an answer first.";
+    return;
+  }
+
+  const isCorrect = selectedIndex === card.answerIndex;
+
+  options.forEach((opt, i) => {
+    opt.classList.remove("selected", "correct", "incorrect");
+    if (i === card.answerIndex) opt.classList.add("correct");
+    if (i === selectedIndex && i !== card.answerIndex) opt.classList.add("incorrect");
+    const inp = opt.querySelector("input");
+    if (inp) inp.disabled = true;
+  });
+
+  feedback.className = `mcq-feedback ${isCorrect ? "correct" : "incorrect"}`;
+  const letter = (i) => String.fromCharCode(65 + i);
+  feedback.innerHTML = isCorrect
+    ? `<strong>Correct:</strong> ${esc(letter(card.answerIndex))}. ${esc(card.options[card.answerIndex])} ${esc(card.explanation).split(';').slice(-1).join('') || ''}`
+    : `<strong>Incorrect:</strong> You selected ${esc(letter(selectedIndex))}. The correct answer is ${esc(letter(card.answerIndex))}. ${esc(card.explanation).split(';').slice(-1).join('') || ''}`;
+
+  checkBtn.textContent = "Next";
+  if (!isCorrect) captureMistake(card);
+  drillResults.push({ card, chosen: selectedIndex, correct: isCorrect });
+  mcqCheckedNow = true;
+
+  // The last question routes to the drill summary instead of advancing.
+  if (mcqIndex === mcqQueue.length - 1) {
+    checkBtn.textContent = "See results";
+    checkBtn.disabled = false;
+  }
+}
+
+function showDrillSummary() {
+  const total = mcqQueue.length;
+  const answered = drillResults.length;
+  const correct = drillResults.filter((r) => r.correct).length;
+  const missed = drillResults.filter((r) => !r.correct);
+  const skipped = total - answered;
+  const pct = answered ? Math.round((correct / answered) * 100) : 0;
+  const passed = pct >= 69;
+
+  $("#mcq-card").hidden = true;
+  $("#mcq-nav").hidden = true;
+  $("#mcq-summary").hidden = false;
+  $("#mcq-score-big").innerHTML =
+    '<span class="quiz-score-number ' + (passed ? "pass" : "fail") + '">' + pct + '%</span>'
+    + '<span class="quiz-score-frac">' + correct + " / " + answered + '</span>'
+    + '<span class="quiz-score-verdict ' + (passed ? "pass" : "fail") + '">'
+    + (passed ? "At or above the demo pass mark" : "Below the demo pass mark") + '</span>';
+  const note = [];
+  if (skipped) note.push(skipped + " question" + (skipped === 1 ? "" : "s") + " skipped (not graded).");
+  else note.push("All questions answered.");
+  if (missed.length) note.push(missed.length + " miss" + (missed.length === 1 ? "" : "es") + " added to your review deck.");
+  $("#mcq-summary-note").textContent = note.join(" ");
+  $("#mcq-redrill-misses").hidden = missed.length === 0;
+  $("#mcq-summary-list").innerHTML = drillResults.map((r, i) => {
+    const ok = r.correct;
+    return '<div class="quiz-review-item ' + (ok ? "ok" : "bad") + '">'
+      + '<p class="quiz-review-q">Q' + (i + 1) + ". " + esc(r.card.question) + '</p>'
+      + '<p class="quiz-review-ans ' + (ok ? "" : "bad") + '">Your answer: '
+      + QUIZ_LABEL(r.chosen) + ". " + esc(r.card.options[r.chosen])
+      + (ok ? " ✓" : " — Correct: " + QUIZ_LABEL(r.card.answerIndex) + ". " + esc(r.card.options[r.card.answerIndex]))
+      + '</p></div>';
+  }).join("") + (skipped
+    ? '<p class="quiz-flag-note">' + skipped + " skipped question" + (skipped === 1 ? "" : "s") + " not shown here.</p>"
+    : "");
+}
+
+function redrillMisses() {
+  const missedIds = drillResults.filter((r) => !r.correct).map((r) => r.card.id);
+  if (!missedIds.length) return;
+  mcqQueue = mcqQueue.filter((q) => missedIds.includes(q.id));
+  drillResults = [];
+  mcqIndex = 0;
+  renderMCQ();
+}
+
+function moveMCQ(delta) {
+  const next = Math.min(mcqQueue.length - 1, Math.max(0, mcqIndex + delta));
+  if (next !== mcqIndex) {
+    mcqIndex = next;
+    renderMCQ();
+  } else if (delta > 0 && mcqIndex === mcqQueue.length - 1) {
+    showDrillSummary(); // Next at the end also shows the summary
+  }
+}
+
+$("#mcq-again").addEventListener("click", () => buildMCQQueue());
+$("#mcq-redrill-misses").addEventListener("click", redrillMisses);
+
+
+// ---------- timed quiz ----------
+/* ---------- lessons (one per scored sub-domain) ---------- */
+const LESSONS_KEY = "etcp-arena-lessons-v1";
+let lessonProgress = {};
+try { lessonProgress = JSON.parse(localStorage.getItem(LESSONS_KEY) || "{}") || {}; } catch { lessonProgress = {}; }
+function saveLessonProgress() {
+  try { localStorage.setItem(LESSONS_KEY, JSON.stringify(lessonProgress)); } catch { /* private mode */ }
+}
+let openLessonId = null;
+const QUIZ_DOMAIN_NAMES = {
+  "P-A": "Planning & Engineering — Formulas & Forces",
+  "P-B": "Planning & Engineering — General Principles",
+  "P-C": "Planning & Engineering — Drawing & Schedules",
+  "I-A": "Installation — Layout & Electrical",
+  "I-B": "Installation — Rigging Attachments",
+  "I-C": "Installation — Operations",
+  "M-A": "Materials & Equipment — Personnel Access",
+  "M-B": "Materials & Equipment — Rigging Materials",
+};
+const QUIZ_WEIGHTS = {
+  exam:     { "P-A": 25, "P-B": 15, "P-C": 10, "I-A": 10, "I-B": 25, "I-C": 25, "M-A": 10, "M-B": 30 },
+  practice1:{ "P-A": 8,  "P-B": 5,  "P-C": 3,  "I-A": 3,  "I-B": 8,  "I-C": 8,  "M-A": 3,  "M-B": 12 },
+  practice2:{ "P-A": 8,  "P-B": 5,  "P-C": 3,  "I-A": 3,  "I-B": 8,  "I-C": 8,  "M-A": 3,  "M-B": 12 },
+};
+const QUIZ_CONFIG = {
+  exam:     { durationMs: 3 * 60 * 60 * 1000, immediateFeedback: false },
+  practice1:{ durationMs: null, immediateFeedback: true },
+  practice2:{ durationMs: null, immediateFeedback: true },
+};
+let quizState = null;
+
+function shuffled(list, rnd = Math.random) {
+  const a = [...list];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rnd() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+function mulberry32(seed) {
+  return function () {
+    seed |= 0; seed = (seed + 0x6D2B79F5) | 0;
+    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+function shuffleOptions(q, rnd) {
+  const order = [0, 1, 2, 3];
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(rnd() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  return { ...q, options: order.map((i) => q.options[i]), answerIndex: order.indexOf(q.answerIndex) };
+}
+
+function pickQuizQuestions(mode) {
+  const weights = QUIZ_WEIGHTS[mode];
+  const rnd = mulberry32(mode === "practice1" ? 101 : mode === "practice2" ? 202 : Math.floor(Math.random() * 1e9));
+  const pools = {};
+  for (const d of Object.keys(weights)) pools[d] = shuffled(data.mcq.filter((q) => q.domain === d), rnd);
+  const picked = [];
+  for (const [domain, n] of Object.entries(weights)) {
+    const take = Math.min(n, pools[domain].length);
+    picked.push(...pools[domain].slice(0, take));
+    pools[domain] = pools[domain].slice(take);
+  }
+  const overflow = shuffled(Object.values(pools).flat(), rnd);
+  const target = mode === "exam" ? 150 : 50;
+  while (picked.length < target && overflow.length) picked.push(overflow.shift());
+  return picked.map((q) => shuffleOptions(q, rnd));
+}
+function startQuiz(mode) {
+  if (!data.mcq || !data.mcq.length) return;
+  if (quizState && quizState.timerId) clearInterval(quizState.timerId); // never leak a previous timer
+  const questions = pickQuizQuestions(mode);
+  const cfg = QUIZ_CONFIG[mode];
+  quizState = {
+    mode, questions,
+    answers: questions.map(() => -1),
+    flags: questions.map(() => false),
+    paletteOpen: false,
+    index: 0, startedAt: Date.now(),
+    durationMs: cfg.durationMs, cfg, timerId: null,
+  };
+  document.querySelector("[data-panel='quiz'] #quiz-config").hidden = true;
+  document.querySelector("[data-panel='quiz'] #quiz-results").hidden = true;
+  document.querySelector("[data-panel='quiz'] #quiz-running").hidden = false;
+  $("#quiz-flag").hidden = false;
+  $("#quiz-palette-btn").hidden = false;
+  $("#quiz-palette").hidden = true;
+  $("#quiz-palette-btn").classList.remove("active");
+  renderQuizQuestion();
+  if (cfg.durationMs) {
+    quizState.timerId = setInterval(() => {
+      const left = quizState.durationMs - (Date.now() - quizState.startedAt);
+      if (left <= 0) { finishQuiz(true); return; }
+      renderQuizTimer(left);
+    }, 1000);
+    renderQuizTimer(quizState.durationMs);
+  } else {
+    $("#quiz-timer").textContent = "untimed";
+  }
+  window.scrollTo(0, 0);
+}
+const QUIZ_LABEL = (i) => String.fromCharCode(65 + i);
+function renderQuizTimer(msLeft) {
+  const s = Math.max(0, Math.floor(msLeft / 1000));
+  const h = String(Math.floor(s / 3600)).padStart(2, "0");
+  const m = String(Math.floor((s % 3600) / 60)).padStart(2, "0");
+  const sec = String(s % 60).padStart(2, "0");
+  const el = $("#quiz-timer");
+  el.textContent = h + ":" + m + ":" + sec;
+  el.style.color = s < 300 ? "var(--flag-line)" : "";
+}
+function renderQuizQuestion() {
+  const q = quizState.questions[quizState.index];
+  if (!q) return;
+  $("#quiz-progress").textContent = "Question " + (quizState.index + 1) + " of " + quizState.questions.length;
+  $("#quiz-progress-bar").value = ((quizState.index + 1) / quizState.questions.length) * 100;
+  $("#quiz-question").textContent = q.question;
+  const locked = quizState.cfg.immediateFeedback && quizState.answers[quizState.index] !== -1;
+  const selIdx = quizState.answers[quizState.index];
+  $("#quiz-options").innerHTML = q.options.map((opt, i) => {
+    const cls = ["mcq-option"];
+    if (locked) { if (i === q.answerIndex) cls.push("correct"); else if (i === selIdx) cls.push("incorrect"); }
+    else if (i === selIdx) cls.push("selected");
+    return '<label class="' + cls.join(" ") + '" data-opt="' + i + '">'
+      + '<input type="radio" name="quiz-answer" value="' + i + '"' + (locked ? " disabled" : "") + '>'
+      + '<span class="mcq-letter">' + QUIZ_LABEL(i) + '</span>'
+      + '<span class="mcq-text">' + esc(opt) + '</span></label>';
+  }).join("");
+  const fb = $("#quiz-feedback"), checkBtn = $("#quiz-check");
+  if (locked) {
+    const ok = selIdx === q.answerIndex;
+    fb.hidden = false;
+    fb.className = "mcq-feedback " + (ok ? "correct" : "incorrect");
+    fb.innerHTML = ok ? "<strong>Correct.</strong>"
+      : "<strong>Incorrect.</strong> Correct: " + QUIZ_LABEL(q.answerIndex) + ". " + esc(q.options[q.answerIndex]);
+    checkBtn.hidden = true;
+  } else {
+    fb.hidden = true;
+    checkBtn.hidden = !quizState.cfg.immediateFeedback;
+  }
+  checkBtn.disabled = locked;
+  document.querySelectorAll("#quiz-options .mcq-option").forEach((el, i) => {
+    el.onclick = () => { if (!el.querySelector("input").disabled) selectQuizOption(i); };
+  });
+  $("#quiz-prev").disabled = quizState.index === 0;
+  $("#quiz-next").disabled = quizState.index >= quizState.questions.length - 1;
+  updateQuizFlagButton();
+  updateQuizPalette();
+}
+function selectQuizOption(index) {
+  quizState.answers[quizState.index] = index;
+  if (quizState.cfg.immediateFeedback) {
+    const cur = quizState.questions[quizState.index];
+    if (cur && index !== cur.answerIndex) captureMistake(cur);
+    renderQuizQuestion();
+    return;
+  }
+  document.querySelectorAll("#quiz-options .mcq-option").forEach((el, i) => {
+    el.classList.toggle("selected", i === index);
+    const inp = el.querySelector("input");
+    if (inp) inp.checked = i === index;
+  });
+}
+function quizCheck() {
+  if (quizState.answers[quizState.index] === -1) {
+    const fb = $("#quiz-feedback");
+    fb.hidden = false; fb.className = "mcq-feedback incorrect";
+    fb.textContent = "Select an answer first.";
+    return;
+  }
+  renderQuizQuestion();
+}
+
+/* ---------- exam-day flagging + question palette ---------- */
+function toggleQuizFlag() {
+  if (!quizState) return;
+  quizState.flags[quizState.index] = !quizState.flags[quizState.index];
+  updateQuizFlagButton();
+  updateQuizPalette();
+}
+function updateQuizFlagButton() {
+  const btn = $("#quiz-flag");
+  if (!btn || !quizState) return;
+  const flagged = quizState.flags[quizState.index];
+  btn.textContent = flagged ? "Flagged" : "Flag";
+  btn.classList.toggle("active", flagged);
+  btn.setAttribute("aria-pressed", String(flagged));
+}
+function paletteOpen() {
+  const el = $("#quiz-palette");
+  if (!el || !quizState) return false;
+  return !el.hidden;
+}
+function toggleQuizPalette(force) {
+  const el = $("#quiz-palette");
+  if (!el || !quizState) return;
+  const open = force === undefined ? el.hidden : force;
+  el.hidden = !open;
+  $("#quiz-palette-btn").classList.toggle("active", open);
+  if (open) updateQuizPalette();
+}
+function updateQuizPalette() {
+  const el = $("#quiz-palette");
+  if (!el || !quizState || el.hidden) return;
+  el.innerHTML = quizState.questions.map((q, i) => {
+    const cls = ["quiz-palette-pill"];
+    if (quizState.flags[i]) cls.push("flagged");
+    else if (quizState.answers[i] !== -1) cls.push("answered");
+    if (i === quizState.index) cls.push("current");
+    return '<button type="button" class="' + cls.join(" ") + '" data-q="' + i + '" title="' + esc(q.topic) + '">' + (i + 1) + "</button>";
+  }).join("");
+}
+function finishQuiz(timedOut) {
+  if (!quizState) return;
+  clearInterval(quizState.timerId);
+  const counts = {}, correctD = {};
+  quizState.questions.forEach((q, i) => {
+    if (counts[q.domain] === undefined) { counts[q.domain] = 0; correctD[q.domain] = 0; }
+    counts[q.domain]++;
+    if (quizState.answers[i] === q.answerIndex) correctD[q.domain]++;
+  });
+  const totalQ = quizState.questions.length;
+  const totalOk = quizState.questions.reduce((n, q, i) => n + (quizState.answers[i] === q.answerIndex ? 1 : 0), 0);
+  const pct = Math.round((totalOk / totalQ) * 100);
+  const passed = pct >= 69;
+  // Exam mode grades at the end: capture every miss as a review card. Practice mode
+  // already captured live at select time, so skip those (no double counting).
+  if (!quizState.cfg.immediateFeedback) {
+    quizState.questions.forEach((q, i) => {
+      if (quizState.answers[i] !== q.answerIndex) captureMistake(q);
+    });
+  }
+  const domains = {};
+  for (const d of Object.keys(counts)) domains[d] = { c: correctD[d], t: counts[d] };
+  quizHistory.push({
+    at: Date.now(),
+    mode: quizState.mode,
+    pct, correct: totalOk, total: totalQ, timedOut: Boolean(timedOut),
+    domains,
+  });
+  if (quizHistory.length > 60) quizHistory = quizHistory.slice(-60);
+  saveQuizHistory();
+  $("#quiz-running").hidden = true;
+  $("#quiz-results").hidden = false;
+  $("#quiz-score-big").innerHTML =
+    '<span class="quiz-score-number ' + (passed ? "pass" : "fail") + '">' + pct + '%</span>'
+    + '<span class="quiz-score-frac">' + totalOk + " / " + totalQ + '</span>'
+    + '<span class="quiz-score-verdict ' + (passed ? "pass" : "fail") + '">'
+    + (passed ? "Pass (demo)" : "Below demo threshold") + (timedOut ? " — time expired" : "") + '</span>';
+  const remaining = quizState.answers.filter((a) => a === -1).length;
+  $("#quiz-score-note").textContent = timedOut
+    ? "Time expired — unanswered questions graded incorrect."
+    : remaining
+      ? remaining + " question(s) left unanswered and graded incorrect."
+      : "All questions answered.";
+  let rows = '<div class="quiz-domain-row quiz-domain-head"><span>Domain</span><span>Score</span><span>%</span></div>';
+  for (const [d, name] of Object.entries(QUIZ_DOMAIN_NAMES)) {
+    if (!counts[d]) continue;
+    const dpct = Math.round((correctD[d] / counts[d]) * 100);
+    rows += '<div class="quiz-domain-row"><span>' + esc(name) + '</span><span>' + correctD[d] + " / " + counts[d] + '</span><span>' + dpct + '%</span></div>';
+  }
+  $("#quiz-domain-table").innerHTML = rows;
+  $("#quiz-review").innerHTML = quizState.questions.map((q, i) => {
+    const sel = quizState.answers[i], ok = sel === q.answerIndex;
+    const flaggedNote = quizState.flags && quizState.flags[i] ? ' <span class="quiz-flag-note">(flagged for review)</span>' : "";
+    return '<div class="quiz-review-item ' + (ok ? "ok" : "bad") + '">'
+      + '<p class="quiz-review-q">Q' + (i + 1) + ". " + esc(q.question) + flaggedNote + '</p>'
+      + '<p class="quiz-review-ans ' + (ok ? "" : "bad") + '">Your answer: '
+      + (sel === -1 ? "none" : QUIZ_LABEL(sel) + ". " + esc(q.options[sel]))
+      + (ok ? " ✓" : " — Correct: " + QUIZ_LABEL(q.answerIndex) + ". " + esc(q.options[q.answerIndex]))
+      + '</p></div>';
+  }).join("");
+}
+function exitQuiz() {
+  if (quizState && quizState.timerId) clearInterval(quizState.timerId);
+  quizState = null;
+  document.querySelector("[data-panel='quiz'] #quiz-running").hidden = true;
+  document.querySelector("[data-panel='quiz'] #quiz-results").hidden = true;
+  document.querySelector("[data-panel='quiz'] #quiz-config").hidden = false;
+  renderQuizHistory();
+}
+
+function renderQuizHistory() {
+  const wrap = $("#quiz-history");
+  if (!wrap) return;
+  if (!quizHistory.length) { wrap.hidden = true; return; }
+  wrap.hidden = false;
+  $("#quiz-hist-list").innerHTML = quizHistory.slice(-8).reverse().map((r) => {
+    const d = new Date(r.at);
+    const when = d.toLocaleDateString() + " " + d.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+    const label = r.mode === "exam" ? "Full exam" : r.mode === "practice1" ? "Practice 1" : r.mode === "practice2" ? "Practice 2" : r.mode;
+    const cls = r.pct >= 69 ? "good" : "low";
+    return '<div class="quiz-hist-row">'
+      + '<span class="quiz-hist-date">' + esc(label) + ", " + esc(when) + (r.timedOut ? ", time expired" : "") + '</span>'
+      + '<span class="quiz-hist-score ' + cls + '">' + r.pct + '%</span>'
+      + '<span class="quiz-hist-date">' + r.correct + " / " + r.total + '</span></div>';
+  }).join("");
+  // Weakest domains over the last ten attempts, by aggregate percent correct.
+  const agg = {};
+  for (const r of quizHistory.slice(-10)) {
+    for (const [d, s] of Object.entries(r.domains || {})) {
+      agg[d] = agg[d] || { c: 0, t: 0 };
+      agg[d].c += s.c;
+      agg[d].t += s.t;
+    }
+  }
+  const ranked = Object.entries(agg)
+    .map(([d, s]) => ({ d, pct: s.t ? s.c / s.t : 0 }))
+    .sort((a, b) => a.pct - b.pct);
+  const weakest = ranked[0];
+  const note = $("#quiz-hist-note");
+  const drillBtn = $("#quiz-drill-weak");
+  if (weakest && weakest.pct < 0.9) {
+    note.textContent = "Over your recent attempts, the weakest domain is "
+      + (QUIZ_DOMAIN_NAMES[weakest.d] || weakest.d) + " at " + Math.round(weakest.pct * 100) + "%.";
+    drillBtn.hidden = false;
+    drillBtn.dataset.domain = weakest.d;
+  } else {
+    note.textContent = ranked.length
+      ? "No weak domains across recent attempts (" + ranked.length + " domains tracked). Keep running practice tests."
+      : "Not enough history yet.";
+      drillBtn.hidden = true;
+  }
+}
+document.querySelectorAll("[data-quiz-start]").forEach((b) =>
+  b.addEventListener("click", () => startQuiz(b.dataset.quizStart)));
+$("#quiz-prev").addEventListener("click", () => { if (quizState && quizState.index > 0) { quizState.index--; renderQuizQuestion(); } });
+$("#quiz-next").addEventListener("click", () => { if (quizState && quizState.index < quizState.questions.length - 1) { quizState.index++; renderQuizQuestion(); } });
+$("#quiz-check").addEventListener("click", quizCheck);
+$("#quiz-finish").addEventListener("click", () => {
+  if (!quizState) return;
+  const unanswered = quizState.answers.filter((a) => a === -1).length;
+  const flagged = quizState.flags ? quizState.flags.filter(Boolean).length : 0;
+  const parts = [];
+  if (unanswered) parts.push(unanswered + " unanswered question(s) (graded incorrect)");
+  if (flagged) parts.push(flagged + " question(s) flagged for review");
+  const ok = parts.length === 0 || window.confirm(parts.join("; ") + ". Finish and grade now?");
+  if (ok) finishQuiz(false);
+});
+$("#quiz-review-btn").addEventListener("click", () => { const el = $("#quiz-review"); el.hidden = !el.hidden; });
+$("#quiz-exit-btn").addEventListener("click", exitQuiz);
+$("#quiz-flag").addEventListener("click", toggleQuizFlag);
+$("#quiz-palette-btn").addEventListener("click", () => toggleQuizPalette());
+$("#quiz-palette").addEventListener("click", (e) => {
+  const b = e.target.closest(".quiz-palette-pill");
+  if (!b || !quizState) return;
+  quizState.index = Math.min(quizState.questions.length - 1, Math.max(0, parseInt(b.dataset.q, 10)));
+  renderQuizQuestion();
+});
+document.addEventListener("keydown", (e) => {
+  if (!document.querySelector("[data-panel='quiz']") || document.querySelector("[data-panel='quiz']").hidden) return;
+  if (!quizState || !document.querySelector("#quiz-running") || document.querySelector("#quiz-running").hidden) return;
+  if (e.target && e.target.matches && e.target.matches("input, select, textarea")) return;
+  if (e.key === "f" || e.key === "F") { e.preventDefault(); toggleQuizFlag(); }
+});
+$("#quiz-drill-weak").addEventListener("click", () => {
+  const d = $("#quiz-drill-weak").dataset.domain;
+  if (!d) return;
+  $("#mcq-domain").value = d;
+  buildMCQQueue();
+  showView("mcq");
+});
+
+/* ---------- library ---------- */
+// Turns the dense researched strings into readably structured HTML: bullet
+// lists where the text is semicolon-delimited, paragraphs elsewhere.
+function readableList(text) {
+  return (text || "").split(/(?<=\.)\s+/).map((para) => {
+    const segs = para.split(/;\s+/).filter((s) => s.trim());
+    if (segs.length >= 3) {
+      return `<ul>${segs.map((s) => `<li>${formatCard(s.replace(/;\s*$/, ""))}</li>`).join("")}</ul>`;
+    }
+    return `<p>${formatCard(para)}</p>`;
+  }).join("");
+}
+function filteredStandards() {
+  const q = $("#library-search").value.trim().toLowerCase();
+  const tier = $("#library-tier").value;
+  const moduleId = $("#library-module").value;
+  const officialOnly = $("#library-official-only").checked;
+  const unverifiedOnly = $("#library-unverified-only").checked;
+  return data.standards.filter((s) => {
+    if (tier && s.tier !== tier) return false;
+    if (moduleId && moduleId !== "all" && !s.module_ids.includes(moduleId)) return false;
+    if (officialOnly && !s.etcp_official) return false;
+    if (unverifiedOnly && !s.needs_reverification) return false;
+    if (q && !`${s.designation} ${s.title} ${s.edition_status} ${s.app_use}`.toLowerCase().includes(q)) return false;
+    return true;
+  });
+}
+function renderLibrary() {
+  const rows = filteredStandards();
+  $("#library-count").textContent = `${rows.length} of ${data.standards.length} standards`;
+  $("#library-list").innerHTML = rows.map((s) => `
+    <article class="library-item">
+      <h3>${esc(s.designation)}</h3>
+      <p><span class="badge ${s.tier === "Core" ? "badge-core" : ""}">${esc(s.tier)}</span>${
+        s.etcp_official ? `<span class="badge">ETCP-official</span>` : ""}${
+        s.needs_reverification ? `<span class="badge badge-draft">Needs re-verification</span>` : ""}</p>
+      <p>${esc(s.title)}</p>
+      <div class="meta-line">Edition/status: ${readableList(s.edition_status)}</div>
+      <div class="meta-line">Domains: ${formatCard(s.domains_raw)}</div>
+      <p>${formatCard(s.title)}</p>
+      ${readableList(s.app_use)}
+      ${s.source_url ? `<p class="meta-line">Source: <a href="${esc(s.source_url)}" target="_blank" rel="noreferrer">${esc(s.source_url)}</a></p>` : ""}
+    </article>`).join("") || `<p>No standards match these filters.</p>`;
+}
+["library-search", "library-tier", "library-module", "library-official-only", "library-unverified-only"]
+  .forEach((id) => document.getElementById(id).addEventListener("input", renderLibrary));
+
+/* ---------- conflicts ---------- */
+function renderConflicts() {
+  $("#conflict-list").innerHTML = data.conflicts_and_gaps.map((c) => `
+    <article class="conflict-card">
+      <h3>${esc(c.title)}</h3>
+      <dl>
+        <dt>Conflict</dt><dd>${readableList(c.conflict)}</dd>
+        <dt>Teach this</dt><dd>${readableList(c.teach_rule)}</dd>
+        <dt>In the app</dt><dd>${readableList(c.app_handling)}</dd>
+      </dl>
+    </article>`).join("");
+}
+
+/* ---------- formula table ---------- */
+function renderFormulas() {
+  const f = data.formulas;
+  const list = $("#formulas-list");
+  if (!f || !list) return;
+  list.innerHTML = `
+    <p class="formulas-note">${formatCard(f.metadata.edition_status)}</p>
+    <div class="formula-legend">
+      <h3>Variable legend (typical notation, confirm per question)</h3>
+      <ul>${f.metadata.legend.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>
+    </div>
+    ${f.groups.map((g) => `
+      <div class="formula-group">
+        <h3 class="formula-group-title">${esc(g.title)}</h3>
+        <div class="formula-grid">
+          ${g.formulas.map((x) => `
+            <div class="formula-tile">
+              <div class="formula-math">${x.formula}</div>
+              ${x.desc ? `<p class="formula-desc">${esc(x.desc)}</p>` : ""}
+            </div>`).join("")}
+        </div>
+      </div>`).join("")}
+    <p class="formulas-note"><strong>${esc(f.metadata.note)}</strong> Revised 01/2010. Copyright ETCP 2010.</p>`;
+}
+$("#formulas-print").addEventListener("click", () => window.print());
+
+/* ---------- icoper ---------- */
+function paragraphsOf(text, perPara) {
+  const sentences = (text || "").split(/(?<=\.)\s+/);
+  const chunks = [];
+  for (let i = 0; i < sentences.length; i += perPara) chunks.push(sentences.slice(i, i + perPara).join(" "));
+  return chunks.filter((c) => c.trim()).map((c) => `<p>${formatCard(c)}</p>`).join("");
+}
+function renderIcoper() {
+  const ic = data.icoper;
+  const meta = $("#icoper-meta");
+  const list = $("#icoper-list");
+  if (!ic) { meta.innerHTML = "<p>ICOPER data not loaded.</p>"; list.innerHTML = ""; return; }
+  meta.innerHTML = `
+    <p><strong>${esc(ic.metadata.title)}</strong> · ${esc(ic.metadata.issuers.join(", "))}</p>
+    <div class="icoper-meta-block">${readableList(ic.metadata.edition_status)}</div>
+    <div class="icoper-meta-block">${readableList(ic.metadata.status_note)}</div>
+    <div class="icoper-meta-block">${readableList(ic.exam_mapping_summary)}</div>
+    <p class="meta-line">${formatCard(ic.metadata.copyright_note)}</p>`;
+  list.innerHTML = ic.sections.map((s) => `
+    <article class="icoper-card">
+      <h3>${esc(s.number)} ${esc(s.title)}</h3>
+      <p><span class="badge">ETCP: ${esc((s.etcp_domains || []).join(", "))}</span></p>
+      ${paragraphsOf(s.summary, 2)}
+      <p class="study-prompt"><strong>Study prompt:</strong> ${formatCard(s.study_prompt)}</p>
+    </article>`).join("");
+}
+
+/* ---------- lessons ---------- */
+function renderLessons() {
+  const f = data.lessons;
+  const list = $("#lessons-list");
+  if (!f || !list) return;
+  list.innerHTML = f.lessons.map((l) => {
+    const read = Boolean(lessonProgress[l.id]);
+    const mins = l.minutes ? l.minutes + " min" : "";
+    return `
+      <article class="lesson-card${read ? " read" : ""}">
+        <div class="lesson-card-head">
+          <h3><button type="button" class="button-link" data-lesson="${esc(l.id)}">${esc(l.title)}</button></h3>
+          <span class="module-meta">${esc(l.domain)}${mins ? " · " + esc(mins) : ""}</span>
+          <span class="badge${read ? " badge-core" : " badge-draft"}">${read ? "Read" : "Unread"}</span>
+        </div>
+        <p>${esc(l.intro)}</p>
+      </article>`;
+  }).join("");
+  list.querySelectorAll("[data-lesson]").forEach((b) =>
+    b.addEventListener("click", () => openLesson(b.dataset.lesson)));
+}
+function openLesson(id) {
+  const f = data.lessons;
+  const l = f && f.lessons.find((x) => x.id === id);
+  if (!l) return;
+  openLessonId = id;
+  $("#lessons-head").hidden = true;
+  $("#lessons-list").hidden = true;
+  $("#lesson-reader").hidden = false;
+  $("#lesson-title").textContent = l.title;
+  $("#lesson-intro").textContent = l.intro || "";
+  $("#lesson-reader-meta").textContent =
+    l.domain + (l.minutes ? " · " + l.minutes + " min" : "") + (lessonProgress[l.id] ? " · read" : " · unread");
+  $("#lesson-sections").innerHTML = l.sections.map((s) =>
+    `<h3>${esc(s.heading)}</h3><p>${formatCard(s.body)}</p>`).join("");
+  $("#lesson-keys").innerHTML = l.key_points.map((k) => `<li>${formatCard(k)}</li>`).join("");
+  const read = Boolean(lessonProgress[l.id]);
+  const btn = $("#lesson-mark-read");
+  btn.textContent = read ? "Marked read" : "Mark lesson read";
+  btn.disabled = read;
+}
+function closeLesson() {
+  openLessonId = null;
+  $("#lesson-reader").hidden = true;
+  $("#lessons-head").hidden = false;
+  $("#lessons-list").hidden = false;
+  renderLessons();
+}
+$("#lesson-back").addEventListener("click", closeLesson);
+$("#lesson-mark-read").addEventListener("click", () => {
+  if (!openLessonId || !data.lessons) return;
+  lessonProgress[openLessonId] = Date.now();
+  saveLessonProgress();
+  openLesson(openLessonId);
+});
+$("#lesson-drill").addEventListener("click", () => {
+  const l = data.lessons && data.lessons.lessons.find((x) => x.id === openLessonId);
+  if (!l) return;
+  $("#mcq-domain").value = l.domain;
+  buildMCQQueue();
+  showView("mcq");
+});
+$("#lesson-flashcards").addEventListener("click", () => {
+  const l = data.lessons && data.lessons.lessons.find((x) => x.id === openLessonId);
+  if (!l) return;
+  setSessionModule(l.module_id);
+  showView("flashcards");
+});
+
+/* ---------- init ---------- */
+$("[data-stat='standards']").textContent = String(data.standards.length);
+$("[data-stat='modules']").textContent = String(data.modules.filter((m) => m.number <= 6).length);
+const stampEl = $("#library-stamp");
+if (stampEl && data.metadata && data.metadata.library_check) {
+  const c = data.metadata.library_check;
+  stampEl.innerHTML = "Standards checked: <strong>" + esc(c.checked)
+    + "</strong> · next library review: " + esc(c.next_review)
+    + " · " + esc(c.note);
+} else if (stampEl) {
+  stampEl.textContent = "Standards library dated in app data.";
+}
+fillModuleSelect($("#session-module"), { includeAll: true });
+fillModuleSelect($("#library-module"), { includeAll: true });
+renderModules();
+renderIcoper();
+renderConflicts();
+renderFormulas();
+renderLessons();
+renderLibrary();
+if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
+  addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
+}
+buildQueue();
+updateKnownStat();
+const start = location.hash.replace("#", "");
+if (["study", "lessons", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "formulas"].includes(start)) showView(start);
