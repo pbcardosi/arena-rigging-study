@@ -399,8 +399,7 @@ $$("nav [data-group]").forEach((b) => b.addEventListener("click", () => {
 }));
 $$("[data-go]").forEach((b) => b.addEventListener("click", () => showView(b.dataset.go)));
 $("[data-start-session]").addEventListener("click", () => {
-  setSessionModule("all");
-  showView("flashcards");
+  showView("lessons");
 });
 
 /* ---------- modules ---------- */
