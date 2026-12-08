@@ -13,7 +13,7 @@
 <title>ETCP Arena Rigging Study Aid</title>
 <meta name="description" content="Study modules, flashcards, and a searchable standards library for the ETCP Arena Rigging certification exam.">
 <link rel="stylesheet" href="tokens.css?v=8">
-<link rel="stylesheet" href="styles.css?v=19">
+<link rel="stylesheet" href="styles.css?v=22">
 </head>
 <body>
 <header class="site-header">
@@ -338,6 +338,142 @@
     <div id="formulas-list"></div>
   </section>
 
+  <section data-panel="charts" aria-label="Working load limit charts" hidden>
+    <div class="section-head">
+      <h2>WLL charts</h2>
+      <p>Trade lookup charts for slings, shackles, and hooks. Study reference only — the <strong>stamped WLL on the hardware</strong> and the manufacturer's current documentation always govern the lift. Vendor excerpts supplied and verified December 2026.</p>
+    </div>
+    <div id="charts-list" class="charts-list">
+
+      <div class="chart-block" data-chart="chart-sling">
+        <h3>Wire Rope Slings — Single-Leg WLL</h3>
+        <p class="chart-source">6x19 / 6x36 EIPS IWRC, mechanical splice · 5:1 design factor (ASME B30.9) · Certified Slings chart, December 2026</p>
+        <div class="chart-scroll">
+          <table>
+            <thead><tr><th>Rope diameter</th><th>Vertical hitch</th><th>Choker hitch</th><th>Basket hitch (90°)</th></tr></thead>
+            <tbody>
+              <tr><td>1/4"</td><td>0.65 t (1,300 lb)</td><td>0.48 t (960 lb)</td><td>1.3 t (2,600 lb)</td></tr>
+              <tr><td>5/16"</td><td>1.0 t (2,000 lb)</td><td>0.74 t (1,480 lb)</td><td>2.0 t (4,000 lb)</td></tr>
+              <tr><td>3/8"</td><td>1.4 t (2,800 lb)</td><td>1.1 t (2,200 lb)</td><td>2.9 t (5,800 lb)</td></tr>
+              <tr><td>7/16"</td><td>1.9 t (3,800 lb)</td><td>1.4 t (2,800 lb)</td><td>3.9 t (7,800 lb)</td></tr>
+              <tr><td>1/2"</td><td>2.5 t (5,000 lb)</td><td>1.9 t (3,800 lb)</td><td>5.1 t (10,200 lb)</td></tr>
+              <tr><td>5/8"</td><td>3.9 t (7,800 lb)</td><td>2.9 t (5,800 lb)</td><td>7.8 t (15,600 lb)</td></tr>
+              <tr><td>3/4"</td><td>5.6 t (11,200 lb)</td><td>4.1 t (8,200 lb)</td><td>11.2 t (22,400 lb)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="chart-rules">
+          <li>Choker runs about 75% of vertical; basket with vertical legs runs about 200%.</li>
+          <li>Rated load assumes a pin no larger than one half the natural eye length, or not less than the nominal sling diameter.</li>
+        </ul>
+      </div>
+
+      <div class="chart-block" data-chart="chart-bridle">
+        <h3>Multi-Leg Bridle Capacities (60° / 45° / 30°)</h3>
+        <p class="chart-source">Horizontal sling angles · tons · 6x19 XIP IWRC · Certified Slings load-limits page, December 2026</p>
+        <div class="chart-scroll">
+          <table>
+            <thead><tr><th>Legs</th><th>60°</th><th>45°</th><th>30°</th><th>Legs</th><th>60°</th><th>45°</th><th>30°</th><th>Legs</th><th>60°</th><th>45°</th><th>30°</th></tr></thead>
+            <tbody>
+              <tr><td>1/4"</td><td>1.1</td><td>0.92</td><td>0.65</td><td>3-leg</td><td>1.7</td><td>1.4</td><td>0.97</td><td>4-leg</td><td>2.2</td><td>1.8</td><td>1.3</td></tr>
+              <tr><td>3/8"</td><td>2.5</td><td>2.0</td><td>1.4</td><td>3-leg</td><td>3.7</td><td>3.0</td><td>2.2</td><td>4-leg</td><td>5.0</td><td>4.1</td><td>2.9</td></tr>
+              <tr><td>1/2"</td><td>4.4</td><td>3.6</td><td>2.5</td><td>3-leg</td><td>6.6</td><td>5.4</td><td>3.8</td><td>4-leg</td><td>8.8</td><td>7.1</td><td>5.1</td></tr>
+              <tr><td>5/8"</td><td>6.8</td><td>5.5</td><td>3.9</td><td>3-leg</td><td>10</td><td>8.3</td><td>5.9</td><td>4-leg</td><td>14</td><td>11</td><td>7.8</td></tr>
+              <tr><td>3/4"</td><td>9.7</td><td>7.9</td><td>5.6</td><td>3-leg</td><td>15</td><td>12</td><td>8.4</td><td>4-leg</td><td>19</td><td>16</td><td>11</td></tr>
+              <tr><td>7/8"</td><td>13</td><td>11</td><td>7.6</td><td>3-leg</td><td>20</td><td>16</td><td>11</td><td>4-leg</td><td>26</td><td>21</td><td>15</td></tr>
+              <tr><td>1"</td><td>17</td><td>14</td><td>9.8</td><td>3-leg</td><td>26</td><td>21</td><td>15</td><td>4-leg</td><td>34</td><td>28</td><td>20</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="chart-source">Large diameters — 6x37 IWRC (tons)</p>
+        <div class="chart-scroll">
+          <table>
+            <thead><tr><th>Rope</th><th>Vertical</th><th>Choker</th><th>Basket</th><th>2-leg 60°</th><th>45°</th><th>30°</th><th>3-leg 60°</th><th>45°</th><th>30°</th><th>4-leg 60°</th><th>45°</th><th>30°</th></tr></thead>
+            <tbody>
+              <tr><td>1-1/4"</td><td>15</td><td>11</td><td>30</td><td>26</td><td>21</td><td>15</td><td>38</td><td>31</td><td>22</td><td>51</td><td>42</td><td>30</td></tr>
+              <tr><td>1-3/8"</td><td>18</td><td>13</td><td>36</td><td>31</td><td>25</td><td>18</td><td>46</td><td>38</td><td>27</td><td>62</td><td>50</td><td>36</td></tr>
+              <tr><td>1-1/2"</td><td>21</td><td>16</td><td>42</td><td>37</td><td>30</td><td>21</td><td>55</td><td>45</td><td>32</td><td>73</td><td>60</td><td>42</td></tr>
+              <tr><td>1-3/4"</td><td>28</td><td>21</td><td>57</td><td>49</td><td>40</td><td>28</td><td>74</td><td>60</td><td>42</td><td>98</td><td>80</td><td>57</td></tr>
+              <tr><td>2"</td><td>37</td><td>28</td><td>73</td><td>63</td><td>52</td><td>37</td><td>95</td><td>78</td><td>55</td><td>127</td><td>104</td><td>73</td></tr>
+              <tr><td>2-1/4"</td><td>44</td><td>35</td><td>89</td><td>77</td><td>63</td><td>44</td><td>116</td><td>94</td><td>67</td><td>154</td><td>126</td><td>89</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="chart-rules">
+          <li>A bridle at a 30° horizontal carries the same as a single vertical leg — each leg takes the full load.</li>
+          <li>Angles between listed columns: use the rated load for the next LOWER angle, or a qualified person calculates it.</li>
+          <li>Horizontal sling angles under 30° are not recommended.</li>
+          <li>Basket capacities assume a minimum D/d ratio of 25:1; the angle of choke shall be 120° or greater.</li>
+        </ul>
+      </div>
+
+      <div class="chart-block" data-chart="chart-shackle">
+        <h3>Shackle Working Load Limits</h3>
+        <p class="chart-source">Forged carbon and alloy, RR-C-271 (Crosby G-209 / G-2130 pattern) · tons · December 2026</p>
+        <div class="chart-scroll">
+          <table>
+            <thead><tr><th>Nominal size</th><th>Carbon WLL</th><th>Alloy WLL</th><th>Inside width at pin</th><th>Pin diameter</th></tr></thead>
+            <tbody>
+              <tr><td>3/16"</td><td>1/3</td><td>n/a</td><td>0.38</td><td>0.25</td></tr>
+              <tr><td>1/4"</td><td>1/2</td><td>n/a</td><td>0.47</td><td>0.31</td></tr>
+              <tr><td>5/16"</td><td>3/4</td><td>n/a</td><td>0.53</td><td>0.38</td></tr>
+              <tr><td>3/8"</td><td>1</td><td>2</td><td>0.66</td><td>0.44</td></tr>
+              <tr><td>7/16"</td><td>1-1/2</td><td>2.6</td><td>0.75</td><td>0.50</td></tr>
+              <tr><td>1/2"</td><td>2</td><td>3.3</td><td>0.81</td><td>0.63</td></tr>
+              <tr><td>5/8"</td><td>3-1/4</td><td>5</td><td>1.06</td><td>0.75</td></tr>
+              <tr><td>3/4"</td><td>4-3/4</td><td>7</td><td>1.25</td><td>0.88</td></tr>
+              <tr><td>7/8"</td><td>6-1/2</td><td>9.5</td><td>1.44</td><td>1.00</td></tr>
+              <tr><td>1"</td><td>8-1/2</td><td>12.5</td><td>1.69</td><td>1.13</td></tr>
+              <tr><td>1-1/8"</td><td>9-1/2</td><td>15</td><td>1.81</td><td>1.25</td></tr>
+              <tr><td>1-1/4"</td><td>12</td><td>18</td><td>2.03</td><td>1.38</td></tr>
+              <tr><td>1-3/8"</td><td>13-1/2</td><td>21</td><td>2.25</td><td>1.50</td></tr>
+              <tr><td>1-1/2"</td><td>17</td><td>30</td><td>2.38</td><td>1.63</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="chart-rules">
+          <li>Insure the screw pin is tight before each lift.</li>
+          <li>Use a bolt-type shackle for permanent installation.</li>
+          <li>Do not side load a round pin shackle; use screw pin or bolt type to collect slings.</li>
+          <li>Shackle load limit — maximum included angle: 120°.</li>
+        </ul>
+      </div>
+
+      <div class="chart-block" data-chart="chart-hook">
+        <h3>Quenched &amp; Tempered Hook Ratings</h3>
+        <p class="chart-source">Shank, swivel, and eye hooks · tons · Crosby-style chart, December 2026</p>
+        <div class="chart-scroll">
+          <table>
+            <thead><tr><th>Nominal size</th><th>Carbon MWL</th><th>Code</th><th>Alloy MWL</th><th>Code</th><th>Throat opening</th><th>Deformation ind. A-A</th></tr></thead>
+            <tbody>
+              <tr><td>3/16"</td><td>3/4</td><td>DC</td><td>1</td><td>DA</td><td>0.88</td><td>1.50</td></tr>
+              <tr><td>1/4"</td><td>1</td><td>FC</td><td>1-1/2</td><td>FA</td><td>0.97</td><td>2.00</td></tr>
+              <tr><td>5/16"</td><td>1-1/2</td><td>GC</td><td>2</td><td>GA</td><td>1.00</td><td>2.00</td></tr>
+              <tr><td>3/8"</td><td>2</td><td>HC</td><td>3</td><td>HA</td><td>1.12</td><td>2.00</td></tr>
+              <tr><td>7/16"</td><td>3</td><td>IC</td><td>*4-1/2 / 5</td><td>IA</td><td>1.06</td><td>2.50</td></tr>
+              <tr><td>1/2"</td><td>5</td><td>JC</td><td>7</td><td>JA</td><td>1.50</td><td>3.00</td></tr>
+              <tr><td>5/8"</td><td>7-1/2</td><td>KC</td><td>11</td><td>KA</td><td>1.75</td><td>4.00</td></tr>
+              <tr><td>3/4"</td><td>10</td><td>LC</td><td>15</td><td>LA</td><td>1.91</td><td>4.00</td></tr>
+              <tr><td>7/8"</td><td>15</td><td>NC</td><td>22</td><td>NA</td><td>2.75</td><td>5.00</td></tr>
+              <tr><td>1"</td><td>20</td><td>OC</td><td>30</td><td>OA</td><td>3.25</td><td>6.50</td></tr>
+              <tr><td>1-1/8"</td><td>25</td><td>PC</td><td>37</td><td>PA</td><td>3.00</td><td>7.00</td></tr>
+              <tr><td>1-1/4"</td><td>30</td><td>SC</td><td>45</td><td>SA</td><td>3.38</td><td>8.00</td></tr>
+              <tr><td>1-3/8"</td><td>40</td><td>TC</td><td>60</td><td>TA</td><td>4.12</td><td>10.00</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="chart-rules">
+          <li>Eye hook design factor: 5:1 — except alloy eye hooks 30 tons and larger run 4-1/2:1.</li>
+          <li>Shank and swivel hook design factor: 4-1/2:1.</li>
+          <li>Do not side load, tip load, or back load a hook.</li>
+          <li>Hook load limit — maximum included angle: 90°.</li>
+          <li>*The 320 eye hook is now rated at 5 tons.</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
   <section data-panel="conflicts" aria-label="Conflicts and gaps" hidden>
     <div class="section-head">
       <h2>Conflicts and gaps</h2>
@@ -359,6 +495,6 @@
 </footer>
 
 <script src="data.js?v=21"></script>
-<script src="app.js?v=21"></script>
+<script src="app.js?v=22"></script>
 </body>
 </html>

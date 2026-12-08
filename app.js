@@ -253,6 +253,10 @@ function collectSearchResults(q) {
     showView("conflicts");
     scrollHit(`[data-conflict="${c.id}"]`);
   }));
+  $$("[data-chart]").forEach((b) => add("Charts", b.querySelector("h3").textContent, b.textContent, () => {
+    showView("charts");
+    scrollHit(`[data-chart="${b.dataset.chart}"]`);
+  }));
   return hits;
 }
 $("#global-search").addEventListener("input", (e) => {
@@ -426,9 +430,9 @@ const GROUP_CHILDREN = {
   learn: ["lessons", "study"],
   drill: ["flashcards", "mcq"],
   test: ["quiz"],
-  reference: ["library", "formulas", "conflicts", "icoper", "about"],
+  reference: ["library", "formulas", "charts", "conflicts", "icoper", "about"],
 };
-const GROUP_LABELS = { study: "Modules", lessons: "Lessons", flashcards: "Flashcards", mcq: "Multiple Choice", quiz: "Exam and practice", library: "Library", formulas: "Formulas", conflicts: "Conflicts", icoper: "ICOPER", about: "About" };
+const GROUP_LABELS = { study: "Modules", lessons: "Lessons", flashcards: "Flashcards", mcq: "Multiple Choice", quiz: "Exam and practice", library: "Library", formulas: "Formulas", charts: "Charts", conflicts: "Conflicts", icoper: "ICOPER", about: "About" };
 /* group tabs open a small dropdown of their sections; the header never reflows */
 function closeGroupMenu() {
   const gm = $("#group-menu");
@@ -1476,9 +1480,9 @@ if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
 buildQueue();
 updateKnownStat();
 const start = location.hash.replace("#", "");
-showView(["study", "lessons", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "formulas"].includes(start) ? start : "lessons");
+showView(["study", "lessons", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "formulas", "charts"].includes(start) ? start : "lessons");
 // The back button, bookmarks, and in-page links route through hash changes.
 addEventListener("hashchange", () => {
   const name = location.hash.replace("#", "");
-  if (["study", "lessons", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "formulas"].includes(name)) showView(name);
+  if (["study", "lessons", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "formulas", "charts"].includes(name)) showView(name);
 });
