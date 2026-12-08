@@ -138,7 +138,9 @@ document.addEventListener("click", (e) => {
   }
 }, true);
 document.addEventListener("keydown", (e) => {
+  const typing = e.target && (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA");
   if (e.key === "Escape") {
+    if (typing) { e.target.blur(); return; }
     const menu = $("#app-menu");
     if (menu && !menu.hidden) {
       menu.hidden = true;
@@ -152,7 +154,8 @@ document.addEventListener("keydown", (e) => {
       return;
     }
   }
-  // any alphanumeric/space keypress also dismisses open menus
+  // any alphanumeric/space keypress dismisses open menus — but not while typing in a field
+  if (typing) return;
   const anyMenu = $("#app-menu") || $("#group-menu");
   if (anyMenu && !anyMenu.hidden && e.key && e.key !== "Shift" && e.key !== "Control" && e.key !== "Alt" && e.key !== "Meta") {
     closeAllMenus();
@@ -177,6 +180,100 @@ function closeMenuIfOutside(e) {
 document.addEventListener("pointerdown", closeMenuIfOutside, true);
 document.addEventListener("mousedown", closeMenuIfOutside, true);
 document.addEventListener("wheel", closeMenuIfOutside, { capture: true, passive: true });
+$("#backup-import").addEventListener("change", (e) => {
+  const file = e.target.files && e.target.files[0];
+  e.target.value = "";
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    if (!window.confirm("Importing replaces your saved progress (marks, review schedule, missed-question cards, quiz history) with the backup. Continue?")) return;
+    const result = importBackup(String(reader.result || ""));
+    if (result.ok) { window.alert("Backup imported. The page will reload."); location.reload(); }
+    else window.alert("Import failed: " + result.error);
+  };
+  reader.onerror = () => window.alert("Could not read that file.");
+  reader.readAsText(file);
+});
+
+/* ---------- find anywhere (global search) ---------- */
+function closeAppMenu() {
+  const menu = $("#app-menu");
+  if (!menu) return;
+  menu.hidden = true;
+  $("#app-menu-btn").setAttribute("aria-expanded", "false");
+}
+let searchRuns = [];
+function jumpToFlashcard(cardId) {
+  if (reviewMode) exitReview();
+  showView("flashcards");
+  $("#session-module").value = "all";
+  if ($("#session-module").selectedIndex === -1) $("#session-module").value = $("#session-module").options[0].value;
+  buildQueue();
+  const i = queue.findIndex((c) => c.id === cardId);
+  if (i >= 0) { index = i; flipped = false; renderCard(); }
+}
+function jumpToMcq(mcqId) {
+  $("#mcq-domain").value = "all";
+  showView("mcq");
+  const i = mcqQueue.findIndex((x) => x.id === mcqId);
+  if (i >= 0) { mcqIndex = i; renderMCQ(); }
+}
+function scrollHit(sel) {
+  const el = document.querySelector(sel);
+  if (el) { el.scrollIntoView({ block: "center" }); el.classList.add("flash-hit"); setTimeout(() => el.classList.remove("flash-hit"), 1400); }
+}
+function collectSearchResults(q) {
+  const ql = q.toLowerCase();
+  const hits = [];
+  const counts = {};
+  const add = (group, label, hay, run) => {
+    counts[group] = counts[group] || 0;
+    if (hits.length < 30 && counts[group] < 5 && hay.toLowerCase().includes(ql)) {
+      counts[group]++;
+      hits.push({ group, label, run });
+    }
+  };
+  data.standards.forEach((s) => add("Standards", s.designation + ": " + s.title, `${s.designation} ${s.title} ${s.edition_status} ${s.app_use}`, () => {
+    showView("library");
+    $("#library-search").value = q;
+    $("#library-search").dispatchEvent(new Event("input", { bubbles: true }));
+    scrollHit(`.library-item`);
+  }));
+  (data.lessons ? data.lessons.lessons : []).forEach((l) => add("Lessons", l.title, l.title + " " + l.sections.map((sec) => sec.heading + " " + sec.body).join(" "), () => {
+    showView("lessons");
+    openLesson(l.id);
+  }));
+  data.flashcards.forEach((c) => add("Flashcards", (c.front || "").slice(0, 70), `${c.front} ${c.back} ${(c.tags || []).join(" ")}`, () => jumpToFlashcard(c.id)));
+  data.mcq.forEach((q2) => add("Multiple Choice", (q2.question || "").slice(0, 70), `${q2.question} ${q2.options.join(" ")} ${q2.explanation}`, () => jumpToMcq(q2.id)));
+  (data.icoper ? data.icoper.sections : []).forEach((s) => add("ICOPER", s.number + " " + s.title, `${s.number} ${s.title} ${s.summary}`, () => {
+    showView("icoper");
+    scrollHit(`[data-icoper="${s.number}"]`);
+  }));
+  data.conflicts_and_gaps.forEach((c) => add("Conflicts", c.title, `${c.title} ${c.conflict} ${c.teach_rule}`, () => {
+    showView("conflicts");
+    scrollHit(`[data-conflict="${c.id}"]`);
+  }));
+  return hits;
+}
+$("#global-search").addEventListener("input", (e) => {
+  const q = e.target.value.trim();
+  const res = $("#search-results");
+  if (q.length < 2) { res.hidden = true; res.innerHTML = ""; searchRuns = []; return; }
+  const hits = collectSearchResults(q);
+  searchRuns = hits.map((h) => h.run);
+  res.innerHTML = hits.map((h, i) =>
+    `<button type="button" class="search-hit" data-run="${i}"><span class="search-group">${esc(h.group)}</span><span>${esc(h.label)}</span></button>`).join("")
+    || `<p class="search-empty">No matches for "${esc(q)}".</p>`;
+  res.hidden = false;
+});
+$("#search-results").addEventListener("click", (e) => {
+  const hit = e.target.closest(".search-hit");
+  if (!hit || !searchRuns[+hit.dataset.run]) return;
+  closeAppMenu();
+  const run = searchRuns[+hit.dataset.run];
+  searchRuns = [];
+  run();
+});
 $("#backup-import").addEventListener("change", (e) => {
   const file = e.target.files && e.target.files[0];
   e.target.value = "";
@@ -1221,7 +1318,7 @@ function renderLibrary() {
 /* ---------- conflicts ---------- */
 function renderConflicts() {
   $("#conflict-list").innerHTML = data.conflicts_and_gaps.map((c) => `
-    <article class="conflict-card">
+    <article class="conflict-card" data-conflict="${esc(c.id)}">
       <h3>${esc(c.title)}</h3>
       <dl>
         <dt>Conflict</dt><dd>${readableList(c.conflict)}</dd>
@@ -1276,7 +1373,7 @@ function renderIcoper() {
     <div class="icoper-meta-block">${readableList(ic.exam_mapping_summary)}</div>
     <p class="meta-line">${formatCard(ic.metadata.copyright_note)}</p>`;
   list.innerHTML = ic.sections.map((s) => `
-    <article class="icoper-card">
+    <article class="icoper-card" data-icoper="${esc(s.number)}">
       <h3>${esc(s.number)} ${esc(s.title)}</h3>
       <p><span class="badge">ETCP: ${esc((s.etcp_domains || []).join(", "))}</span></p>
       ${paragraphsOf(s.summary, 2)}
