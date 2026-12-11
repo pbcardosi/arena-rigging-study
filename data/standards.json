@@ -6886,20 +6886,6 @@
       "explanation": "OSHA 1910.28(b)(1) requires fall protection at 4 feet (1.2 m) or more above a lower level in general industry. Construction uses 6 feet (1926.501(b)(1))."
     },
     {
-      "id": "mcq-030",
-      "domain": "P-B",
-      "topic": "Fall protection",
-      "question": "What is the maximum fall distance allowed by OSHA 1926.502 for construction?",
-      "options": [
-        "10 feet",
-        "4 feet",
-        "6 feet",
-        "8 feet"
-      ],
-      "answerIndex": 2,
-      "explanation": "OSHA 1926.502 requires fall protection at 6 feet for construction."
-    },
-    {
       "id": "mcq-031",
       "domain": "P-B",
       "topic": "Fall protection",
