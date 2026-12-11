@@ -54,12 +54,13 @@ for (const id of ["quiz-history", "quiz-hist-list", "quiz-hist-note", "quiz-dril
   if (!html.includes(`id="${id}"`)) fail(`index.html missing #${id}`);
 }
 console.log("ok missed-question loop: capture hooks, history UI, weak-domain drill present");
-// Lessons: one per scored sub-domain, reader wired, progress + backup key present.
+// Lessons: every scored sub-domain covered (content-driven; multiple lessons per domain allowed).
 if (!appJs.includes("etcp-arena-lessons-v1")) fail("app.js missing lessons progress key");if (!appJs.includes("openLesson") || !appJs.includes("renderLessons")) fail("app.js missing lessons renderer");
 if (!data.lessons || !data.lessons.lessons?.length) fail("lessons missing from data payload");
 const expectedDomains = ["P-A", "P-B", "P-C", "I-A", "I-B", "I-C", "M-A", "M-B"].sort();
-const lessonDomains = data.lessons.lessons.map((l) => l.domain).sort();
-if (JSON.stringify(lessonDomains) !== JSON.stringify(expectedDomains)) fail("lessons must cover each scored sub-domain, got: " + lessonDomains);
+const lessonDomains = data.lessons.lessons.map((l) => l.domain);
+if (!expectedDomains.every((d) => lessonDomains.includes(d)) || lessonDomains.some((d) => !expectedDomains.includes(d)))
+  fail("lessons must cover only the scored sub-domains, got: " + lessonDomains.sort().join(","));
 for (const id of ["lessons-list", "lesson-reader", "lesson-mark-read", "lesson-drill", "lesson-flashcards"]) {
   if (!html.includes(`id="${id}"`)) fail(`index.html missing #${id}`);
 }

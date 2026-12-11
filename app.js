@@ -1313,7 +1313,9 @@ function renderLibrary() {
       <div class="meta-line">Domains: ${formatCard(s.domains_raw)}</div>
       <p>${formatCard(s.title)}</p>
       ${readableList(s.app_use)}
-      ${s.source_url ? `<p class="meta-line">Source: <a href="${esc(s.source_url)}" target="_blank" rel="noreferrer">${esc(s.source_url)}</a></p>` : ""}
+      ${s.source_url ? `<p class="meta-line">Source: ${s.source_url.includes("tsp.esta.org/tsp/documents/published_docs")
+        ? `<a href="${esc(s.source_url)}" target="_blank" rel="noreferrer">Official PDF — free download from ESTA TSP (EULA applies)</a>`
+        : `<a href="${esc(s.source_url)}" target="_blank" rel="noreferrer">${esc(s.source_url)}</a>`}</p>` : ""}
     </article>`).join("") || `<p>No standards match these filters.</p>`;
 }
 ["library-search", "library-tier", "library-module", "library-official-only", "library-unverified-only"]

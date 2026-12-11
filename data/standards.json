@@ -365,7 +365,7 @@
       "id": "ansi-e1-1",
       "designation": "ANSI E1.1",
       "title": "Entertainment Technology – Construction and Use of Wire Rope Ladders",
-      "edition_status": "E1.1-2024 current; verified against E1.1-2024 text supplied by user (approved by ANSI BSR 25 April 2024)",
+      "edition_status": "E1.1-2024 current; verified against E1.1-2024 text supplied by user (approved by ANSI BSR 25 April 2024); compliance summary verified clause-by-clause against the published ANSI E1.1-2024 text (licensed user copy; extract in research_notes) December 2026; OSHA cross-refs incl. CPL 03-00-025",
       "tier": "Core",
       "tier_raw": "Core — ETCP-official",
       "etcp_official": true,
@@ -379,7 +379,7 @@
         "module-3-plots-structures-and-power"
       ],
       "app_use": "Wire-rope ladder construction, use, training, and inspection checklist; §6: rung 1,000 lb center load/no permanent deformation, OD 1-2 in, rails continuous no splicing, end fittings 1,550 lb ultimate, anchorage sling WLL 1,550 lb, anchorage 2,480 lb per rail (9,920 lb combined if shared with fall protection), ID tag \"one person only – 310 lbs max\"; §7: max climb 50 ft, retractable lifeline per Z359, bottom stabilization 133-222 N; §8: one climber at a time; §9: trained by competent person; §10: inspect prior to each installation, broken wires/kinking/swage slippage/cracked rungs/missing ID tag = remove from service",
-      "source_url": "https://etcp.esta.org/certify/educational_rigger.html",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false
     },
     {
@@ -4403,6 +4403,44 @@
       "module_ids": [
         "module-5-hardware-inspection"
       ]
+    },
+    {
+      "id": "card-e1-1-12",
+      "standard_id": "ansi-e1-1",
+      "designation": "ANSI E1.1-2024",
+      "front": "Which OSHA rules tie into wire rope ladder compliance, and what does each demand?",
+      "tags": [
+        "core",
+        "etcp-official",
+        "m-a",
+        "ladder",
+        "osha"
+      ],
+      "back": "**1910.132** — PPE: proper fall protection gear.\n**1926.501** — duty to have fall protection: employers provide protection at height.\n**1926.251** — rigging equipment: mandates ANSI-standard compliance.\n**CPL 03-00-025** — the National Emphasis Program directive: **competent person oversight** for fall protection systems.",
+      "source_url": "https://osha.gov",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-6-access-fall-protection-and-law"
+      ]
+    },
+    {
+      "id": "card-e1-1-13",
+      "standard_id": "ansi-e1-1",
+      "designation": "ANSI E1.1-2024",
+      "front": "What fall protection and stabilization go together on an installed wire rope ladder?",
+      "tags": [
+        "core",
+        "etcp-official",
+        "m-a",
+        "ladder",
+        "stabilization"
+      ],
+      "back": "A **retractable lifeline per ANSI/ASSE Z359** must sit adjacent to the ladder.\nStabilization: a downward force of **133–222 N (30–50 lb)** applied within **24 inches (61 cm)** of the bottom keeps the ladder from swinging — ladders are stabilized, never fixed to walls.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-6-access-fall-protection-and-law"
+      ]
     }
   ],
   "icoper": {
@@ -5930,6 +5968,44 @@
       "back": "More legs share the load: 5/8 in at **60 degrees runs 6.8 t two-leg vs 14 t four-leg** (about double), and 3-leg sits between at 10 t.\nThe printed multi-leg numbers assume the load divides according to the geometry shown - but real four-leg lifts rarely share equally, which is why many charts and inspectors treat a 4-leg bridle's capacity with the same caution as a 2-leg bridle carrying a non-symmetric load.\nExam habit: read the chart columns as geometry-driven factors (60/45/30) and never assume all four legs pull their share.",
       "module_ids": [
         "module-5-hardware-inspection"
+      ]
+    },
+    {
+      "id": "card-e1-1-12",
+      "standard_id": "ansi-e1-1",
+      "designation": "ANSI E1.1-2024",
+      "front": "Which OSHA rules tie into wire rope ladder compliance, and what does each demand?",
+      "tags": [
+        "core",
+        "etcp-official",
+        "m-a",
+        "ladder",
+        "osha"
+      ],
+      "back": "**1910.132** — PPE: proper fall protection gear.\n**1926.501** — duty to have fall protection: employers provide protection at height.\n**1926.251** — rigging equipment: mandates ANSI-standard compliance.\n**CPL 03-00-025** — the National Emphasis Program directive: **competent person oversight** for fall protection systems.",
+      "source_url": "https://osha.gov",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-6-access-fall-protection-and-law"
+      ]
+    },
+    {
+      "id": "card-e1-1-13",
+      "standard_id": "ansi-e1-1",
+      "designation": "ANSI E1.1-2024",
+      "front": "What fall protection and stabilization go together on an installed wire rope ladder?",
+      "tags": [
+        "core",
+        "etcp-official",
+        "m-a",
+        "ladder",
+        "stabilization"
+      ],
+      "back": "A **retractable lifeline per ANSI/ASSE Z359** must sit adjacent to the ladder.\nStabilization: a downward force of **133–222 N (30–50 lb)** applied within **24 inches (61 cm)** of the bottom keeps the ladder from swinging — ladders are stabilized, never fixed to walls.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-6-access-fall-protection-and-law"
       ]
     }
   ],
@@ -11576,6 +11652,34 @@
       ],
       "answerIndex": 3,
       "explanation": "Chart example: 5/8 in at 60 degrees: two-leg 6.8 t, three-leg 10 t, four-leg 14 t. Three legs gain about 1.5x because exact load-sharing across three points is geometrically indeterminate - the same indeterminacy logic the exam applies to indeterminate rigging systems."
+    },
+    {
+      "id": "mcx-4801",
+      "domain": "M-A",
+      "topic": "Fall protection",
+      "question": "Which OSHA directive emphasizes competent-person oversight for fall protection systems on the job site?",
+      "options": [
+        "OSHA CPL 03-00-025",
+        "OSHA CFR 1926.251",
+        "OSHA CFR 1910.132",
+        "ANSI/ASSE Z359"
+      ],
+      "answerIndex": 0,
+      "explanation": "OSHA CPL 03-00-025 is the National Emphasis Program directive for the entertainment industry; it stresses competent person oversight for fall-protection systems. Z359 is the ANSI lifeline standard, not an OSHA directive."
+    },
+    {
+      "id": "mcx-4802",
+      "domain": "M-A",
+      "topic": "Personnel access",
+      "question": "Per ANSI E1.1, what fall protection equipment must an installed wire rope ladder include?",
+      "options": [
+        "A guardrail at the top",
+        "A second climber to spot the climber",
+        "A net beneath the ladder",
+        "A retractable lifeline per ANSI/ASSE Z359 adjacent to the ladder"
+      ],
+      "answerIndex": 3,
+      "explanation": "E1.1 requires a retractable lifeline per ANSI/ASSE Z359 adjacent to the ladder, so a fall below triggers arrest without needing a separate system rigged to the ladder."
     }
   ],
   "formulas": {
@@ -12110,6 +12214,45 @@
           "E1.67: FoS 4:1, hand chain 3x, annual qualified inspection out of service",
           "Discard counts: slings 10/5 (1910.184); crane running rope 6/3 (1926.1413); rotation-resistant 2-in-6 / 4-in-30; rigging rope >10% in 8 diameters (1926.251)",
           "Dynamic test 125% WLL after load-bearing repair; tests at least annually; records 36 months"
+        ]
+      },
+      {
+        "id": "lesson-e11",
+        "domain": "M-A",
+        "module_id": "module-6-access-fall-protection-and-law",
+        "title": "Wire rope ladders — ANSI E1.1 compliance",
+        "minutes": 10,
+        "intro": "The compliance anatomy of a wire rope ladder per ANSI E1.1-2024 — materials and loads, geometry, use, inspection — plus the OSHA fall-protection rules it plugs into.",
+        "sections": [
+          {
+            "heading": "Components and materials",
+            "body": "**Rungs**: must withstand a **3-inch (7.6 cm) wide load of 1,000 lbs (4.45 kN)** without permanent deformation; rung outside diameter **not less than 1\" (2.5 cm) nor larger than 2\" (5.1 cm)**.\n**Rails**: each rail one **continuous** section of wire rope — **no in-line splicing** of any kind; end fittings have an ultimate strength of not less than **1,550 lbs (6.89 kN)**.\n**Anchorage**: at least **2,480 lbs (11.03 kN) per rail**. The anchorage should be **separate** from the fall-protection anchor; when one anchorage must serve both, the combined ultimate strength must be **9,920 lbs (44.13 kN)**.\n**Connecting hardware**: anchorage slings carry a minimum working load limit of **1,550 lbs (6.89 kN)**; all hooks are **autolocking** and sized to prevent rollout."
+          },
+          {
+            "heading": "Geometry and installation",
+            "body": "**Rung width**: **9\" (23 cm) minimum to 12\" (30 cm) maximum** clear space between rails.\n**Rung spacing**: vertical spacing **not less than 10\" (25 cm) and not more than 12\" (30 cm)**, with a **±0.25\" (6 mm)** tolerance along the entire length of the ladder.\n**Stabilization**: a downward force of at least **133 N (14 kg weight, 30 lbs)** — never exceeding **222 N (23 kg weight, 50 lbs)** — applied within **24\" (61 cm)** of the bottom to minimize swinging. The bottom is stabilized, **never secured to a solid structure**.\n**Climb length**: maximum **50 feet (15.2 m)**; longer climbs need other means of access and egress.\n**Fall protection**: a **retractable lifeline or equivalent** — part of a Personal Fall Arrest System conforming to **ANSI/ASSE Z359** — must be installed adjacent to the ladder, under the supervision of a competent person."
+          },
+          {
+            "heading": "Use and training",
+            "body": "**Single climber at a time** — the tag must read **\"one person only – 310 lbs (140 kg) max\"**.\nA wire rope ladder climber must be trained by a **competent person**. Training must cover:\n• Risk assessment for climbing hazards (fatigue, falling, slipping and tripping, cuts and abrasion, and hazards of the specific installation)\n• Inspection and proper use of the Personal Fall Arrest System (PFAS)\n• Climbing techniques and ladder installation"
+          },
+          {
+            "heading": "Inspection",
+            "body": "Inspected **prior to each installation** by a competent or designated person, per the manufacturer's recommendations. Criteria include:\n• Broken wires\n• Excessive kinking\n• Slippage of button stops or swage fittings\n• Cracked or bent rungs\n• Sharp, exposed edges on rungs\nIf the fall-protection system fails inspection, it is **not installed**.\nAny item noticed after installation that would fail this inspection takes the ladder **out of service until the affected item is replaced**."
+          },
+          {
+            "heading": "OSHA cross-references",
+            "body": "**CFR 1910.132** (Personal Protective Equipment): requires proper fall protection gear.\n**CFR 1926.501** (Duty to Have Fall Protection): employers must provide fall protection for workers at heights.\n**CFR 1926.251** (Rigging equipment): mandates compliance with ANSI standards.\n**OSHA CPL 03-00-025** (National Emphasis Program directive): emphasizes competent person oversight for fall protection systems."
+          }
+        ],
+        "key_points": [
+          "Rung: 1,000 lb (4.45 kN) load across 3 in (7.6 cm) width, no permanent deformation; outside diameter 1–2 in",
+          "Rail: one continuous section, no in-line splicing; end fittings 1,550 lb (6.89 kN) ultimate; anchorage 2,480 lb (11.03 kN) per rail — 9,920 lb (44.13 kN) if shared with fall protection",
+          "Hardware: anchorage slings minimum WLL 1,550 lb (6.89 kN); hooks autolocking and rollout-proof",
+          "Geometry: rung width 9–12 in; spacing 10–12 in with ±0.25 in tolerance; stabilization 133–222 N (30–50 lb) within 24 in of bottom, never secured to a structure",
+          "Use: single climber only — tag reads \"one person only – 310 lbs (140 kg) max\"; max climb 50 ft (15.2 m); retractable Z359 lifeline adjacent",
+          "Inspection (before each install): broken wires, excessive kinking, button-stop/swage slippage, cracked or bent rungs, sharp rung edges — any fail = out of service until replaced",
+          "OSHA ties: 1910.132 PPE; 1926.501 fall protection duty; 1926.251 rigging equipment; CPL 03-00-025 NEP competent-person oversight"
         ]
       }
     ]
