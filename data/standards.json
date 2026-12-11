@@ -16937,6 +16937,46 @@
           "Rejection criteria: twist/rack/bend, missing elements, dents/abrasion, connection and weld defects - unrepairable modules leave permanently",
           "Regular inspection before each use (competent person); annual inspection by a qualified person with the module out of service"
         ]
+      },
+      {
+        "id": "lesson-e143",
+        "domain": "M-A",
+        "module_id": "module-6-access-fall-protection-and-law",
+        "title": "Performer flying systems — ANSI E1.43-2025",
+        "minutes": 14,
+        "intro": "The standard behind the exclusions: performer flying per ANSI E1.43-2025 — roles, informed consent, design factors by component class, quick-connect discipline, harnesses, and the rescue plan that precedes every flight.",
+        "sections": [
+          {
+            "heading": "Roles, load categories, and stops",
+            "body": "Performer flying sits outside every other rigging standard — E1.43 fills that gap. The key roles: the **creative designer** sets the artistic scope; the **flight sequence programmer** (automation lead) runs the sequences; the **flying operator** executes them; the **flying safety supervisor** runs safety paperwork and inspections.\n**Load categories**: working load (WLL share plus normal inertia), characteristic load, peak load (abnormal events — e-stops, stalls, power failure), and the **performer peak load** — the version that acts on the person.\n**Stop categories**: **Category 0** — uncontrolled, immediate power removal; **Category 1** — controlled stop with power available to achieve it, then power removed; **Category 2** — controlled stop with power left available."
+          },
+          {
+            "heading": "Risk process and informed consent",
+            "body": "Every flight runs through **Risk Assessment/Risk Reduction (RA/RR)** — hazards identified, scored by severity and probability, mitigated, and documented through completion date.\n**Informed consent**: all involved parties — **including the flying performers** — are informed of and consent to the RA/RR outcomes and what they mean for their roles: normal operation, potential abnormal conditions, and every foreseeable consequence of stops of any kind."
+          },
+          {
+            "heading": "Strength: design factors by component class",
+            "body": "The design-factor table (Section 8) scales with visibility and failure mode — values by component class:\n• **Flexible lifting medium** (characteristic and peak confirmed by test/calculation): **5 · 2**\n• **In-view flexible lifting medium**: **5 · 3 · 1.5** — higher factors because visibility tempts \"invisible\" rigging\n• **Rigid lifting medium**: **8 · 5 · 2** (yield view 3 · 1.5)\n• **Static load bearing components**: **6.5 · 4 · 2** (yield view 2.5 · 1.25)\n• **Other load bearing hardware**: **10 · 6 · 3**\n**Load securing devices**: rated **1.25× WLL**; per E1.6-1, hoists carry **at least two independently functioning load-securing devices** — and **a gearbox alone is NOT a load securing device**. Where non-redundant support points are unavoidable, the designer **raises design factors** to compensate.\n**Human factors**: harness-imposed loads follow **ASTM F2291-20** acceleration limits (Figures 10-17); higher performer loads only when validated by RA/RR for properly trained performers."
+          },
+          {
+            "heading": "Harnesses and quick-connects",
+            "body": "A **flying harness is designed or selected by a qualified person, solely for flying effects** — considering the support provided relative to the intended flight body position (upright, prone, inverted) and the performer's capabilities.\n**Quick-connect hardware**: the **default state in use is closed/locked**, and opening requires **at least two distinct actions** — simultaneous or sequential (the two-action rule that kills one-flick disconnects)."
+          },
+          {
+            "heading": "Rescue and the daily rhythm",
+            "body": "**Every flight gets a written rescue plan before operations** — prepared by the flying safety supervisor, disseminated to all flying personnel including venue staff, covering **safe and prompt retrieval across the entire flight path** and integration with venue emergency response. The rescue **system itself is designed by a qualified person**, and the plan includes **transporting the performer to a safe position promptly** (mitigating restricted blood circulation / suspension trauma).\n**Inspection**: the system is **visually inspected daily, preferably before each use** — rehearsals and performances alike.\n**Flying operators need an unobstructed view of the flight path**; when sightlines fail, **cameras and monitors or trained spotters** may substitute per RA/RR.\n**Factory Acceptance Testing**: all components load-tested at **1.25× WLL**; each hoist **static-tested at 1.5× WLL** and **dynamic-tested at maximum rated speed with 1× WLL**; **each hoist brake, tested individually, holds 1.25× WLL**."
+          }
+        ],
+        "key_points": [
+          "Performer flying is excluded from other rigging standards — E1.43-2025 fills that gap (roles, harnesses, quick-connects, rescue)",
+          "Stop categories: 0 = immediate power removal (uncontrolled), 1 = controlled then power off, 2 = controlled with power left available",
+          "RA/RR runs every flight; informed consent comes from ALL involved parties including the flying performers",
+          "Design factors climb with visibility and failure mode: flexible medium 5/2, in-view 5/3/1.5, rigid 8/5/2, static 6.5/4/2, other hardware 10/6/3",
+          "Load securing devices: 1.25× WLL, two independent devices per E1.6-1 — a gearbox alone does not count",
+          "Quick-connect hardware defaults closed/locked and needs at least two actions to open",
+          "Flying harness designed/selected by a qualified person solely for flying effects; loads per ASTM F2291-20 acceleration limits",
+          "Written rescue plan BEFORE operations; daily visual inspection; FAT: 1.25× load test, 1.5× static, 1× dynamic, each brake holds 1.25× WLL"
+        ]
       }
     ]
   }

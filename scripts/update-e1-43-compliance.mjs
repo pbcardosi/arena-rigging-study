@@ -50,9 +50,9 @@ console.log("verified " + claims.length + " E1.43 anchor claims against the publ
 // 1) Lesson - sections mirror the standard's grouping.
 const lPath = join(dataFolder, "lessons.json");
 const lessons = JSON.parse(readFileSync(lPath, "utf8"));
-if (!lessons.lessons.some((l) => l.id === "lesson-e43")) {
+if (!lessons.lessons.some((l) => l.id === "lesson-e143")) {
   lessons.lessons.push({
-    id: "lesson-e43",
+    id: "lesson-e143",
     domain: "M-A",
     module_id: "module-6-access-fall-protection-and-law",
     title: "Performer flying systems — ANSI E1.43-2025",
