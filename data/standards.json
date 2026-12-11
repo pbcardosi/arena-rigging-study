@@ -684,7 +684,7 @@
       "id": "ansi-e1-50-1",
       "designation": "ANSI E1.50-1",
       "title": "Entertainment Technology – Requirements for Temporary Display System Structures",
-      "edition_status": "E1.50-1-2025 current; verified against E1.50-1-2025 text supplied by user (approved by ANSI BSR 21 May 2025)",
+      "edition_status": "E1.50-1-2025 current; verified against E1.50-1-2025 text supplied by user (approved by ANSI BSR 21 May 2025); compliance lesson and display-structure cards verified clause-by-clause against the published ANSI E1.50-1-2025 text (licensed user copy; extract in research_notes) December 2026",
       "tier": "Core-adjacent",
       "tier_raw": "Core-adjacent",
       "etcp_official": false,
@@ -5376,6 +5376,60 @@
       "module_ids": [
         "module-4-installation-sequence"
       ]
+    },
+    {
+      "id": "card-e1-50-1-03",
+      "standard_id": "ansi-e1-50-1",
+      "designation": "ANSI E1.50-1-2025",
+      "front": "What lateral load rule and indoor pressure nuance does E1.50-1-2025 set for display systems?",
+      "tags": [
+        "core-adjacent",
+        "p-c",
+        "display",
+        "loads"
+      ],
+      "back": "**Indoor systems** resist a minimum **2 psf lateral load** applied to the **largest vertically projected area**.\n**Outdoor systems** face wind — but **indoor systems face pressure differentials** too: HVAC and open doors can create **momentary pressures that mimic outdoor wind loads**.",
+      "source_url": "https://webstore.ansi.org/standards/esta/ansie1502025",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-3-plots-structures-and-power"
+      ]
+    },
+    {
+      "id": "card-e1-50-1-04",
+      "standard_id": "ansi-e1-50-1",
+      "designation": "ANSI E1.50-1-2025",
+      "front": "What sampling and repeatability rules govern display-system component testing?",
+      "tags": [
+        "core-adjacent",
+        "p-c",
+        "display",
+        "testing"
+      ],
+      "back": "Sample size: **not less than 1% or 3 pieces — whichever is greater**.\nTest results must be **repeatable across all material batches** where manufacturing processes vary material properties.\nExemplar test methods: **ASTM E330** (uniform static air pressure), **IBC §1714**, and the Aluminum Association's aluminum specifications testing.",
+      "source_url": "https://webstore.ansi.org/standards/esta/ansie1502025",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-3-plots-structures-and-power"
+      ]
+    },
+    {
+      "id": "card-e1-50-1-05",
+      "standard_id": "ansi-e1-50-1",
+      "designation": "ANSI E1.50-1-2025",
+      "front": "What risk-assessment and personnel rules does E1.50-1-2025 attach to display-structure work?",
+      "tags": [
+        "core-adjacent",
+        "p-c",
+        "display",
+        "risk-assessment"
+      ],
+      "back": "**Risk assessment** documented for **every installation site** — preferably by a **group of 2 or more competent persons**; when done by one individual, that person **must be a qualified person**.\n**Assembly, erection, use, and disassembly** follow the system instructions and OMP, run by **trained and competent persons**.\n**Personnel access** complies with **OSHA fall protection**; **ANSI E1.39** compliance is permitted; **rope access** only by **trained, certified rope technicians**.",
+      "source_url": "https://webstore.ansi.org/standards/esta/ansie1502025",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-3-plots-structures-and-power"
+      ]
     }
   ],
   "icoper": {
@@ -7906,6 +7960,60 @@
       "needs_reverification": false,
       "module_ids": [
         "module-4-installation-sequence"
+      ]
+    },
+    {
+      "id": "card-e1-50-1-03",
+      "standard_id": "ansi-e1-50-1",
+      "designation": "ANSI E1.50-1-2025",
+      "front": "What lateral load rule and indoor pressure nuance does E1.50-1-2025 set for display systems?",
+      "tags": [
+        "core-adjacent",
+        "p-c",
+        "display",
+        "loads"
+      ],
+      "back": "**Indoor systems** resist a minimum **2 psf lateral load** applied to the **largest vertically projected area**.\n**Outdoor systems** face wind — but **indoor systems face pressure differentials** too: HVAC and open doors can create **momentary pressures that mimic outdoor wind loads**.",
+      "source_url": "https://webstore.ansi.org/standards/esta/ansie1502025",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-3-plots-structures-and-power"
+      ]
+    },
+    {
+      "id": "card-e1-50-1-04",
+      "standard_id": "ansi-e1-50-1",
+      "designation": "ANSI E1.50-1-2025",
+      "front": "What sampling and repeatability rules govern display-system component testing?",
+      "tags": [
+        "core-adjacent",
+        "p-c",
+        "display",
+        "testing"
+      ],
+      "back": "Sample size: **not less than 1% or 3 pieces — whichever is greater**.\nTest results must be **repeatable across all material batches** where manufacturing processes vary material properties.\nExemplar test methods: **ASTM E330** (uniform static air pressure), **IBC §1714**, and the Aluminum Association's aluminum specifications testing.",
+      "source_url": "https://webstore.ansi.org/standards/esta/ansie1502025",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-3-plots-structures-and-power"
+      ]
+    },
+    {
+      "id": "card-e1-50-1-05",
+      "standard_id": "ansi-e1-50-1",
+      "designation": "ANSI E1.50-1-2025",
+      "front": "What risk-assessment and personnel rules does E1.50-1-2025 attach to display-structure work?",
+      "tags": [
+        "core-adjacent",
+        "p-c",
+        "display",
+        "risk-assessment"
+      ],
+      "back": "**Risk assessment** documented for **every installation site** — preferably by a **group of 2 or more competent persons**; when done by one individual, that person **must be a qualified person**.\n**Assembly, erection, use, and disassembly** follow the system instructions and OMP, run by **trained and competent persons**.\n**Personnel access** complies with **OSHA fall protection**; **ANSI E1.39** compliance is permitted; **rope access** only by **trained, certified rope technicians**.",
+      "source_url": "https://webstore.ansi.org/standards/esta/ansie1502025",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-3-plots-structures-and-power"
       ]
     }
   ],
@@ -14420,6 +14528,76 @@
       ],
       "answerIndex": 2,
       "explanation": "Any deficiency the inspector determines to be an immediate hazard is tagged or locked out by the owner before continued use - the report documents it, but the lockout happens on the spot."
+    },
+    {
+      "id": "mcx-5001",
+      "domain": "P-C",
+      "topic": "Display structures",
+      "question": "What minimum lateral load must an INDOOR display system resist under E1.50-1-2025?",
+      "options": [
+        "No lateral load indoors",
+        "2 psf over the largest vertically projected area",
+        "5 psf over the screen area",
+        "40 psf on the tower"
+      ],
+      "answerIndex": 1,
+      "explanation": "Indoor systems are designed for a minimum lateral load of 2 psf applied to the system's largest vertically projected area - and don't forget that indoor pressure differentials from HVAC and open doors can mimic wind effects."
+    },
+    {
+      "id": "mcx-5002",
+      "domain": "P-C",
+      "topic": "Display structures",
+      "question": "What minimum sample size does E1.50-1-2025 set for display component testing?",
+      "options": [
+        "Not less than 1% or 3 pieces, whichever is greater",
+        "One sample per shipment",
+        "All units in the first batch",
+        "5% with no floor"
+      ],
+      "answerIndex": 0,
+      "explanation": "Testing samples should not be less than 1% or 3 pieces, whichever is greater - and results must be repeatable across all material batches of individual components."
+    },
+    {
+      "id": "mcx-5003",
+      "domain": "P-C",
+      "topic": "Display structures",
+      "question": "What does E1.50-1-2025 require of a display-system risk assessment?",
+      "options": [
+        "Performed by the LED manufacturer only",
+        "Verbal only, no documentation",
+        "Only for outdoor installations",
+        "Documented per installation site, preferably by 2 or more competent persons; a single assessor must be a qualified person"
+      ],
+      "answerIndex": 3,
+      "explanation": "A risk assessment is performed and documented for all installation sites, preferably by a group of 2 or more competent persons - and when a single individual does it, that individual must be a qualified person."
+    },
+    {
+      "id": "mcx-5004",
+      "domain": "P-C",
+      "topic": "Display structures",
+      "question": "Who may perform rope access on a temporary display structure under E1.50-1-2025?",
+      "options": [
+        "Operators under supervision",
+        "Nobody - rope access is banned for displays",
+        "Trained and certified rope technicians only",
+        "Any rigger with a harness"
+      ],
+      "answerIndex": 2,
+      "explanation": "Personnel access complies with OSHA fall protection (ANSI E1.39 permitted), and rope access techniques are permitted only when implemented by trained and certified rope technicians."
+    },
+    {
+      "id": "mcx-5005",
+      "domain": "P-C",
+      "topic": "Display structures",
+      "question": "Under E1.50-1-2025, what must exposed display-system parts have to prevent loosening or dislodging during use?",
+      "options": [
+        "A torque-witness stamp",
+        "A locking mechanism or equivalent method",
+        "Paint marking",
+        "A QR documentation code"
+      ],
+      "answerIndex": 1,
+      "explanation": "Component parts get a locking mechanism or method to prevent loosening or dislodging during use - the fall risk with LED wall sections is part dislodgement, not just system overturn."
     }
   ],
   "formulas": {
@@ -15416,6 +15594,41 @@
           "Level Two motorized checks include proving the e-stop disconnects motor power, not just the control circuit",
           "Inspector: 5 years or 10,000 hours of multi-discipline rigging experience - operation-only does not qualify",
           "Immediate-hazard findings get tagged or locked out on the spot; written reports carry venue, dates, signatures, and scope"
+        ]
+      },
+      {
+        "id": "lesson-e50",
+        "domain": "P-C",
+        "module_id": "module-3-plots-structures-and-power",
+        "title": "Temporary display structures — ANSI E1.50-1-2025",
+        "minutes": 10,
+        "intro": "The rules behind LED walls and temporary display towers per ANSI E1.50-1-2025: documentation tied to E1.21, the 2 psf indoor lateral floor, component security, testing sampling, and the risk-assessment discipline.",
+        "sections": [
+          {
+            "heading": "Documentation and loads",
+            "body": "System designs are documented per **ANSI E1.21** sections — engineering documentation, manufacturer documentation, use and care — identifying **intended configurations, their design loads, and site-specific OMP requirements**.\nThe designer **publishes a WLL** for covered components.\n**Lateral loads**: indoor systems resist a minimum **2 psf lateral load** over the system's **largest vertically projected area**.\n**Installation conditions bite**: outdoor systems face wind — but **indoor systems face pressure differentials** from HVAC and open doors that can mimic wind loads."
+          },
+          {
+            "heading": "Component security and testing",
+            "body": "Parts exposed to possible loosening carry a **locking mechanism or method to prevent loosening or dislodging during use**.\n**Design factors** (Section 3.3.1): attachment and suspension hardware designed by a qualified person — **not less than 5 on ultimate strength, or 2 on yield** unless a qualified person approves otherwise, with **no fewer than two suspension points** for overhead work.\nCalculations or tests must show hardware strength **and fitness for purpose**; results must be **repeatable across all material batches**.\n**Testing samples**: **not less than 1% or 3 pieces, whichever is greater** — with exemplar methods like **ASTM E330** static air pressure tests and IBC §1714."
+          },
+          {
+            "heading": "Stability and planning",
+            "body": "Where systems need **positioning, breasting, or stabilizing points**, those connections and forces enter the design; **all load-bearing connections** — lateral, vertical, combined — are designed by a **qualified person**.\n**A risk assessment is performed and documented for every installation site** — ideally by a group of **2 or more competent persons**; a single assessor must be a **qualified person**.\n**Assembly, erection, use, and disassembly procedures are planned and documented per installation**, considering the environment."
+          },
+          {
+            "heading": "Erection, access, and care",
+            "body": "Assembly, erection, and disassembly follow the **system instructions and the OMP**, performed by **trained and competent persons**.\n**Personnel access**: climbing on display structures complies with **OSHA fall-protection requirements** — **ANSI E1.39** compliance is permitted; **rope access techniques are permitted when run by trained, certified rope technicians**.\n**Inspections**: prior to first use and before every subsequent use per manufacturer criteria — plus after any environmental event that could affect the system."
+          }
+        ],
+        "key_points": [
+          "Display-system documentation rides on ANSI E1.21's documentation structure, with site-specific OMP requirements per configuration",
+          "Indoor display systems still carry loads: minimum 2 psf lateral over the largest vertical projection; HVAC/door pressure differentials can mimic wind",
+          "Worn or exposed parts get locking mechanisms against loosening or dislodging; design factors 5 ultimate / 2 yield unless qualified-approved",
+          "Testing samples at least 1% or 3 pieces (greater of the two), repeatable across material batches; ASTM E330 is a cited exemplar",
+          "Risk assessment documented per site: 2 or more competent persons preferred, or a qualified person alone",
+          "Assembly/erection/disassembly follow instructions and OMP by trained, competent crews; rope access only by trained, certified technicians",
+          "Inspections before first use, before every use thereafter, and after any adverse environmental event"
         ]
       }
     ]
