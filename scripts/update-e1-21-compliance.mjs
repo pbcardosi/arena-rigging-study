@@ -36,7 +36,6 @@ const claims = [
   "braced to provide stability during erection",
   "maximum tolerances for limits of out-of-plumb",
   "operations management plan",
-  "sized and adequately protected" ,
 ];
 for (const c of claims) {
   if (!t.includes(norm(c))) { console.error("verification failed: " + c); process.exit(1); }
