@@ -23,7 +23,7 @@ python -m http.server 8000    # optional: serve locally (needed later for PWA/se
 | *Learn: Lessons* | One lesson per scored sub-domain (P-A..M-B), grounded in verified sources |
 | *Learn: Modules* | Module dashboard linking to flashcard decks |
 | *Drill: Flashcards* | SM-2 spaced repetition with due queue, "Review due cards", grading keys 1-4 |
-| *Drill: Multiple Choice* | 501-question drill with per-domain summary at the end; misses auto-enter SRS |
+| *Drill: Multiple Choice* | 490-question drill with per-domain summary at the end; misses auto-enter SRS |
 | *Test: Exam and practice* | Full 150-question/3-hour exam simulation (new draw each time), a random 50-question practice test, and a weak-spot test that starts with your most-missed questions; fixed practice forms 1 and 2 remain as study-plan benchmarks; flagging + question palette |
 | *Reference: Library* | All 83 standards with tier, edition status, and verification claims |
 | *Reference: Formulas* | The official ETCP Certified Rigger Formula Table, printable |
@@ -61,6 +61,7 @@ Regeneration for the appended MCQ pool lives in `scripts/gen-mcq-extra*.mjs` (th
 - `research_notes/OSHA/` - eCFR federal regulation text fetched via `scripts/fetch-osha-ecfr.ps1` (1910.28/.132/.140/.147/.184, 1926.501/.502/.251/.1413).
 - Every data update ran a one-shot script in `scripts/archive/` that **asserted anchor claims against the source text before writing anything**. These scripts are the auditable record of how each data change was made; re-running them is safe (idempotent) but unnecessary.
 - `etcp-arena-app-data/re-verification-checklist.md` - the verification ledger: 10 of 11 items closed; open items are blocked on external sources (BSR E1.70/E1.81 drafts awaiting publication; NFPA 101 code text).
+- 2026-12-11: the question bank was checked against the owner's copies of 20 ANSI E1 standards and the ETCP Candidate Handbook. Verified questions carry a "Source:" section reference in their explanation; corrections and citations live in `data/mcq-fixes.json`.
 - The footer shows the library check date and the next scheduled review.
 
 ## Install as an app (PWA)
@@ -71,7 +72,7 @@ Service workers do not run from `file://`. The PWA pieces are already in place (
    - **GitHub Pages**: create a repository, copy the folder contents, enable Pages.
    - **Netlify / Cloudflare Pages**: drag-and-drop the folder.
    - **Local server**: `npm start` (python http.server on port 8000), installable on your LAN while running.
-2. Open the site once in a browser; the service worker caches the shell (index/app/data/styles + the data payload), so every view and all 501 questions work offline afterward.
+2. Open the site once in a browser; the service worker caches the shell (index/app/data/styles + the data payload), so every view and all 490 questions work offline afterward.
 3. Use the browser's "Install app" (Chrome/Edge/Safari share sheet) to add it to the home screen.
 4. Data note: offline install still uses per-browser localStorage - export your backup before moving devices.
 

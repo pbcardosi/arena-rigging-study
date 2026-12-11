@@ -36,6 +36,9 @@
   "mcq-095",
   "mcq-096",
   "mcq-098",
+  "mcq-103",
+  "mcq-105",
+  "mcq-108",
   "mcq-111",
   "mcq-112",
   "mcq-113",
@@ -64,6 +67,8 @@
   "mcq-158",
   "mcq-162",
   "mcq-174",
+  "mcq-175",
+  "mcq-176",
   "mcq-194",
   "mcq-196",
   "mcq-199",
@@ -71,7 +76,13 @@
   "mcx-1015",
   "mcx-1033",
   "mcx-1034",
-  "mcx-1035"
+  "mcx-1035",
+  "mcx-1062",
+  "mcx-1064",
+  "mcx-1066",
+  "mcx-1067",
+  "mcx-2026",
+  "mcx-2031"
  ],
  "domain": {
   "mcq-078": "P-C",
@@ -99,6 +110,159 @@
     "3,000 lbs"
    ],
    "answerIndex": 1
+  },
+  "mcq-078": {
+   "question": "What must be included on a rigging drawing title block per ICOPER drawing conventions?",
+   "explanation": "ICOPER specifies detailed title block requirements for rigging drawings. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+  },
+  "mcq-079": {
+   "question": "What must point symbols on rigging drawings include per ICOPER drawing conventions?",
+   "explanation": "ICOPER requires points to be shown with symbols and unique alphanumeric designations plus a legend. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+  },
+  "mcq-080": {
+   "question": "What must venue-specific drawings show per ICOPER drawing conventions?",
+   "explanation": "ICOPER requires detailed venue-specific information on rigging drawings. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+  },
+  "mcq-102": {
+   "question": "What do ICOPER drawing conventions require regarding rigging drawings?",
+   "explanation": "ICOPER specifies detailed rigging drawing requirements including title block, symbols, and venue data. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+  },
+  "mcq-104": {
+   "question": "What do ICOPER drawing conventions require regarding point-specific data?",
+   "explanation": "ICOPER requires comprehensive point-specific data on rigging drawings. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+  },
+  "mcq-106": {
+   "question": "What do ICOPER drawing conventions require regarding datum?",
+   "explanation": "ICOPER requires datum and datum axis lines, coordinates from datum, and units on rigging drawings. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+  },
+  "mcq-107": {
+   "question": "What do ICOPER drawing conventions require regarding graphic scale bar?",
+   "explanation": "ICOPER requires graphic scale bar on rigging drawings. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+  },
+  "mcq-177": {
+   "question": "What do ICOPER drawing conventions require on rigging drawings regarding electrical supply?",
+   "explanation": "ICOPER requires electrical supply information including voltage, frequency, phase, current and connection method on rigging drawings. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+  },
+  "mcx-1063": {
+   "question": "Per ICOPER drawing conventions, what must be shown for trim height on rigging drawings?",
+   "explanation": "ICOPER requires the required hook height (trim height) shown for each suspension point. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+  },
+  "mcx-1065": {
+   "question": "Per ICOPER drawing conventions, what is a key plan on multi-location venue drawings?",
+   "explanation": "A key plan is a small-scale overview that orients the viewer where multiple rigging areas exist. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+  },
+  "mcx-1068": {
+   "question": "Per ICOPER drawing conventions, what is a legend for on rigging drawings?",
+   "explanation": "The legend on rigging drawings explains the symbols used so the crew can interpret each point. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+  },
+  "mcq-087": {
+   "options": [
+    "Periodic by a qualified person (yearly in normal service); frequent by a competent person at a service-class interval",
+    "Annual by a qualified person; frequent by a competent person prior to each use, logged on the hoist",
+    "Annual by the manufacturer; monthly by a competent person, logged after each tour",
+    "Every five years by a qualified person; no frequent inspections are required"
+   ],
+   "answerIndex": 0,
+   "explanation": "E1.6-2 sets inspection intervals by service class. Frequent inspections (Table 4.2.2) are done by a competent person: weekly to monthly for severe service, monthly for normal, every 3 months for standby, and before the next use or rental for rental hoists. Periodic inspections (Table 4.2.3) are done by a qualified person: every 3 months for severe service and yearly for normal, standby, and rental. \"Prior to each use\" is a common mistake. Source: ANSI E1.6-2-2020 §4.2.2-4.2.3, Tables 4.2.2-4.2.3."
+  },
+  "mcq-192": {
+   "options": [
+    "Yield strength at least 3X the shear stresses and 1.58X the bearing stresses from the characteristic load",
+    "Yield at least 3X shear and 1.58X bearing, plus ultimate strength at least 4X the static load",
+    "Ultimate strength at least 5X the static load for all components",
+    "Yield at least 2X shear and 2X bearing, plus ultimate strength at least 3X"
+   ],
+   "answerIndex": 0,
+   "question": "Per E1.6-1-2021, what strength must power transmission components WITHOUT a manufacturer load rating have?",
+   "explanation": "For power transmission components without manufacturer load ratings, the material yield strength must be at least 3X the shear stresses and at least 1.58X the bearing (contact) stresses due to the characteristic load. The 2021 edition has no separate 4X ultimate requirement for these parts. Source: ANSI E1.6-1-2021 §6.2.1.1."
+  },
+  "mcx-1026": {
+   "question": "Under E1.6-3-2019, how is load verification (monitoring hoist loads during a lift) treated?",
+   "options": [
+    "Permitted as a risk reduction technique against overload, if the operator can continuously monitor loads and act before an overload occurs",
+    "Required on every multi-point lift regardless of the risk assessment, with readings logged afterward",
+    "Not permitted; only calculated loads may be used to manage overload risk",
+    "Recommended only for permanent installed systems; touring lifts rely on calculations alone"
+   ],
+   "answerIndex": 0,
+   "explanation": "E1.6-3 permits load verification as a risk reduction technique for overload, but only to the extent the operator can continuously monitor all hoist loads and stop before anything is overloaded. Where the operator cannot watch the display, an audible alarm or extra personnel is needed. Source: ANSI E1.6-3-2019 §7.2."
+  },
+  "mcx-2023": {
+   "explanation": "E1.6-2 assigns frequent inspections (braking, hooks, load chain, limit switches, electrical, impact damage) to a competent person, at intervals set by the service class (monthly for normal service, before the next use or rental for rental hoists). Source: ANSI E1.6-2-2020 §4.2.2, Table 4.2.2."
+  },
+  "mcx-2034": {
+   "question": "Per E1.6-1-2021, what load tests must a powered hoist system pass when it is tested after installation, a mishap, repair, or modification?",
+   "explanation": "Systems are tested after installation, mishap, repair, or modification (the yearly requirement is an inspection, not a load test). Testing includes a static load test at a minimum of 1X WLL, a dynamic load test at a minimum of 1X WLL at minimum and maximum rated speed and acceleration, and an emergency stop test at 1X WLL and maximum speed in both directions. Source: ANSI E1.6-1-2021 §11.1.3, §11.2.1, §11.3."
+  },
+  "mcx-4905": {
+   "question": "Per E1.4-1-2022 annex guidance, what are arbor stop battens NOT intended to do?",
+   "options": [
+    "Stop uncontrolled movement, such as a runaway arbor",
+    "Prevent metal-to-metal contact at the ends of arbor travel",
+    "Reduce operating noise from arbor contact at the ends of travel",
+    "Minimize impact loads that occur during normal operation"
+   ],
+   "answerIndex": 0,
+   "explanation": "Stop battens prevent metal-to-metal contact, reduce operating noise, and minimize impact loads from normal operation. They are not meant to prevent structural damage from unanticipated shock loads or to stop uncontrolled movement such as a runaway arbor. Source: ANSI E1.4-1-2022 Annex A.4.6.1."
+  },
+  "mcx-5032": {
+   "question": "After welding, a weld on an aluminum truss module does not appear sound in the visual inspection. What does E1.2-2021 require next?",
+   "options": [
+    "Further testing by the NDT dye-penetrant method, then repair as required",
+    "Grind the weld smooth and inspect it visually again",
+    "Weld over the suspect area, then inspect it visually again",
+    "Nothing; the visual inspection is advisory only"
+   ],
+   "answerIndex": 0,
+   "explanation": "All welds are visually inspected after welding is complete, and any weld that does not appear sound must be tested further by the NDT dye-penetrant method and repaired as required. Source: ANSI E1.2-2021 §4.4.1-4.4.2."
+  },
+  "mcq-182": {
+   "options": [
+    "Perform a pre-movement inspection of the entire assembly",
+    "Assign spotters, operators, and communications",
+    "Raise the load straight to full trim without stopping",
+    "Re-float the object to check balance"
+   ],
+   "answerIndex": 0,
+   "explanation": "The Arena outline lists the lifting sequence as: float objects, inspect the entire system, perform a pre-movement inspection of the entire assembly, assign movement tasks (spotters, operators, communications), establish the lifting/lowering zone, bump check, level, raise/lower while rechecking level, verify load distribution, bring the load to a controlled stop, and verify trim. Source: ETCP Candidate Handbook, Arena outline 2.C.1."
+  },
+  "mcq-151": {
+   "question": "In the ETCP Arena outline lifting sequence, what is the last step, after bringing the load to a controlled stop?",
+   "options": [
+    "Verify trim",
+    "Perform a bump check",
+    "Establish the lifting/lowering zone",
+    "Float the object"
+   ],
+   "answerIndex": 0,
+   "explanation": "The Arena outline sequence ends: raise/lower objects while rechecking level, verify load distribution, bring the load to a controlled stop, verify trim. Source: ETCP Candidate Handbook, Arena outline 2.C.1."
+  },
+  "mcq-081": {
+   "options": [
+    "The assembly and integrity of objects to be lifted",
+    "The hanging plot's total show weight",
+    "Object trim heights against the lighting plot",
+    "The venue's beam capacities against the house rigging plot"
+   ],
+   "answerIndex": 0,
+   "explanation": "The Drawing and Schedules domain includes verifying the assembly and integrity of objects to be lifted using stamped engineer drawings and using allowable load charts. Source: ETCP Candidate Handbook, Arena outline 1.C.8-9."
+  },
+  "mcq-135": {
+   "question": "Per the ETCP Arena outline, what are used to verify the assembly and integrity of objects to be lifted?",
+   "explanation": "The Drawing and Schedules domain lists verifying the assembly and integrity of objects to be lifted using stamped engineer drawings and allowable load charts. Source: ETCP Candidate Handbook, Arena outline 1.C.8-9."
+  },
+  "mcx-4202": {
+   "options": [
+    "F = (W x Df / Ds) + W",
+    "F = (W / Df) x Ds",
+    "F = W x Ds / Df",
+    "F = W + Df / Ds"
+   ],
+   "answerIndex": 0
+  },
+  "mcx-3011": {
+   "question": "What is the purpose of a load-cell check when flying a loudspeaker array?",
+   "explanation": "A verified load is a force confirmed by a calibrated load measurement system. Checking point loads confirms the actual forces match the calculations and stay within each component's capacity. This comes from E1.6-3, not the loudspeaker standard E1.8. Source: ANSI E1.6-3-2019 §2.21, §7.2."
   }
  },
  "distractors": {
@@ -147,16 +311,6 @@
    "Seating layout and audience sightlines only",
    "House lighting positions and FOH location only"
   ],
-  "mcq-081": [
-   "Object dimensions against the stage plot",
-   "Object weight against the trucking manifest",
-   "Object trim heights against the lighting plot"
-  ],
-  "mcq-087": [
-   "Monthly by a competent person; annual by the manufacturer",
-   "Every five years by a qualified person; no pre-use check",
-   "Annual by a competent person; frequent checks optional"
-  ],
   "mcq-100": [
    "0.6 m (24 in)",
    "2.0 m (79 in)",
@@ -172,20 +326,10 @@
    "Specifies color schemes for each hoist type",
    "Specifies font sizes and sheet sizes for plots"
   ],
-  "mcq-103": [
-   "Numbering by hoist size, no legend required",
-   "A color code per hoist type; designations optional",
-   "A symbol only, with labels added on site"
-  ],
   "mcq-104": [
    "Designation and location only; loads go on the schedule",
    "Total static load per point, with no dynamic values",
    "Location and hoist model only; loads are calculated on site"
-  ],
-  "mcq-105": [
-   "Venue name, address, and loading dock location",
-   "Seating layout and audience sightlines only",
-   "House lighting positions and FOH location only"
   ],
   "mcq-106": [
    "Datum is optional; dimensions may be from any wall",
@@ -196,11 +340,6 @@
    "Optional when the scale is written",
    "Only required for outdoor venues",
    "Required only on drawings not to scale"
-  ],
-  "mcq-108": [
-   "Connections only; voltage is checked by the venue",
-   "Voltage only; phasing is set at the factory",
-   "Hoist capacity only; power is the electrician's"
   ],
   "mcq-109": [
    "24V AC or 48V DC per NFPA 70",
@@ -257,11 +396,6 @@
    "The angle of the rope from horizontal at the load",
    "The angle between the drum and the head block"
   ],
-  "mcq-151": [
-   "Detach the load and release the crew",
-   "Return to the bump check and re-level",
-   "Lower the load to working height"
-  ],
   "mcq-152": [
    "Radio channels assigned after the lift starts",
    "The load cell readout is calibrated",
@@ -307,16 +441,6 @@
    "Annually by the manufacturer",
    "Only after a fall arrest"
   ],
-  "mcq-175": [
-   "Datum is optional on venue drawings",
-   "Datum is shown only for outdoor venues",
-   "Datum is marked on site, not on the drawing"
-  ],
-  "mcq-176": [
-   "Location only; loads are listed on the schedule",
-   "Total static load only, for the whole drawing",
-   "Designation and hoist model only"
-  ],
   "mcq-177": [
    "Required for voltage only; phase is set on site",
    "Not required; electrical goes on separate plots",
@@ -331,11 +455,6 @@
    "Raise to trim and release spotters",
    "Lower the load and reset the chain",
    "Detach the safety and run to trim"
-  ],
-  "mcq-182": [
-   "Raise the load straight to full trim",
-   "Detach and re-hang the safety cables",
-   "Re-float the object to check balance"
   ],
   "mcq-188": [
    "0.5X of the characteristic load",
@@ -356,11 +475,6 @@
    "200% of rated capacity",
    "100% of rated capacity",
    "150% of rated capacity"
-  ],
-  "mcq-192": [
-   "5X ultimate static for all components",
-   "2X yield in shear, 2X bearing, 3X ultimate",
-   "8X ultimate static, no yield requirement"
   ],
   "mcq-193": [
    "Every 5 years; rental units only before storage",
@@ -471,11 +585,6 @@
    "Use the E-stop at trim height every time",
    "Let the brake stop the load on its own",
    "Stop each hoist one at a time in sequence"
-  ],
-  "mcx-1026": [
-   "Only for permanent installed hoist systems",
-   "Only for single-point, determinate lifts",
-   "Required only when the AHJ asks for it"
   ],
   "mcx-1027": [
    "A force reported by the client's weight list",
@@ -617,35 +726,15 @@
    "A load spread evenly along the length of a truss",
    "The weight of the rope or chain itself"
   ],
-  "mcx-1062": [
-   "Datum is optional; walls may be used instead",
-   "Datum is shown only on theatre drawings",
-   "Datum is marked on site, not on the drawing"
-  ],
   "mcx-1063": [
    "Only the manufacturer's default trim",
    "Trim heights are optional on rigging drawings",
    "Trim heights go on the lighting plot only"
   ],
-  "mcx-1064": [
-   "Voltage only; the rest is set on site",
-   "Motor brand and controller model only",
-   "Nothing electrical; that is a separate plot"
-  ],
   "mcx-1065": [
    "A list of keys needed to access each rigging area",
    "A list of key personnel and their phone numbers",
    "A plan showing which doors are locked during load-in"
-  ],
-  "mcx-1066": [
-   "Location only; loads go on the schedule",
-   "Load only; points are identified on site",
-   "Designation and hoist model only"
-  ],
-  "mcx-1067": [
-   "The client's emailed weight list",
-   "Verbal approval from the venue manager",
-   "The previous event's hanging plot"
   ],
   "mcx-1068": [
    "To list the crew assigned to each point",
@@ -727,11 +816,6 @@
    "Indoor, Outdoor, and Touring only",
    "Static, Dynamic, and Overhead only"
   ],
-  "mcx-2026": [
-   "Used right away at reduced rated capacity",
-   "Destroyed and replaced with a new hoist",
-   "Cleaned and repainted, then returned to use"
-  ],
   "mcx-2027": [
    "Only a cosmetic check between rentals",
    "A full teardown after every rental",
@@ -746,11 +830,6 @@
    "Rated capacity, model name, purchase date, and owner's name only",
    "Model name, chain length, and date of last inspection only",
    "Rated capacity and serial number only; other data goes in the manual"
-  ],
-  "mcx-2031": [
-   "Ultimate at least 2X static load; no yield requirement",
-   "Yield at least 1.5X in shear and bearing; ultimate at least 3X",
-   "Yield at least 10X everywhere, for all hoist components"
   ],
   "mcx-2033": [
    "One brake is enough if it engages automatically when control is released and holds 1.5X static load",
@@ -1416,11 +1495,6 @@
    "D1.6 for stainless steel only",
    "D14.3 for earthmoving equipment",
    "D17.1 for aerospace aluminum"
-  ],
-  "mcx-5032": [
-   "Grind the weld smooth and repeat the ring test",
-   "Weld over the suspect area, then ring test again",
-   "Nothing; the ring test is advisory only"
   ],
   "mcx-5033": [
    "Round the stated factor to the nearest whole number for clarity",
@@ -2457,10 +2531,6 @@
    "Venue name, address, and loading dock location",
    "Venue name and address, loading dock, house power locations, seating layout, and backstage room assignments"
   ],
-  "mcq-087": [
-   "Monthly by a competent person; annual by the manufacturer",
-   "Annual by the manufacturer; monthly by a competent person, logged after each tour"
-  ],
   "mcq-102": [
    "Specifies CAD layers, line weights, and file formats",
    "Specifies CAD layers, line weights, sheet sizes, and file formats for exchange"
@@ -2468,10 +2538,6 @@
   "mcq-104": [
    "Location and hoist model only; loads are calculated on site",
    "Designation, location, hoist model, chain length, and motor voltage; loads go on the schedule"
-  ],
-  "mcq-105": [
-   "Venue name, address, and loading dock location",
-   "Venue name and address, loading dock, house power, seating layout, and backstage room assignments"
   ],
   "mcq-106": [
    "Datum is optional; dimensions may be from any wall",
@@ -2521,14 +2587,6 @@
    "Tension stays the same",
    "Tension decreases gradually"
   ],
-  "mcq-175": [
-   "Datum is marked on site, not on the drawing",
-   "Drawing shows datum only for outdoor venues; indoor venues use the stage edge"
-  ],
-  "mcq-176": [
-   "Location only; loads are listed on the schedule",
-   "Designation, location, hoist model, chain length, and motor voltage for each point"
-  ],
   "mcq-177": [
    "Required for voltage only; phase is set on site",
    "Required including voltage and plug type only; frequency and phase are set on site"
@@ -2536,10 +2594,6 @@
   "mcq-180": [
    "Basket hitch is 75% of vertical due to the bend",
    "Basket hitch is 150% of vertical hitch at any angle, as long as D/d is at least 10:1"
-  ],
-  "mcq-182": [
-   "Raise the load straight to full trim",
-   "Raise the load straight to full trim without stopping"
   ],
   "mcq-190": [
    "10% of ultimate (empirical) or 25% (calculated)",
@@ -2616,10 +2670,6 @@
   "mcx-1025": [
    "Stop each hoist one at a time in sequence",
    "Release the controls and let each hoist brake stop the load on its own"
-  ],
-  "mcx-1026": [
-   "Only for permanent installed hoist systems",
-   "Recommended only for permanent installed systems; not needed for touring multi-point lifts"
   ],
   "mcx-1027": [
    "A force reported by the client's weight list",
@@ -2709,29 +2759,13 @@
    "A load spread evenly along the length of a truss",
    "A slow, constant load applied over a long period of time"
   ],
-  "mcx-1062": [
-   "Datum is optional; walls may be used instead",
-   "Datum is optional; dimensions may be taken from any wall or column"
-  ],
   "mcx-1063": [
    "Trim heights are optional on rigging drawings",
    "The manufacturer's default trim height for each hoist type"
   ],
-  "mcx-1064": [
-   "Nothing electrical; that is a separate plot",
-   "Voltage and plug type only; phase and frequency are set on site"
-  ],
   "mcx-1065": [
    "A plan showing which doors are locked during load-in",
    "A list of keys needed to reach each rigging area, with the person who holds each key"
-  ],
-  "mcx-1066": [
-   "Load only; points are identified on site",
-   "Designation, location, hoist model, chain length, and motor voltage for each point"
-  ],
-  "mcx-1067": [
-   "Verbal approval from the venue manager",
-   "The production's own hanging plot and weight list"
   ],
   "mcx-1068": [
    "To record revision dates for the drawing",
@@ -2789,10 +2823,6 @@
    "Light, Medium, and Heavy duty only",
    "Light, Normal, Heavy, Touring, and Out of Service"
   ],
-  "mcx-2026": [
-   "Cleaned and repainted, then returned to use",
-   "Used right away at reduced rated capacity until its next annual inspection"
-  ],
   "mcx-2027": [
    "No inspection; renters inspect before use",
    "A full teardown inspection after every rental, and a load test before each new rental"
@@ -2800,10 +2830,6 @@
   "mcx-2030": [
    "Rated capacity and serial number only; other data goes in the manual",
    "Rated capacity, model name, purchase date, owner's name, chain length, and date of last inspection"
-  ],
-  "mcx-2031": [
-   "Yield at least 1.5X in shear and bearing; ultimate at least 3X",
-   "Yield at least 1.5X for shear and 3X for bearing; ultimate at least 5X static load"
   ],
   "mcx-2033": [
    "One brake is enough if it engages automatically when control is released and holds 1.5X static load",
@@ -2988,10 +3014,6 @@
   "mcx-4904": [
    "Torque, track diameter, drum diameter",
    "Torque, travel distance, drum diameter, line speed"
-  ],
-  "mcx-4905": [
-   "Softening normal batten contact at the floor",
-   "Softening normal arbor contact at the top and bottom of travel"
   ],
   "mcx-4911": [
    "Any clips, if they have a 5:1 design factor",
@@ -3229,10 +3251,6 @@
    "D14.3 for earthmoving equipment",
    "D1.6 for stainless and D17.1 for aluminum"
   ],
-  "mcx-5032": [
-   "Weld over the suspect area, then ring test again",
-   "Grind the weld smooth, then repeat the ring test until it sounds clear"
-  ],
   "mcx-5033": [
    "Round the stated factor to the nearest whole number for clarity",
    "State the factor only on request, since design factors are kept confidential by the engineer"
@@ -3346,5 +3364,479 @@
   "card-e1-43-04": [
    "peripheral-contrast-deck"
   ]
- }
+ },
+ "cite": {
+  "mcq-026": "Source: ANSI E1.6-2-2020 §4.2.3, Table 4.2.3.",
+  "mcq-027": "Source: ANSI E1.2-2021 §6.4.",
+  "mcq-088": "Source: ANSI E1.2-2021 §6.4.",
+  "mcq-028": "Source: ANSI E1.67-2021 §4.3.",
+  "mcq-031": "Source: ANSI E1.39-2021 §4.1.5.",
+  "mcq-032": "Source: ANSI E1.39-2021 §6.5.1.",
+  "mcq-044": "Source: ANSI E1.39-2021 §4.1.6.",
+  "mcq-045": "Source: ANSI E1.39-2021 §4.2.",
+  "mcq-099": "Source: ANSI E1.39-2021 §4.2.",
+  "mcq-064": "Source: ANSI E1.4-3-2020 §6.2.4.4.1.",
+  "mcq-082": "Source: ANSI E1.39-2021 §6.5.1, §6.9.3.",
+  "mcq-089": "Source: ANSI E1.6-2-2020 §4.2.3.",
+  "mcq-100": "Source: ANSI E1.39-2021 §4.1.6.",
+  "mcq-101": "Source: ANSI E1.39-2021 §6.5.1.",
+  "mcq-109": "Source: ANSI E1.6-4-2022 §7.1.",
+  "mcq-110": "Source: ANSI E1.6-4-2022 §7.1.",
+  "mcq-138": "Source: ANSI E1.4-2-2021 §3.3, §4.3.5.2.",
+  "mcq-139": "Source: ANSI E1.2-2021 §3.2, Annex A3.4.5.",
+  "mcq-140": "Source: ANSI E1.6-1-2021 §6.2.3.4.",
+  "mcq-155": "Source: ANSI E1.47-2020 §2.2.",
+  "mcq-157": "Source: ANSI E1.56-2026 §1.1 and its annex note.",
+  "mcq-159": "Source: ANSI E1.21-2024 §3.5.3.4.",
+  "mcq-160": "Source: ANSI E1.21-2024 §3.5.3.6.",
+  "mcq-161": "Source: ANSI E1.21-2024 §3.5.4.1.",
+  "mcq-163": "Source: ANSI E1.39-2021 §6.1.2, §6.1.2.1.",
+  "mcq-164": "Source: ANSI E1.39-2021 §6.3.3.",
+  "mcq-173": "Source: ANSI E1.1-2024 §7, §10.",
+  "mcq-178": "Source: ANSI E1.4-3-2020 §6.2.4.4.1.",
+  "mcq-179": "Source: ANSI E1.4-3-2020 §6.2.4.4.2.",
+  "mcq-185": "Source: ANSI E1.1-2024 title.",
+  "mcq-187": "Source: ANSI E1.6-1-2021 §6.2.2.2.",
+  "mcq-188": "Source: ANSI E1.6-1-2021 §6.2.2.2.",
+  "mcq-189": "Source: ANSI E1.6-1-2021 §6.2.3.1-6.2.3.3.",
+  "mcq-190": "Source: ANSI E1.6-2-2020 §3.2.2.",
+  "mcq-191": "Source: ANSI E1.6-2-2020 §4.3.2.",
+  "mcq-193": "Source: ANSI E1.6-5-2022 §12.4.",
+  "mcq-195": "Source: ANSI E1.43-2025 §1.",
+  "mcq-197": "Source: ANSI E1.22-2022 §12.11.",
+  "mcq-198": "Source: ANSI E1.22-2022 §13.3.",
+  "mcq-200": "Source: ANSI E1.50-1-2025 §3.3.1.7.",
+  "mcx-1013": "Source: ANSI E1.4-3-2020 §6.2.4.4.2.",
+  "mcx-1014": "Source: ANSI E1.4-3-2020 §6.2.4.4.1.",
+  "mcx-1023": "Source: ANSI E1.6-5-2022 §9.8.",
+  "mcx-1027": "Source: ANSI E1.6-3-2019 §2.21.",
+  "mcx-1028": "Source: ANSI E1.6-3-2019 §9.1.1.",
+  "mcx-1031": "Source: ANSI E1.6-5-2022 §9.2.",
+  "mcx-1036": "Source: ANSI E1.6-5-2022 §9.8.",
+  "mcx-1037": "Source: ANSI E1.6-5-2022 §9.7.",
+  "mcx-1039": "Source: ANSI E1.39-2021 §4.2.",
+  "mcx-1040": "Source: ANSI E1.39-2021 §2.17.",
+  "mcx-1043": "Source: ANSI E1.39-2021 §8.5, §8.6.",
+  "mcx-1044": "Source: ANSI E1.39-2021 §6.1.3.",
+  "mcx-1045": "Source: ANSI E1.39-2021 §6.1.2, §6.1.2.1.",
+  "mcx-1046": "Source: ANSI E1.39-2021 §6.1.1.",
+  "mcx-1048": "Source: ANSI E1.1-2024 §6.1.5.",
+  "mcx-1049": "Source: ANSI E1.1-2024 §7.",
+  "mcx-2000": "Source: ANSI E1.6-3-2019 §5.1, §5.2.",
+  "mcx-2001": "Source: ANSI E1.6-3-2019 §3.4.8.",
+  "mcx-2002": "Source: ANSI E1.6-3-2019 §3.4.4, §3.4.5.",
+  "mcx-2003": "Source: ANSI E1.6-3-2019 §2.15.",
+  "mcx-2004": "Source: ANSI E1.6-3-2019 §4.3.1.",
+  "mcx-2005": "Source: ANSI E1.6-3-2019 §4.1.",
+  "mcx-2006": "Source: ANSI E1.6-3-2019 §9.1.3.",
+  "mcx-2007": "Source: ANSI E1.6-3-2019 §9.1.5; ANSI E1.6-5-2022 §9.8.",
+  "mcx-2008": "Source: ANSI E1.6-5-2022 §9.9.",
+  "mcx-2009": "Source: ANSI E1.6-5-2022 §6.2.",
+  "mcx-2010": "Source: ANSI E1.6-4-2022 §10.3.2.",
+  "mcx-2011": "Source: ANSI E1.6-4-2022 §10.3.3.",
+  "mcx-2012": "Source: ANSI E1.6-4-2022 §7.1, §7.3.2.",
+  "mcx-2013": "Source: ANSI E1.6-4-2022 §7.1.",
+  "mcx-2014": "Source: ANSI E1.6-4-2022 §7.2, §7.3.4-7.3.5.",
+  "mcx-2015": "Source: ANSI E1.6-5-2022 §8.5.2.",
+  "mcx-2016": "Source: ANSI E1.6-5-2022 §8.4.1.",
+  "mcx-2017": "Source: ANSI E1.6-5-2022 §9.10.",
+  "mcx-2018": "Source: ANSI E1.6-5-2022 §9.10.",
+  "mcx-2019": "Source: ANSI E1.6-5-2022 §6.2.",
+  "mcx-2020": "Source: ANSI E1.6-2-2020 §3.2.2.",
+  "mcx-2021": "Source: ANSI E1.6-2-2020 §3.4.3.",
+  "mcx-2022": "Source: ANSI E1.6-2-2020 §4.1.",
+  "mcx-2024": "Source: ANSI E1.6-2-2020 §4.2.3.",
+  "mcx-2025": "Source: ANSI E1.6-2-2020 §4.2.3.",
+  "mcx-2027": "Source: ANSI E1.6-2-2020 §4.1.4.",
+  "mcx-2028": "Source: ANSI E1.6-2-2020 §3.9.2.",
+  "mcx-2029": "Source: ANSI E1.6-2-2020 §4.3.3.",
+  "mcx-2030": "Source: ANSI E1.6-2-2020 §6.",
+  "mcx-2032": "Source: ANSI E1.6-1-2021 §6.2.2.2.",
+  "mcx-2033": "Source: ANSI E1.6-1-2021 §6.2.3.",
+  "mcx-2035": "Source: ANSI E1.67-2021 §3.2.2.",
+  "mcx-2036": "Source: ANSI E1.67-2021 §3.10.1.",
+  "mcx-2037": "Source: ANSI E1.67-2021 §4.4.",
+  "mcx-2038": "Source: ANSI E1.67-2021 §4.6.",
+  "mcx-2039": "Source: ANSI E1.6-4-2022 §7.3.2.",
+  "mcx-2040": "Source: ANSI E1.6-5-2022 §9.2.",
+  "mcx-3000": "Source: ANSI E1.8-2018 (R2023) §5.3.4.",
+  "mcx-3001": "Source: ANSI E1.8-2018 (R2023) §5.1.3.",
+  "mcx-3002": "Source: ANSI E1.8-2018 (R2023) §5.3.1.4.",
+  "mcx-3003": "Source: ANSI E1.8-2018 (R2023) §7, §7.1.4.",
+  "mcx-3004": "Source: ANSI E1.8-2018 (R2023) §6.1.",
+  "mcx-3005": "Source: ANSI E1.8-2018 (R2023) §5.3.2.",
+  "mcx-3006": "Source: ANSI E1.8-2018 (R2023) §6.3.",
+  "mcx-3007": "Source: ANSI E1.8-2018 (R2023) §5.3.1.4.",
+  "mcx-3008": "Source: ANSI E1.8-2018 (R2023) §5.3.3.",
+  "mcx-3009": "Source: ANSI E1.8-2018 (R2023) §7.1.4.1.",
+  "mcx-3010": "Source: ANSI E1.8-2018 (R2023) §5.3.4, §9.1.",
+  "mcx-3012": "Source: ANSI E1.8-2018 (R2023) §6.1, §9.1.",
+  "mcx-3013": "Source: ANSI E1.1-2024 §6.1.1.",
+  "mcx-3014": "Source: ANSI E1.1-2024 §6.1.2.",
+  "mcx-3015": "Source: ANSI E1.1-2024 §6.1.4.",
+  "mcx-3016": "Source: ANSI E1.1-2024 §8.",
+  "mcx-3017": "Source: ANSI E1.1-2024 §7.",
+  "mcx-3018": "Source: ANSI E1.1-2024 §9.",
+  "mcx-3019": "Source: ANSI E1.1-2024 §10.",
+  "mcx-3020": "Source: ANSI E1.2-2021 §6.3.",
+  "mcx-3021": "Source: ANSI E1.2-2021 §6.3.1.",
+  "mcx-3022": "Source: ANSI E1.2-2021 §6.4.",
+  "mcx-3023": "Source: ANSI E1.15-2006 (R2021) §4.1.",
+  "mcx-3024": "Source: ANSI E1.15-2006 (R2021) §6.5.5.",
+  "mcx-3025": "Source: ANSI E1.21-2024 §3.5.3.4, §3.9.4.1.",
+  "mcx-4802": "Source: ANSI E1.1-2024 §7.",
+  "mcx-4901": "Source: ANSI E1.4-1-2022 §2.35.",
+  "mcx-4903": "Source: ANSI E1.4-1-2022 §9.1, §9.1.2, §9.1.3.1.",
+  "mcx-4911": "Source: ANSI E1.4-2-2021 §4.3.1.5.2, §4.3.1.5.3.",
+  "mcx-4912": "Source: ANSI E1.4-2-2021 §4.3.1.4.",
+  "mcx-4913": "Source: ANSI E1.4-2-2021 §4.3.6.",
+  "mcx-4914": "Source: ANSI E1.4-2-2021 §7.3.1; ANSI E1.47-2020 §7.2 chart.",
+  "mcx-4921": "Source: ANSI E1.4-3-2020 §7.2.1.1.",
+  "mcx-4922": "Source: ANSI E1.4-3-2020 §6.2.2.3.",
+  "mcx-4923": "Source: ANSI E1.4-3-2020 §6.2.4.6.",
+  "mcx-4924": "Source: ANSI E1.4-3-2020 §11.1.7.",
+  "mcx-4925": "Source: ANSI E1.4-3-2020 §3.20.",
+  "mcx-4931": "Source: ANSI E1.6-1-2021 §6.2.3.2, §6.2.3.3.",
+  "mcx-4932": "Source: ANSI E1.6-1-2021 §6.2.3.4.",
+  "mcx-4933": "Source: ANSI E1.6-1-2021 §7.3.",
+  "mcx-4934": "Source: ANSI E1.6-1-2021 §3.13.",
+  "mcx-4935": "Source: ANSI E1.6-1-2021 §11.3.4.",
+  "mcx-4941": "Source: ANSI E1.6-2-2020 §4.1.3.",
+  "mcx-4943": "Source: ANSI E1.6-2-2020 §4.2.3.",
+  "mcx-4944": "Source: ANSI E1.6-2-2020 §3.6.1.",
+  "mcx-4945": "Source: ANSI E1.6-2-2020 §4.1.5.",
+  "mcx-4951": "Source: ANSI E1.6-4-2022 §5.",
+  "mcx-4952": "Source: ANSI E1.6-4-2022 §7.2.2.",
+  "mcx-4953": "Source: ANSI E1.6-4-2022 §7.3.1.",
+  "mcx-4954": "Source: ANSI E1.6-4-2022 §10.4.",
+  "mcx-4955": "Source: ANSI E1.6-4-2022 §7.5.1.",
+  "mcx-4961": "Source: ANSI E1.6-5-2022 §9.6.",
+  "mcx-4962": "Source: ANSI E1.6-5-2022 §9.5.",
+  "mcx-4963": "Source: ANSI E1.6-5-2022 §6.2.",
+  "mcx-4964": "Source: ANSI E1.6-5-2022 §9.10.",
+  "mcx-4971": "Source: ANSI E1.8-2018 (R2023) §5.2.3.",
+  "mcx-4972": "Source: ANSI E1.8-2018 (R2023) §2.4.",
+  "mcx-4973": "Source: ANSI E1.8-2018 (R2023) §7.1.2.",
+  "mcx-4974": "Source: ANSI E1.8-2018 (R2023) §7.1.",
+  "mcx-4975": "Source: ANSI E1.8-2018 (R2023) §6.1.",
+  "mcx-4981": "Source: ANSI E1.21-2024 Annex A.3.5.2.5.",
+  "mcx-4982": "Source: ANSI E1.21-2024 §3.5.2.4.",
+  "mcx-4983": "Source: ANSI E1.21-2024 §3.5.1.",
+  "mcx-4984": "Source: ANSI E1.21-2024 §3.6.2.",
+  "mcx-4985": "Source: ANSI E1.21-2024 §5.4.1.",
+  "mcx-4986": "Source: ANSI E1.39-2021 §4.4.",
+  "mcx-4987": "Source: ANSI E1.39-2021 §4.3.",
+  "mcx-4988": "Source: ANSI E1.39-2021 §5.4.",
+  "mcx-4989": "Source: ANSI E1.39-2021 §6.8.1.",
+  "mcx-4990": "Source: ANSI E1.39-2021 §6.9.1, §6.9.2.",
+  "mcx-4991": "Source: ANSI E1.43-2025 §8.4.1, §8.4.2.",
+  "mcx-4992": "Source: ANSI E1.43-2025 §6.5.2.3, §6.5.2.4.",
+  "mcx-4993": "Source: ANSI E1.43-2025 §5.10.",
+  "mcx-4994": "Source: ANSI E1.43-2025 §9.4.5.1, §9.4.5.2.",
+  "mcx-4996": "Source: ANSI E1.47-2020 §7.2 Frequency of Inspections Chart.",
+  "mcx-4997": "Source: ANSI E1.47-2020 §7.3.1, §8.2.",
+  "mcx-4998": "Source: ANSI E1.47-2020 §7.3.2.2.2.",
+  "mcx-4999": "Source: ANSI E1.47-2020 §5.1.1.",
+  "mcx-5000": "Source: ANSI E1.47-2020 §9.1.",
+  "mcx-5001": "Source: ANSI E1.50-1-2025 §3.2.3.3.",
+  "mcx-5002": "Source: ANSI E1.50-1-2025 Annex A.3.3.2.",
+  "mcx-5003": "Source: ANSI E1.50-1-2025 §3.6.1.",
+  "mcx-5004": "Source: ANSI E1.50-1-2025 §3.9.",
+  "mcx-5005": "Source: ANSI E1.50-1-2025 §3.3.",
+  "mcx-5006": "Source: ANSI E1.56-2026 §7.1.1.2, §7.1.1.3.",
+  "mcx-5007": "Source: ANSI E1.56-2026 §9.1.2, §9.1.2.1.",
+  "mcx-5008": "Source: ANSI E1.56-2026 §7.2.1, §7.2.2.",
+  "mcx-5009": "Source: ANSI E1.56-2026 §11.1.1.",
+  "mcx-5010": "Source: ANSI E1.56-2026 §2.11.",
+  "mcx-5011": "Source: ANSI E1.67-2021 §3.2.2.",
+  "mcx-5012": "Source: ANSI E1.67-2021 §3.11.1.",
+  "mcx-5013": "Source: ANSI E1.67-2021 §3.13.",
+  "mcx-5015": "Source: ANSI E1.67-2021 §10.4.",
+  "mcx-5016": "Source: ANSI E1.6-3-2019 §10.1.3.",
+  "mcx-5017": "Source: ANSI E1.6-3-2019 §9.1.4, §10.1.4.",
+  "mcx-5019": "Source: ANSI E1.6-3-2019 §9.2.",
+  "mcx-5020": "Source: ANSI E1.6-3-2019 §10.1.1.",
+  "mcx-5021": "Source: ANSI E1.22-2022 §10.6.3.",
+  "mcx-5022": "Source: ANSI E1.22-2022 §12.12.",
+  "mcx-5024": "Source: ANSI E1.22-2022 §13.3.",
+  "mcx-5026": "Source: ANSI E1.15-2006 (R2021) §4.2.2.",
+  "mcx-5027": "Source: ANSI E1.15-2006 (R2021) §6.5.1.",
+  "mcx-5028": "Source: ANSI E1.15-2006 (R2021) §6.1.",
+  "mcx-5029": "Source: ANSI E1.15-2006 (R2021) Annex A.6.2.",
+  "mcx-5030": "Source: ANSI E1.15-2006 (R2021) Annex A.1.4.",
+  "mcx-5031": "Source: ANSI E1.2-2021 §4.3.1.",
+  "mcx-5033": "Source: ANSI E1.2-2021 §3.4.4.",
+  "mcx-5035": "Source: ANSI E1.2-2021 §4.7.1.",
+  "mcq-068": "Source: ETCP Candidate Handbook, Arena outline 2.C.1.a.",
+  "mcq-071": "Source: ETCP Candidate Handbook, Arena outline 2.C.1.e-f.",
+  "mcq-181": "Source: ETCP Candidate Handbook, Arena outline 2.C.1.a-b.",
+  "mcx-1018": "Source: ETCP Candidate Handbook, Arena outline 2.C.1.a-b.",
+  "mcq-183": "Source: ETCP Candidate Handbook, Arena outline 2.C.1.e-f.",
+  "mcq-070": "Source: ETCP Candidate Handbook, Arena outline 2.C.1.h.",
+  "mcq-072": "Source: ETCP Candidate Handbook, Arena outline 2.A.2.a-d.",
+  "mcq-073": "Source: ETCP Candidate Handbook, Arena outline 2.A.2.a-d.",
+  "mcx-1030": "Source: ETCP Candidate Handbook, Arena outline 2.A.2.a-d.",
+  "mcq-136": "Source: ETCP Candidate Handbook, Arena outline 1.B.1.m.",
+  "mcq-137": "Source: ETCP Candidate Handbook, Arena outline 1.B.1.k, 2.A.1.c, 2.B.1.d, 3.A.1.d.",
+  "mcx-1021": "Source: ETCP Candidate Handbook, Arena outline 2.C.3.a-b.",
+  "mcq-152": "Source: ETCP Candidate Handbook, Arena outline 2.C.1.d."
+ },
+ "_note_verification": "2026-12-11: questions checked against the owner's copies of 20 ANSI E1 standards and the ETCP Candidate Handbook; \"cite\" appends the supporting section to each explanation.",
+ "tweak": [
+  [
+   "mcq-139",
+   "Fixed at 5:1 on ultimate for all loads",
+   "Fixed at 10:1 on ultimate for any truss spanning over 30 ft"
+  ],
+  [
+   "mcq-150",
+   "The angle between the two legs of a bridle",
+   "The angle of a sling leg measured from vertical"
+  ],
+  [
+   "mcq-169",
+   "Tension decreases",
+   "Tension stays the same but shifts to one leg"
+  ],
+  [
+   "mcq-180",
+   "Basket hitch is 150% of vertical at any angle",
+   "Basket hitch is 100% of vertical because both legs share one sling"
+  ],
+  [
+   "mcx-1021",
+   "Bump-check each hoist one more time",
+   "Remove the safeties so the load hangs on the hoists alone"
+  ],
+  [
+   "mcx-1024",
+   "The hoists will run at different speeds",
+   "The load cell readings will drift out of calibration"
+  ],
+  [
+   "mcx-1025",
+   "Let the brake stop the load on its own",
+   "Stop each hoist one at a time in sequence"
+  ],
+  [
+   "mcx-1031",
+   "The control cable length is under 100 ft",
+   "The hoists have been bump-checked under load"
+  ],
+  [
+   "mcx-1032",
+   "A small reduction in hoist speed",
+   "Only a nuisance trip of the controller's breaker"
+  ],
+  [
+   "mcx-1036",
+   "Swap two wires in the control circuit",
+   "Run the hoists in reverse and relabel the UP/DOWN buttons"
+  ],
+  [
+   "mcx-1037",
+   "Each hoist is grounded to the steel it hangs from",
+   "Only the controller is grounded; hoists and truss need no bonding"
+  ],
+  [
+   "mcx-1039",
+   "Minimum anchorage strength of 13.3 kN (3,000 lb) per person",
+   "Minimum anchorage strength of 8.9 kN (2,000 lb) per person"
+  ],
+  [
+   "mcx-1048",
+   "Two climbers maximum, 250 lbs each",
+   "Maximum climb height and the date of the last load test"
+  ],
+  [
+   "mcx-1056",
+   "The total load acting at the center of gravity",
+   "A load that changes position as the structure moves"
+  ],
+  [
+   "mcx-1057",
+   "A slow constant load applied over a long period",
+   "A load that grows slowly as rain collects on a roof"
+  ],
+  [
+   "mcx-1068",
+   "To list the crew assigned to each point",
+   "To record revision dates and approvals for the drawing"
+  ],
+  [
+   "mcx-2000",
+   "The hoist operator, only for lifts over 1 ton",
+   "The venue's house electrician, for powered lifts only"
+  ],
+  [
+   "mcx-2002",
+   "Kept at full extension so the bag can't overfill",
+   "Wrapped once around the load as a choke for extra grip"
+  ],
+  [
+   "mcx-2011",
+   "Only the up/down buttons and cable length",
+   "Only the fuse and the power indicator light"
+  ],
+  [
+   "mcx-2019",
+   "Hoist model numbers and the crew schedule",
+   "The insurance certificate and the venue contract"
+  ],
+  [
+   "mcx-2030",
+   "Rated capacity, model name, purchase date, and owner's name only",
+   "WLL only; everything else is in the manual"
+  ],
+  [
+   "mcx-2036",
+   "Hold the load only in the up direction",
+   "Slip slightly so the load can settle gently"
+  ],
+  [
+   "mcx-3003",
+   "By a single proof test at twice the WLL in the hanging orientation only",
+   "By calculation alone, using a 5:1 design factor on yield strength"
+  ],
+  [
+   "mcx-3010",
+   "Any hardware on site that is at least rated for the enclosure weight",
+   "Hardware with a 2:1 design factor, since the enclosure carries the 10:1"
+  ],
+  [
+   "mcx-3011",
+   "To set the array's vertical splay angles",
+   "To balance the electrical phases for the amplifiers"
+  ],
+  [
+   "mcx-3012",
+   "The audio engineer's system design notes",
+   "The venue rental agreement and house rules"
+  ],
+  [
+   "mcx-3019",
+   "Surface dust or light corrosion on the rails",
+   "Dirt on the rungs that wipes off"
+  ],
+  [
+   "mcx-4003",
+   "90 degrees",
+   "180 degrees in all cases"
+  ],
+  [
+   "mcx-4007",
+   "Designed by the rental house; evaluated by the client",
+   "Designed by the production electrician; evaluated by the AHJ on show day"
+  ],
+  [
+   "mcx-4102",
+   "Slings made with Grade 100 chain",
+   "Slings used at normal indoor temperatures"
+  ],
+  [
+   "mcx-4309",
+   "Ten randomly distributed broken wires appear in one rope lay",
+   "Four randomly distributed broken wires appear in 30 rope diameters"
+  ],
+  [
+   "mcx-4310",
+   "Six randomly distributed broken wires in one rope lay",
+   "Ten randomly distributed broken wires in one rope lay"
+  ],
+  [
+   "mcx-4403",
+   "15 minutes have passed with no thunder heard from the stage",
+   "The lightning detector shows fewer strikes than before"
+  ],
+  [
+   "mcx-4406",
+   "The performers and their crews",
+   "The vendors and concession staff"
+  ],
+  [
+   "mcx-4503",
+   "About 1,300 lb, the same as vertical",
+   "About 1,040 lb, roughly 80% of vertical"
+  ],
+  [
+   "mcx-4507",
+   "Inner wire rope coating - a lubricant that prevents broken wires from forming",
+   "Internal welded rope core - a welded strand that prevents crushing"
+  ],
+  [
+   "mcx-4704",
+   "Interpolate between the two nearest columns",
+   "Round the angle to the closest column, up or down"
+  ],
+  [
+   "mcx-4943",
+   "A competent person; records retained for 12 months after inspection",
+   "A qualified person; records kept only until the next periodic inspection"
+  ],
+  [
+   "mcx-4944",
+   "The hook must be cast steel with a rated design factor of 10:1 or more",
+   "The hook must have no latch, so it can be released quickly"
+  ],
+  [
+   "mcx-4965",
+   "Once a year at the annual inspection — the power removal device is tested then",
+   "Once per tour, at the first load-in of the tour"
+  ],
+  [
+   "mcx-4973",
+   "A single shock load equal to 10 times the WLL",
+   "A static hold at exactly the WLL for 24 hours"
+  ],
+  [
+   "mcx-4974",
+   "Any change to the cabinet finish or paint color",
+   "A price change or new model number for the same design"
+  ],
+  [
+   "mcx-4975",
+   "Five-year cycle, matching typical rental fleet life",
+   "No minimum cycle; markings are replaced as they wear"
+  ],
+  [
+   "mcx-4984",
+   "The lifting devices shall stay engaged during the event",
+   "Guy wires shall be removed once the structure is erected"
+  ],
+  [
+   "mcx-4986",
+   "A verbal rescue policy given at the daily safety meeting",
+   "Rescue equipment on site, with procedures decided at the time of a fall"
+  ],
+  [
+   "mcx-4990",
+   "Any line with a 5,000 lb rating",
+   "Any rope of the diameter marked on the device"
+  ],
+  [
+   "mcx-5013",
+   "Designed by the user, holding at least half the chain length, rated for the chain only",
+   "Any container that fits, attached with wire to the hoist body"
+  ],
+  [
+   "mcx-5017",
+   "Bump only hoists rated over 1 ton, using quick repeated taps to confirm direction",
+   "Run each hoist at full speed briefly, then move the load in one continuous run"
+  ],
+  [
+   "mcx-5023",
+   "Two-person operation with key switches",
+   "Automatic operation from the fire alarm panel only"
+  ],
+  [
+   "mcx-5034",
+   "Weld quality along the main chords",
+   "Straightness of the diagonals between panel points"
+  ],
+  [
+   "mcx-1065",
+   "A list of keys needed to access each rigging area",
+   "A plan showing which doors are locked during load-in"
+  ]
+ ]
 }

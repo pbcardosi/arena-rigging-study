@@ -10,6 +10,10 @@
 //               the build's option rotation)
 //   lengthen    id -> [old wrong answer, new wrong answer], so the right answer
 //               isn't reliably the longest option
+//   tweak       [id, old wrong answer, new wrong answer] pairs, applied last (replaces
+//               near-duplicate wrong answers)
+//   cite        id -> "Source: ..." sentence appended to the explanation (from checking the
+//               owner's copies of the standards); skipped if a source is already there
 //   add         new questions (written with answerIndex 0)
 // Every step is idempotent, so running it twice changes nothing.
 import { readFileSync } from "node:fs";
@@ -80,6 +84,18 @@ export function applyMcqFixes(mcq, fixes, { rotateAdded = false } = {}) {
     const i = q.options.findIndex((o, k) => k !== q.answerIndex && (o === oldText || o === newText));
     if (i < 0) { problems.push(`lengthen: ${id} option not found: ${oldText}`); continue; }
     q.options[i] = newText;
+  }
+  for (const [id, oldText, newText] of fixes.tweak || []) {
+    const q = byId.get(id);
+    if (!q) { problems.push(`tweak: ${id} not found`); continue; }
+    const i = q.options.findIndex((o, k) => k !== q.answerIndex && (o === oldText || o === newText));
+    if (i < 0) { problems.push(`tweak: ${id} option not found: ${oldText}`); continue; }
+    q.options[i] = newText;
+  }
+  for (const [id, text] of Object.entries(fixes.cite || {})) {
+    const q = byId.get(id);
+    if (!q) { problems.push(`cite: ${id} not found`); continue; }
+    if (!/Source: /.test(q.explanation)) q.explanation = `${q.explanation.trim()} ${text}`;
   }
   for (const q of out) delete q.answer; // stray legacy field on one record
 
