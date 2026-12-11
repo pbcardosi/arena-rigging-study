@@ -893,6 +893,12 @@ function exportStudentStatus() {
   hist.forEach((h) => lines.push("- " + JSON.stringify(h)));
   lines.push("", "ASSIGNMENTS DONE (" + done.length + "):");
   done.forEach((w) => lines.push("- " + w));
+  const flagIds = Object.keys(flagged).sort();
+  lines.push("", "FLAGS (" + flagIds.length + "):");
+  flagIds.forEach((id) => {
+    const q = (typeof data !== "undefined" && data.mcq.find((x) => x.id === id)) || null;
+    lines.push(flagIds.length ? "- [" + id + "] " + (q ? q.topic + ": " + q.question.slice(0, 100) : id) + (flagged[id] && flagged[id].flaggedAt ? " (flagged " + flagged[id].flaggedAt.slice(0, 10) + ")" : ""));
+  });
   const st = data.mcq.filter((q) => itemStats[q.id]);
   const attempts = st.reduce((n, q) => n + itemStats[q.id].a || 0, 0);
   const correct = st.reduce((n, q) => n + itemStats[q.id].c || 0, 0);

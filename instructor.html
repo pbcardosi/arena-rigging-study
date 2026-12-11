@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instructor — ETCP Arena Study cohort</title>
+<style>
+  :root { --bg: #16171a; --surface: #202228; --surface-soft: #2b2e35; --ink: #f1ede2; --muted: #bcb5a4; --line: #454138; --accent: #e07a2e; --bad: #e07a5f; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  body { padding: 1.5rem; max-width: 62rem; margin-inline: auto; }
+  h1 { font-size: 1.4rem; margin: 0 0 0.3rem; }
+  .muted { color: var(--muted); font-size: 0.9rem; }
+  #files, #drop { margin: 0.8rem 0; }
+  #drop { border: 1px dashed var(--line); border-radius: 8px; padding: 0.9rem; text-align: center; color: var(--muted); }
+  #drop.hover { border-color: var(--accent); color: var(--accent); }
+  button { background: var(--accent); color: #241304; border: 0; border-radius: 6px; padding: 0.45rem 0.8rem; font-weight: 600; cursor: pointer; }
+  textarea { width: 100%; box-sizing: border-box; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; padding: 0.5rem; font-family: inherit; }
+  details { margin: 0.5rem 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.88rem; margin-top: 0.8rem; }
+  th, td { border: 1px solid var(--line); padding: 0.35rem 0.5rem; text-align: left; vertical-align: top; }
+  th { background: var(--surface-soft); cursor: pointer; user-select: none; }
+  td.pct-low { color: var(--bad); font-weight: 700; }
+  .agg { font-size: 0.9rem; color: var(--muted); margin-top: 0.6rem; }
+  ul.flaglist { margin: 0.3rem 0 0; padding-left: 1.1rem; font-size: 0.85rem; }
+  ul.flaglist li { margin-bottom: 0.2rem; }
+  @media print {
+    #files, #drop, details > summary, textarea, button, .noprint { display: none !important; }
+    details { display: block !important; }
+    body { background: #fff; color: #000; max-width: none; }
+    th, td { border-color: #999; }
+  }
+</style>
+</head>
+<body>
+<h1>Instructor cohort — ETCP Arena Study</h1>
+<p class="muted">Load each student's status export (.txt) from the app — <em>Analytics → Export student status</em>. Drag and drop or use the file picker; pasting works too. Nothing leaves this page.</p>
+<input type="file" id="files" multiple accept=".txt,text/plain">
+<div id="drop">…or drag &amp; drop .txt submissions here</div>
+<details>
+  <summary>Paste a submission instead</summary>
+  <textarea id="paste" rows="5" placeholder="Paste one student status export here"></textarea>
+  <button type="button" id="parse-paste">Add pasted text</button>
+</details>
+<button type="button" id="print">Print cohort table</button>
+<div id="cohort"></div>
+<div id="students"></div>
+<script>
+const subs = [];
+const filesEl = document.getElementById("files");
+const dropEl = document.getElementById("drop");
+filesEl.addEventListener("change", () => readFiles(filesEl.files));
+["dragenter", "dragover"].forEach((ev) => dropEl.addEventListener(ev, (e) => { e.preventDefault(); dropEl.classList.add("hover"); }));
+["dragleave", "drop"].forEach((ev) => dropEl.addEventListener(ev, (e) => { e.preventDefault(); dropEl.classList.remove("hover"); }));
+dropEl.addEventListener("drop", (e) => readFiles(e.dataTransfer.files));
+document.getElementById("parse-paste").addEventListener("click", () => {
+  const txt = document.getElementById("paste").value;
+  if (addParsed(txt, "pasted")) { document.getElementById("paste").value = ""; }
+});
+document.getElementById("print").addEventListener("click", () => window.print());
+
+function readFiles(list) {
+  for (const f of list) {
+    const r = new FileReader();
+    r.onload = () => { if (!addParsed(String(r.result), f.name)) alert(f.name + ": no student status report found in this file."); };
+    r.readAsText(f);
+  }
+}
+function parseOne(text) {
+  if (!/student status report/i.test(text)) return null;
+  const t = text.replace(/\r/g, "");
+  const line = (label) => { const m = t.match(new RegExp(label + "\\s*[:：]\\s*(.*)", "i")); return m ? m[1].trim() : ""; };
+  const student = (line("Student") || "").replace(/\(name not set.*\)/i, "").trim() || "(name not set)";
+  const date = line("Date");
+  const readM = t.match(/MODULES READ \((\d+)\s+of\s+(\d+)\)/i);
+  const read = readM ? +readM[1] : 0;
+  const total = readM ? +readM[2] : 0;
+  const cards = +((t.match(/CARDS KNOWN:\s*(\d+)/i) || [])[1] || 0);
+  const prac = t.match(/QUESTION PRACTICE:\s*(\d+)\s*attempts,\s*(\d+)\s*correct\s*\((\d+)%\)/i);
+  const attempts = prac ? +prac[1] : 0;
+  const correct = prac ? +prac[2] : 0;
+  const pct = prac ? +prac[3] : null;
+  const assign = +((t.match(/ASSIGNMENTS DONE \((\d+)\)/i) || [])[1] || 0);
+  let flags = 0;
+  const flagItems = [];
+  const up = t.toUpperCase();
+  const fi = up.indexOf("FLAGS (");
+  if (fi > -1) {
+    flags = +((up.slice(fi).match(/FLAGS \((\d+)\)/) || [])[1] || 0);
+    const seg = t.slice(fi, up.indexOf("ITEM STATS", fi) > -1 ? up.indexOf("ITEM STATS", fi) : t.length);
+    for (const m of seg.matchAll(/- \[(.*?)\] (.*?)(?: \(flagged ([\d-]+)\))?$/gm)) {
+      flagItems.push({ id: m[1], text: m[2], at: m[3] || "" });
+    }
+  }
+  const hard = [];
+  const hi = up.indexOf("ITEM STATS");
+  if (hi > -1) {
+    for (const m of t.slice(hi).matchAll(/^- (\d+)% \((\d+)\/(\d+)\) (.*?)$/gm)) {
+      hard.push({ rate: +m[1], id: m[4].slice(0, 90) });
+      if (hard.length >= 5) break;
+    }
+  }
+  return { student, date, read, total, cards, attempts, correct, pct, assign, flags, flagItems, hard };
+}
+function addParsed(text, source) {
+  const s = parseOne(text);
+  if (!s) return false;
+  if (subs.some((x) => x.student === s.student && x.date === s.date)) return true; // dedupe same submission
+  subs.push(s);
+  render();
+  return true;
+}
+function render() {
+  const cohort = document.getElementById("cohort");
+  const stDiv = document.getElementById("students");
+  if (!subs.length) { cohort.innerHTML = "<p class=\"muted\">No submissions loaded yet.</p>"; stDiv.innerHTML = ""; return; }
+  const sorted = [...subs].sort((a, b) => (a.pct ?? 999) - (b.pct ?? 999) || a.student.localeCompare(b.student));
+  let rows = "<tr><th>Student</th><th>Date</th><th>Modules</th><th>Cards known</th><th>Practice</th><th>Assignments</th><th>Flags</th></tr>";
+  for (const s of sorted) {
+    rows += `<tr><td>${esc(s.student)}</td><td>${esc(s.date.slice(0, 10))}</td><td>${s.read}/${s.total}</td><td>${s.cards}</td><td class="${s.pct !== null && s.pct < 70 ? "pct-low" : ""}">${s.pct === null ? "—" : s.pct + "% (" + s.correct + "/" + s.attempts + ")"}</td><td>${s.assign}</td><td>${s.flags}</td></tr>`;
+  }
+  const n = sorted.length;
+  const avg = (f) => { const v = sorted.map((s) => s[f]).filter((x) => x !== null && !isNaN(x)); return v.length ? Math.round(v.reduce((a, b) => a + b, 0) / v.length) : "—"; };
+  const avgRead = sorted.reduce((a, s) => a + s.read, 0);
+  const avgAssign = sorted.reduce((a, s) => a + s.assign, 0);
+  const pctVals = sorted.map((s) => s.pct).filter((v) => v !== null);
+  const avgPct = pctVals.length ? Math.round(pctVals.reduce((a, b) => a + b, 0) / pctVals.length) + "%" : "—";
+  cohort.innerHTML = `<table>${rows}<tr><th><strong>Group (${n})</strong></th><th></th><th class="agg">avg ${Math.round(avgRead / n)}/${sorted[0].total}</th><th class="agg">avg ${Math.round(sorted.reduce((a, s) => a + s.cards, 0) / n)}</th><th class="agg">avg ${avgPct}</th><th class="agg">avg ${Math.round(avgAssign / n)}</th><th class="agg">${sorted.reduce((a, s) => a + s.flags, 0)} total</th></tr></table>`;
+  stDiv.innerHTML = sorted.map((s, i) => `
+    <details>
+      <summary>${esc(s.student)} — ${s.pct === null ? "no practice yet" : s.pct + "% practice"} · ${s.read}/${s.total} modules · ${s.flags} flags</summary>
+      ${s.hard.length ? "<p class=\"muted\"><strong>Hardest items:</strong></p><ul class=\"flaglist\">" + s.hard.map((h) => `<li>${esc(h.id)} (${h.rate}%)</li>`).join("") + "</ul>" : ""}
+      ${s.flagItems.length ? "<p class=\"muted\"><strong>Flagged for review:</strong></p><ul class=\"flaglist\">" + s.flagItems.map((f) => `<li>[${esc(f.id)}] ${esc(f.text)}${f.at ? " (" + esc(f.at) + ")" : ""}</li>`).join("") + "</ul>" : ""}
+      <p class="muted">Loaded from ${esc(s.raw ? s.raw.slice(0, 0) + "submission " + (i + 1) : "submission")} · export date ${esc(s.date.slice(0, 10))}</p>
+    </details>`).join("");
+}
+function esc(v) { return String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
+render();
+</script>
+</body>
+</html>
