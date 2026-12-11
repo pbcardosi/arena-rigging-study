@@ -10473,7 +10473,7 @@
       "id": "mcx-4502",
       "domain": "M-B",
       "topic": "Sling capacity",
-      "question": "Per the trade chart, a 1/2\" wire rope sling rates 2.5 tons vertical. What size basket hitch (vertical legs) capacity does the same chart apply?",
+      "question": "Per the trade chart, a 1/2\" wire rope sling rates 2.5 tons vertical. What basket hitch (vertical legs) capacity does the same chart give?",
       "options": [
         "3.8 tons",
         "10.2 tons",
@@ -10481,7 +10481,7 @@
         "2.5 tons"
       ],
       "answerIndex": 2,
-      "explanation": "A basket hitch with vertical legs doubles the vertical rating: 2.5 t becomes about 5.1 t for the 1/2\" sling. The doubled value is NOT the same diameter row - basket strengths scale up one size family."
+      "explanation": "A basket hitch with vertical legs about doubles the vertical rating. Read the same 1/2\" row, basket column: 5.1 t."
     },
     {
       "id": "mcx-4503",

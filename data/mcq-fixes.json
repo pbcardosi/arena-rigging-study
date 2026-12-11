@@ -364,6 +364,10 @@
   },
   "mcx-1061": {
    "explanation": "Formula: design factor = breaking strength ÷ WLL.\nStep 1: 50,000 ÷ 10,000 = 5, so 5:1"
+  },
+  "mcx-4502": {
+   "question": "Per the trade chart, a 1/2\" wire rope sling rates 2.5 tons vertical. What basket hitch (vertical legs) capacity does the same chart give?",
+   "explanation": "A basket hitch with vertical legs about doubles the vertical rating. Read the same 1/2\" row, basket column: 5.1 t."
   }
  },
  "distractors": {
