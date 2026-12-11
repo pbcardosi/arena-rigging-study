@@ -2908,6 +2908,412 @@
    ],
    "answerIndex": 0,
    "explanation": "A mismatch between the floor marks and the plot is a hazard to resolve before anything goes up: confirm the correct location with the production rigger and update the plot or marks. Outline topic: ETCP Candidate Handbook, Arena outline 1.C.1."
+  },
+  {
+   "id": "mca-001",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "Which knot makes a fixed loop at the end of a hand line that will not slip or jam?",
+   "options": [
+    "Bowline",
+    "Clove hitch",
+    "Sheet bend",
+    "Figure 8 stopper"
+   ],
+   "answerIndex": 0,
+   "explanation": "The bowline forms a fixed loop that holds under load and unties easily afterward. Outline topic: ETCP Arena outline 2.B.2.a (knots)."
+  },
+  {
+   "id": "mca-002",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "Which knot joins two ropes of different diameters?",
+   "options": [
+    "Sheet bend",
+    "Bowline",
+    "Clove hitch",
+    "Square knot"
+   ],
+   "answerIndex": 0,
+   "explanation": "The sheet bend is the standard bend for joining ropes of unequal size; a square knot can slip with unequal ropes. Outline topic: ETCP Arena outline 2.B.2.a (knots)."
+  },
+  {
+   "id": "mca-003",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "What is a quick hitch for tying a hand line around a pipe?",
+   "options": [
+    "Clove hitch, backed up with half hitches",
+    "Sheet bend",
+    "Figure 8",
+    "Square knot"
+   ],
+   "answerIndex": 0,
+   "explanation": "A clove hitch ties quickly around a pipe or batten; backing it with half hitches keeps it from rolling off. Outline topic: ETCP Arena outline 2.B.2.a (knots)."
+  },
+  {
+   "id": "mca-004",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "Which knot tied at the end of a line keeps it from running back through a pulley?",
+   "options": [
+    "Figure 8",
+    "Clove hitch",
+    "Sheet bend",
+    "Bowline"
+   ],
+   "answerIndex": 0,
+   "explanation": "A figure 8 stopper knot at the end of a line keeps it from pulling back through a block or sheave. Outline topic: ETCP Arena outline 2.B.2.a (knots)."
+  },
+  {
+   "id": "mca-005",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "What kind of carabiner should be used to attach hardware to a hand line?",
+   "options": [
+    "A locking carabiner, with the gate closed and locked",
+    "Any non-locking climbing carabiner",
+    "A hardware-store snap link",
+    "A carabiner with the gate left open for quick release"
+   ],
+   "answerIndex": 0,
+   "explanation": "Use a locking carabiner and keep the gate closed and locked so the load cannot unclip while it is hauled. Outline topic: ETCP Arena outline 2.B.2.c (carabiners)."
+  },
+  {
+   "id": "mca-006",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "What may a hand line be used for?",
+   "options": [
+    "Hauling and lowering equipment only, never holding a load up",
+    "As a backup safety once the load is up",
+    "Holding a light load overhead during the show",
+    "As a fall-protection lifeline"
+   ],
+   "answerIndex": 0,
+   "explanation": "A hand line moves gear up and down; it is not part of the load path, not a safety, and not fall protection. Outline topic: ETCP Arena outline 2.B.2."
+  },
+  {
+   "id": "mca-007",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "A sling wraps a beam with sharp flange edges. What do you do?",
+   "options": [
+    "Add softeners or edge protection",
+    "Choke the sling tighter so it cannot slide",
+    "Nothing; wire rope is fine on sharp edges",
+    "Use a smaller sling"
+   ],
+   "answerIndex": 0,
+   "explanation": "Sharp edges cut and kink slings and reduce their strength; protect the sling with softeners or edge protection. Outline topic: ETCP Arena outline 2.B.1.a."
+  },
+  {
+   "id": "mca-008",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "Per your sling chart's notes, what angle of choke do the choker ratings assume?",
+   "options": [
+    "120 degrees or greater",
+    "90 degrees",
+    "60 degrees",
+    "45 degrees"
+   ],
+   "answerIndex": 0,
+   "explanation": "The chart notes state the angle of choke shall be 120 degrees or greater; tighter chokes reduce capacity below the listed choker rating. Source: the app's Charts page, Multi-Leg Bridle Capacities notes."
+  },
+  {
+   "id": "mca-009",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "Per your sling chart's notes, what D/d ratio do the basket ratings assume?",
+   "options": [
+    "At least 25:1",
+    "5:1",
+    "10:1",
+    "1:1"
+   ],
+   "answerIndex": 0,
+   "explanation": "The chart notes state basket capacities assume a minimum D/d ratio of 25:1. Source: the app's Charts page, Multi-Leg Bridle Capacities notes."
+  },
+  {
+   "id": "mca-010",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "A 1/2\" wire rope sling is basketed around a 2\" pipe. What is the D/d ratio, and does the chart's basket rating apply?",
+   "options": [
+    "4:1, below 25:1, so the chart's basket rating does not apply",
+    "4:1, which is fine for a basket hitch",
+    "25:1, which is fine for a basket hitch",
+    "D/d only matters for choker hitches"
+   ],
+   "answerIndex": 0,
+   "explanation": "D/d = 2 in / 0.5 in = 4:1. The chart's basket ratings assume at least 25:1, so the listed basket rating does not apply; a qualified person must determine the reduced capacity. Source: the app's Charts page notes."
+  },
+  {
+   "id": "mca-011",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "A basket hitch has legs at 60 degrees horizontal. How does its capacity compare with the chart's vertical-leg basket rating?",
+   "options": [
+    "Less",
+    "The same",
+    "More",
+    "Exactly double"
+   ],
+   "answerIndex": 0,
+   "explanation": "The chart's basket rating assumes vertical legs. As the legs angle away from vertical, each leg carries more tension, so the hitch carries less. Source: the app's Charts page, Wire Rope Slings."
+  },
+  {
+   "id": "mca-012",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "How should the choke point of a choker hitch be set?",
+   "options": [
+    "Let it seat naturally; never force or hammer it down",
+    "Hammer it tight against the load",
+    "Pull it down with a come-along",
+    "Back it off so the sling is loose"
+   ],
+   "answerIndex": 0,
+   "explanation": "Forcing the choke down overloads and damages the sling at the choke point. Let it seat under load. Outline topic: ETCP Arena outline 2.B.1.a."
+  },
+  {
+   "id": "mca-013",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "Two sling legs are collected in a shackle. Where do they go?",
+   "options": [
+    "In the bow, with the pin on the single hook or point",
+    "Both on the pin",
+    "One on the pin and one in the bow",
+    "Anywhere, as long as the pin is tight"
+   ],
+   "answerIndex": 0,
+   "explanation": "Collect multiple legs in the bow of the shackle and put the pin on the single hook or point, keeping the included angle within the chart's limit (120 degrees). Source: the app's Charts page, Shackle notes."
+  },
+  {
+   "id": "mca-014",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "Before lifting, a screw pin is found two threads short of fully seated. What do you do?",
+   "options": [
+    "Tighten it fully before lifting",
+    "Lift; two threads is enough",
+    "Back it off so it can turn freely",
+    "Replace the pin with any bolt that fits"
+   ],
+   "answerIndex": 0,
+   "explanation": "The shackle chart's care notes require the screw pin to be tight before each lift. A partly seated pin can back out under load. Source: the app's Charts page, Shackle notes."
+  },
+  {
+   "id": "mca-015",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "How is a quick link installed in a dead-hung system?",
+   "options": [
+    "Long axis in line with the load, with the nut threaded closed downward and fully engaged",
+    "Nut facing up so it can be checked",
+    "Any direction, as long as it is hand-tight",
+    "Loaded across its short axis"
+   ],
+   "answerIndex": 0,
+   "explanation": "Source: ANSI E1.4-2-2021 §4.2.6.2."
+  },
+  {
+   "id": "mca-016",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "May S-hooks be used in a dead-hung rigging system?",
+   "options": [
+    "No",
+    "Yes, if they are rated",
+    "Yes, for loads under 100 lb",
+    "Only with a safety backup"
+   ],
+   "answerIndex": 0,
+   "explanation": "S-hooks shall not be used in rigging systems covered by the standard. Source: ANSI E1.4-2-2021 §4.2.7."
+  },
+  {
+   "id": "mca-017",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "What goes inside every wire rope eye termination in a dead-hung system?",
+   "options": [
+    "A metal thimble sized to the rope",
+    "Nothing, if the eye is swaged",
+    "A plastic sleeve",
+    "Tape padding"
+   ],
+   "answerIndex": 0,
+   "explanation": "All wire rope eye terminations shall use metal thimbles sized to the rope diameter. Source: ANSI E1.4-2-2021 §4.3.1.5.1."
+  },
+  {
+   "id": "mca-018",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "How many wire rope clips go on a termination in a dead-hung system?",
+   "options": [
+    "The number the clip manufacturer specifies for that rope size",
+    "Always two",
+    "Always five",
+    "As many as will fit"
+   ],
+   "answerIndex": 0,
+   "explanation": "Clips are installed per the manufacturer's instructions, using the specified quantity for the cable size. Source: ANSI E1.4-2-2021 §4.3.1.5.2."
+  },
+  {
+   "id": "mca-019",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "May weldless chain be used in a dead-hung rigging system?",
+   "options": [
+    "No",
+    "Yes, for loads under 500 lb",
+    "Yes, if it is galvanized",
+    "Only for safety backups"
+   ],
+   "answerIndex": 0,
+   "explanation": "Weldless chain shall not be used. Source: ANSI E1.4-2-2021 §4.3.2.4."
+  },
+  {
+   "id": "mca-020",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "How must chain in a dead-hung system be loaded?",
+   "options": [
+    "In tension only",
+    "Over hard edges, if padded",
+    "Wrapped around beams as a choker",
+    "In any direction"
+   ],
+   "answerIndex": 0,
+   "explanation": "Chain shall be loaded in tension only, and not along its minor axis (for example, over a hard edge). Source: ANSI E1.4-2-2021 §4.3.2.3, §4.3.2.5."
+  },
+  {
+   "id": "mca-021",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "What must a beam clamp match?",
+   "options": [
+    "The beam's flange width and thickness, per the manufacturer",
+    "The hoist's rated capacity only",
+    "Nothing; beam clamps are adjustable to any beam",
+    "The color of the steel"
+   ],
+   "answerIndex": 0,
+   "explanation": "A beam clamp is rated for a range of flange widths and thicknesses; using it outside that range can let it slip or overload it. Follow the manufacturer's ratings. Outline topic: ETCP Arena outline 2.B.1.c."
+  },
+  {
+   "id": "mca-022",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "A swivel hook is on a chain hoist's load chain. What must it be free to do?",
+   "options": [
+    "Swivel, so the load chain does not twist",
+    "Nothing; lock it so the load cannot spin",
+    "Swivel only when unloaded",
+    "Carry side loads"
+   ],
+   "answerIndex": 0,
+   "explanation": "When a swivel hook is used on the load chain, it shall be allowed to swivel to prevent twisting of the load chain. Source: ANSI E1.6-3-2019 §3.4.6."
+  },
+  {
+   "id": "mca-023",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "Where should a sling pick up an aluminum truss?",
+   "options": [
+    "Where the manufacturer specifies, typically around the main chords at a node",
+    "Around a single diagonal brace",
+    "Mid-span on one chord only",
+    "Anywhere, as long as the sling is padded"
+   ],
+   "answerIndex": 0,
+   "explanation": "Picking up on a brace or between nodes can bend members the truss was not designed to load that way. Follow the manufacturer's pickup guidance. Outline topic: ETCP Arena outline 2.B.3.a."
+  },
+  {
+   "id": "mca-024",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "How should a steel safety backup be rigged?",
+   "options": [
+    "With as little slack as practical, rated to catch the load",
+    "With lots of slack so it never takes load",
+    "Tied off to the hoist chain",
+    "Only on loads over 1 ton"
+   ],
+   "answerIndex": 0,
+   "explanation": "A safety catches the load if the primary suspension fails. Extra slack lets the load fall farther and hit harder, so keep slack to a minimum and use hardware rated for the job. Outline topic: ETCP Arena outline 2.B.3.e."
+  },
+  {
+   "id": "mca-025",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "A two-leg bridle's apex is off-center. Which leg carries more tension?",
+   "options": [
+    "The steeper (more vertical) leg",
+    "The longer leg",
+    "They are always equal",
+    "The flatter leg"
+   ],
+   "answerIndex": 0,
+   "explanation": "The leg closer to vertical takes the larger share of the load. For example, a 2,000 lb load on beams 20 ft apart with the apex 8 ft from beam 1 and 15 ft down puts about 1,360 lb in the steep leg and about 1,025 lb in the flatter one. Outline topic: ETCP Arena outline 1.A.5.b."
+  },
+  {
+   "id": "mcc-002",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "Per E1.4-2, which two are NOT allowed in a dead-hung rigging system?\n1. Forged wire rope clips\n2. S-hooks\n3. Metal thimbles in wire rope eyes\n4. Weldless chain",
+   "options": [
+    "2 and 4 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "3 and 4 only"
+   ],
+   "answerIndex": 0,
+   "explanation": "S-hooks (§4.2.7) and weldless chain (§4.3.2.4) are not permitted. Forged clips (§4.3.1.5.3) and metal thimbles (§4.3.1.5.1) are required. Source: ANSI E1.4-2-2021."
+  },
+  {
+   "id": "mcc-003",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "Per E1.4-2, which two describe a correctly installed quick link?\n1. Loaded across its short axis\n2. Long axis in line with the load\n3. Nut threaded closed downward and fully engaged\n4. Nut left a turn loose so it can be inspected",
+   "options": [
+    "2 and 3 only",
+    "1 and 2 only",
+    "1 and 4 only",
+    "3 and 4 only"
+   ],
+   "answerIndex": 0,
+   "explanation": "Quick links are used with the major axis in line with the load path, the coupling nut threading closed downward until fully engaged. Source: ANSI E1.4-2-2021 §4.2.6.2."
+  },
+  {
+   "id": "mcc-004",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "Which two conditions mean you cannot use your chart's basket rating as listed?\n1. The legs are angled, not vertical\n2. The sling is new\n3. The load is under half the rating\n4. The D/d is below 25:1",
+   "options": [
+    "1 and 4 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "3 and 4 only"
+   ],
+   "answerIndex": 0,
+   "explanation": "The chart's basket rating assumes vertical legs and a D/d of at least 25:1. Angled legs or a smaller D/d reduce the capacity. Source: the app's Charts page, Wire Rope Slings and notes."
+  },
+  {
+   "id": "mcc-005",
+   "domain": "I-B",
+   "topic": "Rigging attachments",
+   "question": "Which two should you confirm on the hardware right before a lift?\n1. The paint is in good condition\n2. Every piece is the same brand\n3. Screw pins are fully seated\n4. Hook latches are closed and the load is seated in the hook",
+   "options": [
+    "3 and 4 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 4 only"
+   ],
+   "answerIndex": 0,
+   "explanation": "Screw pins must be tight before each lift (shackle care notes), and the load must be properly seated in the hook with the latch in place (ANSI E1.6-3-2019 §3.4.8). Paint and brand do not affect the rating."
   }
  ],
  "lengthen": {

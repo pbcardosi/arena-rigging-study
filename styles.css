@@ -388,3 +388,6 @@ input[type="search"], select {
   .wordmark { display: none; }
   nav { margin-left: 0; flex: 1; justify-content: space-between; }
 }
+
+/* combination-style questions list numbered statements on their own lines */
+#mcq-question, #quiz-question, .quiz-review-q { white-space: pre-line; }
