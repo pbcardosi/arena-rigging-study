@@ -13,7 +13,7 @@
 <title>ETCP Arena Rigging Study Aid</title>
 <meta name="description" content="Study modules, flashcards, and a searchable standards library for the ETCP Arena Rigging certification exam.">
 <link rel="stylesheet" href="tokens.css?v=8">
-<link rel="stylesheet" href="styles.css?v=29">
+<link rel="stylesheet" href="styles.css?v=30">
 </head>
 <body>
 <header class="site-header">
@@ -105,6 +105,14 @@
       <p>Study by the verified source standard: open its lesson, then drill its flashcards and the questions that cite it. Every entry below is anchored to the published standard text.</p>
     </div>
     <div id="strack-list" class="strack-list"></div>
+  </section>
+
+  <section data-panel="assignments" aria-label="Assignments" hidden>
+    <div class="section-head">
+      <h2>Assignments</h2>
+      <p>An eight-week path through the course: read the lesson, work its deck, drill its questions — check each week off as you complete it. Same schedule for you and your instructor.</p>
+    </div>
+    <div id="assignments-list" class="strack-list"></div>
   </section>
 
   <section data-panel="flashcards" aria-label="Flashcards" hidden>
@@ -356,6 +364,7 @@
       <h3>VIII. Item review</h3>
       <p>Use <em>Flag for review</em> on any practice question that seems ambiguous, wrong, or unusually difficult. Flagged questions are counted here so they can be reviewed during study, feeding a continuous improvement loop. <span id="syllabus-counts" class="meta-line"></span></p>
       <h3>IX. Independent review sign-off</h3>
+      <p>Your name for exports: <input type="text" id="student-name" placeholder="Your name" maxlength="60"> — it appears on every report you export.</p>
       <p>Content verified against published sources and the ETCP Candidate Handbook by the course author. Independent subject-matter review:</p>
       <p>Reviewed by _______________________________ (certification / date) ______________________</p>
     </div>
@@ -366,6 +375,7 @@
       <h2>Item analytics</h2>
       <p>Per-question performance from your own drills — the input for the item review pass, with a weakness-first drill and a report export for an independent reviewer.</p>
       <button type="button" class="button-ghost" id="anx-export">Export reviewer report (.txt)</button>
+      <button type="button" class="button-ghost" id="anx-status">Export student status (.txt)</button>
     </div>
     <div id="analytics-body"></div>
   </section>
@@ -550,6 +560,6 @@
 </footer>
 
 <script src="data.js?v=53"></script>
-<script src="app.js?v=32"></script>
+<script src="app.js?v=33"></script>
 </body>
 </html>

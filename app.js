@@ -6,6 +6,8 @@
 const STORE_KEY = "etcp-arena-progress-v1";
 const FLAGGED_KEY = "etcp-arena-flagged-v1";
 const ITEMSTATS_KEY = "etcp-arena-itemstats-v1";
+const ASTASK_KEY = "etcp-arena-assignments-v1";
+const STUDENT_KEY = "etcp-arena-student-v1";
 let itemStats = {};
 try { itemStats = JSON.parse(localStorage.getItem(ITEMSTATS_KEY) || "{}") || {}; } catch { /* private mode */ }
 function saveItemStats() { try { localStorage.setItem(ITEMSTATS_KEY, JSON.stringify(itemStats)); } catch { /* private mode */ } }
@@ -60,6 +62,8 @@ const BACKUP_KEYS = {
   "etcp-arena-lessons-v1": "object",
   [FLAGGED_KEY]: "object",
   [ITEMSTATS_KEY]: "object",
+  [ASTASK_KEY]: "object",
+  [STUDENT_KEY]: "object",
 };
 function buildBackup() {
   const data = {};
@@ -445,12 +449,12 @@ const VIEW_GROUPS = {
   library: "reference", formulas: "reference", conflicts: "reference", icoper: "reference",
 };
 const GROUP_CHILDREN = {
-  learn: ["lessons", "strack", "study"],
+  learn: ["lessons", "strack", "assignments", "study"],
   drill: ["flashcards", "mcq"],
   test: ["quiz", "analytics"],
   reference: ["library", "formulas", "charts", "conflicts", "icoper", "syllabus", "about"],
 };
-const GROUP_LABELS = { study: "Modules", lessons: "Lessons", strack: "Standards", flashcards: "Flashcards", mcq: "Multiple Choice", quiz: "Exam and practice", analytics: "Item analytics", library: "Library", formulas: "Formulas", charts: "Charts", conflicts: "Conflicts", icoper: "ICOPER", syllabus: "Syllabus", about: "About" };
+const GROUP_LABELS = { study: "Modules", lessons: "Lessons", strack: "Standards", assignments: "Assignments", flashcards: "Flashcards", mcq: "Multiple Choice", quiz: "Exam and practice", analytics: "Item analytics", library: "Library", formulas: "Formulas", charts: "Charts", conflicts: "Conflicts", icoper: "ICOPER", syllabus: "Syllabus", about: "About" };
 /* group tabs open a small dropdown of their sections; the header never reflows */
 function closeGroupMenu() {
   const gm = $("#group-menu");
@@ -491,6 +495,7 @@ function showView(name) {
   if (name === "about") renderAbout();
   if (name === "strack") renderStandardsTrack();
   if (name === "syllabus") renderSyllabus();
+  if (name === "assignments") renderAssignments();
   if (name === "analytics") renderAnalytics();
   if (name === "lessons") { if (openLessonId) openLesson(openLessonId); else { $("#lesson-reader").hidden = true; $("#lessons-head").hidden = false; $("#lessons-list").hidden = false; renderLessons(); } }
 }
@@ -822,10 +827,26 @@ function renderAnalytics() {
   const exBtn = $("#anx-export");
   if (exBtn) exBtn.removeEventListener("click", exportReviewerReport);
   if (exBtn) exBtn.addEventListener("click", exportReviewerReport);
+  const stBtn = $("#anx-status");
+  if (stBtn) stBtn.removeEventListener("click", exportStudentStatus);
+  if (stBtn) stBtn.addEventListener("click", exportStudentStatus);
 }
 function renderSyllabus() {
   const counts = $("#syllabus-counts");
   if (counts) counts.textContent = `Current materials: ${data.standards.length} reference standards · ${data.lessons.lessons.length} lessons · ${data.flashcards.length} flashcards · ${data.mcq.length} practice questions. Content verified December 2026.`;
+  const nameInput = $("#student-name");
+  if (nameInput) {
+    nameInput.value = studentName();
+    if (!nameInput.dataset.wired) {
+      nameInput.addEventListener("change", () => {
+        try { localStorage.setItem(STUDENT_KEY, JSON.stringify({ name: nameInput.value.trim(), setAt: new Date().toISOString() })); } catch { /* private mode */ }
+      });
+      nameInput.dataset.wired = "1";
+    }
+  }
+}
+function studentName() {
+  try { const s = JSON.parse(localStorage.getItem(STUDENT_KEY) || "null"); return (s && s.name) || ""; } catch { return ""; }
 }
 function domainLabel(code) {
   const map = {
@@ -837,7 +858,8 @@ function domainLabel(code) {
 }
 function exportReviewerReport() {
   const stamp = new Date().toISOString().slice(0, 10);
-  const lines = ["ETCP Arena Study — item review report " + stamp, ""];
+  const name = studentName();
+  const lines = ["ETCP Arena Study — item review report" + (name ? " — " + name : ""), "Date: " + stamp, ""];
   const byId = new Map(data.mcq.map((q) => [q.id, q]));
   const flaggedIds = Object.keys(flagged).sort();
   lines.push("FLAGS (" + flaggedIds.length + "):");
@@ -853,9 +875,132 @@ function exportReviewerReport() {
   const blob = new Blob([lines.join("\n")], { type: "text/plain" });
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
-  a.href = url; a.download = "etcp-item-review-report-" + stamp + ".txt";
+  a.href = url; a.download = "etcp-item-review-report-" + (name ? name.replace(/\s+/g, "-").toLowerCase() + "-" : "") + stamp + ".txt";
   document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 2000);
+}
+function exportStudentStatus() {
+  const stamp = new Date().toISOString().slice(0, 10);
+  const name = studentName();
+  const readLessons = (data.lessons.lessons || []).filter((l) => lessonProgress[l.id]);
+  const known = Object.keys(progress).filter((k) => progress[k] === "known").length;
+  const done = Object.keys(assignDone).filter((k) => assignDone[k]);
+  const hist = (typeof history !== "undefined" ? history : []).slice(-10);
+  const lines = ["ETCP Arena Study — student status report", "Student: " + (name || "(name not set — set it on the Syllabus page)"), "Date: " + stamp, ""];
+  lines.push("MODULES READ (" + readLessons.length + " of " + (data.lessons.lessons.length) + "):");
+  readLessons.forEach((l) => lines.push("- " + l.title));
+  lines.push("", "CARDS KNOWN: " + known, "", "QUIZ ATTEMPTS (last 10):");
+  hist.forEach((h) => lines.push("- " + JSON.stringify(h)));
+  lines.push("", "ASSIGNMENTS DONE (" + done.length + "):");
+  done.forEach((w) => lines.push("- " + w));
+  const st = data.mcq.filter((q) => itemStats[q.id]);
+  const attempts = st.reduce((n, q) => n + itemStats[q.id].a || 0, 0);
+  const correct = st.reduce((n, q) => n + itemStats[q.id].c || 0, 0);
+  lines.push("", "QUESTION PRACTICE: " + attempts + " attempts, " + correct + " correct (" + (attempts ? Math.round((correct / attempts) * 100) : 0) + "%)", "");
+  lines.push("ITEM STATS (hardest first):");
+  st.map((q) => ({ q, s: itemStats[q.id], rate: itemStats[q.id].a ? Math.round((itemStats[q.id].c / itemStats[q.id].a) * 100) : 0 }))
+    .sort((a, b) => a.rate - b.rate).slice(0, 30)
+    .forEach((r) => lines.push("- " + r.rate + "% (" + r.s.c + "/" + r.s.a + ") " + r.q.id));
+  const blob = new Blob([lines.join("\n")], { type: "text/plain" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url; a.download = "etcp-student-status-" + (name ? name.replace(/\s+/g, "-").toLowerCase() + "-" : "") + stamp + ".txt";
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+}
+
+/* ---------- assignments ---------- */
+let assignDone = {};
+try { assignDone = JSON.parse(localStorage.getItem(ASTASK_KEY) || "{}") || {}; } catch { /* private mode */ }
+function saveAssignDone() { try { localStorage.setItem(ASTASK_KEY, JSON.stringify(assignDone)); } catch { /* private mode */ } }
+const ASSIGNMENTS = [
+  { id: "w1", week: "Week 1", focus: "Core — Formulas and Forces", tasks: [
+    { t: "lesson", id: "lesson-pa", label: "Formulas and Forces lesson" },
+    { t: "cards", mid: "module-1-formulas-and-forces", label: "Module flashcards" },
+    { t: "mcq", dom: "P-A", label: "P-A questions" }] },
+  { id: "w2", week: "Week 2", focus: "Core — General Principles of Rigging", tasks: [
+    { t: "lesson", id: "lesson-pb", label: "General Principles lesson" },
+    { t: "cards", mid: "module-2-principles-and-ratings", label: "Module flashcards" },
+    { t: "mcq", dom: "P-B", label: "P-B questions" }] },
+  { id: "w3", week: "Week 3", focus: "Core — Drawing, Schedules, and Controls", tasks: [
+    { t: "lesson", id: "lesson-pc", label: "Drawing and Schedules lesson" },
+    { t: "chart", label: "Study the WLL charts" },
+    { t: "mcq", dom: "P-C", label: "P-C questions" }] },
+  { id: "w4", week: "Week 4", focus: "Installation — Layout, Electrical, and Powered Hoists", tasks: [
+    { t: "lesson", id: "lesson-ia", label: "Layout and Electrical lesson" },
+    { t: "lesson", id: "lesson-e61", label: "Powered hoist systems (E1.6-1)" },
+    { t: "lesson", id: "lesson-e64", label: "Hoist controls (E1.6-4)" },
+    { t: "lesson", id: "lesson-e65", label: "Selecting and using controls (E1.6-5)" },
+    { t: "mcq", dom: "I-A", label: "I-A questions" }] },
+  { id: "w5", week: "Week 5", focus: "Rigging Attachments and Static Suspension", tasks: [
+    { t: "lesson", id: "lesson-ib", label: "Rigging Attachments lesson" },
+    { t: "lesson", id: "lesson-e42", label: "Static suspension (E1.4-2)" },
+    { t: "lesson", id: "lesson-e56", label: "Rigging support points (E1.56)" },
+    { t: "lesson", id: "lesson-e8", label: "Loudspeaker enclosures (E1.8)" },
+    { t: "mcq", dom: "I-B", label: "I-B questions" }] },
+  { id: "w6", week: "Week 6", focus: "Operations, Inspections, and Benchmark", tasks: [
+    { t: "lesson", id: "lesson-ic", label: "Installation and Operations lesson" },
+    { t: "lesson", id: "lesson-e47", label: "Rigging inspections (E1.47)" },
+    { t: "mcq", dom: "I-C", label: "I-C questions" },
+    { t: "quiz", mode: "practice1", label: "Benchmark: Practice Form 1" }] },
+  { id: "w7", week: "Week 7", focus: "Personnel Access, PFAS, and Fire Curtains", tasks: [
+    { t: "lesson", id: "lesson-ma", label: "Access, PPE, and Fall Protection lesson" },
+    { t: "lesson", id: "lesson-e39", label: "PFAS on portable structures (E1.39)" },
+    { t: "lesson", id: "lesson-e11", label: "Wire rope ladders (E1.1)" },
+    { t: "lesson", id: "lesson-e22", label: "Fire safety curtains (E1.22)" },
+    { t: "lesson", id: "lesson-e143", label: "Performer flying — enrichment (E1.43)" },
+    { t: "mcq", dom: "M-A", label: "M-A questions" }] },
+  { id: "w8", week: "Week 8", focus: "Rigging Materials, Hoists, and Final Benchmark", tasks: [
+    { t: "lesson", id: "lesson-mb", label: "Rigging Materials and Hoists lesson" },
+    { t: "lesson", id: "lesson-e62", label: "Chain hoist design and maintenance (E1.6-2)" },
+    { t: "lesson", id: "lesson-e67", label: "Hand and lever hoists (E1.67)" },
+    { t: "mcq", dom: "M-B", label: "M-B questions" },
+    { t: "quiz", mode: "practice2", label: "Benchmark: Practice Form 2" },
+    { t: "quiz", mode: "exam", label: "Final: timed exam" }] },
+];
+function renderAssignments() {
+  const el = $("#assignments-list");
+  if (!el) return;
+  el.innerHTML = ASSIGNMENTS.map((a) => {
+    const done = !!assignDone[a.id];
+    const tasks = a.tasks.map((t, idx) => {
+      let btn = "";
+      if (t.t === "lesson") btn = `<button type="button" class="button-link" data-al="${esc(t.id)}">${esc(t.label)}</button>`;
+      else if (t.t === "cards") btn = `<button type="button" class="button-ghost" data-am="${esc(t.mid)}">${esc(t.label)}</button>`;
+      else if (t.t === "mcq") btn = `<button type="button" class="button-ghost" data-ad="${esc(t.dom)}">${esc(t.label)}</button>`;
+      else if (t.t === "chart") btn = `<button type="button" class="button-ghost" data-achart="1">${esc(t.label)}</button>`;
+      else if (t.t === "quiz") btn = `<button type="button" class="button-ghost" data-aq="${esc(t.mode)}">${esc(t.label)}</button>`;
+      return `<li>${btn}</li>`;
+    }).join("<li>·</li>");
+    return `
+      <article class="assign-row${done ? " done" : ""}">
+        <div class="assign-head">
+          <h3>${esc(a.week)} — ${esc(a.focus)}</h3>
+          <label class="check-label"><input type="checkbox" data-adone="${esc(a.id)}"${done ? " checked" : ""}> Done</label>
+        </div>
+        <ul class="assign-tasks">${tasks}</ul>
+      </article>`;
+  }).join("");
+  el.querySelectorAll("[data-al]").forEach((b) => b.addEventListener("click", () => { showView("lessons"); openLesson(b.dataset.al); }));
+  el.querySelectorAll("[data-am]").forEach((b) => b.addEventListener("click", () => {
+    const sel = $("#session-module");
+    if ([...sel.options].some((o) => o.value === b.dataset.am)) sel.value = b.dataset.am;
+    showView("flashcards");
+    buildQueue();
+  }));
+  el.querySelectorAll("[data-ad]").forEach((b) => b.addEventListener("click", () => {
+    $("#mcq-domain").value = b.dataset.ad;
+    showView("mcq");
+    buildMCQQueue();
+  }));
+  el.querySelectorAll("[data-achart]").forEach((b) => b.addEventListener("click", () => showView("charts")));
+  el.querySelectorAll("[data-aq]").forEach((b) => b.addEventListener("click", () => { showView("quiz"); startQuiz(b.dataset.aq); }));
+  el.querySelectorAll("[data-adone]").forEach((chk) => chk.addEventListener("change", () => {
+    assignDone[chk.dataset.adone] = chk.checked ? new Date().toISOString() : undefined;
+    if (!chk.checked) delete assignDone[chk.dataset.adone];
+    saveAssignDone();
+    renderAssignments();
+  }));
 }
 $("#anx-export") ? null : null;
 
@@ -1736,9 +1881,9 @@ if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
 buildQueue();
 updateKnownStat();
 const start = location.hash.replace("#", "");
-showView(["study", "lessons", "strack", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "analytics", "formulas", "charts", "syllabus"].includes(start) ? start : "lessons");
+showView(["study", "lessons", "strack", "assignments", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "analytics", "formulas", "charts", "syllabus"].includes(start) ? start : "lessons");
 // The back button, bookmarks, and in-page links route through hash changes.
 addEventListener("hashchange", () => {
   const name = location.hash.replace("#", "");
-  if (["study", "lessons", "strack", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "analytics", "formulas", "charts", "syllabus"].includes(name)) showView(name);
+  if (["study", "lessons", "strack", "assignments", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "analytics", "formulas", "charts", "syllabus"].includes(name)) showView(name);
 });

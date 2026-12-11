@@ -363,3 +363,13 @@ input[type="search"], select {
 .anx-flagged { padding-left: 1.2rem; }
 .anx-flagged li { margin-bottom: 0.3rem; }
 @media (max-width: 560px) { .anx-domain-row { grid-template-columns: 6.5rem 1fr 4.5rem; } }
+
+/* assignments */
+.assign-row { background: var(--surface-soft); border: 1px solid var(--line); border-radius: var(--radius-small); padding: var(--space-2) 0.9rem; }
+.assign-row.done { opacity: 0.65; }
+.assign-row.done h3 { text-decoration: line-through; }
+.assign-head { display: flex; justify-content: space-between; align-items: center; gap: var(--space-2); }
+.assign-head h3 { margin: 0; font-size: 1rem; }
+.assign-tasks { margin: 0.5rem 0 0; padding-left: 1.1rem; }
+.assign-tasks li { margin-bottom: 0.25rem; list-style: none; }
+.assign-tasks .button-link, .assign-tasks .button-ghost { font-size: 0.9rem; padding: 0.15rem 0.3rem; }
