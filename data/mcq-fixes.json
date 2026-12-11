@@ -24,10 +24,6 @@
   "mcq-059",
   "mcq-065",
   "mcq-066",
-  "mcq-074",
-  "mcq-075",
-  "mcq-076",
-  "mcq-077",
   "mcq-083",
   "mcq-084",
   "mcq-085",
@@ -68,9 +64,6 @@
   "mcq-158",
   "mcq-162",
   "mcq-174",
-  "mcq-184",
-  "mcq-185",
-  "mcq-186",
   "mcq-194",
   "mcq-196",
   "mcq-199",
@@ -1991,6 +1984,468 @@
    ],
    "answerIndex": 0,
    "explanation": "A basket hitch with vertical legs carries twice the vertical rating: 3,400 x 2 = 6,800 lb."
+  },
+  {
+   "id": "mcr-001",
+   "domain": "P-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers aluminum trusses and towers (design, manufacture, and use)?",
+   "options": [
+    "ANSI E1.2",
+    "ANSI E1.21",
+    "ANSI E1.15",
+    "ANSI E1.50-1"
+   ],
+   "answerIndex": 0,
+   "explanation": "ANSI E1.2 covers aluminum trusses and towers (design, manufacture, and use). Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-002",
+   "domain": "P-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers manual counterweight rigging systems?",
+   "options": [
+    "ANSI E1.4-1",
+    "ANSI E1.4-2",
+    "ANSI E1.4-3",
+    "ANSI E1.6-1"
+   ],
+   "answerIndex": 0,
+   "explanation": "ANSI E1.4-1 covers manual counterweight rigging systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-003",
+   "domain": "P-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers statically suspended (dead-hung) rigging systems?",
+   "options": [
+    "ANSI E1.4-2",
+    "ANSI E1.4-1",
+    "ANSI E1.4-3",
+    "ANSI E1.56"
+   ],
+   "answerIndex": 0,
+   "explanation": "ANSI E1.4-2 covers statically suspended (dead-hung) rigging systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-004",
+   "domain": "P-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers manually operated hoist rigging systems?",
+   "options": [
+    "ANSI E1.4-3",
+    "ANSI E1.4-1",
+    "ANSI E1.4-2",
+    "ANSI E1.67"
+   ],
+   "answerIndex": 0,
+   "explanation": "ANSI E1.4-3 covers manually operated hoist rigging systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-005",
+   "domain": "P-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers powered hoist systems?",
+   "options": [
+    "ANSI E1.6-1",
+    "ANSI E1.6-2",
+    "ANSI E1.6-3",
+    "ANSI E1.4-3"
+   ],
+   "answerIndex": 0,
+   "explanation": "ANSI E1.6-1 covers powered hoist systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-006",
+   "domain": "M-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers the design, inspection, and maintenance of electric chain hoists?",
+   "options": [
+    "ANSI E1.6-2",
+    "ANSI E1.6-3",
+    "ANSI E1.6-4",
+    "ANSI E1.6-1"
+   ],
+   "answerIndex": 0,
+   "explanation": "ANSI E1.6-2 covers the design, inspection, and maintenance of electric chain hoists. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-007",
+   "domain": "M-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers the selection and use of serially manufactured chain hoists?",
+   "options": [
+    "ANSI E1.6-3",
+    "ANSI E1.6-2",
+    "ANSI E1.6-5",
+    "ANSI E1.67"
+   ],
+   "answerIndex": 0,
+   "explanation": "ANSI E1.6-3 covers the selection and use of serially manufactured chain hoists. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-008",
+   "domain": "I-A",
+   "topic": "Which standard applies",
+   "question": "Which standard covers the design, inspection, and maintenance of portable fixed-speed chain hoist control systems?",
+   "options": [
+    "ANSI E1.6-4",
+    "ANSI E1.6-5",
+    "ANSI E1.6-2",
+    "ANSI E1.6-1"
+   ],
+   "answerIndex": 0,
+   "explanation": "ANSI E1.6-4 covers the design, inspection, and maintenance of portable fixed-speed chain hoist control systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-009",
+   "domain": "I-A",
+   "topic": "Which standard applies",
+   "question": "Which standard covers the selection and use of portable fixed-speed chain hoist control systems?",
+   "options": [
+    "ANSI E1.6-5",
+    "ANSI E1.6-4",
+    "ANSI E1.6-3",
+    "ANSI E1.6-1"
+   ],
+   "answerIndex": 0,
+   "explanation": "ANSI E1.6-5 covers the selection and use of portable fixed-speed chain hoist control systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-010",
+   "domain": "M-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers hand and lever-operated chain hoists?",
+   "options": [
+    "ANSI E1.67",
+    "ANSI E1.6-3",
+    "ANSI E1.4-3",
+    "ASME B30.16"
+   ],
+   "answerIndex": 0,
+   "explanation": "ANSI E1.67 covers hand and lever-operated chain hoists. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-011",
+   "domain": "P-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers loudspeaker enclosures intended for overhead suspension?",
+   "options": [
+    "ANSI E1.8",
+    "ANSI E1.53",
+    "ANSI E1.2",
+    "ANSI E1.21"
+   ],
+   "answerIndex": 0,
+   "explanation": "ANSI E1.8 covers loudspeaker enclosures intended for overhead suspension. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-012",
+   "domain": "P-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers temporary structures for outdoor entertainment events?",
+   "options": [
+    "ANSI E1.21",
+    "ANSI E1.50-1",
+    "ANSI ES1.19",
+    "ANSI E1.2"
+   ],
+   "answerIndex": 0,
+   "explanation": "ANSI E1.21 covers temporary structures for outdoor entertainment events. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-013",
+   "domain": "P-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers fire safety curtain systems?",
+   "options": [
+    "ANSI E1.22",
+    "ANSI E1.4-1",
+    "ANSI E1.71",
+    "ANSI E1.47"
+   ],
+   "answerIndex": 0,
+   "explanation": "ANSI E1.22 covers fire safety curtain systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-014",
+   "domain": "M-A",
+   "topic": "Which standard applies",
+   "question": "Which standard covers personal fall arrest systems on portable structures used in entertainment?",
+   "options": [
+    "ANSI E1.39",
+    "ANSI E1.46",
+    "ANSI E1.1",
+    "ANSI E1.21"
+   ],
+   "answerIndex": 0,
+   "explanation": "ANSI E1.39 covers personal fall arrest systems on portable structures used in entertainment. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-015",
+   "domain": "P-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers performer flying systems?",
+   "options": [
+    "ANSI E1.43",
+    "ANSI E1.6-1",
+    "ANSI E1.42",
+    "ANSI E1.4-3"
+   ],
+   "answerIndex": 0,
+   "explanation": "ANSI E1.43 covers performer flying systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-016",
+   "domain": "I-C",
+   "topic": "Which standard applies",
+   "question": "Which standard covers entertainment rigging system inspections (Level One and Level Two)?",
+   "options": [
+    "ANSI E1.47",
+    "ANSI E1.56",
+    "ANSI E1.6-2",
+    "ANSI E1.4-2"
+   ],
+   "answerIndex": 0,
+   "explanation": "ANSI E1.47 covers entertainment rigging system inspections (Level One and Level Two). Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-017",
+   "domain": "P-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers temporary display system structures, such as LED walls?",
+   "options": [
+    "ANSI E1.50-1",
+    "ANSI E1.21",
+    "ANSI E1.8",
+    "ANSI E1.2"
+   ],
+   "answerIndex": 0,
+   "explanation": "ANSI E1.50-1 covers temporary display system structures, such as LED walls. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-018",
+   "domain": "P-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers rigging support points in venues?",
+   "options": [
+    "ANSI E1.56",
+    "ANSI E1.47",
+    "ANSI E1.4-2",
+    "ASME B30.26"
+   ],
+   "answerIndex": 0,
+   "explanation": "ANSI E1.56 covers rigging support points in venues. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-019",
+   "domain": "P-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers the assembly and use of theatrical boom and base assemblies?",
+   "options": [
+    "ANSI E1.15",
+    "ANSI E1.2",
+    "ANSI E1.53",
+    "ANSI E1.50-1"
+   ],
+   "answerIndex": 0,
+   "explanation": "ANSI E1.15 covers the assembly and use of theatrical boom and base assemblies. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-020",
+   "domain": "P-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers weather preparedness for events?",
+   "options": [
+    "ANSI ES1.7",
+    "ANSI ES1.18",
+    "ANSI E1.21",
+    "ANSI ES1.19"
+   ],
+   "answerIndex": 0,
+   "explanation": "ANSI ES1.7 covers weather preparedness for events. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-021",
+   "domain": "M-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers slings?",
+   "options": [
+    "ASME B30.9",
+    "ASME B30.10",
+    "ASME B30.26",
+    "ASME B30.30"
+   ],
+   "answerIndex": 0,
+   "explanation": "ASME B30.9 covers slings. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-022",
+   "domain": "M-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers hooks?",
+   "options": [
+    "ASME B30.10",
+    "ASME B30.9",
+    "ASME B30.26",
+    "ASME B30.20"
+   ],
+   "answerIndex": 0,
+   "explanation": "ASME B30.10 covers hooks. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-023",
+   "domain": "M-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers rigging hardware such as shackles, eyebolts, and turnbuckles?",
+   "options": [
+    "ASME B30.26",
+    "ASME B30.9",
+    "ASME B30.10",
+    "ASME B30.20"
+   ],
+   "answerIndex": 0,
+   "explanation": "ASME B30.26 covers rigging hardware such as shackles, eyebolts, and turnbuckles. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-024",
+   "domain": "M-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers ropes?",
+   "options": [
+    "ASME B30.30",
+    "ASME B30.9",
+    "ASME B30.26",
+    "ASTM A931"
+   ],
+   "answerIndex": 0,
+   "explanation": "ASME B30.30 covers ropes. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-025",
+   "domain": "M-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers lever hoists?",
+   "options": [
+    "ASME B30.21",
+    "ASME B30.16",
+    "ASME B30.7",
+    "ASME B30.20"
+   ],
+   "answerIndex": 0,
+   "explanation": "ASME B30.21 covers lever hoists. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-026",
+   "domain": "M-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers overhead underhung and stationary hoists?",
+   "options": [
+    "ASME B30.16",
+    "ASME B30.21",
+    "ASME B30.2",
+    "ASME B30.11"
+   ],
+   "answerIndex": 0,
+   "explanation": "ASME B30.16 covers overhead underhung and stationary hoists. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-027",
+   "domain": "M-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers the operation and inspection of below-the-hook lifting devices, such as spreader bars?",
+   "options": [
+    "ASME B30.20",
+    "ASME BTH-1",
+    "ASME B30.26",
+    "ASME B30.9"
+   ],
+   "answerIndex": 0,
+   "explanation": "ASME B30.20 covers the operation and inspection of below-the-hook lifting devices, such as spreader bars. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-028",
+   "domain": "M-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers the structural design of below-the-hook lifting devices?",
+   "options": [
+    "ASME BTH-1",
+    "ASME B30.20",
+    "ASME B30.26",
+    "ASME HST-1"
+   ],
+   "answerIndex": 0,
+   "explanation": "ASME BTH-1 covers the structural design of below-the-hook lifting devices. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-029",
+   "domain": "M-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers winches?",
+   "options": [
+    "ASME B30.7",
+    "ASME B30.21",
+    "ASME B30.16",
+    "ASME B30.2"
+   ],
+   "answerIndex": 0,
+   "explanation": "ASME B30.7 covers winches. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-030",
+   "domain": "M-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers Grade 80 alloy steel chain?",
+   "options": [
+    "ASTM A391",
+    "ASTM A973",
+    "ASTM A413",
+    "ASTM A906"
+   ],
+   "answerIndex": 0,
+   "explanation": "ASTM A391 covers Grade 80 alloy steel chain. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-031",
+   "domain": "M-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers Grade 100 alloy steel chain?",
+   "options": [
+    "ASTM A973",
+    "ASTM A391",
+    "ASTM A413",
+    "ASTM A952"
+   ],
+   "answerIndex": 0,
+   "explanation": "ASTM A973 covers Grade 100 alloy steel chain. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-032",
+   "domain": "M-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers carbon steel chain (not rated for overhead lifting)?",
+   "options": [
+    "ASTM A413",
+    "ASTM A391",
+    "ASTM A973",
+    "ASTM A1023"
+   ],
+   "answerIndex": 0,
+   "explanation": "ASTM A413 covers carbon steel chain (not rated for overhead lifting). Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+  },
+  {
+   "id": "mcr-033",
+   "domain": "M-B",
+   "topic": "Which standard applies",
+   "question": "Which standard covers carbon steel wire ropes for general purposes?",
+   "options": [
+    "ASTM A1023",
+    "ASTM A931",
+    "ASTM A413",
+    "ASTM A391"
+   ],
+   "answerIndex": 0,
+   "explanation": "ASTM A1023 covers carbon steel wire ropes for general purposes. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
   }
  ],
  "lengthen": {
@@ -2816,7 +3271,7 @@
   "card-ibc-ch-31-asce-7-aisc-360-adm-by-reference",
   "card-wrtb-manufacturer-manuals-catalogues-cmco-crosby-kito-crosby-hoist-o-m"
  ],
- "_note_title_recall": "2026-12-11: removed \"what does standard X cover\" recall items (owner request): generic per-standard flashcards and title-matching questions. The Library still lists every standard.",
+ "_note_title_recall": "2026-12-11: removed \"what does standard X cover\" recall items (owner request). Kept the reverse form (\"which standard covers topic Y?\"), which the owner has seen on the exam.",
  "flashcard_add_modules": {
   "card-e1-1-04": [
    "module-2-principles-and-ratings"
