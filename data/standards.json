@@ -557,7 +557,7 @@
       "id": "ansi-e1-6-5",
       "designation": "ANSI E1.6-5",
       "title": "Selection and Use of Portable Fixed Speed Electric Chain Hoist Control Systems in the Entertainment Industry",
-      "edition_status": "E1.6-5-2022 current; verified against E1.6-5-2022 text supplied by user (approved by ANSI BSR 31 October 2022)",
+      "edition_status": "E1.6-5-2022 current; verified against E1.6-5-2022 text supplied by user (approved by ANSI BSR 31 October 2022); compliance lesson and use-phase cards verified clause-by-clause against the published ANSI E1.6-5-2022 text (licensed user copy; extract in research_notes) December 2026",
       "tier": "Core",
       "tier_raw": "Core",
       "etcp_official": false,
@@ -4992,6 +4992,96 @@
       "module_ids": [
         "module-3-plots-structures-and-power"
       ]
+    },
+    {
+      "id": "card-e1-6-5-04",
+      "standard_id": "ansi-e1-6-5",
+      "designation": "ANSI E1.6-5-2022",
+      "front": "When multiple hoist controllers are linked together, what two single-source rules apply?",
+      "tags": [
+        "core",
+        "i-a",
+        "controls",
+        "multi-channel"
+      ],
+      "back": "The **GO/RUN command is sourced from a single operating station**, and a **single power removal device** must safely remove power from **all controllers in the group**.\nNo mixed command paths; the group behaves as one controlled system.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-3-plots-structures-and-power"
+      ]
+    },
+    {
+      "id": "card-e1-6-5-05",
+      "standard_id": "ansi-e1-6-5",
+      "designation": "ANSI E1.6-5-2022",
+      "front": "What does E1.6-5-2022 say about power sizing and the load-demand ceiling?",
+      "tags": [
+        "core",
+        "i-a",
+        "controls",
+        "power"
+      ],
+      "back": "Power must be sized and protected for the **highest current demand during operation — including inrush on motor startup**.\n**Load demand**: the labeled **HP and full load current rating** of a controller — and of each output channel — must **not be exceeded by the total sum of connected hoists** running simultaneously.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-3-plots-structures-and-power"
+      ]
+    },
+    {
+      "id": "card-e1-6-5-06",
+      "standard_id": "ansi-e1-6-5",
+      "designation": "ANSI E1.6-5-2022",
+      "front": "What phase-management and bonding rules apply to a portable hoist control system?",
+      "tags": [
+        "core",
+        "i-a",
+        "controls",
+        "phasing"
+      ],
+      "back": "All motors must **run the same direction for the same control command** — UP draws chain through the sprocket **into the chain container**.\nControllers without phase-reversal equipment require the technician to **safely swap motive-power wires** at a suitable access point.\nEquipment **bonds to ground at the power source**; lifting structures bond to the control gear's grounding lugs per the **local AHJ**.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-3-plots-structures-and-power"
+      ]
+    },
+    {
+      "id": "card-e1-6-5-07",
+      "standard_id": "ansi-e1-6-5",
+      "designation": "ANSI E1.6-5-2022",
+      "front": "What must commissioning verify after each installation, per E1.6-5-2022?",
+      "tags": [
+        "core",
+        "i-a",
+        "controls",
+        "commissioning"
+      ],
+      "back": "Systems are **commissioned after each installation**. At minimum:\n• **Channel assignments** from control station to hoist are **consistent throughout the system**\n• The **power removal device is functional** and places **all connected controllers in a safe state**\nFurther steps come from the installation's risk-management report.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-3-plots-structures-and-power"
+      ]
+    },
+    {
+      "id": "card-e1-6-5-08",
+      "standard_id": "ansi-e1-6-5",
+      "designation": "ANSI E1.6-5-2022",
+      "front": "What is the storage-run interlock, and what inspection cadence applies to frequently moved control gear?",
+      "tags": [
+        "core",
+        "i-a",
+        "controls",
+        "storage"
+      ],
+      "back": "**Storage runs**: while a **local pickle is connected**, it must **prevent all other control devices** from operating that chain hoist — the pickle takes exclusive control.\n**Inspections**: at minimum **annually** or per manufacturer; frequently moved, rental, or stored gear is inspected **before placing it in storage** and **before distribution or use**.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-3-plots-structures-and-power"
+      ]
     }
   ],
   "icoper": {
@@ -7104,6 +7194,96 @@
         "maintenance"
       ],
       "back": "**Controllers** are portable — protected in a **carrying case** or other protective mounting, attachable to truss/structure/wall; labeled by the AHJ or **NRTL-listed**; frames **metal, finished against corrosion**.\n**Preventative maintenance** training covers: tightening fasteners, cleaning contacts/parts/fans/dust grills, **removing corrosion**, paint touch-ups, **label replacement**, and environmental restrictions.\nRepairs run through the **authorized process** — unauthorized work voids the warranty.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-3-plots-structures-and-power"
+      ]
+    },
+    {
+      "id": "card-e1-6-5-04",
+      "standard_id": "ansi-e1-6-5",
+      "designation": "ANSI E1.6-5-2022",
+      "front": "When multiple hoist controllers are linked together, what two single-source rules apply?",
+      "tags": [
+        "core",
+        "i-a",
+        "controls",
+        "multi-channel"
+      ],
+      "back": "The **GO/RUN command is sourced from a single operating station**, and a **single power removal device** must safely remove power from **all controllers in the group**.\nNo mixed command paths; the group behaves as one controlled system.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-3-plots-structures-and-power"
+      ]
+    },
+    {
+      "id": "card-e1-6-5-05",
+      "standard_id": "ansi-e1-6-5",
+      "designation": "ANSI E1.6-5-2022",
+      "front": "What does E1.6-5-2022 say about power sizing and the load-demand ceiling?",
+      "tags": [
+        "core",
+        "i-a",
+        "controls",
+        "power"
+      ],
+      "back": "Power must be sized and protected for the **highest current demand during operation — including inrush on motor startup**.\n**Load demand**: the labeled **HP and full load current rating** of a controller — and of each output channel — must **not be exceeded by the total sum of connected hoists** running simultaneously.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-3-plots-structures-and-power"
+      ]
+    },
+    {
+      "id": "card-e1-6-5-06",
+      "standard_id": "ansi-e1-6-5",
+      "designation": "ANSI E1.6-5-2022",
+      "front": "What phase-management and bonding rules apply to a portable hoist control system?",
+      "tags": [
+        "core",
+        "i-a",
+        "controls",
+        "phasing"
+      ],
+      "back": "All motors must **run the same direction for the same control command** — UP draws chain through the sprocket **into the chain container**.\nControllers without phase-reversal equipment require the technician to **safely swap motive-power wires** at a suitable access point.\nEquipment **bonds to ground at the power source**; lifting structures bond to the control gear's grounding lugs per the **local AHJ**.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-3-plots-structures-and-power"
+      ]
+    },
+    {
+      "id": "card-e1-6-5-07",
+      "standard_id": "ansi-e1-6-5",
+      "designation": "ANSI E1.6-5-2022",
+      "front": "What must commissioning verify after each installation, per E1.6-5-2022?",
+      "tags": [
+        "core",
+        "i-a",
+        "controls",
+        "commissioning"
+      ],
+      "back": "Systems are **commissioned after each installation**. At minimum:\n• **Channel assignments** from control station to hoist are **consistent throughout the system**\n• The **power removal device is functional** and places **all connected controllers in a safe state**\nFurther steps come from the installation's risk-management report.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-3-plots-structures-and-power"
+      ]
+    },
+    {
+      "id": "card-e1-6-5-08",
+      "standard_id": "ansi-e1-6-5",
+      "designation": "ANSI E1.6-5-2022",
+      "front": "What is the storage-run interlock, and what inspection cadence applies to frequently moved control gear?",
+      "tags": [
+        "core",
+        "i-a",
+        "controls",
+        "storage"
+      ],
+      "back": "**Storage runs**: while a **local pickle is connected**, it must **prevent all other control devices** from operating that chain hoist — the pickle takes exclusive control.\n**Inspections**: at minimum **annually** or per manufacturer; frequently moved, rental, or stored gear is inspected **before placing it in storage** and **before distribution or use**.",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
@@ -13202,6 +13382,76 @@
       ],
       "answerIndex": 0,
       "explanation": "Feedback inputs that fault on overload or slack chain must include a bypass method, so the hoist operator can correct the condition safely without compounding the risk."
+    },
+    {
+      "id": "mcx-4961",
+      "domain": "I-A",
+      "topic": "Hoist controls",
+      "question": "Per E1.6-5-2022, what must be checked about a controller's labeled HP and full load current rating?",
+      "options": [
+        "It does not apply to low-voltage pickle control",
+        "Neither the controller nor any output channel may be exceeded by the total sum of connected hoists running simultaneously",
+        "Only the total controller rating matters",
+        "It applies to the heaviest single hoist only"
+      ],
+      "answerIndex": 1,
+      "explanation": "Operators verify that the labeled HP and full load current rating of a controller — and of each output channel — is not exceeded by the total sum of all connected chain hoists intended to operate simultaneously."
+    },
+    {
+      "id": "mcx-4962",
+      "domain": "I-A",
+      "topic": "Hoist controls",
+      "question": "How must the power supply for a portable hoist control system be sized, per E1.6-5-2022?",
+      "options": [
+        "For the highest current demand during operation, including the inrush demand on motor startup",
+        "For the running current only",
+        "For half the connected load",
+        "By the fuse rating of the outlets available"
+      ],
+      "answerIndex": 0,
+      "explanation": "The supply must support the highest current demand during operation — explicitly including the inrush demand when hoist motors start, not just steady-state running current."
+    },
+    {
+      "id": "mcx-4963",
+      "domain": "I-A",
+      "topic": "Hoist controls",
+      "question": "When several hoist controllers are linked into one group, what does E1.6-5-2022 require?",
+      "options": [
+        "Each controller keeps its own e-stop only",
+        "GO/RUN may originate from any station",
+        "Power removal is per-hoist, never group-wide",
+        "GO/RUN from a single operating station, and one power removal device removing power from all controllers in the group"
+      ],
+      "answerIndex": 3,
+      "explanation": "Linked multichannel controllers source their GO/RUN command from a single operating station, and a single power removal device safely removes power from all controllers in the group."
+    },
+    {
+      "id": "mcx-4964",
+      "domain": "I-A",
+      "topic": "Hoist controls",
+      "question": "While a local pickle is connected to a chain hoist for a storage run, what must the connection do?",
+      "options": [
+        "Allow the pickle and console to run together",
+        "Unlock the hoist's overload protection",
+        "Prevent all other control devices from operating that hoist",
+        "Speed up the chain for faster packing"
+      ],
+      "answerIndex": 2,
+      "explanation": "E1.6-5-2022 requires the pickle connection to prevent all other control devices attached to or included with the control system from operating the hoist while the pickle is connected — exclusive control during storage runs."
+    },
+    {
+      "id": "mcx-4965",
+      "domain": "I-A",
+      "topic": "Hoist controls",
+      "question": "How often is a portable control system commissioned, and what is verified at minimum?",
+      "options": [
+        "Only when the operator changes",
+        "After each installation — channel assignments consistent and the power removal device proven across all controllers",
+        "Once a year during the annual inspection",
+        "Only after a mishap or repair"
+      ],
+      "answerIndex": 1,
+      "explanation": "Systems are commissioned after each installation. At minimum the verifications confirm channel assignments are consistent throughout and the power removal device is functional, placing all connected controllers in a safe state."
     }
   ],
   "formulas": {
@@ -14012,6 +14262,45 @@
           "Control connectors carry UP/COMMON/DOWN with GND/PE ground, and are never interchangeable with the hoist power connector",
           "Overload/slack-chain feedback needs a bypass so the operator can correct the condition safely",
           "Preventative maintenance: fasteners, contacts/fans/grills, corrosion, labels — with dated care records and authorized repair only"
+        ]
+      },
+      {
+        "id": "lesson-e65",
+        "domain": "I-A",
+        "module_id": "module-3-plots-structures-and-power",
+        "title": "Selecting and using hoist controls — ANSI E1.6-5-2022",
+        "minutes": 10,
+        "intro": "The use-phase rules for portable fixed-speed hoist controls per ANSI E1.6-5-2022: choosing pickle vs multichannel, powering for inrush, load-demand ceilings, operator positioning, phasing and bonding, commissioning after every install, and the storage-run interlock.",
+        "sections": [
+          {
+            "heading": "Choosing the architecture",
+            "body": "**Local pickle**: one hoist at a time — best for single lifts or removing/returning a hoist to its **storage container (road case)**. Using a pickle inside a multi-hoist operation **shall be subject to risk assessment**.\n**Multi-channel**: runs single hoists independently or multiple hoists simultaneously. When **multiple controllers are linked**, the **GO/RUN command must come from a single operating station**, and a **single power removal device** must safely remove power from **all controllers in the group**."
+          },
+          {
+            "heading": "Sizing power and load demand",
+            "body": "The supply must be **sized and protected for the highest current demand during operation — including the inrush demand on motor startup**.\n**Load demand ceiling**: operators verify the labeled **HP and full load current rating** of a controller is **not exceeded by the total sum of all connected hoists** operating simultaneously — and the same check applies **per output channel**."
+          },
+          {
+            "heading": "Positioning the operator",
+            "body": "Control equipment and power sources stay **easily accessible during operation**.\nThe installer places the control station so the operator is **safe from exposure to all hazards, can view the hazard zone, and observe the load in motion**.\nWhere visual contact with the load is impossible, **spotters shall be used** (with their own communications and view)."
+          },
+          {
+            "heading": "Phasing and bonding",
+            "body": "All motors in a system must **run the same direction for the same command** — **UP** rotates the motor to draw chain through the sprocket **into the chain container**, shortening the lifting section.\nControllers without phase-reversal equipment need the technician to **safely reverse phases by swapping wires** at a suitable point on the motor or mains line — chosen for safe access and the right tooling.\n**Bonding**: all attached equipment bonds to ground **at the power source**; lifting structures bond to the control equipment's grounding lugs in accordance with the local AHJ."
+          },
+          {
+            "heading": "Commissioning, storage, and care",
+            "body": "**Commissioning happens after each installation** — at minimum verify **channel assignments are consistent** throughout the system and the **power removal device is functional**, placing all connected controllers in a safe state.\n**Storage runs**: pickle connections **prevent all other control devices from operating the hoist while the pickle is connected**.\n**Inspections**: at minimum **annually** or per the manufacturer — and equipment that moves, rents, or stores between shows is inspected **before placing it in storage and before distribution or use**.\n**Transport**: controllers are **supported in transit**, wheeled cases **secured**, and dropped or damaged controllers are pulled from service (records kept throughout)."
+          }
+        ],
+        "key_points": [
+          "Pickle = one hoist at a time; in multi-hoist work it is risk-assessed; multichannel runs independents or simultaneous sets",
+          "Linked controllers: one GO/RUN operating station and one power removal device for the whole group",
+          "Power sized for the highest demand including motor-start inrush; controller HP and full-load-current ceilings apply to the SUM of hoists and per channel",
+          "Operator positioned safe from hazards with a view of the hazard zone and the load in motion — spotters where visual contact is impossible",
+          "All motors run the same direction for the same command; UP draws chain into the container",
+          "Commissioning after every installation: channel assignments consistent, power removal proven across all controllers",
+          "Pickle storage connection interlocks every other control device; move-heavy inventory inspected before storage AND before use"
         ]
       }
     ]
