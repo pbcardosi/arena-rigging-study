@@ -6883,7 +6883,7 @@
         "4 feet"
       ],
       "answerIndex": 3,
-      "explanation": "OSHA 1910.28(b)(1) requires fall protection at 4 feet (1.2 m) or more above a lower level in general industry. Construction uses 6 feet (1926.501(b)(1))."
+      "explanation": "OSHA 1910.28(b)(1) requires fall protection at 4 feet (1.2 m) or more above a lower level in general industry. Construction uses 6 feet (1926.501(b)(1)). Source: OSHA 29 CFR 1910.28(b)(1); 1926.501(b)(1)."
     },
     {
       "id": "mcq-031",
@@ -6939,7 +6939,7 @@
         "15%"
       ],
       "answerIndex": 1,
-      "explanation": "ASME B30.10 specifies hook removal if throat opening increase exceeds 5%. OSHA uses 15%."
+      "explanation": "ASME B30.10 specifies hook removal if throat opening increase exceeds 5%. OSHA uses 15%. Source: ASME B30.10 hook removal criteria (5%, not to exceed 1/4 in, or per manufacturer)."
     },
     {
       "id": "mcq-035",
@@ -7037,7 +7037,7 @@
         "10%"
       ],
       "answerIndex": 2,
-      "explanation": "ASME B30.10 specifies hook removal if throat opening increases more than 5%."
+      "explanation": "ASME B30.10 specifies hook removal if throat opening increases more than 5%. Source: ASME B30.10 hook removal criteria (5%, not to exceed 1/4 in, or per manufacturer)."
     },
     {
       "id": "mcq-063",
@@ -7303,7 +7303,7 @@
         "B30.26"
       ],
       "answerIndex": 0,
-      "explanation": "ASME B30.11-2010 is withdrawn. Its requirements are found in the latest B30.17."
+      "explanation": "ASME B30.11-2010 is withdrawn. Its requirements are found in the latest B30.17. Source: ASME B30.11 is withdrawn; its content was incorporated into ASME B30.17."
     },
     {
       "id": "mcq-099",
@@ -7653,7 +7653,7 @@
         "E-stop is for operational stops; LOTO is for servicing with energy isolation"
       ],
       "answerIndex": 3,
-      "explanation": "E-stop (emergency stop) is for immediate operational stops; LOTO (lockout/tagout per 1910.147) is for servicing and maintenance with energy isolation."
+      "explanation": "E-stop (emergency stop) is for immediate operational stops; LOTO (lockout/tagout per 1910.147) is for servicing and maintenance with energy isolation. Source: OSHA 29 CFR 1910.147."
     },
     {
       "id": "mcq-155",
@@ -7975,7 +7975,7 @@
         "Z359"
       ],
       "answerIndex": 1,
-      "explanation": "ANSI E1.46 covers Standard for the Prevention of Falls from Theatrical Stages and Raised Performance Platforms (audience side)."
+      "explanation": "ANSI E1.46 covers Standard for the Prevention of Falls from Theatrical Stages and Raised Performance Platforms (audience side). Source: ANSI E1.46-2018 (R2023) title, ESTA published documents list."
     },
     {
       "id": "mcq-185",
@@ -8003,7 +8003,7 @@
         "1910.132"
       ],
       "answerIndex": 3,
-      "explanation": "OSHA 1910.132 covers general PPE requirements including hazard assessment."
+      "explanation": "OSHA 1910.132 covers general PPE requirements including hazard assessment. Source: OSHA 29 CFR 1910.132."
     },
     {
       "id": "mcq-187",
@@ -8199,7 +8199,7 @@
         "Any single broken wire anywhere in the sling"
       ],
       "answerIndex": 2,
-      "explanation": "OSHA 1910.184 and B30.9 specify removal for ten random broken wires in one lay or five in one strand."
+      "explanation": "OSHA 1910.184 and B30.9 specify removal for ten random broken wires in one lay or five in one strand. Source: OSHA 29 CFR 1910.184(f)(5)(i)."
     },
     {
       "id": "mcx-1005",
@@ -8437,7 +8437,7 @@
         "E-stop isolates energy during servicing or maintenance; LOTO is for immediate operational stops"
       ],
       "answerIndex": 2,
-      "explanation": "Per OSHA 1910.147, LOTO isolates energy during servicing. E-stop is for operational hazard stops. Conflating them is an exam trap."
+      "explanation": "Per OSHA 1910.147, LOTO isolates energy during servicing. E-stop is for operational hazard stops. Conflating them is an exam trap. Source: OSHA 29 CFR 1910.147."
     },
     {
       "id": "mcx-1023",
@@ -8661,7 +8661,7 @@
         "20 feet (6.1 m) above a lower level"
       ],
       "answerIndex": 1,
-      "explanation": "OSHA 1910.28(b)(1) requires fall protection for general industry at 4 feet or more above a lower level."
+      "explanation": "OSHA 1910.28(b)(1) requires fall protection for general industry at 4 feet or more above a lower level. Source: OSHA 29 CFR 1910.28(b)(1)."
     },
     {
       "id": "mcx-1042",
@@ -8675,7 +8675,7 @@
         "15 feet (4.6 m) above a lower level"
       ],
       "answerIndex": 0,
-      "explanation": "OSHA 1926.501 requires fall protection for construction at 6 feet or more above a lower level."
+      "explanation": "OSHA 1926.501 requires fall protection for construction at 6 feet or more above a lower level. Source: OSHA 29 CFR 1926.501(b)(1)."
     },
     {
       "id": "mcx-1043",
@@ -8787,7 +8787,7 @@
         "Perform a hazard assessment of the workplace to identify hazards requiring PPE"
       ],
       "answerIndex": 3,
-      "explanation": "OSHA 1910.132(d): employer performs a workplace hazard assessment to determine if PPE is required."
+      "explanation": "OSHA 1910.132(d): employer performs a workplace hazard assessment to determine if PPE is required. Source: OSHA 29 CFR 1910.132(d)."
     },
     {
       "id": "mcx-1051",
@@ -10047,7 +10047,7 @@
         "Article 518 governs; Article 525 is for fairs only"
       ],
       "answerIndex": 1,
-      "explanation": "Portable wiring for carnivals, circuses, fairs, and similar events is installed per Article 525, not Article 590 (construction temporary wiring). Trade shows follow Article 518. Article 525 is more stringent than job-site temporary wiring because the public is in contact with equipment."
+      "explanation": "Portable wiring for carnivals, circuses, fairs, and similar events is installed per Article 525, not Article 590 (construction temporary wiring). Trade shows follow Article 518. Article 525 is more stringent than job-site temporary wiring because the public is in contact with equipment. Source: NEC 525.1 and 525.3; Article 590 points carnival, circus, and fair installations to Article 525."
     },
     {
       "id": "mcx-4104",
@@ -10117,7 +10117,7 @@
         "Any height, but only for ladders and stairs"
       ],
       "answerIndex": 1,
-      "explanation": "1910.28(b)(1)(i): employees exposed to falls of 4 feet (1.2 m) or more above a lower level must be protected. Construction uses 6 feet (1926.501(b)(1))."
+      "explanation": "1910.28(b)(1)(i): employees exposed to falls of 4 feet (1.2 m) or more above a lower level must be protected. Construction uses 6 feet (1926.501(b)(1)). Source: OSHA 29 CFR 1910.28(b)(1)(i)."
     },
     {
       "id": "mcx-4302",
@@ -10131,7 +10131,7 @@
         "Any height above the ground or floor"
       ],
       "answerIndex": 0,
-      "explanation": "1926.501(b)(1): construction employees exposed to falls of 6 feet (1.8 m) or more must be protected. General industry's trigger is 4 feet (1910.28(b)(1)(i))."
+      "explanation": "1926.501(b)(1): construction employees exposed to falls of 6 feet (1.8 m) or more must be protected. General industry's trigger is 4 feet (1910.28(b)(1)(i)). Source: OSHA 29 CFR 1926.501(b)(1)."
     },
     {
       "id": "mcx-4303",
@@ -10145,7 +10145,7 @@
         "1,800 pounds (8 kN)"
       ],
       "answerIndex": 3,
-      "explanation": "1926.502(d)(16)(ii) (and 1910.140(c)): limit maximum arresting force to 1,800 pounds (8 kN) with a body harness. 5,000 lb is the anchorage rating; 900 lb (4 kN) is the stricter ANSI E1.39 limit for portable entertainment structures - a classic contrast."
+      "explanation": "1926.502(d)(16)(ii) (and 1910.140(c)): limit maximum arresting force to 1,800 pounds (8 kN) with a body harness. 5,000 lb is the anchorage rating; 900 lb (4 kN) is the stricter ANSI E1.39 limit for portable entertainment structures - a classic contrast. Source: OSHA 29 CFR 1926.502(d)(16)(ii); 1910.140."
     },
     {
       "id": "mcx-4304",
@@ -10159,7 +10159,7 @@
         "1,800 pounds (8 kN) per employee attached"
       ],
       "answerIndex": 2,
-      "explanation": "1910.140(c)(15) and 1926.502(d)(16)(i): D-rings, snaphooks, and anchorage points are rated for 5,000 pounds (22.2 kN) per employee attached; engineered anchorages by a qualified person require a safety factor of at least two."
+      "explanation": "1910.140(c)(15) and 1926.502(d)(16)(i): D-rings, snaphooks, and anchorage points are rated for 5,000 pounds (22.2 kN) per employee attached; engineered anchorages by a qualified person require a safety factor of at least two. Source: OSHA 29 CFR 1926.502(d)(15); 1910.140."
     },
     {
       "id": "mcx-4305",
@@ -10173,7 +10173,7 @@
         "Cannot free fall more than 12 feet (3.7 m) with lanyard stretch"
       ],
       "answerIndex": 1,
-      "explanation": "1926.502(d)(16)(iii): free fall more than 6 feet (1.8 m) or contact with a lower level is prohibited."
+      "explanation": "1926.502(d)(16)(iii): free fall more than 6 feet (1.8 m) or contact with a lower level is prohibited. Source: OSHA 29 CFR 1926.502(d)(16)(iii)."
     },
     {
       "id": "mcx-4306",
@@ -10187,7 +10187,7 @@
         "Two randomly distributed broken wires in six rope diameters"
       ],
       "answerIndex": 0,
-      "explanation": "1910.184(f)(5)(i). The 6/3 counts belong to crane running ropes under 1926.1413(a)(2)(ii)(A), and 2-in-6-diameters belongs to rotation-resistant crane rope - don't mix them."
+      "explanation": "1910.184(f)(5)(i). The 6/3 counts belong to crane running ropes under 1926.1413(a)(2)(ii)(A), and 2-in-6-diameters belongs to rotation-resistant crane rope - don't mix them. Source: OSHA 29 CFR 1910.184(f)(5)(i)."
     },
     {
       "id": "mcx-4307",
@@ -10201,7 +10201,7 @@
         "One-third of the original outside wire diameter"
       ],
       "answerIndex": 3,
-      "explanation": "1910.184(f)(5)(ii): wear or scraping of one-third the original diameter of outside individual wires. The 10 percent rule appears in 1926.251(c)(4)(iv) for broken-wire count over an 8-diameter length, not wear."
+      "explanation": "1910.184(f)(5)(ii): wear or scraping of one-third the original diameter of outside individual wires. The 10 percent rule appears in 1926.251(c)(4)(iv) for broken-wire count over an 8-diameter length, not wear. Source: OSHA 29 CFR 1910.184(f)(5)(ii)."
     },
     {
       "id": "mcx-4308",
@@ -10215,7 +10215,7 @@
         "A destructive test of a sample sling to failure"
       ],
       "answerIndex": 2,
-      "explanation": "1910.184(b) definitions: proof test is a nondestructive tension test applied to verify construction and workmanship; rated capacity/WLL is the maximum load allowed."
+      "explanation": "1910.184(b) definitions: proof test is a nondestructive tension test applied to verify construction and workmanship; rated capacity/WLL is the maximum load allowed. Source: OSHA 29 CFR 1910.184(b)."
     },
     {
       "id": "mcx-4309",
@@ -10229,7 +10229,7 @@
         "Two randomly distributed broken wires appear in six rope diameters"
       ],
       "answerIndex": 1,
-      "explanation": "1926.1413(a)(2)(ii)(A)(1) covers running wire ropes: six randomly distributed broken wires in one lay or three in one strand in one lay. The 10/5 counts are slings (1910.184); 2-in-6 and 4-in-30 are rotation-resistant crane rope."
+      "explanation": "1926.1413(a)(2)(ii)(A)(1) covers running wire ropes: six randomly distributed broken wires in one lay or three in one strand in one lay. The 10/5 counts are slings (1910.184); 2-in-6 and 4-in-30 are rotation-resistant crane rope. Source: OSHA 29 CFR 1926.1413(a)(2)(ii)(A)(1)."
     },
     {
       "id": "mcx-4310",
@@ -10243,7 +10243,7 @@
         "Two randomly distributed broken wires in six rope diameters or four in 30 rope diameters"
       ],
       "answerIndex": 3,
-      "explanation": "Rotation-resistant rope gets a tighter count: two in six rope diameters or four in 30 rope diameters, because a broken wire in this construction is structurally more significant."
+      "explanation": "Rotation-resistant rope gets a tighter count: two in six rope diameters or four in 30 rope diameters, because a broken wire in this construction is structurally more significant. Source: OSHA 29 CFR 1926.1413(a)(2)(ii)(A)(2)."
     },
     {
       "id": "mcx-4311",
@@ -10257,7 +10257,7 @@
         "By a knot, if backed up with two wire rope clips"
       ],
       "answerIndex": 2,
-      "explanation": "1926.251(c)(4)(iii): eyes in wire rope bridles, slings, or bull wires shall not be formed by wire rope clips or knots."
+      "explanation": "1926.251(c)(4)(iii): eyes in wire rope bridles, slings, or bull wires shall not be formed by wire rope clips or knots. Source: OSHA 29 CFR 1926.251(c)(4)(iii)."
     },
     {
       "id": "mcx-4312",
@@ -10271,7 +10271,7 @@
         "Wear reaches one-third of the outside wire diameter"
       ],
       "answerIndex": 1,
-      "explanation": "The eight-diameter / 10 percent rule is 1926.251's own criterion for rigging rope - distinct from 1910.184's sling counts and 1926.1413's crane-rope counts."
+      "explanation": "The eight-diameter / 10 percent rule is 1926.251's own criterion for rigging rope - distinct from 1910.184's sling counts and 1926.1413's crane-rope counts. Source: OSHA 29 CFR 1926.251(c)(4)(iv)."
     },
     {
       "id": "mcx-4313",
@@ -10285,7 +10285,7 @@
         "The vendor who installed the equipment and knows its energy sources"
       ],
       "answerIndex": 0,
-      "explanation": "1910.147(b) defines authorized employee exactly that way - and adds that an affected employee becomes authorized when their duties include performing servicing or maintenance."
+      "explanation": "1910.147(b) defines authorized employee exactly that way - and adds that an affected employee becomes authorized when their duties include performing servicing or maintenance. Source: OSHA 29 CFR 1910.147(b)."
     },
     {
       "id": "mcx-4314",
@@ -10299,7 +10299,7 @@
         "Energy control procedures, employee training, and periodic inspections"
       ],
       "answerIndex": 3,
-      "explanation": "The employer shall establish a program consisting of energy control procedures, employee training and periodic inspections to ensure machines are isolated before servicing or maintenance."
+      "explanation": "The employer shall establish a program consisting of energy control procedures, employee training and periodic inspections to ensure machines are isolated before servicing or maintenance. Source: OSHA 29 CFR 1910.147(c)(1)."
     },
     {
       "id": "mcx-4315",
@@ -10313,7 +10313,7 @@
         "Delegate PPE selection to the venue, since it controls the work site"
       ],
       "answerIndex": 2,
-      "explanation": "1910.132(d)(1): the employer assesses the workplace; if PPE is required, the employer selects it, communicates the choice, and requires use."
+      "explanation": "1910.132(d)(1): the employer assesses the workplace; if PPE is required, the employer selects it, communicates the choice, and requires use. Source: OSHA 29 CFR 1910.132(d)(1)."
     },
     {
       "id": "mcx-4316",
@@ -10327,7 +10327,7 @@
         "Both: ten in one lay or five in one strand"
       ],
       "answerIndex": 1,
-      "explanation": "Different rules have different counts: slings under 1910.184(f)(5)(i); crane running rope under 1926.1413(a)(2)(ii)(A)(1); rotation-resistant rope even tighter (2-in-6 / 4-in-30). Identify the equipment, then the paragraph."
+      "explanation": "Different rules have different counts: slings under 1910.184(f)(5)(i); crane running rope under 1926.1413(a)(2)(ii)(A)(1); rotation-resistant rope even tighter (2-in-6 / 4-in-30). Identify the equipment, then the paragraph. Source: OSHA 29 CFR 1910.184(f)(5)(i); 1926.1413(a)(2)(ii)(A)."
     },
     {
       "id": "mcx-4401",
@@ -10803,7 +10803,7 @@
         "ANSI/ASSE Z359"
       ],
       "answerIndex": 0,
-      "explanation": "OSHA CPL 03-00-025 (2023) is the National Emphasis Program - Falls, which targets fall hazards across industries. 1926.251 is rigging equipment, 1910.132 is PPE, and Z359 is an ANSI fall protection standard, not an OSHA directive."
+      "explanation": "OSHA CPL 03-00-025 (2023) is the National Emphasis Program - Falls, which targets fall hazards across industries. 1926.251 is rigging equipment, 1910.132 is PPE, and Z359 is an ANSI fall protection standard, not an OSHA directive. Source: OSHA directive CPL 03-00-025, National Emphasis Program - Falls (2023)."
     },
     {
       "id": "mcx-4802",
