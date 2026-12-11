@@ -2388,7 +2388,7 @@
     "ANSI ES1.19"
    ],
    "answerIndex": 0,
-   "explanation": "ANSI ES1.7 covers weather preparedness for events. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+   "explanation": "ANSI ES1.7 covers weather preparedness for events. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI ES1.7-2021, Event Safety Requirements - Weather Preparedness."
   },
   {
    "id": "mcr-021",
@@ -5011,7 +5011,26 @@
   "mcq-062": "Source: ASME B30.10 hook removal criteria (5%, not to exceed 1/4 in, or per manufacturer).",
   "mcq-097": "Source: ASME B30.11 is withdrawn; its content was incorporated into ASME B30.17.",
   "mcq-184": "Source: ANSI E1.46-2018 (R2023) title, ESTA published documents list.",
-  "mcx-4103": "Source: NEC 525.1 and 525.3; Article 590 points carnival, circus, and fair installations to Article 525."
+  "mcx-4103": "Source: NEC 525.1 and 525.3; Article 590 points carnival, circus, and fair installations to Article 525.",
+  "mcx-4001": "Source: ANSI E1.28-2022 §3.1–3.3, §4.2.1–4.2.3.",
+  "mcx-4002": "Source: ANSI E1.28-2022 §4.1.1.",
+  "mcx-4003": "Source: ANSI E1.28-2022 §4.1.2.",
+  "mcx-4004": "Source: ANSI E1.28-2022 §5.1.1.",
+  "mcx-4005": "Source: ANSI E1.28-2022 §6.1.3.",
+  "mcx-4006": "Source: ANSI E1.66-2026 §3.5.1–3.5.1.2.",
+  "mcx-4007": "Source: ANSI E1.66-2026 §3.1, §3.6.",
+  "mcx-4008": "Source: ANSI E1.66-2026 §3.7.1.",
+  "mcx-4009": "Source: ANSI E1.66-2026 §6.3, §6.4.",
+  "mcx-4010": "Source: ANSI E1.66-2026 §3.8.1.1–3.8.1.2.1.",
+  "mcx-4401": "Source: ANSI ES1.7-2021 §3.2.",
+  "mcx-4402": "Source: ANSI ES1.7-2021 §6.",
+  "mcx-4403": "Source: ANSI ES1.7-2021 §8.2.2.",
+  "mcx-4404": "Source: ANSI ES1.7-2021 §6.2.1.2.",
+  "mcx-4405": "Source: ANSI ES1.7-2021 §4.1.",
+  "mcx-4406": "Source: ANSI ES1.7-2021 §5.4.",
+  "mcx-4407": "Source: ANSI ES1.7-2021 §5.2.1.",
+  "mcx-4408": "Source: ANSI ES1.7-2021 §8.2.1.",
+  "mcx-4409": "Source: ANSI ES1.7-2021 §9.1, §9.2."
  },
  "_note_verification": "2026-12-11: questions checked against the owner's copies of 20 ANSI E1 standards and the ETCP Candidate Handbook; \"cite\" appends the supporting section to each explanation.",
  "tweak": [

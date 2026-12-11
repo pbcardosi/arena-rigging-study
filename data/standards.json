@@ -9879,7 +9879,7 @@
         "Type 2, about 100 sq ft; area does not change with type"
       ],
       "answerIndex": 0,
-      "explanation": "E1.28 types: Type 1 up to 80 ft, Type 2 from 80 to 150 ft, Type 3 over 150 ft. Planning area per spot and operator is about 48, 66, and 100 sq ft for Types 1, 2, and 3 respectively, adjusted up when the stage is brightly lit."
+      "explanation": "E1.28 types: Type 1 up to 80 ft, Type 2 from 80 to 150 ft, Type 3 over 150 ft. Planning area per spot and operator is about 48, 66, and 100 sq ft for Types 1, 2, and 3 respectively, adjusted up when the stage is brightly lit. Source: ANSI E1.28-2022 §3.1–3.3, §4.2.1–4.2.3."
     },
     {
       "id": "mcx-4002",
@@ -9893,7 +9893,7 @@
         "30 to 55 degrees"
       ],
       "answerIndex": 3,
-      "explanation": "E1.28 tilt guidance: arenas 30 to 55 degrees down; theatres and similar venues 25 to 55 degrees. Steeper or shallower angles are allowed when needed, with advice from a qualified lighting specialist."
+      "explanation": "E1.28 tilt guidance: arenas 30 to 55 degrees down; theatres and similar venues 25 to 55 degrees. Steeper or shallower angles are allowed when needed, with advice from a qualified lighting specialist. Source: ANSI E1.28-2022 §4.1.1."
     },
     {
       "id": "mcx-4003",
@@ -9907,7 +9907,7 @@
         "45 degrees, centered on the stage"
       ],
       "answerIndex": 2,
-      "explanation": "E1.28 requires a minimum 135 degree pan for arenas and similar venues, or as necessary to include the entire performance space, whichever is greater. In theatres, the beam should simply reach from one side of the stage to the other unobstructed."
+      "explanation": "E1.28 requires a minimum 135 degree pan for arenas and similar venues, or as necessary to include the entire performance space, whichever is greater. In theatres, the beam should simply reach from one side of the stage to the other unobstructed. Source: ANSI E1.28-2022 §4.1.2."
     },
     {
       "id": "mcx-4004",
@@ -9921,7 +9921,7 @@
         "25 psf distributed only"
       ],
       "answerIndex": 1,
-      "explanation": "E1.28 structural guidance: live load at least 50 psf (244 kg/m2) over the entire floor, and a point load of 2,000 lb within a 1 sq ft area. Point loads need not be considered concurrently with the distributed live load. (100 psf is the E1.66 temporary-platform figure, a common distractor.)"
+      "explanation": "E1.28 structural guidance: live load at least 50 psf (244 kg/m2) over the entire floor, and a point load of 2,000 lb within a 1 sq ft area. Point loads need not be considered concurrently with the distributed live load. (100 psf is the E1.66 temporary-platform figure, a common distractor.) Source: ANSI E1.28-2022 §5.1.1."
     },
     {
       "id": "mcx-4005",
@@ -9935,7 +9935,7 @@
         "60 A, 480 V three-phase, hardwired"
       ],
       "answerIndex": 0,
-      "explanation": "E1.28 power guidance by type: Type 1 gets a dedicated 120 V 20 A circuit (NEMA 5-20 or L5-20), Type 2 gets 208/240 V 20 A (L6-20), Type 3 gets 208/240 V 30 A (L6-30). Types 2 and 3 also allow an optional 120 V 20 A circuit."
+      "explanation": "E1.28 power guidance by type: Type 1 gets a dedicated 120 V 20 A circuit (NEMA 5-20 or L5-20), Type 2 gets 208/240 V 20 A (L6-20), Type 3 gets 208/240 V 30 A (L6-30). Types 2 and 3 also allow an optional 120 V 20 A circuit. Source: ANSI E1.28-2022 §6.1.3."
     },
     {
       "id": "mcx-4006",
@@ -9949,7 +9949,7 @@
         "100 pounds per square foot over the entire platform surface"
       ],
       "answerIndex": 3,
-      "explanation": "E1.66-2026 section 3.5.1.2 requires temporary followspot platforms to be designed for an allowable capacity of not less than 100 psf for the entire platform surface, and such platforms are restricted- or controlled-access only, never public access."
+      "explanation": "E1.66-2026 section 3.5.1.2 requires temporary followspot platforms to be designed for an allowable capacity of not less than 100 psf for the entire platform surface, and such platforms are restricted- or controlled-access only, never public access. Source: ANSI E1.66-2026 §3.5.1–3.5.1.2."
     },
     {
       "id": "mcx-4007",
@@ -9963,7 +9963,7 @@
         "Designed and built by the venue electrician alone"
       ],
       "answerIndex": 2,
-      "explanation": "E1.66-2026 section 3.1 requires temporary followspot positions be designed by qualified persons and evaluated by a registered design professional for structural capacity and suitability. Anchorage systems are further designed by a registered design professional and implemented by a competent person."
+      "explanation": "E1.66-2026 section 3.1 requires temporary followspot positions be designed by qualified persons and evaluated by a registered design professional for structural capacity and suitability. Anchorage systems are further designed by a registered design professional and implemented by a competent person. Source: ANSI E1.66-2026 §3.1, §3.6."
     },
     {
       "id": "mcx-4008",
@@ -9977,7 +9977,7 @@
         "To carry whichever load is larger at any moment"
       ],
       "answerIndex": 1,
-      "explanation": "E1.66-2026 section 3.7.1 states that where fall arrest anchorages are also used for equipment restraint, the anchorage shall be designed for the fall arrest load and the equipment restraining load applied simultaneously."
+      "explanation": "E1.66-2026 section 3.7.1 states that where fall arrest anchorages are also used for equipment restraint, the anchorage shall be designed for the fall arrest load and the equipment restraining load applied simultaneously. Source: ANSI E1.66-2026 §3.7.1."
     },
     {
       "id": "mcx-4009",
@@ -9991,7 +9991,7 @@
         "Operations continue under an approved wet-weather plan"
       ],
       "answerIndex": 0,
-      "explanation": "E1.66-2026 section 6.3 requires outdoor followspot positions to be evacuated when the threat of lightning or thunderstorms exists. The OMP must also define triggers for de-energizing the position's power supply."
+      "explanation": "E1.66-2026 section 6.3 requires outdoor followspot positions to be evacuated when the threat of lightning or thunderstorms exists. The OMP must also define triggers for de-energizing the position's power supply. Source: ANSI E1.66-2026 §6.3, §6.4."
     },
     {
       "id": "mcx-4010",
@@ -10005,7 +10005,7 @@
         "Stair access only; ladders are not permitted"
       ],
       "answerIndex": 2,
-      "explanation": "E1.66-2026 section 3.8 requires PFAS with all vertical access systems. Wire rope ladder access is permitted only when the ladder conforms to ANSI E1.1. Stair access is also permitted with OSHA-conforming treads, rise, run, and railings."
+      "explanation": "E1.66-2026 section 3.8 requires PFAS with all vertical access systems. Wire rope ladder access is permitted only when the ladder conforms to ANSI E1.1. Stair access is also permitted with OSHA-conforming treads, rise, run, and railings. Source: ANSI E1.66-2026 §3.8.1.1–3.8.1.2.1."
     },
     {
       "id": "mcx-4101",
@@ -10341,7 +10341,7 @@
         "Whatever the promoter chooses"
       ],
       "answerIndex": 0,
-      "explanation": "ES1.7 section 3.2: the site climate profile gathers history of winds, temperatures, precipitation, and lightning within an event radius of not less than 8 miles."
+      "explanation": "ES1.7 section 3.2: the site climate profile gathers history of winds, temperatures, precipitation, and lightning within an event radius of not less than 8 miles. Source: ANSI ES1.7-2021 §3.2."
     },
     {
       "id": "mcx-4402",
@@ -10355,7 +10355,7 @@
         "Professional meteorologists only"
       ],
       "answerIndex": 3,
-      "explanation": "ES1.7 section 6: weather forecasting and on-site monitoring are required, and monitoring data used for forecasting shall only be assessed by professional meteorologists."
+      "explanation": "ES1.7 section 6: weather forecasting and on-site monitoring are required, and monitoring data used for forecasting shall only be assessed by professional meteorologists. Source: ANSI ES1.7-2021 §6."
     },
     {
       "id": "mcx-4403",
@@ -10369,7 +10369,7 @@
         "10 minutes have passed and the stage manager approves"
       ],
       "answerIndex": 2,
-      "explanation": "ES1.7 8.2.2: resume only after 30 minutes with no new strikes within the alert radius, or upon a professional meteorologist using NOAA's Lightning Safety Toolkit guidance."
+      "explanation": "ES1.7 8.2.2: resume only after 30 minutes with no new strikes within the alert radius, or upon a professional meteorologist using NOAA's Lightning Safety Toolkit guidance. Source: ANSI ES1.7-2021 §8.2.2."
     },
     {
       "id": "mcx-4404",
@@ -10383,7 +10383,7 @@
         "At the nearest roof edge regardless of obstructions"
       ],
       "answerIndex": 1,
-      "explanation": "ES1.7 6.2.1.2 requires anemometers be placed per ANSI E1.21 (current edition); without production structures, per the manufacturer or a qualified person."
+      "explanation": "ES1.7 6.2.1.2 requires anemometers be placed per ANSI E1.21 (current edition); without production structures, per the manufacturer or a qualified person. Source: ANSI ES1.7-2021 §6.2.1.2."
     },
     {
       "id": "mcx-4405",
@@ -10397,7 +10397,7 @@
         "The local fire marshal, who must be on site for any outdoor event"
       ],
       "answerIndex": 0,
-      "explanation": "ES1.7 4.1: the organizational structure shall clearly identify the individual(s) responsible for weather response decisions, with defined roles in the decision process. Life safety is the highest priority."
+      "explanation": "ES1.7 4.1: the organizational structure shall clearly identify the individual(s) responsible for weather response decisions, with defined roles in the decision process. Life safety is the highest priority. Source: ANSI ES1.7-2021 §4.1."
     },
     {
       "id": "mcx-4406",
@@ -10411,7 +10411,7 @@
         "Security and crowd management personnel"
       ],
       "answerIndex": 3,
-      "explanation": "5.4: security and crowd management personnel shall be notified prior to public notification, yet the sequence must never delay public communication of the hazard."
+      "explanation": "5.4: security and crowd management personnel shall be notified prior to public notification, yet the sequence must never delay public communication of the hazard. Source: ANSI ES1.7-2021 §5.4."
     },
     {
       "id": "mcx-4407",
@@ -10425,7 +10425,7 @@
         "When the event lasts under one hour and has a single stage and a single radio channel"
       ],
       "answerIndex": 2,
-      "explanation": "5.2.1 exception: redundancy drops away only where all event participants are within earshot and emergency communication can be quickly and reliably delivered by unaided voice."
+      "explanation": "5.2.1 exception: redundancy drops away only where all event participants are within earshot and emergency communication can be quickly and reliably delivered by unaided voice. Source: ANSI ES1.7-2021 §5.2.1."
     },
     {
       "id": "mcx-4408",
@@ -10439,7 +10439,7 @@
         "The rigging crew re-inspects the roof and agrees to resume"
       ],
       "answerIndex": 1,
-      "explanation": "8.2.1: wind speeds must sit below the triggering thresholds for not less than thirty minutes, or a professional meteorologist approves resumption."
+      "explanation": "8.2.1: wind speeds must sit below the triggering thresholds for not less than thirty minutes, or a professional meteorologist approves resumption. Source: ANSI ES1.7-2021 §8.2.1."
     },
     {
       "id": "mcx-4409",
@@ -10453,7 +10453,7 @@
         "Using the relative humidity reading alone"
       ],
       "answerIndex": 0,
-      "explanation": "ES1.7 section 9: heatstroke and dehydration risks shall be evaluated using the WBGT (wet bulb globe temperature) hazard table in Annex C."
+      "explanation": "ES1.7 section 9: heatstroke and dehydration risks shall be evaluated using the WBGT (wet bulb globe temperature) hazard table in Annex C. Source: ANSI ES1.7-2021 §9.1, §9.2."
     },
     {
       "id": "mcx-4501",
@@ -12959,7 +12959,7 @@
         "ANSI ES1.7"
       ],
       "answerIndex": 3,
-      "explanation": "ANSI ES1.7 covers weather preparedness for events. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+      "explanation": "ANSI ES1.7 covers weather preparedness for events. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI ES1.7-2021, Event Safety Requirements - Weather Preparedness."
     },
     {
       "id": "mcr-021",
