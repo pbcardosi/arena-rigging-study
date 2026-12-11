@@ -14381,6 +14381,11 @@
           "Use: single climber only — tag reads \"one person only – 310 lbs (140 kg) max\"; max climb 50 ft (15.2 m); retractable Z359 lifeline adjacent",
           "Inspection (before each install): broken wires, excessive kinking, button-stop/swage slippage, cracked or bent rungs, sharp rung edges — any fail = out of service until replaced",
           "OSHA ties: 1910.132 PPE; 1926.501 fall protection duty; 1926.251 rigging equipment; CPL 03-00-025 NEP competent-person oversight"
+        ],
+        "outline_refs": [
+          "3.A.1.b (ladders)",
+          "3.A.1.d (fall protection)",
+          "1.B.1.k (fall protection and rescue design)"
         ]
       },
       {
@@ -14419,6 +14424,11 @@
           "Counterweights rest on a flat stable surface, never bearing on bolts/nuts; spreaders keep rods from spreading so weights cannot fall out",
           "Lines plumb at the arbor attachments; tension blocks adjust without tools and get no lubrication unless designed for it; arbor travel limited to design intent",
           "All new systems shall have a loading bridge (low-trim access); OSHA railings + toe plates at least 4 in (10 cm); users trained by a qualified person"
+        ],
+        "outline_refs": [
+          "3.B.1.c (chain hoist)",
+          "2.C.2 (control system and hoist operation)",
+          "2.C.1.e (lifting/lowering zone)"
         ]
       },
       {
@@ -14458,6 +14468,10 @@
           "Turnbuckles in-line only; no part swapped for common hardware; fasteners self-locking with equivalent-grade nuts/washers",
           "Audio: carry handles are not rigging points unless the manufacturer designed, tested, and documented them; set-screw-only display suspension needs a safety line",
           "Inspections: initial at install + before first use + 1 year; regular per E1.47 chart, at least every 5 years; results documented and retained by the owner; hardware per ASME B30.26"
+        ],
+        "outline_refs": [
+          "2.B.1.c (attach to overhead structure)",
+          "3.B.1.b (support structures)"
         ]
       },
       {
@@ -14497,6 +14511,10 @@
           "Fleet angle: 2° grooved drum, 1-1/2° smooth drum",
           "Inspection annually (or more, per qualified person); tests after installation, mishap, repair, or modification; failure = fix and retest before return to service",
           "Manuals state limits of use; labeling per ANSI Z535; hardware permanently marked"
+        ],
+        "outline_refs": [
+          "3.B.1.c-d (chain hoist, other lifting devices)",
+          "2.C (lifting/lowering operations)"
         ]
       },
       {
@@ -14536,6 +14554,11 @@
           "Three limits: normal (hard), software (soft), ultimate (over-travel backup); power failure drives a category 0 stop",
           "Tests: static ≥ 1× WLL; dynamic ≥ 1× WLL at min/max rated speed and acceleration; e-stop both directions at max speed; each securing device tested independently",
           "Annual inspection; failure = fix and retest; reports signed; maintenance recorded in a system log"
+        ],
+        "outline_refs": [
+          "2.A.2 (powered system requirements)",
+          "2.C.2 (control system and hoist)",
+          "3.B.1.c (chain hoist)"
         ]
       },
       {
@@ -14579,6 +14602,10 @@
           "Service classes: Severe (abnormal environments), Normal (>25 days/year), Standby (≤25 days/year), Rental (irregular), Out of Service (≥1 year, tagged with serial + date)",
           "Frequent inspections (competent person): weekly-monthly Severe, monthly Normal, 3-monthly Standby, before each rental",
           "Periodic inspections (qualified person): 3-monthly Severe, yearly Normal/Standby/Rental — records kept 36 months after removal from service"
+        ],
+        "outline_refs": [
+          "3.B.1.c (chain hoist)",
+          "2.B.1.b (inspect assembled hardware)"
         ]
       },
       {
@@ -14618,6 +14645,10 @@
           "Control connectors carry UP/COMMON/DOWN with GND/PE ground, and are never interchangeable with the hoist power connector",
           "Overload/slack-chain feedback needs a bypass so the operator can correct the condition safely",
           "Preventative maintenance: fasteners, contacts/fans/grills, corrosion, labels — with dated care records and authorized repair only"
+        ],
+        "outline_refs": [
+          "2.C.2 (confirm control system operation)",
+          "2.A.2 (powered system requirements)"
         ]
       },
       {
@@ -14657,6 +14688,10 @@
           "All motors run the same direction for the same command; UP draws chain into the container",
           "Commissioning after every installation: channel assignments consistent, power removal proven across all controllers",
           "Pickle storage connection interlocks every other control device; move-heavy inventory inspected before storage AND before use"
+        ],
+        "outline_refs": [
+          "2.A.1.d (communication procedures)",
+          "2.C.2 (control system and hoist)"
         ]
       },
       {
@@ -14692,6 +14727,11 @@
           "Four repeats per configuration, results within 10% of mean (else three more repeats), and the lowest value in the series is the design value",
           "Any design change affecting WLL forces a new enclosure test",
           "Markings last at least a ten-year cycle; every structural load-path component traceable by serial/batch/lot"
+        ],
+        "outline_refs": [
+          "3.B.1.a (trusses)",
+          "3.B.1.b (support structures)",
+          "2.B.3.a (inanimate objects)"
         ]
       },
       {
@@ -14731,6 +14771,10 @@
           "Roofs carry a minimum superimposed live load of 5 psf across the whole area — never combined with the design payload",
           "Erection-only lifting devices demand lock-off devices as part of the structure; anchors/ballast/guys marked and traffic-protected",
           "OMP drives monitoring: recorded at regular intervals, continuous through predicted hazard events; designated person verifies electrical grounding"
+        ],
+        "outline_refs": [
+          "1.A.3.j (environmental: wind, rain, snow, seismic)",
+          "3.B.1.b (support structures)"
         ]
       },
       {
@@ -14769,6 +14813,10 @@
           "VLL: only arrester-manufacturer-approved lines; lanyard free fall capped at 1.83 m (6 ft)",
           "Written rescue plan: covers erection/dismantling, retrieval methods, designated rescuers, equipment, and summoning emergency help",
           "Personally owned gear needs employer-designated competent person approval — and can be refused by the controlling employer"
+        ],
+        "outline_refs": [
+          "1.B.1.k (fall protection and rescue design)",
+          "3.A.1.d (fall protection)"
         ]
       },
       {
@@ -14804,6 +14852,10 @@
           "Level Two motorized checks include proving the e-stop disconnects motor power, not just the control circuit",
           "Inspector: 5 years or 10,000 hours of multi-discipline rigging experience - operation-only does not qualify",
           "Immediate-hazard findings get tagged or locked out on the spot; written reports carry venue, dates, signatures, and scope"
+        ],
+        "outline_refs": [
+          "1.B.1.l (inspections)",
+          "2.B.1.b (inspect assembled hardware)"
         ]
       },
       {
@@ -14839,7 +14891,8 @@
           "Risk assessment documented per site: 2 or more competent persons preferred, or a qualified person alone",
           "Assembly/erection/disassembly follow instructions and OMP by trained, competent crews; rope access only by trained, certified technicians",
           "Inspections before first use, before every use thereafter, and after any adverse environmental event"
-        ]
+        ],
+        "beyond_outline": true
       },
       {
         "id": "lesson-e56",
@@ -14875,6 +14928,10 @@
           "Each point: permanent label with WLL for all configurations and allowable load direction",
           "Removal triggers: missing/illegible ID, cracks, wear, stretched/deformed fittings, heat damage, corrosion, non-articulating links, weld splatter",
           "Mousing = securing against rotation or loosening of threaded devices"
+        ],
+        "outline_refs": [
+          "2.B.1.c (attach hardware to overhead structure)",
+          "2.B.1.a (assemble attachment hardware)"
         ]
       },
       {
@@ -14910,6 +14967,10 @@
           "Regular inspection before each use by a competent person; annual inspection by a qualified person with the hoist out of service",
           "Anchorage design load >= the sum of anticipated loads; straight hoist-to-load path required",
           "LHZ discipline: restrict access to suspended loads and the zone; emergency evacuation means provided"
+        ],
+        "outline_refs": [
+          "3.B.1.d (lever hoist, drum hoist, block and fall)",
+          "2.C.1.f (bump check)"
         ]
       },
       {
@@ -14946,6 +15007,10 @@
           "Avoid unnecessary bumping and quick reversals; wait a few seconds between bumps",
           "Hoists run only in manufacturer-approved orientations; engineered lifts follow the qualified person's written instructions",
           "Hoists supported in transit; limit switches handled per the manufacturer during transport"
+        ],
+        "outline_refs": [
+          "3.B.1.c (chain hoist)",
+          "2.C.1.f (bump check)"
         ]
       },
       {
@@ -14981,7 +15046,8 @@
           "Emergency closing initiates by automatic OR manual means independently; non-emergency is single-person with hold-to-run controls",
           "Closed by default - open only for audience events, rehearsals, or necessitating tech activity",
           "User testing every 30 performances (min. quarterly); annual qualified-person inspection with the AHJ notified"
-        ]
+        ],
+        "beyond_outline": true
       },
       {
         "id": "lesson-e15",
@@ -15016,6 +15082,10 @@
           "Assemblies sit out of high-traffic and uncontrolled-public areas",
           "Competent-person periodic inspections; failing components removed from service for repair evaluation",
           "Outdoor use adds wind loading and ground stability to the evaluation"
+        ],
+        "outline_refs": [
+          "3.A.1.a (personnel lifts)",
+          "1.A.4.c (safety issues)"
         ]
       },
       {
@@ -15051,6 +15121,12 @@
           "Deflections calculated for the stated load conditions, including eccentricities",
           "Rejection criteria: twist/rack/bend, missing elements, dents/abrasion, connection and weld defects - unrepairable modules leave permanently",
           "Regular inspection before each use (competent person); annual inspection by a qualified person with the module out of service"
+        ],
+        "outline_refs": [
+          "3.B.1.a (trusses)",
+          "3.B.1.b (support structures)",
+          "2.B.1.a (assembly)",
+          "2.B.1.b (inspection)"
         ]
       },
       {
@@ -15091,7 +15167,8 @@
           "Quick-connect hardware defaults closed/locked and needs at least two actions to open",
           "Flying harness designed/selected by a qualified person solely for flying effects; loads per ASTM F2291-20 acceleration limits",
           "Written rescue plan BEFORE operations; daily visual inspection; FAT: 1.25× load test, 1.5× static, 1× dynamic, each brake holds 1.25× WLL"
-        ]
+        ],
+        "beyond_outline": true
       }
     ]
   }

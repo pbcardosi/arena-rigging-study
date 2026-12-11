@@ -1459,11 +1459,15 @@ function renderStandardsTrack() {
     const lesson = data.lessons.lessons.find((l) => l.id === tk.lessonId) || { title: "Standard deep-dive", domain: "", minutes: "" };
     const nCards = cardCount(tk.stdId);
     const nMcq = mcqCount(tk.code);
+    const outlineChips = lesson.beyond_outline
+      ? `<span class="outline-chip beyond">Beyond the published outline — enrichment</span>`
+      : (lesson.outline_refs || []).map((r) => `<span class="outline-chip">${esc(r)}</span>`).join("");
     return `
       <article class="track-row">
         <div class="track-info">
           <h3>${esc(lesson.title)}</h3>
           <p class="module-meta">${esc(lesson.domain)}${lesson.minutes ? " · " + esc(lesson.minutes) + " min" : ""} · ${nCards} cards · ${nMcq} citing questions</p>
+          <div class="outline-refs">${outlineChips}</div>
         </div>
         <div class="track-actions">
           <button type="button" class="button-primary" data-tl="${esc(tk.lessonId)}">Lesson</button>

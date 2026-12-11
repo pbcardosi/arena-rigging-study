@@ -333,3 +333,8 @@ input[type="search"], select {
   label:has(#deck-std) { display: block; max-width: 100%; }
   #deck-std { width: 100%; }
 }
+
+/* outline coverage chips */
+.outline-refs { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.35rem; }
+.outline-chip { background: var(--accent-soft); border: 1px solid var(--accent); border-radius: 999px; padding: 0.05rem 0.5rem; font-size: 0.72rem; color: var(--ink); }
+.outline-chip.beyond { background: var(--flag-bg); border-color: var(--flag-line); font-size: 0.78rem; }
