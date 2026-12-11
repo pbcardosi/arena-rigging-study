@@ -427,12 +427,12 @@ const VIEW_GROUPS = {
   library: "reference", formulas: "reference", conflicts: "reference", icoper: "reference",
 };
 const GROUP_CHILDREN = {
-  learn: ["lessons", "study"],
+  learn: ["lessons", "strack", "study"],
   drill: ["flashcards", "mcq"],
   test: ["quiz"],
   reference: ["library", "formulas", "charts", "conflicts", "icoper", "about"],
 };
-const GROUP_LABELS = { study: "Modules", lessons: "Lessons", flashcards: "Flashcards", mcq: "Multiple Choice", quiz: "Exam and practice", library: "Library", formulas: "Formulas", charts: "Charts", conflicts: "Conflicts", icoper: "ICOPER", about: "About" };
+const GROUP_LABELS = { study: "Modules", lessons: "Lessons", strack: "Standards", flashcards: "Flashcards", mcq: "Multiple Choice", quiz: "Exam and practice", library: "Library", formulas: "Formulas", charts: "Charts", conflicts: "Conflicts", icoper: "ICOPER", about: "About" };
 /* group tabs open a small dropdown of their sections; the header never reflows */
 function closeGroupMenu() {
   const gm = $("#group-menu");
@@ -471,6 +471,7 @@ function showView(name) {
   if (name === "flashcards") renderDueStrip();
   if (name === "quiz") renderQuizHistory();
   if (name === "about") renderAbout();
+  if (name === "strack") renderStandardsTrack();
   if (name === "lessons") { if (openLessonId) openLesson(openLessonId); else { $("#lesson-reader").hidden = true; $("#lessons-head").hidden = false; $("#lessons-list").hidden = false; renderLessons(); } }
 }
 function renderAbout() {
@@ -530,8 +531,10 @@ function buildQueue() {
   const moduleId = $("#session-module").value;
   const hideUnverified = $("#session-hide-unverified").checked;
   const learningOnly = $("#session-learning-only").checked;
+  const deckStd = $("#deck-std") ? $("#deck-std").value : "all";
   queue = (reviewMode ? allReviewCards() : data.flashcards).filter((c) => {
     if (reviewMode && c.mistake) return true; // miscued questions review regardless of module filter
+    if (deckStd !== "all" && c.standard_id !== deckStd) return false;
     if (moduleId !== "all") {
       // Use card's own module_ids if available (detailed cards), else fall back to standard's
       const cardModules = c.module_ids || [];
@@ -720,7 +723,7 @@ document.addEventListener("keydown", (e) => {
 $("#mcq-check").addEventListener("click", checkMCQAnswer);
 $("#mcq-prev").addEventListener("click", () => moveMCQ(-1));
 $("#mcq-next").addEventListener("click", () => moveMCQ(1));
-$("#mcq-domain").addEventListener("change", buildMCQQueue);
+$("#mcq-domain").addEventListener("change", () => { trackMcqCode = null; buildMCQQueue(); });
 
 /* ---------- multiple choice questions ---------- */
 let mcqQueue = [];
@@ -728,10 +731,17 @@ let mcqIndex = 0;
 let mcqAnswered = false;
 let mcqCheckedNow = false;
 let drillResults = []; // { card, chosen, correct } per checked question
+let trackMcqCode = null; // citation filter set from the Standards track
 
 function buildMCQQueue() {
   const domain = $("#mcq-domain").value;
-  mcqQueue = data.mcq.filter((q) => domain === "all" || q.domain === domain);
+  const ci = trackMcqCode ? new RegExp("\\b" + trackMcqCode.replace(/\./g, "\\.") + "\\b") : null;
+  mcqQueue = data.mcq.filter((q) => (domain === "all" || q.domain === domain) && (!ci || ci.test(((q.question || "") + " " + (q.explanation || "")).toUpperCase())));
+  const note = $("#mcq-track-note");
+  if (note) {
+    note.hidden = !trackMcqCode;
+    note.textContent = trackMcqCode ? `Citation filter: ${trackMcqCode} (${mcqQueue.length} questions) — change Domain to clear.` : "";
+  }
   // Shuffle
   for (let i = mcqQueue.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
@@ -1392,7 +1402,8 @@ function renderLessons() {
   const f = data.lessons;
   const list = $("#lessons-list");
   if (!f || !list) return;
-  list.innerHTML = f.lessons.map((l) => {
+  const CORE = new Set(["lesson-pa", "lesson-pb", "lesson-pc", "lesson-ia", "lesson-ib", "lesson-ic", "lesson-ma", "lesson-mb"]);
+  const cardFor = (l) => {
     const read = Boolean(lessonProgress[l.id]);
     const mins = l.minutes ? l.minutes + " min" : "";
     return `
@@ -1404,9 +1415,88 @@ function renderLessons() {
         </div>
         <p>${esc(l.intro)}</p>
       </article>`;
-  }).join("");
+  };
+  const coreLessons = f.lessons.filter((l) => CORE.has(l.id));
+  const stdLessons = f.lessons.filter((l) => !CORE.has(l.id));
+  list.innerHTML =
+    `<h3 class="lesson-group-head">Core curriculum (${coreLessons.length})</h3>` + coreLessons.map(cardFor).join("") +
+    (stdLessons.length ? `<h3 class="lesson-group-head">Standard deep-dives (${stdLessons.length})</h3>` + stdLessons.map(cardFor).join("") : "");
   list.querySelectorAll("[data-lesson]").forEach((b) =>
     b.addEventListener("click", () => openLesson(b.dataset.lesson)));
+}
+/* ---------- standards study track ---------- */
+const TRACK_MAP = [
+  { lessonId: "lesson-e11", stdId: "ansi-e1-1", code: "E1.1" },
+  { lessonId: "lesson-e12", stdId: "ansi-e1-2", code: "E1.2" },
+  { lessonId: "lesson-e8", stdId: "ansi-e1-8", code: "E1.8" },
+  { lessonId: "lesson-e15", stdId: "ansi-e1-15", code: "E1.15" },
+  { lessonId: "lesson-e21", stdId: "ansi-e1-21", code: "E1.21" },
+  { lessonId: "lesson-e22", stdId: "ansi-e1-22", code: "E1.22" },
+  { lessonId: "lesson-e39", stdId: "ansi-e1-39", code: "E1.39" },
+  { lessonId: "lesson-e41", stdId: "ansi-e1-4-1", code: "E1.4-1" },
+  { lessonId: "lesson-e42", stdId: "ansi-e1-4-2", code: "E1.4-2" },
+  { lessonId: "lesson-e43", stdId: "ansi-e1-4-3", code: "E1.4-3" },
+  { lessonId: "lesson-e143", stdId: "ansi-e1-43", code: "E1.43" },
+  { lessonId: "lesson-e47", stdId: "ansi-e1-47", code: "E1.47" },
+  { lessonId: "lesson-e50", stdId: "ansi-e1-50-1", code: "E1.50-1" },
+  { lessonId: "lesson-e56", stdId: "ansi-e1-56", code: "E1.56" },
+  { lessonId: "lesson-e61", stdId: "ansi-e1-6-1", code: "E1.6-1" },
+  { lessonId: "lesson-e62", stdId: "ansi-e1-6-2", code: "E1.6-2" },
+  { lessonId: "lesson-e63", stdId: "ansi-e1-6-3", code: "E1.6-3" },
+  { lessonId: "lesson-e64", stdId: "ansi-e1-6-4", code: "E1.6-4" },
+  { lessonId: "lesson-e65", stdId: "ansi-e1-6-5", code: "E1.6-5" },
+  { lessonId: "lesson-e67", stdId: "ansi-e1-67", code: "E1.67" },
+];
+function renderStandardsTrack() {
+  const el = $("#strack-list");
+  if (!el) return;
+  const cardCount = (stdId) => data.flashcards.filter((c) => c.standard_id === stdId).length;
+  const mcqCount = (code) => {
+    const ci = new RegExp("\\b" + code.replace(/\./g, "\\.") + "\\b");
+    return data.mcq.filter((q) => ci.test(((q.question || "") + " " + (q.explanation || "")).toUpperCase())).length;
+  };
+  el.innerHTML = TRACK_MAP.map((tk) => {
+    const lesson = data.lessons.lessons.find((l) => l.id === tk.lessonId) || { title: "Standard deep-dive", domain: "", minutes: "" };
+    const nCards = cardCount(tk.stdId);
+    const nMcq = mcqCount(tk.code);
+    return `
+      <article class="track-row">
+        <div class="track-info">
+          <h3>${esc(lesson.title)}</h3>
+          <p class="module-meta">${esc(lesson.domain)}${lesson.minutes ? " · " + esc(lesson.minutes) + " min" : ""} · ${nCards} cards · ${nMcq} citing questions</p>
+        </div>
+        <div class="track-actions">
+          <button type="button" class="button-primary" data-tl="${esc(tk.lessonId)}">Lesson</button>
+          <button type="button" class="button-ghost" data-tc="${esc(tk.stdId)}">Cards (${nCards})</button>
+          <button type="button" class="button-ghost" data-tq="${esc(tk.code)}">Questions (${nMcq})</button>
+        </div>
+      </article>`;
+  }).join("");
+  el.querySelectorAll("[data-tl]").forEach((b) => b.addEventListener("click", () => { showView("lessons"); openLesson(b.dataset.tl); }));
+  el.querySelectorAll("[data-tc]").forEach((b) => b.addEventListener("click", () => {
+    const sel = $("#deck-std");
+    if (sel && [...sel.options].some((o) => o.value === b.dataset.tc)) sel.value = b.dataset.tc;
+    showView("flashcards");
+    buildQueue();
+  }));
+  el.querySelectorAll("[data-tq]").forEach((b) => b.addEventListener("click", () => {
+    trackMcqCode = b.dataset.tq.toUpperCase();
+    showView("mcq");
+    buildMCQQueue();
+  }));
+}
+function populateDeckSelect() {
+  const sel = $("#deck-std");
+  if (!sel) return;
+  const prev = sel.value;
+  const counts = new Map();
+  data.flashcards.forEach((c) => { if (c.standard_id) counts.set(c.standard_id, (counts.get(c.standard_id) || 0) + 1); });
+  const stds = [...counts.keys()].sort();
+  sel.innerHTML = `<option value="all">All cards</option>` + stds.map((sid) => {
+    const std = data.standards.find((s) => s.id === sid);
+    return `<option value="${esc(sid)}">${esc((std && std.designation) || sid)} (${counts.get(sid)})</option>`;
+  }).join("");
+  if (prev && (prev === "all" || stds.includes(prev))) sel.value = prev;
 }
 function openLesson(id) {
   const f = data.lessons;
@@ -1476,15 +1566,17 @@ renderConflicts();
 renderFormulas();
 renderLessons();
 renderLibrary();
+populateDeckSelect();
+$("#deck-std").addEventListener("change", buildQueue);
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
 }
 buildQueue();
 updateKnownStat();
 const start = location.hash.replace("#", "");
-showView(["study", "lessons", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "formulas", "charts"].includes(start) ? start : "lessons");
+showView(["study", "lessons", "strack", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "formulas", "charts"].includes(start) ? start : "lessons");
 // The back button, bookmarks, and in-page links route through hash changes.
 addEventListener("hashchange", () => {
   const name = location.hash.replace("#", "");
-  if (["study", "lessons", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "formulas", "charts"].includes(name)) showView(name);
+  if (["study", "lessons", "strack", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "formulas", "charts"].includes(name)) showView(name);
 });

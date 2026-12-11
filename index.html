@@ -97,6 +97,14 @@
     </article>
   </section>
 
+  <section data-panel="strack" aria-label="Standards deep-dives" hidden>
+    <div class="section-head">
+      <h2>Standards deep-dives</h2>
+      <p>Study by the verified source standard: open its lesson, then drill its flashcards and the questions that cite it. Every entry below is anchored to the published standard text.</p>
+    </div>
+    <div id="strack-list" class="strack-list"></div>
+  </section>
+
   <section data-panel="flashcards" aria-label="Flashcards" hidden>
     <div class="section-head">
       <h2>Flashcards</h2>
@@ -112,6 +120,11 @@
     <form class="card-controls" id="session-controls">
       <label>Module
         <select id="session-module"></select>
+      </label>
+      <label>Standard deck
+        <select id="deck-std">
+          <option value="all">All cards</option>
+        </select>
       </label>
       <label class="check-label">
         <input type="checkbox" id="session-hide-unverified">
@@ -218,6 +231,7 @@
         </select>
       </label>
       <div class="mcq-stats" id="mcq-stats"></div>
+      <p class="meta-line" id="mcq-track-note" hidden></p>
     </div>
 
     <article class="mcq-card" id="mcq-card" hidden>
@@ -495,6 +509,6 @@
 </footer>
 
 <script src="data.js?v=50"></script>
-<script src="app.js?v=25"></script>
+<script src="app.js?v=26"></script>
 </body>
 </html>

@@ -318,3 +318,18 @@ input[type="search"], select {
   .chart-scroll table { min-width: 0; font-size: 0.72rem; }
   .chart-scroll th, .chart-scroll td { padding: 0.22rem 0.32rem; }
 }
+
+/* standards study track + grouped lessons */
+.lesson-group-head { margin: var(--space-3) 0 var(--space-2); font-size: 1.1rem; color: var(--muted); letter-spacing: 0.03em; }
+.strack-list { display: grid; gap: var(--space-2); }
+.track-row { display: grid; grid-template-columns: 1fr auto; gap: var(--space-2); align-items: center; background: var(--surface-soft); border: 1px solid var(--line); border-radius: var(--radius-small); padding: var(--space-2) 0.9rem; }
+.track-row h3 { margin: 0; font-size: 1rem; }
+.track-row .module-meta { margin: 0.15rem 0 0; display: block; }
+.track-actions { display: flex; gap: 0.4rem; flex-wrap: wrap; justify-content: flex-end; }
+.track-actions .button-ghost, .track-actions .button-primary { padding: 0.4rem 0.7rem; font-size: 0.85rem; }
+@media (max-width: 560px) {
+  .track-row { grid-template-columns: 1fr; }
+  .track-actions { justify-content: flex-start; }
+  label:has(#deck-std) { display: block; max-width: 100%; }
+  #deck-std { width: 100%; }
+}
