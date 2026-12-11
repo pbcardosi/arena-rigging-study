@@ -728,7 +728,7 @@
       "id": "ansi-e1-4-2",
       "designation": "ANSI E1.4-2",
       "title": "Entertainment Technology – Statically Suspended Rigging Systems",
-      "edition_status": "E1.4-2-2021 current; verified against E1.4-2-2021 text supplied by user (approved by ANSI BSR 06 May 2021)",
+      "edition_status": "E1.4-2-2021 current; verified against E1.4-2-2021 text supplied by user (approved by ANSI BSR 06 May 2021); compliance lesson and hardware cards verified clause-by-clause against the published ANSI E1.4-2-2021 text (licensed user copy; extract in research_notes) December 2026",
       "tier": "Core-adjacent",
       "tier_raw": "Core-adjacent / permanent",
       "etcp_official": false,
@@ -4537,6 +4537,96 @@
       "module_ids": [
         "module-5-hardware-inspection"
       ]
+    },
+    {
+      "id": "card-e1-4-2-03",
+      "standard_id": "ansi-e1-4-2",
+      "designation": "ANSI E1.4-2-2021",
+      "front": "Which suspension components does E1.4-2-2021 ban outright in permanent static installations?",
+      "tags": [
+        "core-adjacent",
+        "i-b",
+        "static",
+        "prohibitions"
+      ],
+      "back": "Banned outright:\n• **Open hooks and bent eye bolts**\n• **Malleable wire rope clips** — only forged steel clips\n• **Weldless chain** — carbon or alloy welded steel only\n• **Fiber rope as a load-bearing component**\n• **Roundslings** in permanent installations\n• Carry-handle suspension on loudspeakers **unless designed, tested, and documented as rigging points** by the manufacturer",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-4-installation-sequence"
+      ]
+    },
+    {
+      "id": "card-e1-4-2-04",
+      "standard_id": "ansi-e1-4-2",
+      "designation": "ANSI E1.4-2-2021",
+      "front": "What marking and securing rules apply to shackles, quick links, and turnbuckles in static systems?",
+      "tags": [
+        "core-adjacent",
+        "i-b",
+        "static",
+        "hardware"
+      ],
+      "back": "**Shackles**: forged carbon or alloy steel, marked with manufacturer, size, and load rating; **screw pins get a redundant fixing means against rotation**.\n**Quick links**: permanently marked (manufacturer, size, load rating).\n**Turnbuckles**: forged carbon or alloy steel, marked with manufacturer and size; **in-line loads only**; **no part may be replaced with common hardware** regardless of grade.\n**Fasteners**: equivalent-grade nuts/washers; self-locking or otherwise secured.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-4-installation-sequence"
+      ]
+    },
+    {
+      "id": "card-e1-4-2-05",
+      "standard_id": "ansi-e1-4-2",
+      "designation": "ANSI E1.4-2-2021",
+      "front": "What does E1.4-2-2021 require of wire rope, chain, and threaded rod as static suspension media?",
+      "tags": [
+        "core-adjacent",
+        "i-b",
+        "static",
+        "suspension-media"
+      ],
+      "back": "**Wire rope**: tension only; **D:d at least 8:1** on bends and wraps; metal thimbles sized to the rope; clips installed per manufacturer with the specified quantity; clips **forged steel, never malleable**.\n**Chain**: tension only; welded carbon or alloy steel (weldless banned); unused links free; D:d approved by the chain maker.\n**Threaded rod**: straight tension only; **no bending or deformation**.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-4-installation-sequence"
+      ]
+    },
+    {
+      "id": "card-e1-4-2-06",
+      "standard_id": "ansi-e1-4-2",
+      "designation": "ANSI E1.4-2-2021",
+      "front": "What is the full inspection cadence for permanently installed static systems under E1.4-2-2021?",
+      "tags": [
+        "core-adjacent",
+        "i-b",
+        "static",
+        "inspection"
+      ],
+      "back": "**Initial**: after installation, **before first use**, and **one year after installation**.\n**Regular**: per **ANSI E1.47's Frequency of Inspections Chart** (or a qualified person's determination) — **at least every 5 years**.\nProcedures and results are **documented**; the **owner retains the report**.\nHardware inspection per **ASME B30.26**; qualified persons oversee and certify the inspection.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-4-installation-sequence"
+      ]
+    },
+    {
+      "id": "card-e1-4-2-07",
+      "standard_id": "ansi-e1-4-2",
+      "designation": "ANSI E1.4-2-2021",
+      "front": "How does E1.4-2-2021 treat loudspeaker enclosures, connector strips, and hung video displays?",
+      "tags": [
+        "core-adjacent",
+        "i-b",
+        "static",
+        "audio-video"
+      ],
+      "back": "Speaker **carry handles** are not rigging points unless **designed, tested, and documented as rigging points** by the manufacturer; array brackets and fly bars must be purpose-designed.\n**Connector strips** are not load-bearing unless specifically designed for it.\nVideo displays on threaded pipe need an **appropriately rated, properly attached safety line** — **set-screw-only suspension without a backup is not permitted**.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-4-installation-sequence"
+      ]
     }
   ],
   "icoper": {
@@ -6198,6 +6288,96 @@
       "needs_reverification": false,
       "module_ids": [
         "module-5-hardware-inspection"
+      ]
+    },
+    {
+      "id": "card-e1-4-2-03",
+      "standard_id": "ansi-e1-4-2",
+      "designation": "ANSI E1.4-2-2021",
+      "front": "Which suspension components does E1.4-2-2021 ban outright in permanent static installations?",
+      "tags": [
+        "core-adjacent",
+        "i-b",
+        "static",
+        "prohibitions"
+      ],
+      "back": "Banned outright:\n• **Open hooks and bent eye bolts**\n• **Malleable wire rope clips** — only forged steel clips\n• **Weldless chain** — carbon or alloy welded steel only\n• **Fiber rope as a load-bearing component**\n• **Roundslings** in permanent installations\n• Carry-handle suspension on loudspeakers **unless designed, tested, and documented as rigging points** by the manufacturer",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-4-installation-sequence"
+      ]
+    },
+    {
+      "id": "card-e1-4-2-04",
+      "standard_id": "ansi-e1-4-2",
+      "designation": "ANSI E1.4-2-2021",
+      "front": "What marking and securing rules apply to shackles, quick links, and turnbuckles in static systems?",
+      "tags": [
+        "core-adjacent",
+        "i-b",
+        "static",
+        "hardware"
+      ],
+      "back": "**Shackles**: forged carbon or alloy steel, marked with manufacturer, size, and load rating; **screw pins get a redundant fixing means against rotation**.\n**Quick links**: permanently marked (manufacturer, size, load rating).\n**Turnbuckles**: forged carbon or alloy steel, marked with manufacturer and size; **in-line loads only**; **no part may be replaced with common hardware** regardless of grade.\n**Fasteners**: equivalent-grade nuts/washers; self-locking or otherwise secured.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-4-installation-sequence"
+      ]
+    },
+    {
+      "id": "card-e1-4-2-05",
+      "standard_id": "ansi-e1-4-2",
+      "designation": "ANSI E1.4-2-2021",
+      "front": "What does E1.4-2-2021 require of wire rope, chain, and threaded rod as static suspension media?",
+      "tags": [
+        "core-adjacent",
+        "i-b",
+        "static",
+        "suspension-media"
+      ],
+      "back": "**Wire rope**: tension only; **D:d at least 8:1** on bends and wraps; metal thimbles sized to the rope; clips installed per manufacturer with the specified quantity; clips **forged steel, never malleable**.\n**Chain**: tension only; welded carbon or alloy steel (weldless banned); unused links free; D:d approved by the chain maker.\n**Threaded rod**: straight tension only; **no bending or deformation**.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-4-installation-sequence"
+      ]
+    },
+    {
+      "id": "card-e1-4-2-06",
+      "standard_id": "ansi-e1-4-2",
+      "designation": "ANSI E1.4-2-2021",
+      "front": "What is the full inspection cadence for permanently installed static systems under E1.4-2-2021?",
+      "tags": [
+        "core-adjacent",
+        "i-b",
+        "static",
+        "inspection"
+      ],
+      "back": "**Initial**: after installation, **before first use**, and **one year after installation**.\n**Regular**: per **ANSI E1.47's Frequency of Inspections Chart** (or a qualified person's determination) — **at least every 5 years**.\nProcedures and results are **documented**; the **owner retains the report**.\nHardware inspection per **ASME B30.26**; qualified persons oversee and certify the inspection.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-4-installation-sequence"
+      ]
+    },
+    {
+      "id": "card-e1-4-2-07",
+      "standard_id": "ansi-e1-4-2",
+      "designation": "ANSI E1.4-2-2021",
+      "front": "How does E1.4-2-2021 treat loudspeaker enclosures, connector strips, and hung video displays?",
+      "tags": [
+        "core-adjacent",
+        "i-b",
+        "static",
+        "audio-video"
+      ],
+      "back": "Speaker **carry handles** are not rigging points unless **designed, tested, and documented as rigging points** by the manufacturer; array brackets and fly bars must be purpose-designed.\n**Connector strips** are not load-bearing unless specifically designed for it.\nVideo displays on threaded pipe need an **appropriately rated, properly attached safety line** — **set-screw-only suspension without a backup is not permitted**.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-4-installation-sequence"
       ]
     }
   ],
@@ -11942,6 +12122,76 @@
       ],
       "answerIndex": 3,
       "explanation": "Energy arrestors/dampers are not designed to absorb shock loads in a way that protects the structure, nor to stop uncontrolled movement like a runaway arbor. Balance discipline and keeping control are the protection; arrestors are not a runaway brake."
+    },
+    {
+      "id": "mcx-4911",
+      "domain": "I-B",
+      "topic": "Static rigging hardware",
+      "question": "Per E1.4-2-2021, which wire rope clips are permitted on permanently installed suspended systems?",
+      "options": [
+        "Forged steel clips installed per the manufacturer's instructions with the specified quantity",
+        "Malleable clips for lighter loads",
+        "Any clips with a safety factor of 5:1",
+        "Cast clips if double-nutted"
+      ],
+      "answerIndex": 0,
+      "explanation": "Wire rope clips must be forged steel and installed per the manufacturer's instructions using the specified quantity for the cable size. Malleable clips are expressly not permitted."
+    },
+    {
+      "id": "mcx-4912",
+      "domain": "I-B",
+      "topic": "Static rigging hardware",
+      "question": "What minimum D:d ratio does E1.4-2-2021 require when static-system wire rope bends or wraps around objects?",
+      "options": [
+        "5:1",
+        "25:1",
+        "3:1",
+        "8:1"
+      ],
+      "answerIndex": 3,
+      "explanation": "Excluding terminations, wire rope must conform to a minimum D:d ratio of 8:1 on all bends or wraps around other objects — and it is loaded in tension only."
+    },
+    {
+      "id": "mcx-4913",
+      "domain": "I-B",
+      "topic": "Static rigging hardware",
+      "question": "Which E1.4-2-2021 rule applies to turnbuckles in a suspended static system?",
+      "options": [
+        "Common hardware substitutes are fine if grade-matched",
+        "Side loading up to 10% is allowed",
+        "In-line loads only, and no part may be replaced with common hardware",
+        "Any orientation with de-rating"
+      ],
+      "answerIndex": 2,
+      "explanation": "Turnbuckles must be forged carbon or alloy steel, permanently marked with maker and size, used for in-line loads only, and no part of them may be replaced with common hardware regardless of grade."
+    },
+    {
+      "id": "mcx-4914",
+      "domain": "I-B",
+      "topic": "Static system inspection",
+      "question": "Per E1.4-2-2021, when must regular inspections of installed static systems occur at the very least?",
+      "options": [
+        "Every 6 months",
+        "No less frequently than every 5 years, per ANSI E1.47 or a qualified person",
+        "Annually for all systems",
+        "Only after modifications"
+      ],
+      "answerIndex": 1,
+      "explanation": "Regular inspections follow ANSI E1.47's Frequency of Inspections Chart or a qualified person's determination — never less than every 5 years. Initial inspections happen at installation, before first use, and one year after."
+    },
+    {
+      "id": "mcx-4915",
+      "domain": "I-B",
+      "topic": "Static rigging hardware",
+      "question": "When may a loudspeaker enclosure's carry handles serve as the primary means of suspension?",
+      "options": [
+        "Only if the handles are designed, tested, and documented as rigging points by the enclosure manufacturer",
+        "Whenever the handles look heavy duty",
+        "With a safety cable for lighter boxes",
+        "Never, under any circumstances"
+      ],
+      "answerIndex": 0,
+      "explanation": "Carry-handle suspension is not permitted unless the handles are designed, tested, and documented as rigging points by the enclosure manufacturer. Otherwise purpose-built rigging hardware is required."
     }
   ],
   "formulas": {
@@ -12553,6 +12803,45 @@
           "Counterweights rest on a flat stable surface, never bearing on bolts/nuts; spreaders keep rods from spreading so weights cannot fall out",
           "Lines plumb at the arbor attachments; tension blocks adjust without tools and get no lubrication unless designed for it; arbor travel limited to design intent",
           "All new systems shall have a loading bridge (low-trim access); OSHA railings + toe plates at least 4 in (10 cm); users trained by a qualified person"
+        ]
+      },
+      {
+        "id": "lesson-e42",
+        "domain": "I-B",
+        "module_id": "module-5-hardware-inspection",
+        "title": "Statically suspended rigging — ANSI E1.4-2-2021",
+        "minutes": 10,
+        "intro": "The permanent-install rules for dead-hung rigging per ANSI E1.4-2-2021: design factors, what hardware is required and what is banned outright, suspension media, and the inspection cadence.",
+        "sections": [
+          {
+            "heading": "Design factors",
+            "body": "System calculations are based on the **weakest component**.\n**Supplemental structure**: minimum **3:1** against ultimate breaking strength and **2:1** against yield.\n**Attachment hardware and vertical suspension media**: **5:1** against design load — unless a **risk assessment by a qualified person** determines otherwise.\nThe system designer identifies the **working load limit (WLL)** for the suspension system and its components."
+          },
+          {
+            "heading": "Attachment hardware",
+            "body": "**Shackles**: forged carbon or alloy steel, **permanently marked** with manufacturer, size, and load rating; screw-pin shackles need a **redundant fixing means to prevent pin rotation**.\n**Eyebolts**: shoulder eyebolts or swivel lifting rings for **off-axis loading**, de-rated per the manufacturer, seated and torqued. **Open hooks and bent eye bolts shall not be used.**\n**Beam clamps**: installed per manufacturer instructions; clamps gripping **both sides of a flange** are preferred, with locking mechanisms.\n**Turnbuckles**: forged carbon or alloy steel, permanently marked with manufacturer and size; **in-line loads only**; **no part replaced with common hardware**, regardless of grade.\n**Fasteners**: nuts and washers of equivalent grade; **self-locking or secured** against loosening."
+          },
+          {
+            "heading": "Suspension media",
+            "body": "**Wire rope**: loaded in **tension only**; minimum **D:d ratio of 8:1** on all bends and wraps; metal thimbles sized to the rope diameter; terminations per manufacturer instructions and specified clip quantity; clips must be **forged steel — malleable clips shall not be permitted**.\n**Chain**: tension only; **weldless chain shall not be used**; carbon or alloy steel; unused links move freely; D:d usage approved by the chain manufacturer.\n**Threaded rod**: straight tension only — **bending or other deformation prohibited**.\n**Fiber rope**: **shall not be used as a load-bearing component** of permanently installed systems.\n**Roundslings shall not be used for permanent installations.**"
+          },
+          {
+            "heading": "Audio, video, and track hardware",
+            "body": "Loudspeaker **carry handles** may never be the primary suspension unless they are **designed, tested, and documented as rigging points** by the enclosure manufacturer; brackets, fly bars, and frames for speaker arrays must be designed and manufactured for the intended use.\n**Connector strips** are not load-bearing unless specifically designed to carry loads.\nVideo displays hung on threaded pipe need an **appropriately rated safety line**; suspension relying **entirely on set screws** without a safety line or backup is not permitted.\nTracks shall be suspended to avoid **single catastrophic failure** unless a qualified person's risk assessment determines otherwise."
+          },
+          {
+            "heading": "Inspections",
+            "body": "**Initial**: after installation, before first use, and **one year after installation**.\n**Regular**: per **ANSI E1.47's Frequency of Inspections Chart** or a qualified person's determination — **no less frequently than every 5 years**.\n**Documentation**: procedures and results are documented; the **owner retains the report**.\nHardware inspection complies with **ASME B30.26**; qualified persons **oversee and certify** that all requirements are met."
+          }
+        ],
+        "key_points": [
+          "Factors: supplemental structure 3:1 ultimate / 2:1 yield; attachment hardware + vertical media 5:1 on design load unless a qualified risk assessment says otherwise",
+          "Banned outright: open hooks, bent eye bolts, malleable wire rope clips, weldless chain, fiber rope as load-bearing media, roundslings in permanent installs",
+          "Shackles and quick links forged and marked (maker, size, load rating); screw-pin shackles get redundant pin fixing",
+          "Wire rope: tension only, D:d at least 8:1 on bends, thimbles sized, forged clips per manufacturer quantity",
+          "Turnbuckles in-line only; no part swapped for common hardware; fasteners self-locking with equivalent-grade nuts/washers",
+          "Audio: carry handles are not rigging points unless the manufacturer designed, tested, and documented them; set-screw-only display suspension needs a safety line",
+          "Inspections: initial at install + before first use + 1 year; regular per E1.47 chart, at least every 5 years; results documented and retained by the owner; hardware per ASME B30.26"
         ]
       }
     ]
