@@ -620,7 +620,7 @@
       "id": "ansi-e1-47",
       "designation": "ANSI E1.47",
       "title": "Entertainment Technology – Recommended Guidelines for Entertainment Rigging System Inspections",
-      "edition_status": "E1.47-2020 current; verified against E1.47-2020 text supplied by user (approved by ANSI BSR 18 June 2020); revision in public review 2025–2026",
+      "edition_status": "E1.47-2020 current; verified against E1.47-2020 text supplied by user (approved by ANSI BSR 18 June 2020); revision in public review 2025–2026; compliance lesson and inspection-chart cards verified clause-by-clause against the published ANSI E1.47-2020 text (licensed user copy; extract in research_notes) December 2026",
       "tier": "Core",
       "tier_raw": "Core",
       "etcp_official": false,
@@ -2147,23 +2147,6 @@
         "etcp-official"
       ],
       "source_url": "https://etcp.esta.org/certify/educational_rigger.html",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-ansi-e1-47",
-      "standard_id": "ansi-e1-47",
-      "designation": "ANSI E1.47",
-      "front": "ANSI E1.47: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Entertainment Technology – Recommended Guidelines for Entertainment Rigging System Inspections. Edition/status: E1.47-2020 current; verified against E1.47-2020 text supplied by user (approved by ANSI BSR 18 June 2020); revision in public review 2025–2026. Tier: Core (Core). Domains: P-B inspections; I-B/I-C inspect system. App use: Inspector competence, frequency, and report-writing module; scope: dead-hung, manual counterweight, manual hoist, hemp, electric hoist sets; fire safety curtain rigging only; exclusions: performer flying, building structure, building electrical; inspector qualifications: 5 years/10,000 hours experience; frequency: Level One Annually (manually operated), Level Two no less than every 5 years or as determined by qualified person; Level One immediately after install/alteration/repair and one year after (statically suspended), Level Two no less frequently than every 5 years; Level One: accessible positions, verify WLL visible, shackles/turnbuckles secured, manual counterweight balance within 50 lbs, lifting media sample 20%; Level Two: access via lifts/scaffolds, E-stop test disconnects power not just control circuit, limit switches functional, brakes stop machinery when control released; report: deficiencies prioritized, remedy recommended, future inspection timing suggested",
-      "tags": [
-        "core",
-        "P-B",
-        "I-B",
-        "I-C",
-        "module-2-principles-and-ratings",
-        "module-4-installation-sequence"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.47-2020.pdf",
       "needs_reverification": false
     },
     {
@@ -5321,6 +5304,78 @@
       "module_ids": [
         "module-6-access-fall-protection-and-law"
       ]
+    },
+    {
+      "id": "card-e1-47-01",
+      "standard_id": "ansi-e1-47",
+      "designation": "ANSI E1.47-2020",
+      "front": "Recite the E1.47-2020 Frequency of Inspections chart for the main equipment types.",
+      "tags": [
+        "core",
+        "i-c",
+        "inspection",
+        "frequency-chart"
+      ],
+      "back": "**Manually operated equipment**: Level One **annually**; Level Two immediately after install/alter/repair, **no less than every 5 years** (or per qualified person), and **whenever the last inspection date is unknown**.\n**Fire safety curtain (manual)**: same as manual.\n**Motorized equipment (incl. motorized fire curtain)**: Level One N/A; Level Two **immediately + annually**.\n**Statically suspended rigging**: Level Two **immediately + one year after installation**; **every 5 years** minimum.",
+      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.47-2020.pdf",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-4-installation-sequence"
+      ]
+    },
+    {
+      "id": "card-e1-47-02",
+      "standard_id": "ansi-e1-47",
+      "designation": "ANSI E1.47-2020",
+      "front": "Level One vs Level Two inspection — what is the scope difference?",
+      "tags": [
+        "core",
+        "i-c",
+        "inspection",
+        "levels"
+      ],
+      "back": "**Level One**: from accessible positions (rigging galleries, catwalks, facility ladders, gridirons — or the stage floor); all accessible components including lifting media; operations manuals verified present.\n**Level Two**: close-up, hands-on, with temporary access (aerial work platforms, man-lifts, booms, scaffolding) — floor loading confirmed for that equipment and a fall-protection/rescue plan if required.\nMotorized Level Two checks include **proving the e-stop disconnects motor power, not just the control circuit**.",
+      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.47-2020.pdf",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-4-installation-sequence"
+      ]
+    },
+    {
+      "id": "card-e1-47-03",
+      "standard_id": "ansi-e1-47",
+      "designation": "ANSI E1.47-2020",
+      "front": "Who can inspect entertainment rigging systems under E1.47-2020?",
+      "tags": [
+        "core",
+        "i-c",
+        "inspection",
+        "qualifications"
+      ],
+      "back": "**Minimum 5 years or 10,000 hours** of combined rigging experience — design, engineering, inspection, installation, maintenance, service, repair, modification, functional testing.\n**Operation-only experience is expressly unsuitable**.\nMust identify deficiencies across **mechanical, structural, and electrical** components; physically qualified for work at height; **honest and impartial**; works **only within areas of competence**; keeps developing professionally.",
+      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.47-2020.pdf",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-4-installation-sequence"
+      ]
+    },
+    {
+      "id": "card-e1-47-04",
+      "standard_id": "ansi-e1-47",
+      "designation": "ANSI E1.47-2020",
+      "front": "What goes in the E1.47-2020 rigging inspection report, and what happens on immediate hazards?",
+      "tags": [
+        "core",
+        "i-c",
+        "inspection",
+        "documentation"
+      ],
+      "back": "**Report (minimum)**: venue name, inspection date(s), **inspector name(s) and signatures**, the inspection firm if applicable, and the **scope of work** — with **exclusions** identified before or during the inspection noted specifically.\n**Immediate hazards**: any deficiency judged an immediate hazard to persons is **tagged or locked out** by the owner before further use.",
+      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.47-2020.pdf",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-4-installation-sequence"
+      ]
     }
   ],
   "icoper": {
@@ -7779,6 +7834,78 @@
       "needs_reverification": false,
       "module_ids": [
         "module-6-access-fall-protection-and-law"
+      ]
+    },
+    {
+      "id": "card-e1-47-01",
+      "standard_id": "ansi-e1-47",
+      "designation": "ANSI E1.47-2020",
+      "front": "Recite the E1.47-2020 Frequency of Inspections chart for the main equipment types.",
+      "tags": [
+        "core",
+        "i-c",
+        "inspection",
+        "frequency-chart"
+      ],
+      "back": "**Manually operated equipment**: Level One **annually**; Level Two immediately after install/alter/repair, **no less than every 5 years** (or per qualified person), and **whenever the last inspection date is unknown**.\n**Fire safety curtain (manual)**: same as manual.\n**Motorized equipment (incl. motorized fire curtain)**: Level One N/A; Level Two **immediately + annually**.\n**Statically suspended rigging**: Level Two **immediately + one year after installation**; **every 5 years** minimum.",
+      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.47-2020.pdf",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-4-installation-sequence"
+      ]
+    },
+    {
+      "id": "card-e1-47-02",
+      "standard_id": "ansi-e1-47",
+      "designation": "ANSI E1.47-2020",
+      "front": "Level One vs Level Two inspection — what is the scope difference?",
+      "tags": [
+        "core",
+        "i-c",
+        "inspection",
+        "levels"
+      ],
+      "back": "**Level One**: from accessible positions (rigging galleries, catwalks, facility ladders, gridirons — or the stage floor); all accessible components including lifting media; operations manuals verified present.\n**Level Two**: close-up, hands-on, with temporary access (aerial work platforms, man-lifts, booms, scaffolding) — floor loading confirmed for that equipment and a fall-protection/rescue plan if required.\nMotorized Level Two checks include **proving the e-stop disconnects motor power, not just the control circuit**.",
+      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.47-2020.pdf",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-4-installation-sequence"
+      ]
+    },
+    {
+      "id": "card-e1-47-03",
+      "standard_id": "ansi-e1-47",
+      "designation": "ANSI E1.47-2020",
+      "front": "Who can inspect entertainment rigging systems under E1.47-2020?",
+      "tags": [
+        "core",
+        "i-c",
+        "inspection",
+        "qualifications"
+      ],
+      "back": "**Minimum 5 years or 10,000 hours** of combined rigging experience — design, engineering, inspection, installation, maintenance, service, repair, modification, functional testing.\n**Operation-only experience is expressly unsuitable**.\nMust identify deficiencies across **mechanical, structural, and electrical** components; physically qualified for work at height; **honest and impartial**; works **only within areas of competence**; keeps developing professionally.",
+      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.47-2020.pdf",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-4-installation-sequence"
+      ]
+    },
+    {
+      "id": "card-e1-47-04",
+      "standard_id": "ansi-e1-47",
+      "designation": "ANSI E1.47-2020",
+      "front": "What goes in the E1.47-2020 rigging inspection report, and what happens on immediate hazards?",
+      "tags": [
+        "core",
+        "i-c",
+        "inspection",
+        "documentation"
+      ],
+      "back": "**Report (minimum)**: venue name, inspection date(s), **inspector name(s) and signatures**, the inspection firm if applicable, and the **scope of work** — with **exclusions** identified before or during the inspection noted specifically.\n**Immediate hazards**: any deficiency judged an immediate hazard to persons is **tagged or locked out** by the owner before further use.",
+      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.47-2020.pdf",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-4-installation-sequence"
       ]
     }
   ],
@@ -14223,6 +14350,76 @@
       ],
       "answerIndex": 0,
       "explanation": "Flying operators need an unobstructed view of the performer's flight path; when that fails, cameras and monitors, trained spotters, or infrared devices are acceptable substitutes as determined by the RA/RR process."
+    },
+    {
+      "id": "mcx-4996",
+      "domain": "I-C",
+      "topic": "Rigging inspections",
+      "question": "Per the E1.47-2020 chart, how often is Level Two inspection performed on MOTORIZED rigging equipment?",
+      "options": [
+        "Every 5 years only",
+        "Annually with no post-installation requirement",
+        "Only when the last inspection date is unknown",
+        "Immediately after installation, alteration, or repair - and annually"
+      ],
+      "answerIndex": 3,
+      "explanation": "Motorized equipment (including motorized fire safety curtains) gets Level Two immediately after installation, alteration, or repair, and then annually. Level One does not apply to motorized equipment."
+    },
+    {
+      "id": "mcx-4997",
+      "domain": "I-C",
+      "topic": "Rigging inspections",
+      "question": "What is the Level One vs Level Two distinction in E1.47-2020?",
+      "options": [
+        "Level One covers motorized only; Level Two covers manual only",
+        "Level Two always comes first",
+        "Level One runs from accessible positions like galleries and catwalks; Level Two is hands-on with access equipment",
+        "Level One is annual and Level Two is monthly"
+      ],
+      "answerIndex": 2,
+      "explanation": "Level One inspections happen from accessible positions — galleries, catwalks, facility ladders, gridirons — or the stage floor. Level Two requires close-up, hands-on access using aerial platforms, man-lifts, booms, or scaffolding."
+    },
+    {
+      "id": "mcx-4998",
+      "domain": "I-C",
+      "topic": "Rigging inspections",
+      "question": "At a Level Two inspection of motorized rigging, what does E1.47-2020 specifically verify about the emergency stop?",
+      "options": [
+        "That the e-stop works at maximum speed only",
+        "That the e-stop disconnects power to the motor and not only to the control circuit",
+        "That the e-stop button is red",
+        "That the e-stop is within reach of the operator"
+      ],
+      "answerIndex": 1,
+      "explanation": "Level Two motorized checks test the emergency stops and verify they disconnect power to the motor itself, not merely the control circuit — a fail-safe wiring check, not a color check."
+    },
+    {
+      "id": "mcx-4999",
+      "domain": "I-C",
+      "topic": "Rigging inspections",
+      "question": "What minimum experience qualifies an entertainment rigging inspector under E1.47-2020?",
+      "options": [
+        "5 years or 10,000 hours of combined rigging design, engineering, inspection, installation, maintenance, and testing experience",
+        "1 year of operating line sets",
+        "Any 5 years in the theater industry",
+        "Certified rigger card regardless of hours"
+      ],
+      "answerIndex": 0,
+      "explanation": "The inspector should have a minimum of 5 years or 10,000 hours across rigging design, engineering, inspection, installation, maintenance, service, repair, modification, and functional testing — and operation-only experience is expressly unsuitable."
+    },
+    {
+      "id": "mcx-5000",
+      "domain": "I-C",
+      "topic": "Rigging inspections",
+      "question": "During an E1.47-2020 inspection, the inspector finds a deficiency that is an immediate hazard to persons. What happens?",
+      "options": [
+        "It is repaired immediately by the inspector",
+        "The venue schedules a repair within 30 days",
+        "It is tagged or locked out before anything else continues",
+        "It is noted in the report for next year"
+      ],
+      "answerIndex": 2,
+      "explanation": "Any deficiency the inspector determines to be an immediate hazard is tagged or locked out by the owner before continued use - the report documents it, but the lockout happens on the spot."
     }
   ],
   "formulas": {
@@ -15184,6 +15381,41 @@
           "VLL: only arrester-manufacturer-approved lines; lanyard free fall capped at 1.83 m (6 ft)",
           "Written rescue plan: covers erection/dismantling, retrieval methods, designated rescuers, equipment, and summoning emergency help",
           "Personally owned gear needs employer-designated competent person approval — and can be refused by the controlling employer"
+        ]
+      },
+      {
+        "id": "lesson-e47",
+        "domain": "I-C",
+        "module_id": "module-4-installation-sequence",
+        "title": "Rigging system inspections — ANSI E1.47-2020",
+        "minutes": 10,
+        "intro": "How installed rigging systems get inspected per ANSI E1.47-2020: the Frequency of Inspections chart for every equipment type, level one vs level two scope, who is qualified to inspect, and the report.",
+        "sections": [
+          {
+            "heading": "The Frequency of Inspections chart",
+            "body": "Frequencies apply **unless standards, regulations, or the manufacturer require more**:\n• **Manually operated equipment**: Level One **annually**; Level Two immediately after **installation, alteration, or repair**, **no less than every 5 years** (or as a qualified person determines), and **whenever the last inspection date is unknown**\n• **Fire safety curtain (manual)**: same cadence as manual equipment\n• **Motorized equipment (incl. motorized fire curtain)**: Level One **not applicable**; Level Two **immediately after install/alter/repair AND annually**\n• **Statically suspended rigging**: Level One N/A; Level Two **immediately after + one year after installation**, then **no less than every 5 years**"
+          },
+          {
+            "heading": "Level one vs level two",
+            "body": "**Level One**: performed from **accessible positions** — rigging galleries, catwalks, facility ladders, gridirons — or the stage floor when none exist. All accessible components of all sets get inspected, **including lifting media**; operations manuals are verified available.\n**Level Two**: close-up, hands-on inspection requiring **temporary access** — aerial work platforms, man-lifts, articulating booms, or scaffolding (with floor loading confirmed and a fall-protection/rescue plan if required).\n**Motorized add-ons at Level Two**: direction-of-movement labels verified; **e-stops tested — they must disconnect motor power, not just the control circuit**; controller cables, strain reliefs, and junction boxes visually inspected; indicator displays functional."
+          },
+          {
+            "heading": "Inspector qualifications and ethics",
+            "body": "**Experience**: a minimum of **5 years or 10,000 hours** across rigging design, engineering, inspection, installation, maintenance, service, repair, modification, and functional testing — **operation-only experience is expressly unsuitable**.\nWorking knowledge of deficiencies in **mechanical, structural, and electrical** components; physical qualifications to work at height.\n**Ethics**: honest and impartial; **perform services only within areas of competence**; continue professional development."
+          },
+          {
+            "heading": "During and after the inspection",
+            "body": "**Immediate hazards** observed during inspection are **tagged or locked out by the owner** before anything else continues.\n**Arrangements for Level Two**: access equipment coordinated in advance — floors must carry the equipment loads.\n**The report**: a written report follows — **venue, dates, inspector name(s) and signatures, the inspection firm, and the scope of work**, with any **exclusions identified before or during the inspection noted specifically**."
+          }
+        ],
+        "key_points": [
+          "Manual equipment: Level One annually; Level Two after install/alter/repair, at least every 5 years, and whenever the last inspection date is unknown",
+          "Motorized equipment: Level Two immediately after install/alter/repair AND annually — Level One does not apply",
+          "Statically suspended rigging: Level Two immediately after + one year after installation, then at least every 5 years",
+          "Level One = from accessible positions (galleries, catwalks, ladders, gridirons, floor); Level Two = hands-on with access equipment",
+          "Level Two motorized checks include proving the e-stop disconnects motor power, not just the control circuit",
+          "Inspector: 5 years or 10,000 hours of multi-discipline rigging experience - operation-only does not qualify",
+          "Immediate-hazard findings get tagged or locked out on the spot; written reports carry venue, dates, signatures, and scope"
         ]
       }
     ]
