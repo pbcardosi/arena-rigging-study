@@ -230,6 +230,10 @@
   },
   "mcx-3003": {
    "question": "Per E1.8, how is the WLL of a loudspeaker ENCLOSURE established?"
+  },
+  "mcx-1063": {
+   "question": "What must be shown for trim height on rigging drawings?",
+   "explanation": "Rigging drawings show the required hook height (trim height) for each suspension point."
   }
  },
  "distractors": {

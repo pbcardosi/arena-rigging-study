@@ -8961,7 +8961,7 @@
       "id": "mcx-1063",
       "domain": "P-C",
       "topic": "Hanging plots",
-      "question": "Per E1.4-2, what must be shown for trim height on rigging drawings?",
+      "question": "What must be shown for trim height on rigging drawings?",
       "options": [
         "Only manufacturer trim",
         "Required hook height (trim height) for each suspension point",
@@ -8969,7 +8969,7 @@
         "Never shown"
       ],
       "answerIndex": 1,
-      "explanation": "E1.4-2 requires the required hook height (trim height) shown for each suspension point."
+      "explanation": "Rigging drawings show the required hook height (trim height) for each suspension point."
     },
     {
       "id": "mcx-2000",
