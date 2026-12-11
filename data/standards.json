@@ -2150,147 +2150,6 @@
       "needs_reverification": false
     },
     {
-      "id": "card-ansi-e1-53",
-      "standard_id": "ansi-e1-53",
-      "designation": "ANSI E1.53",
-      "front": "ANSI E1.53: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Overhead Mounting of Luminaires, Lighting Accessories, and Other Portable Devices: Specification and Practice. Edition/status: E1.53-2025 current; revises 2019. Tier: Core-adjacent (Core-adjacent). Domains: I-B safety backups; M-B materials. App use: Primary/secondary mounting and safety-bond checklist",
-      "tags": [
-        "core-adjacent",
-        "I-B",
-        "M-B",
-        "module-4-installation-sequence",
-        "module-5-hardware-inspection"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-ansi-es1-19",
-      "standard_id": "ansi-es1-19",
-      "designation": "ANSI ES1.19",
-      "front": "ANSI ES1.19: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Event Safety – Safety Requirements for Special Event Structures. Edition/status: ES1.19-2020 current. Tier: Core-adjacent (Core-adjacent (ES1)). Domains: P-C structures; M-B supports. App use: Gap-filler roof/tower/platform planning cards, not a design manual",
-      "tags": [
-        "core-adjacent",
-        "P-C",
-        "M-B",
-        "module-3-plots-structures-and-power",
-        "module-5-hardware-inspection"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20ES1.19-2020.pdf",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-ansi-e1-44",
-      "standard_id": "ansi-e1-44",
-      "designation": "ANSI E1.44",
-      "front": "ANSI E1.44: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Common Show File Exchange Format for Entertainment Industry Automation Control Systems – Stage Machinery. Edition/status: E1.44-2014 (R2024). Tier: Peripheral (Peripheral). Domains: I-C automation interface. App use: Hoist inventory/show-file transfer recognition card",
-      "tags": [
-        "peripheral",
-        "I-C",
-        "module-4-installation-sequence",
-        "peripheral-contrast-deck"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-ansi-e1-42",
-      "standard_id": "ansi-e1-42",
-      "designation": "ANSI E1.42",
-      "front": "ANSI E1.42: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Entertainment Technology – Safety Standard for Entertainment Lifts. Edition/status: E1.42-2023 current. Tier: Peripheral (Peripheral). Domains: M-A/M-B machinery contrast. App use: Lift vs hoist boundary cards",
-      "tags": [
-        "peripheral",
-        "M-A",
-        "M-B",
-        "module-6-access-fall-protection-and-law",
-        "module-5-hardware-inspection",
-        "peripheral-contrast-deck"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.42-2023.pdf",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-ansi-e1-71-e1-72",
-      "standard_id": "ansi-e1-71-e1-72",
-      "designation": "ANSI E1.71 / E1.72",
-      "front": "ANSI E1.71 / E1.72: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Powered Curtain Machines / Powered Floor Machinery. Edition/status: E1.71-2023 / E1.72-2023 current. Tier: Peripheral (Peripheral). Domains: I-C machinery neighbours. App use: \"Floor/curtain machine is not an E1.6 hoist\" cards",
-      "tags": [
-        "peripheral",
-        "I-C",
-        "module-4-installation-sequence",
-        "peripheral-contrast-deck"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-ansi-e1-76",
-      "standard_id": "ansi-e1-76",
-      "designation": "ANSI E1.76",
-      "front": "ANSI E1.76: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Tension Wire Grids. Edition/status: E1.76-2023 current. Tier: Peripheral (Peripheral). Domains: I-B access to points. App use: Overhead working-platform recognition cards",
-      "tags": [
-        "peripheral",
-        "I-B",
-        "module-4-installation-sequence",
-        "peripheral-contrast-deck"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-ansi-e1-62",
-      "standard_id": "ansi-e1-62",
-      "designation": "ANSI E1.62",
-      "front": "ANSI E1.62: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Minimum Specifications for Mass-Produced Portable Platforms, Ramps, Stairs, and Choral Risers for Live Performance Events. Edition/status: E1.62-2021 (R2026). Tier: Peripheral (Peripheral). Domains: M-A/M-B platforms. App use: Portable deck/riser payload and sideways-force cards",
-      "tags": [
-        "peripheral",
-        "M-A",
-        "M-B",
-        "module-6-access-fall-protection-and-law",
-        "module-5-hardware-inspection",
-        "peripheral-contrast-deck"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-ansi-e1-46",
-      "standard_id": "ansi-e1-46",
-      "designation": "ANSI E1.46",
-      "front": "ANSI E1.46: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Standard for the Prevention of Falls from Theatrical Stages and Raised Performance Platforms. Edition/status: E1.46-2018 (R2023). Tier: Peripheral (Peripheral). Domains: M-A fall planning (audience side). App use: Stage-edge fall-plan cards, distinct from worker PFAS",
-      "tags": [
-        "peripheral",
-        "M-A",
-        "module-6-access-fall-protection-and-law",
-        "peripheral-contrast-deck"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-ansi-e1-57",
-      "standard_id": "ansi-e1-57",
-      "designation": "ANSI E1.57",
-      "front": "ANSI E1.57: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Recommendations to Prevent Falls on or Off Movable Parade Floats, Movable Stages, and Similar Moving Platforms. Edition/status: E1.57-2016 (R2021). Tier: Peripheral (Peripheral). Domains: M-A niche access. App use: Parade/mobile-stage fall-recognition card",
-      "tags": [
-        "peripheral",
-        "M-A",
-        "module-6-access-fall-protection-and-law",
-        "peripheral-contrast-deck"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false
-    },
-    {
       "id": "card-bsr-e1-70",
       "standard_id": "bsr-e1-70",
       "designation": "BSR E1.70",
@@ -2409,38 +2268,6 @@
       "needs_reverification": false
     },
     {
-      "id": "card-asme-b30-21",
-      "standard_id": "asme-b30-21",
-      "designation": "ASME B30.21",
-      "front": "ASME B30.21: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Lever Hoists. Edition/status: B30.21-2025 listed current. Tier: Core-adjacent (Core-adjacent). Domains: M-B lever hoist; I-C tensioning distinction. App use: Come-along lifting/pulling/tensioning boundary cards",
-      "tags": [
-        "core-adjacent",
-        "M-B",
-        "I-C",
-        "module-5-hardware-inspection",
-        "module-4-installation-sequence"
-      ],
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/b30-21-lever-hoists",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-asme-b30-20",
-      "standard_id": "asme-b30-20",
-      "designation": "ASME B30.20",
-      "front": "ASME B30.20: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Below-the-Hook Lifting Devices. Edition/status: B30.20-2025 current. Tier: Core-adjacent (Core-adjacent). Domains: I-B below-hook attachment; M-B clamps/bars. App use: Beam clamp, spreader/lifting bar, and lifter-vocabulary cards",
-      "tags": [
-        "core-adjacent",
-        "I-B",
-        "M-B",
-        "module-4-installation-sequence",
-        "module-5-hardware-inspection"
-      ],
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/b30-20-hook-lifting-devices",
-      "needs_reverification": false
-    },
-    {
       "id": "card-asme-bth-1",
       "standard_id": "asme-bth-1",
       "designation": "ASME BTH-1",
@@ -2452,89 +2279,6 @@
         "module-5-hardware-inspection"
       ],
       "source_url": "https://www.asme.org/codes-standards/find-codes-standards/design-of-below-the-hook-lifting-devices",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-asme-b30-7",
-      "standard_id": "asme-b30-7",
-      "designation": "ASME B30.7",
-      "front": "ASME B30.7: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Winches. Edition/status: B30.7-2026 current. Tier: Core-adjacent (Core-adjacent). Domains: M-B drum hoist/winches; P-B fleet angle. App use: Drum spooling and fleet-angle applied cards",
-      "tags": [
-        "core-adjacent",
-        "M-B",
-        "P-B",
-        "module-5-hardware-inspection",
-        "module-2-principles-and-ratings"
-      ],
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/b30-7-winches",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-asme-b30-2",
-      "standard_id": "asme-b30-2",
-      "designation": "ASME B30.2",
-      "front": "ASME B30.2: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Overhead and Gantry Cranes. Edition/status: B30.2-2022 current. Tier: Peripheral (Peripheral). Domains: Dock/crane context. App use: \"Rig under it, do not operate as a chain-motor point\" cards",
-      "tags": [
-        "peripheral",
-        "peripheral-contrast-deck"
-      ],
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/b30-2-overhead-gantry-cranes",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-asme-b30-17",
-      "standard_id": "asme-b30-17",
-      "designation": "ASME B30.17",
-      "front": "ASME B30.17: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Cranes and Monorails (With Underhung Trolley or Bridge). Edition/status: B30.17-2026 current; absorbed B30.11. Tier: Peripheral (Peripheral). Domains: Venue monorail/track context. App use: Monorail runway recognition; supersedes B30.11 citations",
-      "tags": [
-        "peripheral",
-        "peripheral-contrast-deck"
-      ],
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/b30-17-cranes-monorails",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-asme-b30-11",
-      "standard_id": "asme-b30-11",
-      "designation": "ASME B30.11",
-      "front": "ASME B30.11: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Monorails and Underhung Cranes. Edition/status: B30.11-2010 withdrawn. Tier: Peripheral (Peripheral — withdrawn). Domains: None current. App use: Historical-citation trap card: answer is B30.17",
-      "tags": [
-        "peripheral",
-        "peripheral-contrast-deck"
-      ],
-      "source_url": "https://store.accuristech.com/subgroups/55381",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-asme-b30-23",
-      "standard_id": "asme-b30-23",
-      "designation": "ASME B30.23",
-      "front": "ASME B30.23: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Personnel Lifting Systems. Edition/status: B30.23-2022 current. Tier: Peripheral (Peripheral (boundary)). Domains: P-B fall/personnel boundary. App use: \"Material hoist ≠ personnel hoist\" boundary deck",
-      "tags": [
-        "peripheral",
-        "P-B",
-        "module-2-principles-and-ratings",
-        "peripheral-contrast-deck"
-      ],
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/b30-23-personnel-lifting-systems",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-asme-b30-8",
-      "standard_id": "asme-b30-8",
-      "designation": "ASME B30.8",
-      "front": "ASME B30.8: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Floating Cranes and Floating Derricks. Edition/status: B30.8-2020 (R2026). Tier: Peripheral (Peripheral). Domains: None. App use: Scope-out card only; do not build exam items from it",
-      "tags": [
-        "peripheral",
-        "peripheral-contrast-deck"
-      ],
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/b30-8-floating-cranes-floating-derricks",
       "needs_reverification": false
     },
     {
@@ -2651,49 +2395,6 @@
       "needs_reverification": false
     },
     {
-      "id": "card-astm-a391-a391m",
-      "standard_id": "astm-a391-a391m",
-      "designation": "ASTM A391/A391M",
-      "front": "ASTM A391/A391M: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Standard Specification for Grade 80 Alloy Steel Chain. Edition/status: A391/A391M-21. Tier: Core-adjacent (Core-adjacent (material)). Domains: M-B chain slings. App use: Grade 80 overhead-chain material cards",
-      "tags": [
-        "core-adjacent",
-        "M-B",
-        "module-5-hardware-inspection"
-      ],
-      "source_url": "https://store.astm.org/a0391_a0391m-21.html",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-astm-a973-a973m",
-      "standard_id": "astm-a973-a973m",
-      "designation": "ASTM A973/A973M",
-      "front": "ASTM A973/A973M: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Standard Specification for Grade 100 Alloy Steel Chain. Edition/status: A973/A973M-21. Tier: Core-adjacent (Core-adjacent (material)). Domains: M-B chain slings. App use: Grade 100 vs 80 non-interchangeability cards",
-      "tags": [
-        "core-adjacent",
-        "M-B",
-        "module-5-hardware-inspection"
-      ],
-      "source_url": "https://store.astm.org/a0973_a0973m-21.html",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-astm-a413-a413m",
-      "standard_id": "astm-a413-a413m",
-      "designation": "ASTM A413/A413M",
-      "front": "ASTM A413/A413M: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Standard Specification for Carbon Steel Chain. Edition/status: A413/A413M-21. Tier: Peripheral (Peripheral (negative)). Domains: M-B distractor. App use: \"Not for overhead lifting\" trap flashcards",
-      "tags": [
-        "peripheral",
-        "M-B",
-        "module-5-hardware-inspection",
-        "peripheral-contrast-deck"
-      ],
-      "source_url": "https://store.astm.org/a0413_a0413m-21.html",
-      "needs_reverification": false
-    },
-    {
       "id": "card-astm-a906-a952",
       "standard_id": "astm-a906-a952",
       "designation": "ASTM A906 / A952",
@@ -2738,34 +2439,6 @@
       "needs_reverification": false
     },
     {
-      "id": "card-osha-1910-179",
-      "standard_id": "osha-1910-179",
-      "designation": "OSHA 1910.179",
-      "front": "OSHA 1910.179: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Overhead and Gantry Cranes. Edition/status: Current CFR. Tier: Core-adjacent (Core-adjacent (law, by analogy)). Domains: M-B crane concepts. App use: Rated-load and hook-criteria-by-analogy cards; not chain-motor law",
-      "tags": [
-        "core-adjacent",
-        "M-B",
-        "module-5-hardware-inspection"
-      ],
-      "source_url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-osha-1910-subpart-s-1910-301-335",
-      "standard_id": "osha-1910-subpart-s-1910-301-335",
-      "designation": "OSHA 1910 Subpart S (1910.301–.335)",
-      "front": "OSHA 1910 Subpart S (1910.301–.335): What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Electrical Design, Installation, and Safety-Related Work Practices. Edition/status: Current CFR. Tier: Core-adjacent (Core-adjacent (law)). Domains: I-A verify power. App use: Qualified/unqualified and damaged-cord recognition cards",
-      "tags": [
-        "core-adjacent",
-        "I-A",
-        "module-3-plots-structures-and-power"
-      ],
-      "source_url": "https://ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-S/subject-group-ECFRbd7903c591a5eff",
-      "needs_reverification": false
-    },
-    {
       "id": "card-osha-1926-subpart-m-1926-500-503",
       "standard_id": "osha-1926-subpart-m-1926-500-503",
       "designation": "OSHA 1926 Subpart M (1926.500–.503)",
@@ -2781,151 +2454,6 @@
         "module-6-access-fall-protection-and-law"
       ],
       "source_url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-M",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-osha-1926-subpart-cc-1926-1400-1409-1413",
-      "standard_id": "osha-1926-subpart-cc-1926-1400-1409-1413",
-      "designation": "OSHA 1926 Subpart CC (1926.1400, .1409, .1413)",
-      "front": "OSHA 1926 Subpart CC (1926.1400, .1409, .1413): What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Cranes and Derricks in Construction; Power-Line Safety; Wire Rope Inspection. Edition/status: Current CFR; only these anchors verified in notes. Tier: Core-adjacent (Core-adjacent (law)). Domains: M-B crane picks. App use: Mobile-crane pick discipline; avoid mis-citing .1409 as slings",
-      "tags": [
-        "core-adjacent",
-        "M-B",
-        "module-5-hardware-inspection"
-      ],
-      "source_url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1400",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-osha-act-5-a-1-1910-12-b-classification",
-      "standard_id": "osha-act-5-a-1-1910-12-b-classification",
-      "designation": "OSHA Act §5(a)(1); 1910.12(b) classification",
-      "front": "OSHA Act §5(a)(1); 1910.12(b) classification: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "General Duty Clause; Construction-Work Definition. Edition/status: Current statute/interpretation. Tier: Core-adjacent (Core-adjacent (law)). Domains: P-B risk management. App use: \"Which regime applies to this job?\" classifier deck",
-      "tags": [
-        "core-adjacent",
-        "P-B",
-        "module-2-principles-and-ratings"
-      ],
-      "source_url": "https://www.osha.gov/laws-regs/oshact/section5-duties",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-nfpa-70-art-520",
-      "standard_id": "nfpa-70-art-520",
-      "designation": "NFPA 70 Art. 520",
-      "front": "NFPA 70 Art. 520: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Theaters, Audience Areas, Performance Areas, and Similar Locations (paraphrased scope). Edition/status: NEC edition as adopted by AHJ; no year pinned in notes. Tier: Core-adjacent (Core-adjacent). Domains: I-A house power. App use: Permanent house-power tie-in boundary cards",
-      "tags": [
-        "core-adjacent",
-        "I-A",
-        "module-3-plots-structures-and-power"
-      ],
-      "source_url": "https://up.codes/s/theaters-audience-areas-of-motion-picture-and-television-studios-performance-are",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-nfpa-70-art-525",
-      "standard_id": "nfpa-70-art-525",
-      "designation": "NFPA 70 Art. 525",
-      "front": "NFPA 70 Art. 525: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Carnivals, Circuses, Fairs, and Similar Events — portable wiring. Edition/status: NEC edition as adopted; boundary vs 590/518 conflicted in notes. Tier: Core-adjacent (Core-adjacent). Domains: I-A temporary event power. App use: Festival/touring portable-power article-choice scenarios",
-      "tags": [
-        "core-adjacent",
-        "I-A",
-        "module-3-plots-structures-and-power",
-        "needs-reverification"
-      ],
-      "source_url": "https://up.codes/s/portable-wiring-and-equipment",
-      "needs_reverification": true
-    },
-    {
-      "id": "card-nfpa-70-art-530",
-      "standard_id": "nfpa-70-art-530",
-      "designation": "NFPA 70 Art. 530",
-      "front": "NFPA 70 Art. 530: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Motion Picture and Television Studios and Similar Locations. Edition/status: NEC edition as adopted. Tier: Peripheral (Peripheral). Domains: I-A broadcast/studio power. App use: Studio/broadcast distro recognition cards",
-      "tags": [
-        "peripheral",
-        "I-A",
-        "module-3-plots-structures-and-power",
-        "peripheral-contrast-deck"
-      ],
-      "source_url": "https://up.codes/s/motion-picture-and-television-studios-and-similar-locations",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-nfpa-70-art-590",
-      "standard_id": "nfpa-70-art-590",
-      "designation": "NFPA 70 Art. 590",
-      "front": "NFPA 70 Art. 590: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Temporary Installations. Edition/status: NEC edition as adopted. Tier: Core-adjacent (Core-adjacent). Domains: I-A load-in temporary power. App use: Construction-class temporary-power cards; 525-vs-590 flag",
-      "tags": [
-        "core-adjacent",
-        "I-A",
-        "module-3-plots-structures-and-power"
-      ],
-      "source_url": "https://ecmweb.com/national-electrical-code/code-basics/article/21249811/temporary-installations",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-nfpa-101",
-      "standard_id": "nfpa-101",
-      "designation": "NFPA 101",
-      "front": "NFPA 101: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Life Safety Code: means of egress, occupancy classification, and occupant load factors for assembly occupancies. Edition/status: NFPA 101-2027 is the current edition (verified at nfpa.org December 2026; 2024 edition changes include interior exit discharge raised to 75% of required exits where sprinklered). Jurisdictions adopt editions variably; use the AHJ's adopted edition. Paragraph numbers cited in app content remain unverified; those citations stay out of scored claims until checked against the code text. Tier: Core-adjacent. Domains: P-C plots; I-A egress. App use: keep rigging points and loads clear of egress paths; assembly-occupancy concept cards",
-      "tags": [
-        "core-adjacent",
-        "P-C",
-        "I-A",
-        "module-3-plots-structures-and-power"
-      ],
-      "source_url": "https://nfpa.org/codes-and-standards/all-codes-and-standards/list-of-codes-and-standards/detail?DocNum=101&code=101",
-      "needs_reverification": true
-    },
-    {
-      "id": "card-nfpa-70e",
-      "standard_id": "nfpa-70e",
-      "designation": "NFPA 70E",
-      "front": "NFPA 70E: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Standard for Electrical Safety in the Workplace. Edition/status: Current NFPA listing; no year pinned in notes. Tier: Core-adjacent (Core-adjacent). Domains: I-A qualified-person boundary. App use: Verify-vs-energized-work boundary and arc-flash PPE cards",
-      "tags": [
-        "core-adjacent",
-        "I-A",
-        "module-3-plots-structures-and-power"
-      ],
-      "source_url": "https://nfpa.org/product/nfpa-70e-standard-for-electrical-safety-in-the-workplace/p0070ecode",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-ansi-assp-z359-family-z359-0-18-parts-z459-1",
-      "standard_id": "ansi-assp-z359-family-z359-0-18-parts-z459-1",
-      "designation": "ANSI/ASSP Z359 family (Z359.0–.18 parts; Z459.1)",
-      "front": "ANSI/ASSP Z359 family (Z359.0–.18 parts; Z459.1): What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Fall protection definitions, code, programmes, positioning, rescue, active systems, harnesses, connectors, absorbers, SRLs, lifelines, ladder systems, anchorages; rope access. Edition/status: ASSP listing controls; editions vary — do not pin a year in app content. Tier: Core-adjacent (Core-adjacent (consensus, not OSHA law)). Domains: P-B; M-A. App use: Component-selection vocabulary deck tied to 1910.140/1926.502 duties",
-      "tags": [
-        "core-adjacent",
-        "P-B",
-        "M-A",
-        "module-2-principles-and-ratings",
-        "module-6-access-fall-protection-and-law"
-      ],
-      "source_url": "https://assp.org/standards/standards-topics/fall-protection-and-fall-restraint-z359",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-ansi-a10-8-a14-x-a92-x-a1264-1",
-      "standard_id": "ansi-a10-8-a14-x-a92-x-a1264-1",
-      "designation": "ANSI A10.8 / A14.x / A92.x / A1264.1",
-      "front": "ANSI A10.8 / A14.x / A92.x / A1264.1: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Scaffolding; Ladder families; Aerial work platforms; Workplace walking/working surfaces. Edition/status: Current ANSI listing must be verified before naming part numbers. Tier: Core-adjacent (Core-adjacent / Reference). Domains: M-A access equipment. App use: Scaffold/ladder/lift selection cards behind OSHA duties",
-      "tags": [
-        "core-adjacent",
-        "M-A",
-        "module-6-access-fall-protection-and-law"
-      ],
-      "source_url": "https://www.osha.gov/fall-protection/standards",
       "needs_reverification": false
     },
     {
@@ -2958,25 +2486,6 @@
         "module-5-hardware-inspection"
       ],
       "source_url": "https://wireropeexchange.com/wire-rope-users-manual-available-on-digital-media/",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-icoper",
-      "standard_id": "icoper",
-      "designation": "ICOPER",
-      "front": "ICOPER: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "International Code of Practice for Entertainment Rigging (paraphrased scope: lifecycle planning, drawing conventions, equipment selection, on-site work, lifting and show operations, de-rigging, post-production, glossary, determinate/indeterminate appendix). Edition/status: Version 2.0, April 2022 supplied by user; ESTA/PLASA code of practice guidelines, not ANSI and not ETCP-official; check ESTA for newer editions before hard-coding. Tier: Core-adjacent (Core-adjacent (guidance layer)). Domains: P-B principles; P-C drawings; I-B attachments; I-C operations. App use: Lifecycle checklists, drawing-convention cards, determinate/indeterminate deck — paraphrased only, local regulations prevail",
-      "tags": [
-        "core-adjacent",
-        "P-B",
-        "P-C",
-        "I-B",
-        "I-C",
-        "module-2-principles-and-ratings",
-        "module-3-plots-structures-and-power",
-        "module-4-installation-sequence"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false
     },
     {
@@ -3219,150 +2728,6 @@
         "m-b",
         "truss",
         "rejection"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-4-1-01",
-      "standard_id": "ansi-e1-4-1",
-      "designation": "ANSI E1.4-1-2022",
-      "front": "What are the key design factors in E1.4-1-2022 Table 1 (tension load path)?",
-      "back": "**Wire rope:** 8:1 vs minimum breaking strength\n**Fleet angle:** max 1.5°\n**Terminating hardware:** 5:1, or not exceeding published WLL (whichever is more restrictive)\n**Trim chain assembly:** 5:1\n**Batten clamps:** 5:1\n**Fiber rope lifting lines:** 10:1 with 16 mm (5/8 inch) minimum diameter\n**Operating lines:** minimum tensile strength of 21,600 N (4,860 lbs) when new",
-      "tags": [
-        "peripheral",
-        "m-b",
-        "counterweight",
-        "design-factor"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-4-1-02",
-      "standard_id": "ansi-e1-4-1",
-      "designation": "ANSI E1.4-1-2022",
-      "front": "What are the batten design requirements in E1.4-1-2022?",
-      "back": "**Uniformly distributed load:** not less than 45 kg/m (30 lbs/ft)\n**Design point load:** not less than 45 kg (100 lbs) at mid-span between any two lift lines\n**Maximum deflection:** not exceed 1/180 of span distance between adjacent lift lines\n**Batten splices:** threaded pipe fittings not permitted as a splicing method\n**Steel batten yield strength:** not less than 213,738 kPa (31 ksi)",
-      "tags": [
-        "peripheral",
-        "m-b",
-        "counterweight",
-        "batten"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-4-1-03",
-      "standard_id": "ansi-e1-4-1",
-      "designation": "ANSI E1.4-1-2022",
-      "front": "What are the inspection frequencies in E1.4-1-2022 Section 7?",
-      "back": "**Initial inspection:** after installation and prior to first use\n**Regular inspections:** annually, or more frequently as determined by a qualified person\n**Proof testing:** any lineset not meeting prerequisite requirements shall be tested by applying a controlled static test load of not less than the design load",
-      "tags": [
-        "peripheral",
-        "m-b",
-        "counterweight",
-        "inspection"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-4-2-01",
-      "standard_id": "ansi-e1-4-2",
-      "designation": "ANSI E1.4-2-2021",
-      "front": "What are the design factors in E1.4-2-2021 Section 3.3?",
-      "back": "**Supplemental structure:** 3:1 based on design load against ultimate breaking strength, and 2:1 based on design load against yield\n**Attachment hardware and vertical suspension media:** 5:1 based on design load unless determined otherwise by a risk assessment conducted by a qualified person",
-      "tags": [
-        "core-adjacent",
-        "i-b",
-        "static",
-        "design-factor"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
-      "id": "card-e1-4-2-02",
-      "standard_id": "ansi-e1-4-2",
-      "designation": "ANSI E1.4-2-2021",
-      "front": "What are the inspection requirements in E1.4-2-2021 Section 7?",
-      "back": "**Initial inspection:** after installation, prior to first use, and one year after installation\n**Regular inspection:** no less frequently than every 5 years per ANSI E1.47 or qualified person\n**Single point suspensions:** must incorporate a redundant point or safety line assembly unless determined otherwise by risk assessment",
-      "tags": [
-        "core-adjacent",
-        "i-b",
-        "static",
-        "inspection"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
-      "id": "card-e1-4-3-01",
-      "standard_id": "ansi-e1-4-3",
-      "designation": "ANSI E1.4-3-2020",
-      "front": "What is the scope exclusion in E1.4-3-2020?",
-      "back": "Applies to **permanently installed, manually operated hoists only**.\n\nExcludes:\n• Performer flying\n• Permanently powered rigging systems\n• Equipment covered under other E1 standards",
-      "tags": [
-        "peripheral",
-        "m-b",
-        "manual-hoist",
-        "scope"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-4-3-02",
-      "standard_id": "ansi-e1-4-3",
-      "designation": "ANSI E1.4-3-2020",
-      "front": "What are the load-securing device requirements in E1.4-3-2020 Section 6.2.2?",
-      "back": "Hoists shall include **at least two independently functioning load-securing devices**.\n\nAt least one shall automatically engage when input force is removed.\n\nEach load-securing device shall be capable of holding **125% of the static load**.",
-      "tags": [
-        "peripheral",
-        "m-b",
-        "manual-hoist",
-        "load-securing"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-4-3-03",
-      "standard_id": "ansi-e1-4-3",
-      "designation": "ANSI E1.4-3-2020",
-      "front": "What are the fleet angle limits in E1.4-3-2020 Section 6.2.4.4?",
-      "back": "**Grooved drum:** maximum 2 degrees from perpendicular\n**Smooth drum:** maximum 1-1/2 degrees from perpendicular to the drum",
-      "tags": [
-        "peripheral",
-        "m-b",
-        "manual-hoist",
-        "fleet-angle"
       ],
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
@@ -3641,63 +3006,6 @@
       ]
     },
     {
-      "id": "card-e1-8-01",
-      "standard_id": "ansi-e1-8",
-      "designation": "ANSI E1.8-2018 (R2023)",
-      "front": "What are the design factors in E1.8-2018 (R2023) Section 5?",
-      "back": "**Enclosures:** minimum design factor of 10 based on ultimate strength as tested\n**Suspension hardware:** minimum design factor of 5 based on ultimate strength of load-bearing structural components\n**No fewer than two suspension points** for any overhead suspension application\n\nThreaded fasteners must resist loosening; hardware corrosion resistant for moisture exposure.",
-      "tags": [
-        "core-adjacent",
-        "etcp-official",
-        "i-b",
-        "loudspeaker",
-        "design-factor"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
-      "id": "card-e1-8-02",
-      "standard_id": "ansi-e1-8",
-      "designation": "ANSI E1.8-2018 (R2023)",
-      "front": "What are the test requirements in E1.8-2018 (R2023) Section 7?",
-      "back": "Enclosure designs destructively tested to determine WLL\n\nTested in each design load suspension orientation\n\n**Four repeats** per configuration/orientation\n\nVariation of test results from mean shall not exceed **10%**\n\nLowest ultimate strength in test series used for design purposes\n\nTest performed by qualified person with calibrated equipment",
-      "tags": [
-        "core-adjacent",
-        "etcp-official",
-        "i-b",
-        "loudspeaker",
-        "test"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
-      "id": "card-e1-8-03",
-      "standard_id": "ansi-e1-8",
-      "designation": "ANSI E1.8-2018 (R2023)",
-      "front": "What are the marking and traceability requirements in E1.8-2018 (R2023) Section 6?",
-      "back": "**Permanent product ID marking** including:\n• Manufacturer legal name/trade name\n• Manufacturer primary location\n• Product/catalog number\n• Serial/batch numbers traceable to manufacturer\n• WLL\n• Self-weight\n• Suspension instructions\n• Enclosure classification\n\nAll structural load path components traceable by serialization/batch/lot numbers",
-      "tags": [
-        "core-adjacent",
-        "etcp-official",
-        "i-b",
-        "loudspeaker",
-        "marking"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
       "id": "card-e1-21-01",
       "standard_id": "ansi-e1-21",
       "designation": "ANSI E1.21-2024",
@@ -3935,154 +3243,6 @@
       ]
     },
     {
-      "id": "card-e1-22-01",
-      "standard_id": "ansi-e1-22",
-      "designation": "ANSI E1.22-2022",
-      "front": "What are the emergency closing requirements in E1.22-2022 Section 12?",
-      "back": "**Initiated by:** automatic (heat detectors/sprinkler flow) or manual (≥2 stations, both sides of proscenium)\n\n**Closing speed:** 152-610 mm/sec (6-24 in/sec); last 2.44 m (8 ft) minimum 5 seconds\n\n**Deceleration:** dashpot, mechanical brake, or other device\n\n**Manual release device:** painted red per Z535.1",
-      "tags": [
-        "peripheral",
-        "m-b",
-        "fire-curtain",
-        "closing"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-22-02",
-      "standard_id": "ansi-e1-22",
-      "designation": "ANSI E1.22-2022",
-      "front": "What are the testing and inspection requirements in E1.22-2022 Section 13?",
-      "back": "**Pre-Acceptance:** emergency closing demonstrated ≥3 consecutive times\n\n**Periodic User Testing:** emergency closing tested ≥once every 30 performances but not less than once every 3 months\n\n**Annual Inspection:** Qualified Person inspects at least once yearly; complete visual inspection of curtain/rigging/release devices; emergency manual closing tested each device at least once; AHJ notified",
-      "tags": [
-        "peripheral",
-        "m-b",
-        "fire-curtain",
-        "inspection"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-50-1-01",
-      "standard_id": "ansi-e1-50-1",
-      "designation": "ANSI E1.50-1-2025",
-      "front": "What are the design factor requirements in E1.50-1-2025 Section 3.3.1.7?",
-      "back": "Suspension attachment hardware design factor of **not less than 5 based on ultimate strength**\n\nOr **design factor of 2 based on yield strength**\n\nUnless otherwise approved by a qualified person\n\nMinimum two suspension points for overhead suspension unless qualified person approves",
-      "tags": [
-        "core-adjacent",
-        "p-c",
-        "display",
-        "design-factor"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-3-plots-structures-and-power"
-      ]
-    },
-    {
-      "id": "card-e1-50-1-02",
-      "standard_id": "ansi-e1-50-1",
-      "designation": "ANSI E1.50-1-2025",
-      "front": "What are the inspection and OMP requirements in E1.50-1-2025 Sections 3.10/3.12?",
-      "back": "**Inspected:** prior to first use and before every subsequent use per manufacturer's criteria\n\n**Inspected after:** any environmental event that could adversely affect system integrity\n\n**OMP required:** governing load-in/use/load-out\n\n**Risk assessment:** documented (2+ competent persons or qualified person alone)",
-      "tags": [
-        "core-adjacent",
-        "p-c",
-        "display",
-        "inspection"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-3-plots-structures-and-power"
-      ]
-    },
-    {
-      "id": "card-e1-28-01",
-      "standard_id": "ansi-e1-28-e1-66",
-      "designation": "ANSI E1.28-2022",
-      "front": "How does E1.28 classify followspot positions, and how much planning area does each type need per followspot and operator?",
-      "back": "**Type 1**: throw distance up to 80 ft (24.4 m). Plan about **48 sq ft (4.6 m2)** per followspot and operator.\n**Type 2**: throw distance 80 to 150 ft (24.4 to 45.7 m). Plan about **66 sq ft (6.1 m2)**.\n**Type 3**: throw distance over 150 ft (45.7 m). Plan about **100 sq ft (9.3 m2)**.\nThe listing is a rough guide to be adjusted for the situation: brighter stage illumination or longer throws push you toward the next larger type. Exam trap: the areas are per followspot AND operator at that position.",
-      "tags": [
-        "peripheral",
-        "etcp-official",
-        "p-c",
-        "followspot",
-        "planning-area"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-3-plots-structures-and-power"
-      ]
-    },
-    {
-      "id": "card-e1-28-02",
-      "standard_id": "ansi-e1-28-e1-66",
-      "designation": "ANSI E1.28-2022",
-      "front": "What structural loading and deflection guidance does E1.28 give for followspot positions?",
-      "back": "Live load: at least **50 psf (244 kg/m2) distributed over the entire floor area**.\nPoint load: **2,000 lb (909 kg) within a 1.0 sq ft (0.093 m2) area**, and point loads **need not be considered concurrently** with distributed live loads.\nDeflection: live-load deflection of beams supporting the working surface **no greater than span/600**; total-load deflection **no greater than span/480**.\nFall restraint: positions with removable railings, unprotected openings, or that are not fully enclosed require fall restraint systems per **OSHA 29 CFR 1926.751 and 1926.760**. Railings otherwise conform to **OSHA 1910.23(c)**.",
-      "tags": [
-        "peripheral",
-        "etcp-official",
-        "p-c",
-        "followspot",
-        "loading"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-3-plots-structures-and-power"
-      ]
-    },
-    {
-      "id": "card-e1-28-03",
-      "standard_id": "ansi-e1-28-e1-66",
-      "designation": "ANSI E1.28-2022",
-      "front": "What dedicated circuit and receptacle does E1.28 recommend at each followspot position, by type?",
-      "back": "**Type 1**: one dedicated 20 A, 120 V single-phase circuit per position, NEMA **5-20 or L5-20** receptacle.\n**Type 2**: one dedicated 20 A, 208 or 240 V single-phase circuit per position, NEMA **L6-20** receptacle.\n**Type 3**: one dedicated 30 A, 208 or 240 V single-phase circuit per position, NEMA **L6-30** receptacle.\nTypes 2 and 3 may also get an optional 120 V 20 A circuit. Overcurrent protection may sit remotely for Type 1 (label panel and breaker location), but Types 2 and 3 should have protection **within the position** with spare breaker capacity.",
-      "tags": [
-        "peripheral",
-        "etcp-official",
-        "p-c",
-        "followspot",
-        "electrical"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-3-plots-structures-and-power"
-      ]
-    },
-    {
-      "id": "card-e1-66-01",
-      "standard_id": "ansi-e1-28-e1-66",
-      "designation": "ANSI E1.66-2026",
-      "front": "What safety requirements does E1.66-2026 place on temporary (short-term) followspot positions?",
-      "back": "Edition: **E1.66-2026** (BSR approved 15 Jul 2026; supersedes E1.66-2020). Positions shall be **designed by qualified persons and evaluated by a registered design professional**.\n**Platforms**: restricted- or controlled-access only, never public access; allowable capacity **at least 100 psf** over the whole platform.\n**Anchorage**: designed by a registered design professional, implemented by a competent person; soil-penetration anchorages get a **proof test at each installation** (no less than the design capacity unless the manufacturer says otherwise). If an anchorage doubles for equipment restraint, it must carry **fall arrest and equipment restraint loads simultaneously**.\n**Access**: PFAS required with all vertical access; wire rope ladders only if they conform to **E1.1**; fall arrest per 29 CFR 1926.501 or **E1.39**; edge protection per OSHA, with a reduced-height exception only on the performance-facing edge. Fall restraint may replace edge protection if a qualified person approves it per **Z359.3-2019**.\n**Electrical**: wiring per **NEC Article 520**; indoor-rated gear outdoors per **E1.58**, with 30 mA (or lower) ground-fault protection recommended; conductive structures bonded.\n**Operation**: run per the OMP; **evacuate outdoor positions whenever lightning threatens**; inspections before first use with criteria the designer and AHJ approve.",
-      "tags": [
-        "peripheral",
-        "etcp-official",
-        "m-b",
-        "followspot",
-        "temporary-structures"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
       "id": "card-osha-det-01",
       "standard_id": "osha-1910-subpart-d-1910-140",
       "designation": "OSHA 1910.28 / 1926.501",
@@ -4120,6 +3280,7 @@
       "designation": "OSHA 1910.184 / 1926.1413",
       "front": "When must slings and wire rope be removed from service under OSHA, and why do the numbers differ between rules?",
       "tags": [
+        "core",
         "osha",
         "m-b",
         "slings",
@@ -4177,62 +3338,12 @@
       ]
     },
     {
-      "id": "card-es1-7-01",
-      "standard_id": "ansi-es1-7",
-      "designation": "ANSI ES1.7-2021",
-      "front": "What must an ES1.7 weather preparedness plan contain, and how does the risk assessment structure it?",
-      "tags": [
-        "peripheral",
-        "es1",
-        "p-a",
-        "weather",
-        "omp"
-      ],
-      "back": "**Plan required** (3.4.1): a written weather preparedness plan, specific to the event and the site's weather patterns, including the site climate profile.\n**Climate profile** (3.2): documented history of winds, temperatures, precipitation, and **lightning within an event radius of not less than 8 miles**.\n**Risk assessment** (3.5): the time needed to execute each mitigation action, the maximum permissible time to complete it, and **radius boundaries** for monitoring, alerting, and triggering, coordinated with timing thresholds (3.5.4). Multiple radii are permitted - outermost to trigger, innermost as the must-complete line.\n**Designated person** (4.1): the plan shall clearly identify who makes weather response decisions; multiple designated persons are allowed only if in direct communication (4.2).",
-      "module_ids": [
-        "module-1-formulas-and-forces"
-      ]
-    },
-    {
-      "id": "card-es1-7-02",
-      "standard_id": "ansi-es1-7",
-      "designation": "ANSI ES1.7-2021",
-      "front": "What does ES1.7 require for weather communications?",
-      "tags": [
-        "peripheral",
-        "es1",
-        "p-b",
-        "weather",
-        "communications"
-      ],
-      "back": "**Redundancy required** (5.2): failure of one element must not disable emergency communications; the only exception is when **all event participants are within earshot** and unaided voice works reliably (5.2.1).\n**Coverage**: extends to all personnel and attendees (5.3).\n**Sequence**: security and crowd management notified **before the public** (5.4), and the sequence shall not delay public communication.\n**Tested** (5.5): verified **before the site opens** to public access.\n**PA discipline** (5.6): accurate, unambiguous announcements that **continue throughout** the action, consistent across all channels. Monitoring data use: **assessed only by professional meteorologists** (6).",
-      "module_ids": [
-        "module-2-principles-and-ratings"
-      ]
-    },
-    {
-      "id": "card-es1-7-03",
-      "standard_id": "ansi-es1-7",
-      "designation": "ANSI ES1.7-2021",
-      "front": "When can a weather-stopped show resume under ES1.7, and what monitoring feeds the decisions?",
-      "tags": [
-        "peripheral",
-        "es1",
-        "i-c",
-        "weather",
-        "show-stop"
-      ],
-      "back": "**Show stop with delay** (8.1): only where weather is **continuously monitored and assessed by a professional meteorologist** during the stop.\n**Wind resume** (8.2.1): wind below the trigger thresholds for **at least 30 minutes**, or meteorologist approval.\n**Lightning resume** (8.2.2): **30 minutes with no new strikes within the alert radius**, or meteorologist approval per NOAA's Lightning Safety Toolkit for Outdoor Venues.\n**Monitoring** (6.2): on-site monitoring required; **high-precision lightning monitoring** within the plan radius; **anemometers located per ANSI E1.21**; off-site monitoring talks to on-site staff in real time.\n**Heat** (9): heatstroke and dehydration evaluated with the **WBGT hazard table in Annex C**.",
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
       "id": "card-sling-wll-01",
       "standard_id": "osha-1910-184",
       "designation": "Wire Rope Sling WLL Chart",
       "front": "What WLL factors does the trade chart apply to 6x19/6x36 EIPS IWRC wire rope slings, and what design factor sits behind it?",
       "tags": [
+        "core",
         "osha",
         "m-b",
         "slings",
@@ -4250,6 +3361,7 @@
       "designation": "Wire Rope Sling WLL Chart",
       "front": "How do vertical, choker, and basket capacities relate in a wire rope sling chart?",
       "tags": [
+        "core",
         "osha",
         "m-b",
         "slings",
@@ -4266,6 +3378,7 @@
       "designation": "Crosby Shackle & Hook Care Chart",
       "front": "What care rules does the Crosby chart attach to shackles, and what is the maximum included angle?",
       "tags": [
+        "core",
         "osha",
         "m-b",
         "shackles",
@@ -4283,6 +3396,7 @@
       "designation": "Crosby Hook Ratings Chart",
       "front": "What design factors and loading bans does the Crosby chart apply to Quenched and Tempered hooks?",
       "tags": [
+        "core",
         "osha",
         "m-b",
         "hooks",
@@ -4299,6 +3413,7 @@
       "designation": "Crosby Shank & Swivel Hooks",
       "front": "How do shank/swivel hook ratings differ from eye-hook ratings in the same chart?",
       "tags": [
+        "core",
         "osha",
         "m-b",
         "hooks",
@@ -4315,6 +3430,7 @@
       "designation": "Multi-Leg Bridle Capacities (Certified Slings)",
       "front": "How do multi-leg bridle capacities scale with the horizontal sling angle, and where do the LAF numbers come from?",
       "tags": [
+        "core",
         "m-b",
         "bridle",
         "sling-angles",
@@ -4332,6 +3448,7 @@
       "designation": "Multi-Leg Bridle Capacities (Certified Slings)",
       "front": "What does the chart's fine print say about off-chart angles, steep bridles, and basket geometry?",
       "tags": [
+        "core",
         "m-b",
         "sling-angles",
         "fine-print",
@@ -4348,6 +3465,7 @@
       "designation": "Multi-Leg Bridle Capacities (Certified Slings)",
       "front": "Why does the chart rate 4-leg bridles higher than 2-leg, and what assumption is behind it?",
       "tags": [
+        "core",
         "m-b",
         "bridle",
         "four-leg",
@@ -4490,96 +3608,6 @@
       "needs_reverification": false,
       "module_ids": [
         "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-4-2-03",
-      "standard_id": "ansi-e1-4-2",
-      "designation": "ANSI E1.4-2-2021",
-      "front": "Which suspension components does E1.4-2-2021 ban outright in permanent static installations?",
-      "tags": [
-        "core-adjacent",
-        "i-b",
-        "static",
-        "prohibitions"
-      ],
-      "back": "Banned outright:\n• **Open hooks and bent eye bolts**\n• **Malleable wire rope clips** — only forged steel clips\n• **Weldless chain** — carbon or alloy welded steel only\n• **Fiber rope as a load-bearing component**\n• **Roundslings** in permanent installations\n• Carry-handle suspension on loudspeakers **unless designed, tested, and documented as rigging points** by the manufacturer",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
-      "id": "card-e1-4-2-04",
-      "standard_id": "ansi-e1-4-2",
-      "designation": "ANSI E1.4-2-2021",
-      "front": "What marking and securing rules apply to shackles, quick links, and turnbuckles in static systems?",
-      "tags": [
-        "core-adjacent",
-        "i-b",
-        "static",
-        "hardware"
-      ],
-      "back": "**Shackles**: forged carbon or alloy steel, marked with manufacturer, size, and load rating; **screw pins get a redundant fixing means against rotation**.\n**Quick links**: permanently marked (manufacturer, size, load rating).\n**Turnbuckles**: forged carbon or alloy steel, marked with manufacturer and size; **in-line loads only**; **no part may be replaced with common hardware** regardless of grade.\n**Fasteners**: equivalent-grade nuts/washers; self-locking or otherwise secured.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
-      "id": "card-e1-4-2-05",
-      "standard_id": "ansi-e1-4-2",
-      "designation": "ANSI E1.4-2-2021",
-      "front": "What does E1.4-2-2021 require of wire rope, chain, and threaded rod as static suspension media?",
-      "tags": [
-        "core-adjacent",
-        "i-b",
-        "static",
-        "suspension-media"
-      ],
-      "back": "**Wire rope**: tension only; **D:d at least 8:1** on bends and wraps; metal thimbles sized to the rope; clips installed per manufacturer with the specified quantity; clips **forged steel, never malleable**.\n**Chain**: tension only; welded carbon or alloy steel (weldless banned); unused links free; D:d approved by the chain maker.\n**Threaded rod**: straight tension only; **no bending or deformation**.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
-      "id": "card-e1-4-2-06",
-      "standard_id": "ansi-e1-4-2",
-      "designation": "ANSI E1.4-2-2021",
-      "front": "What is the full inspection cadence for permanently installed static systems under E1.4-2-2021?",
-      "tags": [
-        "core-adjacent",
-        "i-b",
-        "static",
-        "inspection"
-      ],
-      "back": "**Initial**: after installation, **before first use**, and **one year after installation**.\n**Regular**: per **ANSI E1.47's Frequency of Inspections Chart** (or a qualified person's determination) — **at least every 5 years**.\nProcedures and results are **documented**; the **owner retains the report**.\nHardware inspection per **ASME B30.26**; qualified persons oversee and certify the inspection.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
-      "id": "card-e1-4-2-07",
-      "standard_id": "ansi-e1-4-2",
-      "designation": "ANSI E1.4-2-2021",
-      "front": "How does E1.4-2-2021 treat loudspeaker enclosures, connector strips, and hung video displays?",
-      "tags": [
-        "core-adjacent",
-        "i-b",
-        "static",
-        "audio-video"
-      ],
-      "back": "Speaker **carry handles** are not rigging points unless **designed, tested, and documented as rigging points** by the manufacturer; array brackets and fly bars must be purpose-designed.\n**Connector strips** are not load-bearing unless specifically designed for it.\nVideo displays on threaded pipe need an **appropriately rated, properly attached safety line** — **set-screw-only suspension without a backup is not permitted**.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
       ]
     },
     {
@@ -5038,60 +4066,6 @@
       ]
     },
     {
-      "id": "card-e1-8-04",
-      "standard_id": "ansi-e1-8",
-      "designation": "ANSI E1.8-2018 (R2023)",
-      "front": "Under E1.8, what is excluded from the rating when we say \"the enclosure\"?",
-      "tags": [
-        "core-adjacent",
-        "i-b",
-        "loudspeaker",
-        "definitions"
-      ],
-      "back": "**The enclosure** = the loudspeaker housing/assembly **exclusive of**:\n• Enclosure suspension hardware\n• Electrical wiring and electrical components\n• **Acoustical radiating elements** (drivers)\n• User-removable cover material\nThe WLL rates the structural box — hanging points and their hardware are rated separately (design factor 5 ultimate).",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
-      "id": "card-e1-8-05",
-      "standard_id": "ansi-e1-8",
-      "designation": "ANSI E1.8-2018 (R2023)",
-      "front": "What are the fastener and suspension-point construction rules in E1.8-2018 (R2023)?",
-      "tags": [
-        "core-adjacent",
-        "i-b",
-        "loudspeaker",
-        "manufacture"
-      ],
-      "back": "**At least 50% of component and barrier fasteners** must be long enough to **extend through a structural section** — and installed that way.\nSuspension hardware attaches **on the interior with a reinforcement device**; **no fewer than two suspension points** serve any overhead application.\n**Suspension hardware** design factor **5 on ultimate strength**; threaded fasteners need **anti-loosening methods**; hardware is **corrosion resistant** where moisture is foreseeable.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
-      "id": "card-e1-8-06",
-      "standard_id": "ansi-e1-8",
-      "designation": "ANSI E1.8-2018 (R2023)",
-      "front": "When does an E1.8 enclosure need to be re-tested, and how is the test load applied?",
-      "tags": [
-        "core-adjacent",
-        "i-b",
-        "loudspeaker",
-        "testing"
-      ],
-      "back": "Any **modification or revision to the structural design that changes the WLL requires a new enclosure test**.\nTests run in **each design-load suspension orientation the manufacturer permits**, loading with **gradually increasing tension until material or component failure**.\nFour repeats per configuration; variation within **10% of the mean** (else 3+ more repeats); **the lowest ultimate strength in the series sets the design value**.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
       "id": "card-e1-21-04",
       "standard_id": "ansi-e1-21",
       "designation": "ANSI E1.21-2024",
@@ -5362,60 +4336,6 @@
       ]
     },
     {
-      "id": "card-e1-50-1-03",
-      "standard_id": "ansi-e1-50-1",
-      "designation": "ANSI E1.50-1-2025",
-      "front": "What lateral load rule and indoor pressure nuance does E1.50-1-2025 set for display systems?",
-      "tags": [
-        "core-adjacent",
-        "p-c",
-        "display",
-        "loads"
-      ],
-      "back": "**Indoor systems** resist a minimum **2 psf lateral load** applied to the **largest vertically projected area**.\n**Outdoor systems** face wind — but **indoor systems face pressure differentials** too: HVAC and open doors can create **momentary pressures that mimic outdoor wind loads**.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-3-plots-structures-and-power"
-      ]
-    },
-    {
-      "id": "card-e1-50-1-04",
-      "standard_id": "ansi-e1-50-1",
-      "designation": "ANSI E1.50-1-2025",
-      "front": "What sampling and repeatability rules govern display-system component testing?",
-      "tags": [
-        "core-adjacent",
-        "p-c",
-        "display",
-        "testing"
-      ],
-      "back": "Sample size: **not less than 1% or 3 pieces — whichever is greater**.\nTest results must be **repeatable across all material batches** where manufacturing processes vary material properties.\nExemplar test methods: **ASTM E330** (uniform static air pressure), **IBC §1714**, and the Aluminum Association's aluminum specifications testing.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-3-plots-structures-and-power"
-      ]
-    },
-    {
-      "id": "card-e1-50-1-05",
-      "standard_id": "ansi-e1-50-1",
-      "designation": "ANSI E1.50-1-2025",
-      "front": "What risk-assessment and personnel rules does E1.50-1-2025 attach to display-structure work?",
-      "tags": [
-        "core-adjacent",
-        "p-c",
-        "display",
-        "risk-assessment"
-      ],
-      "back": "**Risk assessment** documented for **every installation site** — preferably by a **group of 2 or more competent persons**; when done by one individual, that person **must be a qualified person**.\n**Assembly, erection, use, and disassembly** follow the system instructions and OMP, run by **trained and competent persons**.\n**Personnel access** complies with **OSHA fall protection**; **ANSI E1.39** compliance is permitted; **rope access** only by **trained, certified rope technicians**.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-3-plots-structures-and-power"
-      ]
-    },
-    {
       "id": "card-e1-56-04",
       "standard_id": "ansi-e1-56",
       "designation": "ANSI E1.56-2026",
@@ -5589,114 +4509,6 @@
         "responsibilities"
       ],
       "back": "**Hoist owner** (legal title and care) · **hoist user** (applies it to the work) · **production rigger** (directs rigging) · **hoist operator** (designated to the controls).\n**Transport**: the hoist is **supported in transit** per manufacturer guidelines; **mechanical limit switches** are transported per the manufacturer's recommendation.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-22-03",
-      "standard_id": "ansi-e1-22",
-      "designation": "ANSI E1.22-2022",
-      "front": "How does an E1.22-2022 fire safety curtain hoist behave when emergency closing starts?",
-      "tags": [
-        "peripheral",
-        "m-b",
-        "fire-curtain",
-        "closing"
-      ],
-      "back": "A **sensor disables the prime mover** once emergency closing initiates.\n**E-stop activation shall not disable the emergency closing** — fire protection outranks every other stop function.\n**Deceleration over the final 2.44 m (8 ft)** of travel by **dashpot, mechanical brake, or other device** — **removing curtain-side weight or adding counterweight side is not permitted** for deceleration.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-22-04",
-      "standard_id": "ansi-e1-22",
-      "designation": "ANSI E1.22-2022",
-      "front": "What are the E1.22-2022 rigging and material rules for fire safety curtains?",
-      "tags": [
-        "peripheral",
-        "m-b",
-        "fire-curtain",
-        "rigging"
-      ],
-      "back": "Unframed curtain fabric weighs **at least 5.43 kg/m (3.65 lb/ft)**; **all lifting and load-supporting components are noncombustible**.\n**Guides** withstand a **95.8 Pa (2 psf) pressure differential** and maintain **proscenium wall overlap**.\n**Non-emergency operation is powered** (straight-lift unframed systems under **850 ft²** excepted); a **manual winch handle must not rotate during emergency closing**.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-22-05",
-      "standard_id": "ansi-e1-22",
-      "designation": "ANSI E1.22-2022",
-      "front": "What are the operation and testing cadence rules for fire safety curtains?",
-      "tags": [
-        "peripheral",
-        "m-b",
-        "fire-curtain",
-        "testing"
-      ],
-      "back": "**Emergency closing initiates by automatic OR manual means independently**; **non-emergency operation is single-person** with **hold-to-run controls**.\n**The curtain stays closed** except during audience events, rehearsals, or tech activity that necessitates opening.\n**User testing** at least **every 30 performances** — minimum **once every three months**; **annual inspection by a qualified person** (complete visual of curtain, rigging, both automatic and manual release devices) with the **AHJ notified of time and place**.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-15-01",
-      "standard_id": "ansi-e1-15",
-      "designation": "ANSI E1.15-2006 (R2021)",
-      "front": "What is the E1.15 tip test for a boom and base assembly?",
-      "tags": [
-        "core-adjacent",
-        "m-b",
-        "boom-base",
-        "tip-test"
-      ],
-      "back": "The assembly is acceptable if it **remains upright without toppling on a level surface** when subjected to a **gradually applied horizontal force, at or above the vertical member's midpoint, sufficient to tip it at least 10 degrees off vertical** — with no damage.\nAssemblies mount on **smooth, level, stable surfaces**; other surfaces need qualified-person evaluation.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-15-02",
-      "standard_id": "ansi-e1-15",
-      "designation": "ANSI E1.15-2006 (R2021)",
-      "front": "What is the E1.15 order of preference for supplementing boom stability?",
-      "tags": [
-        "core-adjacent",
-        "m-b",
-        "boom-base",
-        "stabilizing"
-      ],
-      "back": "Where a qualified person deems stabilizing necessary, apply in this order of preference:\n1. **Fastening the base to the mounting surface**\n2. **Adding supplementary base weights**\n3. **Applying a guy wire system**\nAnd the load rule: multiple loads keep the **resulting moments as equal as feasibly possible** — uneven distribution is not recommended.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-15-03",
-      "standard_id": "ansi-e1-15",
-      "designation": "ANSI E1.15-2006 (R2021)",
-      "front": "What inspection and placement rules does E1.15 set for boom assemblies?",
-      "tags": [
-        "core-adjacent",
-        "m-b",
-        "boom-base",
-        "inspection"
-      ],
-      "back": "A **competent person performs periodic inspections**; components failing the document are **removed from service** and evaluated for repair.\n**Placement**: assemblies sit **out of high-traffic areas** and uncontrolled public access.\n**Outdoor use** adds **wind loading and ground stability** concerns to any safety evaluation; torsional fixture loads are **fully resisted**.",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
@@ -6158,150 +4970,6 @@
       ]
     },
     {
-      "id": "card-e1-4-1-01",
-      "standard_id": "ansi-e1-4-1",
-      "designation": "ANSI E1.4-1-2022",
-      "front": "What are the key design factors in E1.4-1-2022 Table 1 (tension load path)?",
-      "back": "**Wire rope:** 8:1 vs minimum breaking strength\n**Fleet angle:** max 1.5°\n**Terminating hardware:** 5:1, or not exceeding published WLL (whichever is more restrictive)\n**Trim chain assembly:** 5:1\n**Batten clamps:** 5:1\n**Fiber rope lifting lines:** 10:1 with 16 mm (5/8 inch) minimum diameter\n**Operating lines:** minimum tensile strength of 21,600 N (4,860 lbs) when new",
-      "tags": [
-        "peripheral",
-        "m-b",
-        "counterweight",
-        "design-factor"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-4-1-02",
-      "standard_id": "ansi-e1-4-1",
-      "designation": "ANSI E1.4-1-2022",
-      "front": "What are the batten design requirements in E1.4-1-2022?",
-      "back": "**Uniformly distributed load:** not less than 45 kg/m (30 lbs/ft)\n**Design point load:** not less than 45 kg (100 lbs) at mid-span between any two lift lines\n**Maximum deflection:** not exceed 1/180 of span distance between adjacent lift lines\n**Batten splices:** threaded pipe fittings not permitted as a splicing method\n**Steel batten yield strength:** not less than 213,738 kPa (31 ksi)",
-      "tags": [
-        "peripheral",
-        "m-b",
-        "counterweight",
-        "batten"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-4-1-03",
-      "standard_id": "ansi-e1-4-1",
-      "designation": "ANSI E1.4-1-2022",
-      "front": "What are the inspection frequencies in E1.4-1-2022 Section 7?",
-      "back": "**Initial inspection:** after installation and prior to first use\n**Regular inspections:** annually, or more frequently as determined by a qualified person\n**Proof testing:** any lineset not meeting prerequisite requirements shall be tested by applying a controlled static test load of not less than the design load",
-      "tags": [
-        "peripheral",
-        "m-b",
-        "counterweight",
-        "inspection"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-4-2-01",
-      "standard_id": "ansi-e1-4-2",
-      "designation": "ANSI E1.4-2-2021",
-      "front": "What are the design factors in E1.4-2-2021 Section 3.3?",
-      "back": "**Supplemental structure:** 3:1 based on design load against ultimate breaking strength, and 2:1 based on design load against yield\n**Attachment hardware and vertical suspension media:** 5:1 based on design load unless determined otherwise by a risk assessment conducted by a qualified person",
-      "tags": [
-        "core-adjacent",
-        "i-b",
-        "static",
-        "design-factor"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
-      "id": "card-e1-4-2-02",
-      "standard_id": "ansi-e1-4-2",
-      "designation": "ANSI E1.4-2-2021",
-      "front": "What are the inspection requirements in E1.4-2-2021 Section 7?",
-      "back": "**Initial inspection:** after installation, prior to first use, and one year after installation\n**Regular inspection:** no less frequently than every 5 years per ANSI E1.47 or qualified person\n**Single point suspensions:** must incorporate a redundant point or safety line assembly unless determined otherwise by risk assessment",
-      "tags": [
-        "core-adjacent",
-        "i-b",
-        "static",
-        "inspection"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
-      "id": "card-e1-4-3-01",
-      "standard_id": "ansi-e1-4-3",
-      "designation": "ANSI E1.4-3-2020",
-      "front": "What is the scope exclusion in E1.4-3-2020?",
-      "back": "Applies to **permanently installed, manually operated hoists only**.\n\nExcludes:\n• Performer flying\n• Permanently powered rigging systems\n• Equipment covered under other E1 standards",
-      "tags": [
-        "peripheral",
-        "m-b",
-        "manual-hoist",
-        "scope"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-4-3-02",
-      "standard_id": "ansi-e1-4-3",
-      "designation": "ANSI E1.4-3-2020",
-      "front": "What are the load-securing device requirements in E1.4-3-2020 Section 6.2.2?",
-      "back": "Hoists shall include **at least two independently functioning load-securing devices**.\n\nAt least one shall automatically engage when input force is removed.\n\nEach load-securing device shall be capable of holding **125% of the static load**.",
-      "tags": [
-        "peripheral",
-        "m-b",
-        "manual-hoist",
-        "load-securing"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-4-3-03",
-      "standard_id": "ansi-e1-4-3",
-      "designation": "ANSI E1.4-3-2020",
-      "front": "What are the fleet angle limits in E1.4-3-2020 Section 6.2.4.4?",
-      "back": "**Grooved drum:** maximum 2 degrees from perpendicular\n**Smooth drum:** maximum 1-1/2 degrees from perpendicular to the drum",
-      "tags": [
-        "peripheral",
-        "m-b",
-        "manual-hoist",
-        "fleet-angle"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
       "id": "card-e1-6-1-01",
       "standard_id": "ansi-e1-6-1",
       "designation": "ANSI E1.6-1-2021",
@@ -6572,63 +5240,6 @@
       ]
     },
     {
-      "id": "card-e1-8-01",
-      "standard_id": "ansi-e1-8",
-      "designation": "ANSI E1.8-2018 (R2023)",
-      "front": "What are the design factors in E1.8-2018 (R2023) Section 5?",
-      "back": "**Enclosures:** minimum design factor of 10 based on ultimate strength as tested\n**Suspension hardware:** minimum design factor of 5 based on ultimate strength of load-bearing structural components\n**No fewer than two suspension points** for any overhead suspension application\n\nThreaded fasteners must resist loosening; hardware corrosion resistant for moisture exposure.",
-      "tags": [
-        "core-adjacent",
-        "etcp-official",
-        "i-b",
-        "loudspeaker",
-        "design-factor"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
-      "id": "card-e1-8-02",
-      "standard_id": "ansi-e1-8",
-      "designation": "ANSI E1.8-2018 (R2023)",
-      "front": "What are the test requirements in E1.8-2018 (R2023) Section 7?",
-      "back": "Enclosure designs destructively tested to determine WLL\n\nTested in each design load suspension orientation\n\n**Four repeats** per configuration/orientation\n\nVariation of test results from mean shall not exceed **10%**\n\nLowest ultimate strength in test series used for design purposes\n\nTest performed by qualified person with calibrated equipment",
-      "tags": [
-        "core-adjacent",
-        "etcp-official",
-        "i-b",
-        "loudspeaker",
-        "test"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
-      "id": "card-e1-8-03",
-      "standard_id": "ansi-e1-8",
-      "designation": "ANSI E1.8-2018 (R2023)",
-      "front": "What are the marking and traceability requirements in E1.8-2018 (R2023) Section 6?",
-      "back": "**Permanent product ID marking** including:\n• Manufacturer legal name/trade name\n• Manufacturer primary location\n• Product/catalog number\n• Serial/batch numbers traceable to manufacturer\n• WLL\n• Self-weight\n• Suspension instructions\n• Enclosure classification\n\nAll structural load path components traceable by serialization/batch/lot numbers",
-      "tags": [
-        "core-adjacent",
-        "etcp-official",
-        "i-b",
-        "loudspeaker",
-        "marking"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
       "id": "card-e1-21-01",
       "standard_id": "ansi-e1-21",
       "designation": "ANSI E1.21-2024",
@@ -6866,154 +5477,6 @@
       ]
     },
     {
-      "id": "card-e1-22-01",
-      "standard_id": "ansi-e1-22",
-      "designation": "ANSI E1.22-2022",
-      "front": "What are the emergency closing requirements in E1.22-2022 Section 12?",
-      "back": "**Initiated by:** automatic (heat detectors/sprinkler flow) or manual (≥2 stations, both sides of proscenium)\n\n**Closing speed:** 152-610 mm/sec (6-24 in/sec); last 2.44 m (8 ft) minimum 5 seconds\n\n**Deceleration:** dashpot, mechanical brake, or other device\n\n**Manual release device:** painted red per Z535.1",
-      "tags": [
-        "peripheral",
-        "m-b",
-        "fire-curtain",
-        "closing"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-22-02",
-      "standard_id": "ansi-e1-22",
-      "designation": "ANSI E1.22-2022",
-      "front": "What are the testing and inspection requirements in E1.22-2022 Section 13?",
-      "back": "**Pre-Acceptance:** emergency closing demonstrated ≥3 consecutive times\n\n**Periodic User Testing:** emergency closing tested ≥once every 30 performances but not less than once every 3 months\n\n**Annual Inspection:** Qualified Person inspects at least once yearly; complete visual inspection of curtain/rigging/release devices; emergency manual closing tested each device at least once; AHJ notified",
-      "tags": [
-        "peripheral",
-        "m-b",
-        "fire-curtain",
-        "inspection"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-50-1-01",
-      "standard_id": "ansi-e1-50-1",
-      "designation": "ANSI E1.50-1-2025",
-      "front": "What are the design factor requirements in E1.50-1-2025 Section 3.3.1.7?",
-      "back": "Suspension attachment hardware design factor of **not less than 5 based on ultimate strength**\n\nOr **design factor of 2 based on yield strength**\n\nUnless otherwise approved by a qualified person\n\nMinimum two suspension points for overhead suspension unless qualified person approves",
-      "tags": [
-        "core-adjacent",
-        "p-c",
-        "display",
-        "design-factor"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-3-plots-structures-and-power"
-      ]
-    },
-    {
-      "id": "card-e1-50-1-02",
-      "standard_id": "ansi-e1-50-1",
-      "designation": "ANSI E1.50-1-2025",
-      "front": "What are the inspection and OMP requirements in E1.50-1-2025 Sections 3.10/3.12?",
-      "back": "**Inspected:** prior to first use and before every subsequent use per manufacturer's criteria\n\n**Inspected after:** any environmental event that could adversely affect system integrity\n\n**OMP required:** governing load-in/use/load-out\n\n**Risk assessment:** documented (2+ competent persons or qualified person alone)",
-      "tags": [
-        "core-adjacent",
-        "p-c",
-        "display",
-        "inspection"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-3-plots-structures-and-power"
-      ]
-    },
-    {
-      "id": "card-e1-28-01",
-      "standard_id": "ansi-e1-28-e1-66",
-      "designation": "ANSI E1.28-2022",
-      "front": "How does E1.28 classify followspot positions, and how much planning area does each type need per followspot and operator?",
-      "back": "**Type 1**: throw distance up to 80 ft (24.4 m). Plan about **48 sq ft (4.6 m2)** per followspot and operator.\n**Type 2**: throw distance 80 to 150 ft (24.4 to 45.7 m). Plan about **66 sq ft (6.1 m2)**.\n**Type 3**: throw distance over 150 ft (45.7 m). Plan about **100 sq ft (9.3 m2)**.\nThe listing is a rough guide to be adjusted for the situation: brighter stage illumination or longer throws push you toward the next larger type. Exam trap: the areas are per followspot AND operator at that position.",
-      "tags": [
-        "peripheral",
-        "etcp-official",
-        "p-c",
-        "followspot",
-        "planning-area"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-3-plots-structures-and-power"
-      ]
-    },
-    {
-      "id": "card-e1-28-02",
-      "standard_id": "ansi-e1-28-e1-66",
-      "designation": "ANSI E1.28-2022",
-      "front": "What structural loading and deflection guidance does E1.28 give for followspot positions?",
-      "back": "Live load: at least **50 psf (244 kg/m2) distributed over the entire floor area**.\nPoint load: **2,000 lb (909 kg) within a 1.0 sq ft (0.093 m2) area**, and point loads **need not be considered concurrently** with distributed live loads.\nDeflection: live-load deflection of beams supporting the working surface **no greater than span/600**; total-load deflection **no greater than span/480**.\nFall restraint: positions with removable railings, unprotected openings, or that are not fully enclosed require fall restraint systems per **OSHA 29 CFR 1926.751 and 1926.760**. Railings otherwise conform to **OSHA 1910.23(c)**.",
-      "tags": [
-        "peripheral",
-        "etcp-official",
-        "p-c",
-        "followspot",
-        "loading"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-3-plots-structures-and-power"
-      ]
-    },
-    {
-      "id": "card-e1-28-03",
-      "standard_id": "ansi-e1-28-e1-66",
-      "designation": "ANSI E1.28-2022",
-      "front": "What dedicated circuit and receptacle does E1.28 recommend at each followspot position, by type?",
-      "back": "**Type 1**: one dedicated 20 A, 120 V single-phase circuit per position, NEMA **5-20 or L5-20** receptacle.\n**Type 2**: one dedicated 20 A, 208 or 240 V single-phase circuit per position, NEMA **L6-20** receptacle.\n**Type 3**: one dedicated 30 A, 208 or 240 V single-phase circuit per position, NEMA **L6-30** receptacle.\nTypes 2 and 3 may also get an optional 120 V 20 A circuit. Overcurrent protection may sit remotely for Type 1 (label panel and breaker location), but Types 2 and 3 should have protection **within the position** with spare breaker capacity.",
-      "tags": [
-        "peripheral",
-        "etcp-official",
-        "p-c",
-        "followspot",
-        "electrical"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-3-plots-structures-and-power"
-      ]
-    },
-    {
-      "id": "card-e1-66-01",
-      "standard_id": "ansi-e1-28-e1-66",
-      "designation": "ANSI E1.66-2026",
-      "front": "What safety requirements does E1.66-2026 place on temporary (short-term) followspot positions?",
-      "back": "Edition: **E1.66-2026** (BSR approved 15 Jul 2026; supersedes E1.66-2020). Positions shall be **designed by qualified persons and evaluated by a registered design professional**.\n**Platforms**: restricted- or controlled-access only, never public access; allowable capacity **at least 100 psf** over the whole platform.\n**Anchorage**: designed by a registered design professional, implemented by a competent person; soil-penetration anchorages get a **proof test at each installation** (no less than the design capacity unless the manufacturer says otherwise). If an anchorage doubles for equipment restraint, it must carry **fall arrest and equipment restraint loads simultaneously**.\n**Access**: PFAS required with all vertical access; wire rope ladders only if they conform to **E1.1**; fall arrest per 29 CFR 1926.501 or **E1.39**; edge protection per OSHA, with a reduced-height exception only on the performance-facing edge. Fall restraint may replace edge protection if a qualified person approves it per **Z359.3-2019**.\n**Electrical**: wiring per **NEC Article 520**; indoor-rated gear outdoors per **E1.58**, with 30 mA (or lower) ground-fault protection recommended; conductive structures bonded.\n**Operation**: run per the OMP; **evacuate outdoor positions whenever lightning threatens**; inspections before first use with criteria the designer and AHJ approve.",
-      "tags": [
-        "peripheral",
-        "etcp-official",
-        "m-b",
-        "followspot",
-        "temporary-structures"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
       "id": "card-osha-det-01",
       "standard_id": "osha-1910-subpart-d-1910-140",
       "designation": "OSHA 1910.28 / 1926.501",
@@ -7051,6 +5514,7 @@
       "designation": "OSHA 1910.184 / 1926.1413",
       "front": "When must slings and wire rope be removed from service under OSHA, and why do the numbers differ between rules?",
       "tags": [
+        "core",
         "osha",
         "m-b",
         "slings",
@@ -7108,62 +5572,12 @@
       ]
     },
     {
-      "id": "card-es1-7-01",
-      "standard_id": "ansi-es1-7",
-      "designation": "ANSI ES1.7-2021",
-      "front": "What must an ES1.7 weather preparedness plan contain, and how does the risk assessment structure it?",
-      "tags": [
-        "peripheral",
-        "es1",
-        "p-a",
-        "weather",
-        "omp"
-      ],
-      "back": "**Plan required** (3.4.1): a written weather preparedness plan, specific to the event and the site's weather patterns, including the site climate profile.\n**Climate profile** (3.2): documented history of winds, temperatures, precipitation, and **lightning within an event radius of not less than 8 miles**.\n**Risk assessment** (3.5): the time needed to execute each mitigation action, the maximum permissible time to complete it, and **radius boundaries** for monitoring, alerting, and triggering, coordinated with timing thresholds (3.5.4). Multiple radii are permitted - outermost to trigger, innermost as the must-complete line.\n**Designated person** (4.1): the plan shall clearly identify who makes weather response decisions; multiple designated persons are allowed only if in direct communication (4.2).",
-      "module_ids": [
-        "module-1-formulas-and-forces"
-      ]
-    },
-    {
-      "id": "card-es1-7-02",
-      "standard_id": "ansi-es1-7",
-      "designation": "ANSI ES1.7-2021",
-      "front": "What does ES1.7 require for weather communications?",
-      "tags": [
-        "peripheral",
-        "es1",
-        "p-b",
-        "weather",
-        "communications"
-      ],
-      "back": "**Redundancy required** (5.2): failure of one element must not disable emergency communications; the only exception is when **all event participants are within earshot** and unaided voice works reliably (5.2.1).\n**Coverage**: extends to all personnel and attendees (5.3).\n**Sequence**: security and crowd management notified **before the public** (5.4), and the sequence shall not delay public communication.\n**Tested** (5.5): verified **before the site opens** to public access.\n**PA discipline** (5.6): accurate, unambiguous announcements that **continue throughout** the action, consistent across all channels. Monitoring data use: **assessed only by professional meteorologists** (6).",
-      "module_ids": [
-        "module-2-principles-and-ratings"
-      ]
-    },
-    {
-      "id": "card-es1-7-03",
-      "standard_id": "ansi-es1-7",
-      "designation": "ANSI ES1.7-2021",
-      "front": "When can a weather-stopped show resume under ES1.7, and what monitoring feeds the decisions?",
-      "tags": [
-        "peripheral",
-        "es1",
-        "i-c",
-        "weather",
-        "show-stop"
-      ],
-      "back": "**Show stop with delay** (8.1): only where weather is **continuously monitored and assessed by a professional meteorologist** during the stop.\n**Wind resume** (8.2.1): wind below the trigger thresholds for **at least 30 minutes**, or meteorologist approval.\n**Lightning resume** (8.2.2): **30 minutes with no new strikes within the alert radius**, or meteorologist approval per NOAA's Lightning Safety Toolkit for Outdoor Venues.\n**Monitoring** (6.2): on-site monitoring required; **high-precision lightning monitoring** within the plan radius; **anemometers located per ANSI E1.21**; off-site monitoring talks to on-site staff in real time.\n**Heat** (9): heatstroke and dehydration evaluated with the **WBGT hazard table in Annex C**.",
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
       "id": "card-sling-wll-01",
       "standard_id": "osha-1910-184",
       "designation": "Wire Rope Sling WLL Chart",
       "front": "What WLL factors does the trade chart apply to 6x19/6x36 EIPS IWRC wire rope slings, and what design factor sits behind it?",
       "tags": [
+        "core",
         "osha",
         "m-b",
         "slings",
@@ -7181,6 +5595,7 @@
       "designation": "Wire Rope Sling WLL Chart",
       "front": "How do vertical, choker, and basket capacities relate in a wire rope sling chart?",
       "tags": [
+        "core",
         "osha",
         "m-b",
         "slings",
@@ -7197,6 +5612,7 @@
       "designation": "Crosby Shackle & Hook Care Chart",
       "front": "What care rules does the Crosby chart attach to shackles, and what is the maximum included angle?",
       "tags": [
+        "core",
         "osha",
         "m-b",
         "shackles",
@@ -7214,6 +5630,7 @@
       "designation": "Crosby Hook Ratings Chart",
       "front": "What design factors and loading bans does the Crosby chart apply to Quenched and Tempered hooks?",
       "tags": [
+        "core",
         "osha",
         "m-b",
         "hooks",
@@ -7230,6 +5647,7 @@
       "designation": "Crosby Shank & Swivel Hooks",
       "front": "How do shank/swivel hook ratings differ from eye-hook ratings in the same chart?",
       "tags": [
+        "core",
         "osha",
         "m-b",
         "hooks",
@@ -7246,6 +5664,7 @@
       "designation": "Multi-Leg Bridle Capacities (Certified Slings)",
       "front": "How do multi-leg bridle capacities scale with the horizontal sling angle, and where do the LAF numbers come from?",
       "tags": [
+        "core",
         "m-b",
         "bridle",
         "sling-angles",
@@ -7263,6 +5682,7 @@
       "designation": "Multi-Leg Bridle Capacities (Certified Slings)",
       "front": "What does the chart's fine print say about off-chart angles, steep bridles, and basket geometry?",
       "tags": [
+        "core",
         "m-b",
         "sling-angles",
         "fine-print",
@@ -7279,6 +5699,7 @@
       "designation": "Multi-Leg Bridle Capacities (Certified Slings)",
       "front": "Why does the chart rate 4-leg bridles higher than 2-leg, and what assumption is behind it?",
       "tags": [
+        "core",
         "m-b",
         "bridle",
         "four-leg",
@@ -7421,96 +5842,6 @@
       "needs_reverification": false,
       "module_ids": [
         "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-4-2-03",
-      "standard_id": "ansi-e1-4-2",
-      "designation": "ANSI E1.4-2-2021",
-      "front": "Which suspension components does E1.4-2-2021 ban outright in permanent static installations?",
-      "tags": [
-        "core-adjacent",
-        "i-b",
-        "static",
-        "prohibitions"
-      ],
-      "back": "Banned outright:\n• **Open hooks and bent eye bolts**\n• **Malleable wire rope clips** — only forged steel clips\n• **Weldless chain** — carbon or alloy welded steel only\n• **Fiber rope as a load-bearing component**\n• **Roundslings** in permanent installations\n• Carry-handle suspension on loudspeakers **unless designed, tested, and documented as rigging points** by the manufacturer",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
-      "id": "card-e1-4-2-04",
-      "standard_id": "ansi-e1-4-2",
-      "designation": "ANSI E1.4-2-2021",
-      "front": "What marking and securing rules apply to shackles, quick links, and turnbuckles in static systems?",
-      "tags": [
-        "core-adjacent",
-        "i-b",
-        "static",
-        "hardware"
-      ],
-      "back": "**Shackles**: forged carbon or alloy steel, marked with manufacturer, size, and load rating; **screw pins get a redundant fixing means against rotation**.\n**Quick links**: permanently marked (manufacturer, size, load rating).\n**Turnbuckles**: forged carbon or alloy steel, marked with manufacturer and size; **in-line loads only**; **no part may be replaced with common hardware** regardless of grade.\n**Fasteners**: equivalent-grade nuts/washers; self-locking or otherwise secured.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
-      "id": "card-e1-4-2-05",
-      "standard_id": "ansi-e1-4-2",
-      "designation": "ANSI E1.4-2-2021",
-      "front": "What does E1.4-2-2021 require of wire rope, chain, and threaded rod as static suspension media?",
-      "tags": [
-        "core-adjacent",
-        "i-b",
-        "static",
-        "suspension-media"
-      ],
-      "back": "**Wire rope**: tension only; **D:d at least 8:1** on bends and wraps; metal thimbles sized to the rope; clips installed per manufacturer with the specified quantity; clips **forged steel, never malleable**.\n**Chain**: tension only; welded carbon or alloy steel (weldless banned); unused links free; D:d approved by the chain maker.\n**Threaded rod**: straight tension only; **no bending or deformation**.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
-      "id": "card-e1-4-2-06",
-      "standard_id": "ansi-e1-4-2",
-      "designation": "ANSI E1.4-2-2021",
-      "front": "What is the full inspection cadence for permanently installed static systems under E1.4-2-2021?",
-      "tags": [
-        "core-adjacent",
-        "i-b",
-        "static",
-        "inspection"
-      ],
-      "back": "**Initial**: after installation, **before first use**, and **one year after installation**.\n**Regular**: per **ANSI E1.47's Frequency of Inspections Chart** (or a qualified person's determination) — **at least every 5 years**.\nProcedures and results are **documented**; the **owner retains the report**.\nHardware inspection per **ASME B30.26**; qualified persons oversee and certify the inspection.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
-      "id": "card-e1-4-2-07",
-      "standard_id": "ansi-e1-4-2",
-      "designation": "ANSI E1.4-2-2021",
-      "front": "How does E1.4-2-2021 treat loudspeaker enclosures, connector strips, and hung video displays?",
-      "tags": [
-        "core-adjacent",
-        "i-b",
-        "static",
-        "audio-video"
-      ],
-      "back": "Speaker **carry handles** are not rigging points unless **designed, tested, and documented as rigging points** by the manufacturer; array brackets and fly bars must be purpose-designed.\n**Connector strips** are not load-bearing unless specifically designed for it.\nVideo displays on threaded pipe need an **appropriately rated, properly attached safety line** — **set-screw-only suspension without a backup is not permitted**.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
       ]
     },
     {
@@ -7969,60 +6300,6 @@
       ]
     },
     {
-      "id": "card-e1-8-04",
-      "standard_id": "ansi-e1-8",
-      "designation": "ANSI E1.8-2018 (R2023)",
-      "front": "Under E1.8, what is excluded from the rating when we say \"the enclosure\"?",
-      "tags": [
-        "core-adjacent",
-        "i-b",
-        "loudspeaker",
-        "definitions"
-      ],
-      "back": "**The enclosure** = the loudspeaker housing/assembly **exclusive of**:\n• Enclosure suspension hardware\n• Electrical wiring and electrical components\n• **Acoustical radiating elements** (drivers)\n• User-removable cover material\nThe WLL rates the structural box — hanging points and their hardware are rated separately (design factor 5 ultimate).",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
-      "id": "card-e1-8-05",
-      "standard_id": "ansi-e1-8",
-      "designation": "ANSI E1.8-2018 (R2023)",
-      "front": "What are the fastener and suspension-point construction rules in E1.8-2018 (R2023)?",
-      "tags": [
-        "core-adjacent",
-        "i-b",
-        "loudspeaker",
-        "manufacture"
-      ],
-      "back": "**At least 50% of component and barrier fasteners** must be long enough to **extend through a structural section** — and installed that way.\nSuspension hardware attaches **on the interior with a reinforcement device**; **no fewer than two suspension points** serve any overhead application.\n**Suspension hardware** design factor **5 on ultimate strength**; threaded fasteners need **anti-loosening methods**; hardware is **corrosion resistant** where moisture is foreseeable.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
-      "id": "card-e1-8-06",
-      "standard_id": "ansi-e1-8",
-      "designation": "ANSI E1.8-2018 (R2023)",
-      "front": "When does an E1.8 enclosure need to be re-tested, and how is the test load applied?",
-      "tags": [
-        "core-adjacent",
-        "i-b",
-        "loudspeaker",
-        "testing"
-      ],
-      "back": "Any **modification or revision to the structural design that changes the WLL requires a new enclosure test**.\nTests run in **each design-load suspension orientation the manufacturer permits**, loading with **gradually increasing tension until material or component failure**.\nFour repeats per configuration; variation within **10% of the mean** (else 3+ more repeats); **the lowest ultimate strength in the series sets the design value**.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-4-installation-sequence"
-      ]
-    },
-    {
       "id": "card-e1-21-04",
       "standard_id": "ansi-e1-21",
       "designation": "ANSI E1.21-2024",
@@ -8293,60 +6570,6 @@
       ]
     },
     {
-      "id": "card-e1-50-1-03",
-      "standard_id": "ansi-e1-50-1",
-      "designation": "ANSI E1.50-1-2025",
-      "front": "What lateral load rule and indoor pressure nuance does E1.50-1-2025 set for display systems?",
-      "tags": [
-        "core-adjacent",
-        "p-c",
-        "display",
-        "loads"
-      ],
-      "back": "**Indoor systems** resist a minimum **2 psf lateral load** applied to the **largest vertically projected area**.\n**Outdoor systems** face wind — but **indoor systems face pressure differentials** too: HVAC and open doors can create **momentary pressures that mimic outdoor wind loads**.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-3-plots-structures-and-power"
-      ]
-    },
-    {
-      "id": "card-e1-50-1-04",
-      "standard_id": "ansi-e1-50-1",
-      "designation": "ANSI E1.50-1-2025",
-      "front": "What sampling and repeatability rules govern display-system component testing?",
-      "tags": [
-        "core-adjacent",
-        "p-c",
-        "display",
-        "testing"
-      ],
-      "back": "Sample size: **not less than 1% or 3 pieces — whichever is greater**.\nTest results must be **repeatable across all material batches** where manufacturing processes vary material properties.\nExemplar test methods: **ASTM E330** (uniform static air pressure), **IBC §1714**, and the Aluminum Association's aluminum specifications testing.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-3-plots-structures-and-power"
-      ]
-    },
-    {
-      "id": "card-e1-50-1-05",
-      "standard_id": "ansi-e1-50-1",
-      "designation": "ANSI E1.50-1-2025",
-      "front": "What risk-assessment and personnel rules does E1.50-1-2025 attach to display-structure work?",
-      "tags": [
-        "core-adjacent",
-        "p-c",
-        "display",
-        "risk-assessment"
-      ],
-      "back": "**Risk assessment** documented for **every installation site** — preferably by a **group of 2 or more competent persons**; when done by one individual, that person **must be a qualified person**.\n**Assembly, erection, use, and disassembly** follow the system instructions and OMP, run by **trained and competent persons**.\n**Personnel access** complies with **OSHA fall protection**; **ANSI E1.39** compliance is permitted; **rope access** only by **trained, certified rope technicians**.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-3-plots-structures-and-power"
-      ]
-    },
-    {
       "id": "card-e1-56-04",
       "standard_id": "ansi-e1-56",
       "designation": "ANSI E1.56-2026",
@@ -8520,114 +6743,6 @@
         "responsibilities"
       ],
       "back": "**Hoist owner** (legal title and care) · **hoist user** (applies it to the work) · **production rigger** (directs rigging) · **hoist operator** (designated to the controls).\n**Transport**: the hoist is **supported in transit** per manufacturer guidelines; **mechanical limit switches** are transported per the manufacturer's recommendation.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-22-03",
-      "standard_id": "ansi-e1-22",
-      "designation": "ANSI E1.22-2022",
-      "front": "How does an E1.22-2022 fire safety curtain hoist behave when emergency closing starts?",
-      "tags": [
-        "peripheral",
-        "m-b",
-        "fire-curtain",
-        "closing"
-      ],
-      "back": "A **sensor disables the prime mover** once emergency closing initiates.\n**E-stop activation shall not disable the emergency closing** — fire protection outranks every other stop function.\n**Deceleration over the final 2.44 m (8 ft)** of travel by **dashpot, mechanical brake, or other device** — **removing curtain-side weight or adding counterweight side is not permitted** for deceleration.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-22-04",
-      "standard_id": "ansi-e1-22",
-      "designation": "ANSI E1.22-2022",
-      "front": "What are the E1.22-2022 rigging and material rules for fire safety curtains?",
-      "tags": [
-        "peripheral",
-        "m-b",
-        "fire-curtain",
-        "rigging"
-      ],
-      "back": "Unframed curtain fabric weighs **at least 5.43 kg/m (3.65 lb/ft)**; **all lifting and load-supporting components are noncombustible**.\n**Guides** withstand a **95.8 Pa (2 psf) pressure differential** and maintain **proscenium wall overlap**.\n**Non-emergency operation is powered** (straight-lift unframed systems under **850 ft²** excepted); a **manual winch handle must not rotate during emergency closing**.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-22-05",
-      "standard_id": "ansi-e1-22",
-      "designation": "ANSI E1.22-2022",
-      "front": "What are the operation and testing cadence rules for fire safety curtains?",
-      "tags": [
-        "peripheral",
-        "m-b",
-        "fire-curtain",
-        "testing"
-      ],
-      "back": "**Emergency closing initiates by automatic OR manual means independently**; **non-emergency operation is single-person** with **hold-to-run controls**.\n**The curtain stays closed** except during audience events, rehearsals, or tech activity that necessitates opening.\n**User testing** at least **every 30 performances** — minimum **once every three months**; **annual inspection by a qualified person** (complete visual of curtain, rigging, both automatic and manual release devices) with the **AHJ notified of time and place**.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-15-01",
-      "standard_id": "ansi-e1-15",
-      "designation": "ANSI E1.15-2006 (R2021)",
-      "front": "What is the E1.15 tip test for a boom and base assembly?",
-      "tags": [
-        "core-adjacent",
-        "m-b",
-        "boom-base",
-        "tip-test"
-      ],
-      "back": "The assembly is acceptable if it **remains upright without toppling on a level surface** when subjected to a **gradually applied horizontal force, at or above the vertical member's midpoint, sufficient to tip it at least 10 degrees off vertical** — with no damage.\nAssemblies mount on **smooth, level, stable surfaces**; other surfaces need qualified-person evaluation.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-15-02",
-      "standard_id": "ansi-e1-15",
-      "designation": "ANSI E1.15-2006 (R2021)",
-      "front": "What is the E1.15 order of preference for supplementing boom stability?",
-      "tags": [
-        "core-adjacent",
-        "m-b",
-        "boom-base",
-        "stabilizing"
-      ],
-      "back": "Where a qualified person deems stabilizing necessary, apply in this order of preference:\n1. **Fastening the base to the mounting surface**\n2. **Adding supplementary base weights**\n3. **Applying a guy wire system**\nAnd the load rule: multiple loads keep the **resulting moments as equal as feasibly possible** — uneven distribution is not recommended.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-15-03",
-      "standard_id": "ansi-e1-15",
-      "designation": "ANSI E1.15-2006 (R2021)",
-      "front": "What inspection and placement rules does E1.15 set for boom assemblies?",
-      "tags": [
-        "core-adjacent",
-        "m-b",
-        "boom-base",
-        "inspection"
-      ],
-      "back": "A **competent person performs periodic inspections**; components failing the document are **removed from service** and evaluated for repair.\n**Placement**: assemblies sit **out of high-traffic areas** and uncontrolled public access.\n**Outdoor use** adds **wind loading and ground stability** concerns to any safety evaluation; torsional fixture loads are **fully resisted**.",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [

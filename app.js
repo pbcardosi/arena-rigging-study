@@ -1467,7 +1467,7 @@ function renderStandardsTrack() {
         </div>
         <div class="track-actions">
           <button type="button" class="button-primary" data-tl="${esc(tk.lessonId)}">Lesson</button>
-          <button type="button" class="button-ghost" data-tc="${esc(tk.stdId)}">Cards (${nCards})</button>
+          ${nCards ? `<button type="button" class="button-ghost" data-tc="${esc(tk.stdId)}">Cards (${nCards})</button>` : ""}
           <button type="button" class="button-ghost" data-tq="${esc(tk.code)}">Questions (${nMcq})</button>
         </div>
       </article>`;
