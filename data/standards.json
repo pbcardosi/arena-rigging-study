@@ -599,7 +599,7 @@
       "id": "ansi-e1-56",
       "designation": "ANSI E1.56",
       "title": "Entertainment Technology – Rigging Support Points",
-      "edition_status": "E1.56-2026 current; verified against E1.56-2026 text supplied by user (approved by ANSI BSR 02 March 2026); supersedes 2018 edition",
+      "edition_status": "E1.56-2026 current; verified against E1.56-2026 text supplied by user (approved by ANSI BSR 02 March 2026); supersedes 2018 edition; compliance lesson and verification/labeling cards verified clause-by-clause against the published ANSI E1.56-2026 text (licensed user copy; extract in research_notes) December 2026",
       "tier": "Core",
       "tier_raw": "Core",
       "etcp_official": false,
@@ -5430,6 +5430,60 @@
       "module_ids": [
         "module-3-plots-structures-and-power"
       ]
+    },
+    {
+      "id": "card-e1-56-04",
+      "standard_id": "ansi-e1-56",
+      "designation": "ANSI E1.56-2026",
+      "front": "When must rigging points be proof tested, and what are the E1.56-2026 exceptions?",
+      "tags": [
+        "core",
+        "p-c",
+        "support-point",
+        "testing"
+      ],
+      "back": "**New rigging points are proof tested** per this section and applicable standards.\n**Exceptions - no proof test needed**:\n• Fabricated-component point assemblies **designed by a qualified person**\n• **Detachable rigging hardware** forming a point, **installed by a qualified person**\n**Stingers**: assembled with **permanent terminations** and carry a **permanent WLL label**.",
+      "source_url": "https://webstore.ansi.org/standards/esta/ansie56e2026",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-3-plots-structures-and-power"
+      ]
+    },
+    {
+      "id": "card-e1-56-05",
+      "standard_id": "ansi-e1-56",
+      "designation": "ANSI E1.56-2026",
+      "front": "How are EXISTING rigging points verified and approved under E1.56-2026?",
+      "tags": [
+        "core",
+        "p-c",
+        "support-point",
+        "verification"
+      ],
+      "back": "**Doubt about capacity** → engineering assessment: **structural analysis, an in-situ load test, or both**, per a qualified person.\n**Approval**: existing points are approved by a **registered design professional** — EXCEPT points made exclusively of **detachable hardware connected via clamps/slings (no drilling or welding)**, which a **qualified person** may approve.\nTest documentation goes to the facility owner and is maintained.",
+      "source_url": "https://webstore.ansi.org/standards/esta/ansie56e2026",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-3-plots-structures-and-power"
+      ]
+    },
+    {
+      "id": "card-e1-56-06",
+      "standard_id": "ansi-e1-56",
+      "designation": "ANSI E1.56-2026",
+      "front": "What must each rigging point's permanent label carry, and what are the removal triggers?",
+      "tags": [
+        "core",
+        "p-c",
+        "support-point",
+        "labeling"
+      ],
+      "back": "**Permanent label**: the **WLL for all allowable load configurations** + the **allowable direction of applied load**; unique locations traceable to design documents.\n**Removal from service** triggers: missing/illegible ID, **cracks or breaks**, excessive wear/nicks/gouges, **stretched** links or fittings, **bent/twisted/deformed** fittings, **heat damage**, **excessive pitting or corrosion**, links that **won't hinge freely**, **weld splatter**, and hook-specific criteria.",
+      "source_url": "https://webstore.ansi.org/standards/esta/ansie56e2026",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-3-plots-structures-and-power"
+      ]
     }
   ],
   "icoper": {
@@ -8011,6 +8065,60 @@
       ],
       "back": "**Risk assessment** documented for **every installation site** — preferably by a **group of 2 or more competent persons**; when done by one individual, that person **must be a qualified person**.\n**Assembly, erection, use, and disassembly** follow the system instructions and OMP, run by **trained and competent persons**.\n**Personnel access** complies with **OSHA fall protection**; **ANSI E1.39** compliance is permitted; **rope access** only by **trained, certified rope technicians**.",
       "source_url": "https://webstore.ansi.org/standards/esta/ansie1502025",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-3-plots-structures-and-power"
+      ]
+    },
+    {
+      "id": "card-e1-56-04",
+      "standard_id": "ansi-e1-56",
+      "designation": "ANSI E1.56-2026",
+      "front": "When must rigging points be proof tested, and what are the E1.56-2026 exceptions?",
+      "tags": [
+        "core",
+        "p-c",
+        "support-point",
+        "testing"
+      ],
+      "back": "**New rigging points are proof tested** per this section and applicable standards.\n**Exceptions - no proof test needed**:\n• Fabricated-component point assemblies **designed by a qualified person**\n• **Detachable rigging hardware** forming a point, **installed by a qualified person**\n**Stingers**: assembled with **permanent terminations** and carry a **permanent WLL label**.",
+      "source_url": "https://webstore.ansi.org/standards/esta/ansie56e2026",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-3-plots-structures-and-power"
+      ]
+    },
+    {
+      "id": "card-e1-56-05",
+      "standard_id": "ansi-e1-56",
+      "designation": "ANSI E1.56-2026",
+      "front": "How are EXISTING rigging points verified and approved under E1.56-2026?",
+      "tags": [
+        "core",
+        "p-c",
+        "support-point",
+        "verification"
+      ],
+      "back": "**Doubt about capacity** → engineering assessment: **structural analysis, an in-situ load test, or both**, per a qualified person.\n**Approval**: existing points are approved by a **registered design professional** — EXCEPT points made exclusively of **detachable hardware connected via clamps/slings (no drilling or welding)**, which a **qualified person** may approve.\nTest documentation goes to the facility owner and is maintained.",
+      "source_url": "https://webstore.ansi.org/standards/esta/ansie56e2026",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-3-plots-structures-and-power"
+      ]
+    },
+    {
+      "id": "card-e1-56-06",
+      "standard_id": "ansi-e1-56",
+      "designation": "ANSI E1.56-2026",
+      "front": "What must each rigging point's permanent label carry, and what are the removal triggers?",
+      "tags": [
+        "core",
+        "p-c",
+        "support-point",
+        "labeling"
+      ],
+      "back": "**Permanent label**: the **WLL for all allowable load configurations** + the **allowable direction of applied load**; unique locations traceable to design documents.\n**Removal from service** triggers: missing/illegible ID, **cracks or breaks**, excessive wear/nicks/gouges, **stretched** links or fittings, **bent/twisted/deformed** fittings, **heat damage**, **excessive pitting or corrosion**, links that **won't hinge freely**, **weld splatter**, and hook-specific criteria.",
+      "source_url": "https://webstore.ansi.org/standards/esta/ansie56e2026",
       "needs_reverification": false,
       "module_ids": [
         "module-3-plots-structures-and-power"
@@ -14598,6 +14706,76 @@
       ],
       "answerIndex": 1,
       "explanation": "Component parts get a locking mechanism or method to prevent loosening or dislodging during use - the fall risk with LED wall sections is part dislodgement, not just system overturn."
+    },
+    {
+      "id": "mcx-5006",
+      "domain": "P-C",
+      "topic": "Support points",
+      "question": "Which NEW rigging points are NOT required to be proof tested under E1.56-2026?",
+      "options": [
+        "Fabricated assemblies designed by a qualified person, and detachable hardware installed by a qualified person",
+        "Any point welded on site",
+        "Points made of stinger assemblies",
+        "All new points must always be proof tested"
+      ],
+      "answerIndex": 0,
+      "explanation": "New rigging points are proof tested - except fabricated-component assemblies designed by a qualified person, and points formed from detachable rigging hardware installed by a qualified person."
+    },
+    {
+      "id": "mcx-5007",
+      "domain": "P-C",
+      "topic": "Support points",
+      "question": "Who can approve an EXISTING welded rigging point under E1.56-2026?",
+      "options": [
+        "A competent person with a torque wrench",
+        "The venue manager",
+        "Any qualified rigger",
+        "A registered design professional"
+      ],
+      "answerIndex": 3,
+      "explanation": "Approval of existing rigging points per E1.56-2026 requires a registered design professional - the exception (qualified person approval) applies only to points assembled exclusively from detachable hardware with no drilling or welding."
+    },
+    {
+      "id": "mcx-5008",
+      "domain": "P-C",
+      "topic": "Support points",
+      "question": "Per E1.56-2026, what happens whenever there is doubt about an existing rigging point's load-bearing capacity?",
+      "options": [
+        "A visual inspection replaces any assessment",
+        "The point is automatically demolished",
+        "An engineering assessment: structural analysis, an in-situ load test, or both, as a qualified person determines",
+        "The point is assumed good based on appearance"
+      ],
+      "answerIndex": 2,
+      "explanation": "Whenever there is doubt as to the load-bearing capacity of an existing rigging point, an engineering assessment is required - a structural analysis, an in-situ load test, or both, as determined by a qualified person."
+    },
+    {
+      "id": "mcx-5009",
+      "domain": "P-C",
+      "topic": "Support points",
+      "question": "What must each rigging point's permanent label carry under E1.56-2026?",
+      "options": [
+        "The venue's fire plan",
+        "WLL for all allowable load configurations and the allowable direction of applied load",
+        "Only the point's serial number",
+        "The rigging company's phone number"
+      ],
+      "answerIndex": 1,
+      "explanation": "Each rigging point gets a permanent label with the WLL for all allowable load configurations and the allowable direction of applied load - coordinates and limits the point to its tested use."
+    },
+    {
+      "id": "mcx-5010",
+      "domain": "P-C",
+      "topic": "Support points",
+      "question": "What is the E1.56-2026 definition of mousing?",
+      "options": [
+        "Padding between a clamp and flange",
+        "A wire that ties a hook to the load",
+        "An inspection report type",
+        "Securing against rotation or loosening of any threaded device"
+      ],
+      "answerIndex": 3,
+      "explanation": "Mousing is securing from rotation or loosening of any threaded device - the same discipline you apply to screw-pin shackles before a lift."
     }
   ],
   "formulas": {
@@ -15629,6 +15807,42 @@
           "Risk assessment documented per site: 2 or more competent persons preferred, or a qualified person alone",
           "Assembly/erection/disassembly follow instructions and OMP by trained, competent crews; rope access only by trained, certified technicians",
           "Inspections before first use, before every use thereafter, and after any adverse environmental event"
+        ]
+      },
+      {
+        "id": "lesson-e56",
+        "domain": "P-C",
+        "module_id": "module-3-plots-structures-and-power",
+        "title": "Rigging support points — ANSI E1.56-2026",
+        "minutes": 10,
+        "intro": "The rules behind the points on venue structures that carry your rigging per ANSI E1.56-2026: design factors, proof testing and its exceptions, verifying pre-existing points, installation discipline, and the labeling that ties it all together.",
+        "sections": [
+          {
+            "heading": "Design and construction",
+            "body": "Analysis covers **all applicable load combinations** and includes the rigging point, its connections, and the supporting structure's strength; **nominal design factors apply absent material-specific criteria** (static load-bearing components at **5.0×** nominal). Sections of the standard also cover **wear and abrasion (3.7)** and **distortion and displacement (3.8)** as point-specific failure modes.\n**Welding complies with AWS standards**; **friction connections, embedded hardware, and chemical/expansion anchors** are all installed per a **qualified person's approved plan** plus manufacturer specs.\n**Stingers** are assembled with **permanent terminations** and carry a **permanent WLL label**.\nDesign-for-inspection: limiting hardware count and **marking hardware visible from below** keeps inspectors off ladders — less height risk by design."
+          },
+          {
+            "heading": "Proof testing and its exceptions",
+            "body": "**New rigging points are proof tested** per this section and the applicable standards.\n**Exceptions** — no proof test required for:\n• Fabricated-component rigging point assemblies **designed by a qualified person**\n• **Detachable rigging hardware** used to form a point, **installed by a qualified person**"
+          },
+          {
+            "heading": "Existing rigging points",
+            "body": "**Whenever there is doubt** about an existing point's load-bearing capacity, an **engineering assessment is required** — a **structural analysis, an in-situ load test, or both**, as a qualified person determines.\n**Approval of existing points** per this standard comes from a **registered design professional** — EXCEPT points assembled exclusively from **detachable hardware connected by clamps, slings, or similar (no drilling or welding)**, which a **qualified person** may approve.\nDocumentation is provided **in English, at the work site, before first use**."
+          },
+          {
+            "heading": "Labeling and the removal list",
+            "body": "**Every rigging point carries a permanent label** with the **WLL for all allowable load configurations** and the **allowable direction of applied load** — with unique locations traceable to design documents.\n**Removal from service** triggers include: **missing or illegible identification**, **cracks or breaks**, wear/nicks/gouges, stretched or bent/deformed links or fittings, **heat damage**, excessive pitting or corrosion, links that **will not hinge freely**, and **weld splatter** (plus hook-specific criteria).\nAnd the vocabulary tie-back: **mousing** = securing against rotation or loosening of any threaded device."
+          }
+        ],
+        "key_points": [
+          "Nominal design factor for static load-bearing point components: 5.0X; analysis includes the point, its connections, and the structure",
+          "New points are proof tested - EXCEPT qualified-person-designed fabricated assemblies and qualified-installed detachable hardware",
+          "Doubt about an existing point = engineering assessment: structural analysis, in-situ load test, or both",
+          "Existing points are approved by a registered design professional - unless purely detachable hardware (no drilling/welding), then a qualified person may approve",
+          "Installation is performed or supervised by a competent person; welding per AWS; anchors and embedded hardware per approved plans",
+          "Each point: permanent label with WLL for all configurations and allowable load direction",
+          "Removal triggers: missing/illegible ID, cracks, wear, stretched/deformed fittings, heat damage, corrosion, non-articulating links, weld splatter",
+          "Mousing = securing against rotation or loosening of threaded devices"
         ]
       }
     ]
