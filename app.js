@@ -5,6 +5,18 @@
 
 const STORE_KEY = "etcp-arena-progress-v1";
 const FLAGGED_KEY = "etcp-arena-flagged-v1";
+const ITEMSTATS_KEY = "etcp-arena-itemstats-v1";
+let itemStats = {};
+try { itemStats = JSON.parse(localStorage.getItem(ITEMSTATS_KEY) || "{}") || {}; } catch { /* private mode */ }
+function saveItemStats() { try { localStorage.setItem(ITEMSTATS_KEY, JSON.stringify(itemStats)); } catch { /* private mode */ } }
+function recordItemResult(mcq, isCorrect) {
+  if (!mcq) return;
+  const st = itemStats[mcq.id] || (itemStats[mcq.id] = { a: 0, c: 0 });
+  st.a++;
+  if (isCorrect) st.c++;
+  st.last = Date.now();
+  saveItemStats();
+}
 let flagged = {};
 try { flagged = JSON.parse(localStorage.getItem(FLAGGED_KEY) || "{}") || {}; } catch { /* private mode */ }
 function saveFlagged() { try { localStorage.setItem(FLAGGED_KEY, JSON.stringify(flagged)); } catch { /* private mode */ } }
@@ -47,6 +59,7 @@ const BACKUP_KEYS = {
   "etcp-arena-history-v1": "array",
   "etcp-arena-lessons-v1": "object",
   [FLAGGED_KEY]: "object",
+  [ITEMSTATS_KEY]: "object",
 };
 function buildBackup() {
   const data = {};
@@ -428,16 +441,16 @@ function captureMistake(mcq) {
 const VIEW_GROUPS = {
   lessons: "learn", study: "learn",
   flashcards: "drill", mcq: "drill",
-  quiz: "test",
+  quiz: "test", analytics: "test",
   library: "reference", formulas: "reference", conflicts: "reference", icoper: "reference",
 };
 const GROUP_CHILDREN = {
   learn: ["lessons", "strack", "study"],
   drill: ["flashcards", "mcq"],
-  test: ["quiz"],
+  test: ["quiz", "analytics"],
   reference: ["library", "formulas", "charts", "conflicts", "icoper", "syllabus", "about"],
 };
-const GROUP_LABELS = { study: "Modules", lessons: "Lessons", strack: "Standards", flashcards: "Flashcards", mcq: "Multiple Choice", quiz: "Exam and practice", library: "Library", formulas: "Formulas", charts: "Charts", conflicts: "Conflicts", icoper: "ICOPER", syllabus: "Syllabus", about: "About" };
+const GROUP_LABELS = { study: "Modules", lessons: "Lessons", strack: "Standards", flashcards: "Flashcards", mcq: "Multiple Choice", quiz: "Exam and practice", analytics: "Item analytics", library: "Library", formulas: "Formulas", charts: "Charts", conflicts: "Conflicts", icoper: "ICOPER", syllabus: "Syllabus", about: "About" };
 /* group tabs open a small dropdown of their sections; the header never reflows */
 function closeGroupMenu() {
   const gm = $("#group-menu");
@@ -478,6 +491,7 @@ function showView(name) {
   if (name === "about") renderAbout();
   if (name === "strack") renderStandardsTrack();
   if (name === "syllabus") renderSyllabus();
+  if (name === "analytics") renderAnalytics();
   if (name === "lessons") { if (openLessonId) openLesson(openLessonId); else { $("#lesson-reader").hidden = true; $("#lessons-head").hidden = false; $("#lessons-list").hidden = false; renderLessons(); } }
 }
 function renderAbout() {
@@ -740,10 +754,110 @@ $("#mcq-flag").addEventListener("click", () => {
   saveFlagged();
   renderMCQ();
 });
+function renderAnalytics() {
+  const el = $("#analytics-body");
+  if (!el) return;
+  const answered = data.mcq.filter((q) => itemStats[q.id]);
+  const totalAttempts = answered.reduce((n, q) => n + (itemStats[q.id].a || 0), 0);
+  const totalCorrect = answered.reduce((n, q) => n + (itemStats[q.id].c || 0), 0);
+  const acc = totalAttempts ? Math.round((totalCorrect / totalAttempts) * 100) : null;
+
+  const domains = {};
+  const byIdx = new Map(data.mcq.map((q) => [q.id, q]));
+  for (const q of answered) {
+    const dom = byIdx.get(q.id).domain;
+    const st = itemStats[q.id];
+    const d = (domains[dom] = domains[dom] || { a: 0, c: 0 });
+    d.a += st.a || 0; d.c += st.c || 0;
+  }
+  const weaknessFirst = () => {
+    const ranked = Object.keys(domains)
+      .filter((k) => domains[k].a >= 5)
+      .sort((a, b) => (domains[a].c / domains[a].a) - (domains[b].c / domains[b].a));
+    return ranked[0] || null;
+  };
+
+  const flaggedIds = Object.keys(flagged).sort();
+  const byId = new Map(data.mcq.map((q) => [q.id, q]));
+  const rows = answered
+    .map((q) => ({ q, st: itemStats[q.id], flagged: !!flagged[q.id] }))
+    .map((r) => ({ ...r, rate: r.st.a ? Math.round((r.st.c / r.st.a) * 100) : 0 }))
+    .sort((a, b) => (b.flagged - a.flagged) || (a.rate - b.rate) || (b.st.a - a.st.a));
+
+  const weakDom = weaknessFirst();
+  el.innerHTML = `
+    <p class="analytics-summary"><strong>${answered.length}</strong> questions attempted of 500 ·
+      <strong>${totalAttempts}</strong> total answers ·
+      accuracy <strong>${acc === null ? "—" : acc + "%"}</strong>.</p>
+    <div class="anx-domains">${Object.keys(domains).map((k) => {
+      const d = domains[k];
+      const pct = d.a ? Math.round((d.c / d.a) * 100) : 0;
+      return `<div class="anx-domain-row"><span class="anx-dom">${esc(domainLabel(k))}</span>
+        <span class="anx-bar"><span class="anx-fill${pct < 70 ? " weak" : ""}" style="width:${pct}%"></span></span>
+        <span class="anx-pct">${pct}% (${d.c}/${d.a})</span></div>`;
+    }).join("")}</div>
+    ${weakDom ? `<button type="button" class="button-primary" id="anx-weak">Start weakness-first drill: ${esc(domainLabel(weakDom))}</button>` :
+      `<p class="meta-line">Answer at least 5 questions in a domain to unlock the weakness-first drill.</p>`}
+    <h3>Flagged for review (${flaggedIds.length})</h3>
+    ${flaggedIds.length ? `<ul class="anx-flagged">${flaggedIds.map((id) => {
+      const q = byId.get(id);
+      return `<li><strong>${esc(q ? q.topic : id)}</strong> — ${esc(q ? q.question.slice(0, 110) : id)}${q ? ` <em>(flagged ${esc((flagged[id].flaggedAt || "").slice(0, 10))})</em>` : ""}</li>`;
+    }).join("")}</ul>` : "<p class=\"meta-line\">No questions flagged. Use <em>Flag for review</em> during drills to build the reviewer's list.</p>"}
+    <h3>Hardest questions first (${rows.length} attempted)</h3>
+    ${rows.length ? `<div class="anx-scroll"><table class="anx-table"><thead><tr>
+      <th>Question</th><th>Domain</th><th>Attempts</th><th>Correct</th><th>Rate</th><th>Flagged</th></tr></thead>
+      <tbody>${rows.map((r) => `<tr${r.rate < 50 ? ' class="anx-weakrow"' : ""}>
+        <td>${esc(r.q.topic)} — ${esc(r.q.question.slice(0, 90))}…</td>
+        <td>${esc(r.q.domain)}</td><td>${r.st.a}</td><td>${r.st.c}</td>
+        <td>${r.rate}%</td><td>${r.flagged ? "⚑" : ""}</td></tr>`).join("")}</tbody></table></div>` :
+      "<p class=\"meta-line\">No question analytics yet — answer questions in the Multiple Choice drill and this table builds itself.</p>"}`;
+
+  const weakBtn = $("#anx-weak");
+  if (weakBtn) weakBtn.addEventListener("click", () => {
+    $("#mcq-domain").value = weakDom;
+    trackMcqCode = null;
+    showView("mcq");
+    buildMCQQueue();
+  });
+  const exBtn = $("#anx-export");
+  if (exBtn) exBtn.removeEventListener("click", exportReviewerReport);
+  if (exBtn) exBtn.addEventListener("click", exportReviewerReport);
+}
 function renderSyllabus() {
   const counts = $("#syllabus-counts");
   if (counts) counts.textContent = `Current materials: ${data.standards.length} reference standards · ${data.lessons.lessons.length} lessons · ${data.flashcards.length} flashcards · ${data.mcq.length} practice questions. Content verified December 2026.`;
 }
+function domainLabel(code) {
+  const map = {
+    "P-A": "Formulas & Forces", "P-B": "General Principles", "P-C": "Drawing & Schedules",
+    "I-A": "Layout & Electrical", "I-B": "Rigging Attachments", "I-C": "Operations",
+    "M-A": "Personnel Access", "M-B": "Rigging Materials", "A-A": "Arena-specific",
+  };
+  return map[code] || code;
+}
+function exportReviewerReport() {
+  const stamp = new Date().toISOString().slice(0, 10);
+  const lines = ["ETCP Arena Study — item review report " + stamp, ""];
+  const byId = new Map(data.mcq.map((q) => [q.id, q]));
+  const flaggedIds = Object.keys(flagged).sort();
+  lines.push("FLAGS (" + flaggedIds.length + "):");
+  flaggedIds.forEach((id) => {
+    const q = byId.get(id);
+    lines.push("- [" + (q ? q.id : id) + "] " + (q ? q.topic + ": " + q.question : id) + (flagged[id] && flagged[id].flaggedAt ? " (flagged " + flagged[id].flaggedAt.slice(0, 10) + ")" : ""));
+  });
+  lines.push("", "ITEM STATS (attempted, hardest first):");
+  const rows = data.mcq.filter((q) => itemStats[q.id])
+    .map((q) => ({ q, st: itemStats[q.id], rate: itemStats[q.id].a ? Math.round((itemStats[q.id].c / itemStats[q.id].a) * 100) : 0 }))
+    .sort((a, b) => a.rate - b.rate || b.st.a - a.st.a);
+  rows.forEach((r) => lines.push("- " + r.rate + "% (" + r.st.c + "/" + r.st.a + ") [" + r.q.domain + "] " + r.q.id + ": " + r.q.question.slice(0, 110)));
+  const blob = new Blob([lines.join("\n")], { type: "text/plain" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url; a.download = "etcp-item-review-report-" + stamp + ".txt";
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+}
+$("#anx-export") ? null : null;
 
 /* ---------- multiple choice questions ---------- */
 let mcqQueue = [];
@@ -879,6 +993,7 @@ function checkMCQAnswer() {
 
   checkBtn.textContent = "Next";
   if (!isCorrect) captureMistake(card);
+  recordItemResult(card, isCorrect);
   drillResults.push({ card, chosen: selectedIndex, correct: isCorrect });
   mcqCheckedNow = true;
 
@@ -1621,9 +1736,9 @@ if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
 buildQueue();
 updateKnownStat();
 const start = location.hash.replace("#", "");
-showView(["study", "lessons", "strack", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "formulas", "charts", "syllabus"].includes(start) ? start : "lessons");
+showView(["study", "lessons", "strack", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "analytics", "formulas", "charts", "syllabus"].includes(start) ? start : "lessons");
 // The back button, bookmarks, and in-page links route through hash changes.
 addEventListener("hashchange", () => {
   const name = location.hash.replace("#", "");
-  if (["study", "lessons", "strack", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "formulas", "charts", "syllabus"].includes(name)) showView(name);
+  if (["study", "lessons", "strack", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "analytics", "formulas", "charts", "syllabus"].includes(name)) showView(name);
 });

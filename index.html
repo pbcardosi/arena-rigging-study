@@ -13,7 +13,7 @@
 <title>ETCP Arena Rigging Study Aid</title>
 <meta name="description" content="Study modules, flashcards, and a searchable standards library for the ETCP Arena Rigging certification exam.">
 <link rel="stylesheet" href="tokens.css?v=8">
-<link rel="stylesheet" href="styles.css?v=28">
+<link rel="stylesheet" href="styles.css?v=29">
 </head>
 <body>
 <header class="site-header">
@@ -361,6 +361,15 @@
     </div>
   </section>
 
+  <section data-panel="analytics" aria-label="Item analytics" hidden>
+    <div class="section-head">
+      <h2>Item analytics</h2>
+      <p>Per-question performance from your own drills — the input for the item review pass, with a weakness-first drill and a report export for an independent reviewer.</p>
+      <button type="button" class="button-ghost" id="anx-export">Export reviewer report (.txt)</button>
+    </div>
+    <div id="analytics-body"></div>
+  </section>
+
   <section data-panel="about" aria-label="About this study aid" hidden>
     <div class="section-head">
       <h2>About this study aid</h2>
@@ -541,6 +550,6 @@
 </footer>
 
 <script src="data.js?v=53"></script>
-<script src="app.js?v=31"></script>
+<script src="app.js?v=32"></script>
 </body>
 </html>
