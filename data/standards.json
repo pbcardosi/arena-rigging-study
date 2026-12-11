@@ -6875,7 +6875,7 @@
       "id": "mcq-029",
       "domain": "P-B",
       "topic": "Fall protection",
-      "question": "What is the maximum fall distance allowed by OSHA 1910.140 for general industry?",
+      "question": "At what height does OSHA 1910.28 require fall protection for general industry?",
       "options": [
         "6 feet",
         "8 feet",
@@ -6883,7 +6883,7 @@
         "4 feet"
       ],
       "answerIndex": 3,
-      "explanation": "OSHA 1910.140 requires fall protection at 4 feet for general industry."
+      "explanation": "OSHA 1910.28(b)(1) requires fall protection at 4 feet (1.2 m) or more above a lower level in general industry. Construction uses 6 feet (1926.501(b)(1))."
     },
     {
       "id": "mcq-030",
@@ -8667,7 +8667,7 @@
       "id": "mcx-1041",
       "domain": "M-A",
       "topic": "Fall protection",
-      "question": "Per OSHA 1910.140, at what height is fall protection required for general industry?",
+      "question": "Per OSHA 1910.28, at what height is fall protection required for general industry?",
       "options": [
         "6 feet (1.8 m) above a lower level",
         "4 feet (1.2 m) above a lower level",
@@ -8675,7 +8675,7 @@
         "20 feet (6.1 m) above a lower level"
       ],
       "answerIndex": 1,
-      "explanation": "OSHA 1910.28/140 requires fall protection for general industry at 4 feet or more above a lower level."
+      "explanation": "OSHA 1910.28(b)(1) requires fall protection for general industry at 4 feet or more above a lower level."
     },
     {
       "id": "mcx-1042",
@@ -10201,7 +10201,7 @@
         "Two randomly distributed broken wires in six rope diameters"
       ],
       "answerIndex": 0,
-      "explanation": "1910.184(a)(9)(i). The 6/3 counts belong to crane running ropes under 1926.1413(c)(6), and 2-in-6-diameters belongs to rotation-resistant crane rope - don't mix them."
+      "explanation": "1910.184(f)(5)(i). The 6/3 counts belong to crane running ropes under 1926.1413(a)(2)(ii)(A), and 2-in-6-diameters belongs to rotation-resistant crane rope - don't mix them."
     },
     {
       "id": "mcx-4307",
@@ -10215,7 +10215,7 @@
         "One-third of the original outside wire diameter"
       ],
       "answerIndex": 3,
-      "explanation": "1910.184(a)(9)(ii): wear or scraping of one-third the original diameter of outside individual wires. The generic 10 percent rule appears in 1926.251 for broken-wire count over an 8-diameter length, not wear."
+      "explanation": "1910.184(f)(5)(ii): wear or scraping of one-third the original diameter of outside individual wires. The 10 percent rule appears in 1926.251(c)(4)(iv) for broken-wire count over an 8-diameter length, not wear."
     },
     {
       "id": "mcx-4308",
@@ -10229,13 +10229,13 @@
         "A destructive test of a sample sling to failure"
       ],
       "answerIndex": 2,
-      "explanation": "1910.184(c) definitions: proof test is a nondestructive tension test applied to verify construction and workmanship; rated capacity/WLL is the maximum load allowed."
+      "explanation": "1910.184(b) definitions: proof test is a nondestructive tension test applied to verify construction and workmanship; rated capacity/WLL is the maximum load allowed."
     },
     {
       "id": "mcx-4309",
       "domain": "M-B",
       "topic": "Wire rope",
-      "question": "Per OSHA 1926.1413(c)(6), a crane's running wire rope must have its rope lay replaced when:",
+      "question": "Per OSHA 1926.1413, a crane's running wire rope must have its rope lay replaced when:",
       "options": [
         "Ten randomly distributed broken wires appear in one rope lay, or five in one strand in one lay",
         "Six randomly distributed broken wires appear in one rope lay, or three in one strand in one lay",
@@ -10243,13 +10243,13 @@
         "Two randomly distributed broken wires appear in six rope diameters"
       ],
       "answerIndex": 1,
-      "explanation": "1926.1413(c)(6)(i) covers running wire ropes: six randomly distributed broken wires in one lay or three in one strand in one lay. The 10/5 counts are slings (1910.184); 2-in-6 and 4-in-30 are rotation-resistant crane rope."
+      "explanation": "1926.1413(a)(2)(ii)(A)(1) covers running wire ropes: six randomly distributed broken wires in one lay or three in one strand in one lay. The 10/5 counts are slings (1910.184); 2-in-6 and 4-in-30 are rotation-resistant crane rope."
     },
     {
       "id": "mcx-4310",
       "domain": "M-B",
       "topic": "Wire rope",
-      "question": "For rotation-resistant rope on a crane, OSHA 1926.1413(c)(6)(ii) discards the rope at:",
+      "question": "For rotation-resistant rope on a crane, OSHA 1926.1413(a)(2)(ii)(A)(2) discards the rope at:",
       "options": [
         "Six randomly distributed broken wires in one rope lay, or three in one strand in one lay",
         "Five broken wires in one strand in one rope lay",
@@ -10263,21 +10263,21 @@
       "id": "mcx-4311",
       "domain": "I-B",
       "topic": "Rigging hardware",
-      "question": "Per OSHA 1926.251(a)(3), how shall an eye be formed in rigging wire rope?",
+      "question": "Per OSHA 1926.251(c)(4)(iii), which is true of eyes in wire rope bridles, slings, or bull wires?",
       "options": [
         "By wire rope clips with the saddles on the live end, or by a knot backed up with a clip",
         "By any clip arrangement rated at full rope capacity",
-        "By manufacturer's loop or splice only; it shall not be formed by wire rope clips or knots",
+        "They shall not be formed by wire rope clips or knots",
         "By a knot, if backed up with two wire rope clips"
       ],
       "answerIndex": 2,
-      "explanation": "1926.251(a)(3)(iv): eyes shall not be formed by wire rope clips or knots. Field-clip eyes are for temporary use under the stricter supervision of a qualified person, and the saddle must ride the live end."
+      "explanation": "1926.251(c)(4)(iii): eyes in wire rope bridles, slings, or bull wires shall not be formed by wire rope clips or knots."
     },
     {
       "id": "mcx-4312",
       "domain": "M-B",
       "topic": "Wire rope",
-      "question": "Per OSHA 1926.251(a)(3)(iv), wire rope is not to be used if, in a length of eight diameters:",
+      "question": "Per OSHA 1926.251(c)(4)(iv), wire rope is not to be used if, in a length of eight diameters:",
       "options": [
         "Total visible broken wires exceed 25 percent of the total number of wires",
         "Total visible broken wires exceed 10 percent of the total number of wires",
@@ -10305,7 +10305,7 @@
       "id": "mcx-4314",
       "domain": "I-C",
       "topic": "Operations",
-      "question": "Per OSHA 1910.147(c)(4), an energy control program consists of:",
+      "question": "Per OSHA 1910.147(c)(1), an energy control program consists of:",
       "options": [
         "Signage at each energy source and a lock for each worker",
         "A written permit at the venue office and annual training",
@@ -10341,7 +10341,7 @@
         "Both: ten in one lay or five in one strand"
       ],
       "answerIndex": 1,
-      "explanation": "Different instruments encode different counts: slings under 1910.184(a)(9)(i); crane running rope under 1926.1413(c)(6)(i); rotation-resistant rope even tighter (2-in-6 / 4-in-30). Identify the equipment, then the paragraph."
+      "explanation": "Different rules have different counts: slings under 1910.184(f)(5)(i); crane running rope under 1926.1413(a)(2)(ii)(A)(1); rotation-resistant rope even tighter (2-in-6 / 4-in-30). Identify the equipment, then the paragraph."
     },
     {
       "id": "mcx-4401",
@@ -10845,7 +10845,7 @@
         "ANSI/ASSE Z359"
       ],
       "answerIndex": 0,
-      "explanation": "OSHA CPL 03-00-025 is the National Emphasis Program directive for the entertainment industry; it stresses competent person oversight for fall-protection systems. Z359 is the ANSI lifeline standard, not an OSHA directive."
+      "explanation": "OSHA CPL 03-00-025 (2023) is the National Emphasis Program - Falls, which targets fall hazards across industries. 1926.251 is rigging equipment, 1910.132 is PPE, and Z359 is an ANSI fall protection standard, not an OSHA directive."
     },
     {
       "id": "mcx-4802",
@@ -14430,6 +14430,132 @@
       ],
       "answerIndex": 1,
       "explanation": "After the lifting operation, loads shall be transferred to a static rigging support with the manual chain hoist removed from the load path. Source: ANSI E1.67-2021 §12.1."
+    },
+    {
+      "id": "mcc-101",
+      "domain": "P-A",
+      "topic": "Formulas",
+      "question": "Which two increase the tension in each leg of a two-leg bridle?\n1. Using longer legs with the same beam spacing\n2. Making the legs flatter\n3. Moving the beams closer together\n4. Increasing the load weight",
+      "options": [
+        "1 and 4 only",
+        "2 and 3 only",
+        "2 and 4 only",
+        "1 and 3 only"
+      ],
+      "answerIndex": 2,
+      "explanation": "Leg tension rises as the bridle angle flattens and as the load increases. Longer legs or closer beams make the legs steeper, which lowers tension."
+    },
+    {
+      "id": "mcc-102",
+      "domain": "P-A",
+      "topic": "Formulas",
+      "question": "Which two are true of a shock load?\n1. It can far exceed the static weight\n2. Stopping abruptly reduces it\n3. A longer stopping distance reduces it\n4. It only happens with chain hoists",
+      "options": [
+        "3 and 4 only",
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 4 only"
+      ],
+      "answerIndex": 1,
+      "explanation": "Shock force depends on fall distance divided by stopping distance, so it can be many times the static weight. A longer stopping distance lowers it; an abrupt stop raises it. Any load can be shock loaded."
+    },
+    {
+      "id": "mcc-103",
+      "domain": "P-B",
+      "topic": "Fall protection",
+      "question": "Which two limits apply to PFAS on portable structures?\n1. Max arrest force 4.0 kN (900 lb) or less\n2. Max arrest force 8 kN (1,800 lb)\n3. Free fall up to 12 ft\n4. Deceleration distance 1.07 m (42 in) or less",
+      "options": [
+        "1 and 4 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "2 and 4 only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Source: ANSI E1.39 §4.1.5–4.1.6."
+    },
+    {
+      "id": "mcc-104",
+      "domain": "P-B",
+      "topic": "Hoists",
+      "question": "Which two are true of periodic hoist inspections?\n1. Only the manufacturer may do them\n2. A qualified person does them\n3. Records are kept at least 36 months after the hoist leaves service\n4. Records are kept 12 months",
+      "options": [
+        "1 and 4 only",
+        "1 and 3 only",
+        "2 and 4 only",
+        "2 and 3 only"
+      ],
+      "answerIndex": 3,
+      "explanation": "Source: ANSI E1.6-2 §4.2.3."
+    },
+    {
+      "id": "mcc-105",
+      "domain": "P-C",
+      "topic": "Drawings",
+      "question": "Which two does a truss load chart give you?\n1. Allowable spread (UDL) load for a span\n2. Allowable center point load for a span\n3. The venue's beam capacities\n4. The hoist's chain length",
+      "options": [
+        "2 and 4 only",
+        "3 and 4 only",
+        "1 and 2 only",
+        "1 and 3 only"
+      ],
+      "answerIndex": 2,
+      "explanation": "Truss load charts list allowable uniformly distributed and point loads by span. Venue beam capacities come from the venue; chain length comes from the hoist."
+    },
+    {
+      "id": "mcc-106",
+      "domain": "I-A",
+      "topic": "Electrical",
+      "question": "Which two are part of verifying a powered rigging system?\n1. Program the lighting console\n2. Set DMX addresses\n3. Verify phasing\n4. Determine electrical system capacity",
+      "options": [
+        "2 and 4 only",
+        "3 and 4 only",
+        "1 and 2 only",
+        "1 and 3 only"
+      ],
+      "answerIndex": 1,
+      "explanation": "Source: ETCP Arena exam outline 2.A.2."
+    },
+    {
+      "id": "mcc-107",
+      "domain": "I-A",
+      "topic": "Electrical",
+      "question": "Which two must the installer verify before applying power?\n1. Supply voltage matches the controller and hoists\n2. The hoists have been painted\n3. The cables are the correct gauge for the loads\n4. The controller is the newest model",
+      "options": [
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 4 only",
+        "3 and 4 only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Source: ANSI E1.6-5 §9.2."
+    },
+    {
+      "id": "mcc-108",
+      "domain": "M-A",
+      "topic": "Personnel access",
+      "question": "Which two are true of wire rope ladders?\n1. Two climbers are OK if under 310 lb combined\n2. Only one climber at a time\n3. Climbs up to 100 ft are OK with a rest platform\n4. No single climb longer than 50 ft",
+      "options": [
+        "1 and 3 only",
+        "1 and 4 only",
+        "2 and 3 only",
+        "2 and 4 only"
+      ],
+      "answerIndex": 3,
+      "explanation": "Source: ANSI E1.1 §7–8."
+    },
+    {
+      "id": "mcc-109",
+      "domain": "M-B",
+      "topic": "Shackles",
+      "question": "Which two are correct shackle practices?\n1. Don't side load a round pin shackle\n2. A screw pin may be backed off a turn for easy removal\n3. Any angle is fine when collecting slings\n4. Use a bolt-type shackle for permanent installations",
+      "options": [
+        "2 and 3 only",
+        "3 and 4 only",
+        "1 and 4 only",
+        "1 and 2 only"
+      ],
+      "answerIndex": 2,
+      "explanation": "Round pin shackles must not be side loaded, and bolt-type shackles are used for permanent or long-term installations. Screw pins are fully tightened, and sling angles in a shackle are limited."
     }
   ],
   "formulas": {

@@ -234,6 +234,53 @@
   "mcx-1063": {
    "question": "What must be shown for trim height on rigging drawings?",
    "explanation": "Rigging drawings show the required hook height (trim height) for each suspension point."
+  },
+  "mcq-029": {
+   "question": "At what height does OSHA 1910.28 require fall protection for general industry?",
+   "explanation": "OSHA 1910.28(b)(1) requires fall protection at 4 feet (1.2 m) or more above a lower level in general industry. Construction uses 6 feet (1926.501(b)(1))."
+  },
+  "mcx-1041": {
+   "question": "Per OSHA 1910.28, at what height is fall protection required for general industry?",
+   "explanation": "OSHA 1910.28(b)(1) requires fall protection for general industry at 4 feet or more above a lower level."
+  },
+  "mcx-4306": {
+   "explanation": "1910.184(f)(5)(i). The 6/3 counts belong to crane running ropes under 1926.1413(a)(2)(ii)(A), and 2-in-6-diameters belongs to rotation-resistant crane rope - don't mix them."
+  },
+  "mcx-4307": {
+   "explanation": "1910.184(f)(5)(ii): wear or scraping of one-third the original diameter of outside individual wires. The 10 percent rule appears in 1926.251(c)(4)(iv) for broken-wire count over an 8-diameter length, not wear."
+  },
+  "mcx-4308": {
+   "explanation": "1910.184(b) definitions: proof test is a nondestructive tension test applied to verify construction and workmanship; rated capacity/WLL is the maximum load allowed."
+  },
+  "mcx-4309": {
+   "question": "Per OSHA 1926.1413, a crane's running wire rope must have its rope lay replaced when:",
+   "explanation": "1926.1413(a)(2)(ii)(A)(1) covers running wire ropes: six randomly distributed broken wires in one lay or three in one strand in one lay. The 10/5 counts are slings (1910.184); 2-in-6 and 4-in-30 are rotation-resistant crane rope."
+  },
+  "mcx-4310": {
+   "question": "For rotation-resistant rope on a crane, OSHA 1926.1413(a)(2)(ii)(A)(2) discards the rope at:"
+  },
+  "mcx-4312": {
+   "question": "Per OSHA 1926.251(c)(4)(iv), wire rope is not to be used if, in a length of eight diameters:"
+  },
+  "mcx-4314": {
+   "question": "Per OSHA 1910.147(c)(1), an energy control program consists of:"
+  },
+  "mcx-4316": {
+   "explanation": "Different rules have different counts: slings under 1910.184(f)(5)(i); crane running rope under 1926.1413(a)(2)(ii)(A)(1); rotation-resistant rope even tighter (2-in-6 / 4-in-30). Identify the equipment, then the paragraph."
+  },
+  "mcx-4311": {
+   "question": "Per OSHA 1926.251(c)(4)(iii), which is true of eyes in wire rope bridles, slings, or bull wires?",
+   "options": [
+    "They shall not be formed by wire rope clips or knots",
+    "They may be formed by clips if the saddles are on the live end",
+    "They may be formed by a knot backed up with a clip",
+    "They may be formed by any clip arrangement rated at full rope capacity"
+   ],
+   "answerIndex": 0,
+   "explanation": "1926.251(c)(4)(iii): eyes in wire rope bridles, slings, or bull wires shall not be formed by wire rope clips or knots."
+  },
+  "mcx-4801": {
+   "explanation": "OSHA CPL 03-00-025 (2023) is the National Emphasis Program - Falls, which targets fall hazards across industries. 1926.251 is rigging equipment, 1910.132 is PPE, and Z359 is an ANSI fall protection standard, not an OSHA directive."
   }
  },
  "distractors": {
@@ -3668,6 +3715,132 @@
    ],
    "answerIndex": 0,
    "explanation": "After the lifting operation, loads shall be transferred to a static rigging support with the manual chain hoist removed from the load path. Source: ANSI E1.67-2021 §12.1."
+  },
+  {
+   "id": "mcc-101",
+   "domain": "P-A",
+   "topic": "Formulas",
+   "question": "Which two increase the tension in each leg of a two-leg bridle?\n1. Using longer legs with the same beam spacing\n2. Making the legs flatter\n3. Moving the beams closer together\n4. Increasing the load weight",
+   "options": [
+    "2 and 4 only",
+    "1 and 3 only",
+    "1 and 4 only",
+    "2 and 3 only"
+   ],
+   "answerIndex": 0,
+   "explanation": "Leg tension rises as the bridle angle flattens and as the load increases. Longer legs or closer beams make the legs steeper, which lowers tension."
+  },
+  {
+   "id": "mcc-102",
+   "domain": "P-A",
+   "topic": "Formulas",
+   "question": "Which two are true of a shock load?\n1. It can far exceed the static weight\n2. Stopping abruptly reduces it\n3. A longer stopping distance reduces it\n4. It only happens with chain hoists",
+   "options": [
+    "1 and 3 only",
+    "1 and 2 only",
+    "2 and 4 only",
+    "3 and 4 only"
+   ],
+   "answerIndex": 0,
+   "explanation": "Shock force depends on fall distance divided by stopping distance, so it can be many times the static weight. A longer stopping distance lowers it; an abrupt stop raises it. Any load can be shock loaded."
+  },
+  {
+   "id": "mcc-103",
+   "domain": "P-B",
+   "topic": "Fall protection",
+   "question": "Which two limits apply to PFAS on portable structures?\n1. Max arrest force 4.0 kN (900 lb) or less\n2. Max arrest force 8 kN (1,800 lb)\n3. Free fall up to 12 ft\n4. Deceleration distance 1.07 m (42 in) or less",
+   "options": [
+    "1 and 4 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "2 and 4 only"
+   ],
+   "answerIndex": 0,
+   "explanation": "Source: ANSI E1.39 §4.1.5–4.1.6."
+  },
+  {
+   "id": "mcc-104",
+   "domain": "P-B",
+   "topic": "Hoists",
+   "question": "Which two are true of periodic hoist inspections?\n1. Only the manufacturer may do them\n2. A qualified person does them\n3. Records are kept at least 36 months after the hoist leaves service\n4. Records are kept 12 months",
+   "options": [
+    "2 and 3 only",
+    "1 and 4 only",
+    "1 and 3 only",
+    "2 and 4 only"
+   ],
+   "answerIndex": 0,
+   "explanation": "Source: ANSI E1.6-2 §4.2.3."
+  },
+  {
+   "id": "mcc-105",
+   "domain": "P-C",
+   "topic": "Drawings",
+   "question": "Which two does a truss load chart give you?\n1. Allowable spread (UDL) load for a span\n2. Allowable center point load for a span\n3. The venue's beam capacities\n4. The hoist's chain length",
+   "options": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 4 only",
+    "3 and 4 only"
+   ],
+   "answerIndex": 0,
+   "explanation": "Truss load charts list allowable uniformly distributed and point loads by span. Venue beam capacities come from the venue; chain length comes from the hoist."
+  },
+  {
+   "id": "mcc-106",
+   "domain": "I-A",
+   "topic": "Electrical",
+   "question": "Which two are part of verifying a powered rigging system?\n1. Program the lighting console\n2. Set DMX addresses\n3. Verify phasing\n4. Determine electrical system capacity",
+   "options": [
+    "3 and 4 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 4 only"
+   ],
+   "answerIndex": 0,
+   "explanation": "Source: ETCP Arena exam outline 2.A.2."
+  },
+  {
+   "id": "mcc-107",
+   "domain": "I-A",
+   "topic": "Electrical",
+   "question": "Which two must the installer verify before applying power?\n1. Supply voltage matches the controller and hoists\n2. The hoists have been painted\n3. The cables are the correct gauge for the loads\n4. The controller is the newest model",
+   "options": [
+    "1 and 3 only",
+    "1 and 2 only",
+    "2 and 4 only",
+    "3 and 4 only"
+   ],
+   "answerIndex": 0,
+   "explanation": "Source: ANSI E1.6-5 §9.2."
+  },
+  {
+   "id": "mcc-108",
+   "domain": "M-A",
+   "topic": "Personnel access",
+   "question": "Which two are true of wire rope ladders?\n1. Two climbers are OK if under 310 lb combined\n2. Only one climber at a time\n3. Climbs up to 100 ft are OK with a rest platform\n4. No single climb longer than 50 ft",
+   "options": [
+    "2 and 4 only",
+    "1 and 3 only",
+    "1 and 4 only",
+    "2 and 3 only"
+   ],
+   "answerIndex": 0,
+   "explanation": "Source: ANSI E1.1 §7–8."
+  },
+  {
+   "id": "mcc-109",
+   "domain": "M-B",
+   "topic": "Shackles",
+   "question": "Which two are correct shackle practices?\n1. Don't side load a round pin shackle\n2. A screw pin may be backed off a turn for easy removal\n3. Any angle is fine when collecting slings\n4. Use a bolt-type shackle for permanent installations",
+   "options": [
+    "1 and 4 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "3 and 4 only"
+   ],
+   "answerIndex": 0,
+   "explanation": "Round pin shackles must not be side loaded, and bolt-type shackles are used for permanent or long-term installations. Screw pins are fully tightened, and sling angles in a shackle are limited."
   }
  ],
  "lengthen": {
