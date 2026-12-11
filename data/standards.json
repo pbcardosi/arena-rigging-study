@@ -824,7 +824,7 @@
       "id": "ansi-e1-43",
       "designation": "ANSI E1.43",
       "title": "Entertainment Technology – Performer Flying Systems",
-      "edition_status": "E1.43-2025 current; verified against E1.43-2025 text supplied by user (approved by ANSI BSR 02 April 2025); substantial revision of 2016",
+      "edition_status": "E1.43-2025 current; verified against E1.43-2025 text supplied by user (approved by ANSI BSR 02 April 2025); substantial revision of 2016; compliance lesson and performer-flying cards verified clause-by-clause against the published ANSI E1.43-2025 text (licensed user copy; extract in research_notes) December 2026",
       "tier": "Peripheral",
       "tier_raw": "Peripheral (specialist)",
       "etcp_official": false,
@@ -2212,19 +2212,6 @@
         "module-5-hardware-inspection"
       ],
       "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20ES1.19-2020.pdf",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-ansi-e1-43",
-      "standard_id": "ansi-e1-43",
-      "designation": "ANSI E1.43",
-      "front": "ANSI E1.43: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Entertainment Technology – Performer Flying Systems. Edition/status: E1.43-2025 current; verified against E1.43-2025 text supplied by user (approved by ANSI BSR 02 April 2025); substantial revision of 2016. Tier: Peripheral (Peripheral (specialist)). Domains: Excluded from E1.6-1, E1.47, ES1.18. App use: \"Recognise and refer\" flying-boundary cards only; scope: statically hung, manually driven, mechanized, automated performer flying systems; exclusions: flying general public, performer strength-reliant systems, bungee cord, non-overhead/non-boom suspension; design: qualified person, RA/RR, redundancy, increased design factor for single points; load securing devices: at least two independent, each holds ≥1.25 X WLL, gearbox alone not sufficient; E-stop: each axis, redundant signals, single-failure tolerant, reset requires separate unique action; load tests: FAT all components 1.25 X WLL, hoist static 1.5 X WLL, hoist dynamic 1 X WLL max speed, brakes hold 1.25 X WLL; commissioning: load securing device proof 1.25 X WLL, static proof 1.5 X WLL, dynamic proof 1 X WLL Cat 1 stop full speed both directions, power loss proof 1 X WLL Cat 0 stop full speed both directions; inspection: daily by competent person, periodic by competent person, daily testing by qualified person, periodic testing by qualified person; removal: failed inspection/testing → removed from service and marked, damaged beyond repair → permanently removed; rescue: written rescue plan, designated rescue team rehearses periodically; harnesses: inspected by competent person before each use, assigned to named performer",
-      "tags": [
-        "peripheral",
-        "peripheral-contrast-deck"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false
     },
     {
@@ -5262,6 +5249,78 @@
       "module_ids": [
         "module-6-access-fall-protection-and-law"
       ]
+    },
+    {
+      "id": "card-e1-43-01",
+      "standard_id": "ansi-e1-43",
+      "designation": "ANSI E1.43-2025",
+      "front": "What are the quick-connect and flying-harness rules in E1.43-2025?",
+      "tags": [
+        "core",
+        "m-a",
+        "performer-flying",
+        "quick-connect"
+      ],
+      "back": "**Quick-connect hardware**: the **default state in use is closed/locked**, and it **requires at least two actions to open/unlock** — simultaneous or sequential.\n**Flying harness**: designed or selected **by a qualified person solely for creating flying effects** — support matches the intended flight position (upright, prone, inverted) and the performer's capabilities; harness-imposed loads follow **ASTM F2291-20 acceleration limits**, with higher loads only when RA/RR validates them for trained performers.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-6-access-fall-protection-and-law"
+      ]
+    },
+    {
+      "id": "card-e1-43-02",
+      "standard_id": "ansi-e1-43",
+      "designation": "ANSI E1.43-2025",
+      "front": "What design factors does E1.43-2025 assign by component class?",
+      "tags": [
+        "core",
+        "m-a",
+        "performer-flying",
+        "design-factor"
+      ],
+      "back": "From the Section 8 table (values as printed):\n• **Flexible lifting medium** (characteristic + peak confirmed): **5 · 2**\n• **In-view flexible lifting medium**: **5 · 3 · 1.5**\n• **Rigid lifting medium**: **8 · 5 · 2** — considering yield: **3 · 1.5**\n• **Static load bearing components**: **6.5 · 4 · 2** — including yield: **2.5 · 1.25**\n• **Other load bearing hardware**: **10 · 6 · 3**\nLoad securing devices: **1.25× WLL**; two independent devices per E1.6-1 — **a gearbox alone is not a load securing device**.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-6-access-fall-protection-and-law"
+      ]
+    },
+    {
+      "id": "card-e1-43-03",
+      "standard_id": "ansi-e1-43",
+      "designation": "ANSI E1.43-2025",
+      "front": "What does the Factory Acceptance Test battery include per E1.43-2025?",
+      "tags": [
+        "core",
+        "m-a",
+        "performer-flying",
+        "testing"
+      ],
+      "back": "**FAT**:\n• **All components load tested at 1.25× WLL**\n• Each hoist **static load test at 1.5× WLL**\n• Each hoist **dynamic load test at maximum rated speed with 1× WLL**\n• **Each hoist brake, tested individually, holds 1.25× WLL**\n• Emergency stop function tested (per the automation sequence)",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-6-access-fall-protection-and-law"
+      ]
+    },
+    {
+      "id": "card-e1-43-04",
+      "standard_id": "ansi-e1-43",
+      "designation": "ANSI E1.43-2025",
+      "front": "What does E1.43-2025 require for rescue planning and daily inspection on a performer flying system?",
+      "tags": [
+        "core",
+        "m-a",
+        "performer-flying",
+        "rescue"
+      ],
+      "back": "The **flying safety supervisor prepares a written rescue plan BEFORE performer flying operations** — disseminated to all flying personnel and relevant venue staff; covering **safe, prompt retrieval across the whole flight path** and integration with venue emergency response. The rescue **system** is designed by a qualified person, and the plan transports the performer to a safe position promptly (limiting suspension trauma).\n**Daily visual inspection, preferably before each use** — rehearsals and performances both. The flying system designer determines the inspection schedule with the safety supervisor and user per RA/RR.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-6-access-fall-protection-and-law"
+      ]
     }
   ],
   "icoper": {
@@ -7644,6 +7703,78 @@
         "ownership"
       ],
       "back": "**Personally owned harnesses, lanyards, connectors**: permitted only if approved by an employer-designated **competent person** — and the **controlling employer can refuse**; compatibility with the attached PFAS gets evaluated; the gear follows the same **Section 8 inspection** rules.\n**VLL**: only lines **approved by the fall-arrester manufacturer** — the competent person confirms before use; **lanyard free fall capped at 1.83 m (6 ft)**.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-6-access-fall-protection-and-law"
+      ]
+    },
+    {
+      "id": "card-e1-43-01",
+      "standard_id": "ansi-e1-43",
+      "designation": "ANSI E1.43-2025",
+      "front": "What are the quick-connect and flying-harness rules in E1.43-2025?",
+      "tags": [
+        "core",
+        "m-a",
+        "performer-flying",
+        "quick-connect"
+      ],
+      "back": "**Quick-connect hardware**: the **default state in use is closed/locked**, and it **requires at least two actions to open/unlock** — simultaneous or sequential.\n**Flying harness**: designed or selected **by a qualified person solely for creating flying effects** — support matches the intended flight position (upright, prone, inverted) and the performer's capabilities; harness-imposed loads follow **ASTM F2291-20 acceleration limits**, with higher loads only when RA/RR validates them for trained performers.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-6-access-fall-protection-and-law"
+      ]
+    },
+    {
+      "id": "card-e1-43-02",
+      "standard_id": "ansi-e1-43",
+      "designation": "ANSI E1.43-2025",
+      "front": "What design factors does E1.43-2025 assign by component class?",
+      "tags": [
+        "core",
+        "m-a",
+        "performer-flying",
+        "design-factor"
+      ],
+      "back": "From the Section 8 table (values as printed):\n• **Flexible lifting medium** (characteristic + peak confirmed): **5 · 2**\n• **In-view flexible lifting medium**: **5 · 3 · 1.5**\n• **Rigid lifting medium**: **8 · 5 · 2** — considering yield: **3 · 1.5**\n• **Static load bearing components**: **6.5 · 4 · 2** — including yield: **2.5 · 1.25**\n• **Other load bearing hardware**: **10 · 6 · 3**\nLoad securing devices: **1.25× WLL**; two independent devices per E1.6-1 — **a gearbox alone is not a load securing device**.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-6-access-fall-protection-and-law"
+      ]
+    },
+    {
+      "id": "card-e1-43-03",
+      "standard_id": "ansi-e1-43",
+      "designation": "ANSI E1.43-2025",
+      "front": "What does the Factory Acceptance Test battery include per E1.43-2025?",
+      "tags": [
+        "core",
+        "m-a",
+        "performer-flying",
+        "testing"
+      ],
+      "back": "**FAT**:\n• **All components load tested at 1.25× WLL**\n• Each hoist **static load test at 1.5× WLL**\n• Each hoist **dynamic load test at maximum rated speed with 1× WLL**\n• **Each hoist brake, tested individually, holds 1.25× WLL**\n• Emergency stop function tested (per the automation sequence)",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-6-access-fall-protection-and-law"
+      ]
+    },
+    {
+      "id": "card-e1-43-04",
+      "standard_id": "ansi-e1-43",
+      "designation": "ANSI E1.43-2025",
+      "front": "What does E1.43-2025 require for rescue planning and daily inspection on a performer flying system?",
+      "tags": [
+        "core",
+        "m-a",
+        "performer-flying",
+        "rescue"
+      ],
+      "back": "The **flying safety supervisor prepares a written rescue plan BEFORE performer flying operations** — disseminated to all flying personnel and relevant venue staff; covering **safe, prompt retrieval across the whole flight path** and integration with venue emergency response. The rescue **system** is designed by a qualified person, and the plan transports the performer to a safe position promptly (limiting suspension trauma).\n**Daily visual inspection, preferably before each use** — rehearsals and performances both. The flying system designer determines the inspection schedule with the safety supervisor and user per RA/RR.",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
@@ -14022,6 +14153,76 @@
       ],
       "answerIndex": 1,
       "explanation": "Only lines approved by the fall-arrester manufacturer may serve as vertical lifelines; a competent person ensures an approved line is used with the device prior to use."
+    },
+    {
+      "id": "mcx-4991",
+      "domain": "M-A",
+      "topic": "Performer flying",
+      "question": "Under E1.43-2025, what does quick-connect hardware that joins a flying performer to the lifting medium require to open?",
+      "options": [
+        "At least two actions, simultaneous or sequential, with a closed/locked default state",
+        "One deliberate action",
+        "A countdown delay",
+        "A key held by the flying safety supervisor"
+      ],
+      "answerIndex": 0,
+      "explanation": "All quick-connect hardware defaults to closed/locked in use and requires at least two actions to open or unlock — simultaneous or sequential — defeating accidental single-flick disconnects with a performer on the hook."
+    },
+    {
+      "id": "mcx-4992",
+      "domain": "M-A",
+      "topic": "Performer flying",
+      "question": "Under E1.43-2025, which statement about load securing devices on performer flying hoists is correct?",
+      "options": [
+        "A gearbox alone qualifies as a securing device",
+        "One securing device is enough with a rated brake",
+        "Securing devices rate 2X the peak load",
+        "A gearbox alone is not considered a load securing device, and securing devices rate 1.25X WLL"
+      ],
+      "answerIndex": 3,
+      "explanation": "Per E1.43-2025, referencing E1.6-1-2021: hoists include at least two independently functioning load-securing devices, each rated to hold at any position — but a gearbox alone shall not be considered a load securing device. Devices rate 1.25X WLL."
+    },
+    {
+      "id": "mcx-4993",
+      "domain": "M-A",
+      "topic": "Performer flying",
+      "question": "Who must give informed consent under the E1.43-2025 risk process?",
+      "options": [
+        "Only the venue and the AHJ",
+        "Only the rigging crew",
+        "All involved parties, including the flying performers",
+        "Only the production manager"
+      ],
+      "answerIndex": 2,
+      "explanation": "All involved parties — flying performers included — are informed of and consent to the RA/RR outcomes: what they mean for normal operation, abnormal conditions, and the consequences of every kind of stop."
+    },
+    {
+      "id": "mcx-4994",
+      "domain": "M-A",
+      "topic": "Performer flying",
+      "question": "At what loads does the E1.43-2025 Factory Acceptance Test the hoist static and dynamic?",
+      "options": [
+        "Static at 4X, dynamic at 5X",
+        "Static at 1.5X WLL; dynamic at maximum rated speed with 1X WLL",
+        "Static at 1X WLL; dynamic at 2X WLL",
+        "Both at 2X the peak load"
+      ],
+      "answerIndex": 1,
+      "explanation": "FAT: each hoist undergoes a static load test at 1.5X WLL and a dynamic load test at maximum rated speed with 1X WLL; every component is load-tested at 1.25X WLL and each hoist brake, individually, holds 1.25X WLL."
+    },
+    {
+      "id": "mcx-4995",
+      "domain": "M-A",
+      "topic": "Performer flying",
+      "question": "When a flying operator's view of the flight path is obstructed, what does E1.4x-2025 permit?",
+      "options": [
+        "Cameras and monitors, trained spotters, or infrared devices as determined by RA/RR",
+        "Flying blind - the operator memorizes the path",
+        "Stopping the show permanently",
+        "Hand signals from anyone available"
+      ],
+      "answerIndex": 0,
+      "explanation": "Flying operators need an unobstructed view of the performer's flight path; when that fails, cameras and monitors, trained spotters, or infrared devices are acceptable substitutes as determined by the RA/RR process."
     }
   ],
   "formulas": {
