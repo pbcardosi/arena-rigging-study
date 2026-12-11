@@ -7107,7 +7107,7 @@
         "Verify system integrity before movement"
       ],
       "answerIndex": 3,
-      "explanation": "A bump check verifies system integrity before movement in the ETCP Installation sequence."
+      "explanation": "A bump check verifies system integrity before movement in the ETCP Installation sequence. Source: ETCP Candidate Handbook, Arena outline 2.C.1; ANSI E1.6-3-2019 §9.1.4."
     },
     {
       "id": "mcq-070",
@@ -8227,7 +8227,7 @@
         "Saddle on the live end for the first clip only"
       ],
       "answerIndex": 0,
-      "explanation": "Wire rope clips must have the saddle bearing on the live end. Saddle on the dead end crushes the rope and reduces capacity."
+      "explanation": "Wire rope clips must have the saddle bearing on the live end. Saddle on the dead end crushes the rope and reduces capacity. Source: manufacturer's instructions, as required by ANSI E1.4-2-2021 §4.3.1.5.2."
     },
     {
       "id": "mcx-1007",
@@ -8367,7 +8367,7 @@
         "Connecting chain to a hook without a link"
       ],
       "answerIndex": 0,
-      "explanation": "A turnbuckle adjusts tension or length of wire rope or rigging assemblies, such as bridle leg lengths for trim adjustment."
+      "explanation": "A turnbuckle adjusts tension or length of wire rope or rigging assemblies, such as bridle leg lengths for trim adjustment. Source: ANSI E1.4-2-2021 §4.3.6."
     },
     {
       "id": "mcx-1018",
@@ -8395,7 +8395,7 @@
         "Raising the load to full trim to check for clearance"
       ],
       "answerIndex": 2,
-      "explanation": "A bump check verifies hoist engagement and brake release by briefly activating the hoist before committing to a full lift."
+      "explanation": "A bump check verifies hoist engagement and brake release by briefly activating the hoist before committing to a full lift. Source: ANSI E1.6-3-2019 §2.2, §9.1.4; ETCP Candidate Handbook, Arena outline 2.C.1."
     },
     {
       "id": "mcx-1020",
@@ -8465,7 +8465,7 @@
         "Lift time increases but loads stay the same"
       ],
       "answerIndex": 0,
-      "explanation": "Load shifting from truss deflection or secondary loads can overload individual hoists. Periodic rechecks catch this."
+      "explanation": "Load shifting from truss deflection or secondary loads can overload individual hoists. Periodic rechecks catch this. Source: ETCP Candidate Handbook, Arena outline 2.C.1."
     },
     {
       "id": "mcx-1025",
@@ -8479,7 +8479,7 @@
         "Decelerate the load smoothly using hoist controls, avoiding abrupt stops"
       ],
       "answerIndex": 3,
-      "explanation": "Controlled deceleration avoids shock loading from abrupt deceleration."
+      "explanation": "Controlled deceleration avoids shock loading from abrupt deceleration. Source: ETCP Candidate Handbook, Arena outline 2.C.1."
     },
     {
       "id": "mcx-1026",
@@ -10467,7 +10467,7 @@
         "Rated capacity is one fifth of the breaking strength"
       ],
       "answerIndex": 3,
-      "explanation": "Design factor 5:1 means the breaking strength is five times the rated (working) capacity - the safety margin between the rated WLL and failure. The chart's whole vertical column is the working half of that ratio."
+      "explanation": "Design factor 5:1 means the breaking strength is five times the rated (working) capacity - the safety margin between the rated WLL and failure. The chart's whole vertical column is the working half of that ratio. Source: the app's Charts page, Wire Rope Slings."
     },
     {
       "id": "mcx-4502",
@@ -10481,7 +10481,7 @@
         "2.5 tons"
       ],
       "answerIndex": 2,
-      "explanation": "A basket hitch with vertical legs about doubles the vertical rating. Read the same 1/2\" row, basket column: 5.1 t."
+      "explanation": "A basket hitch with vertical legs about doubles the vertical rating. Read the same 1/2\" row, basket column: 5.1 t. Source: the app's Charts page, Wire Rope Slings."
     },
     {
       "id": "mcx-4503",
@@ -10495,7 +10495,7 @@
         "About 1,300 lb, the same as the vertical rating"
       ],
       "answerIndex": 1,
-      "explanation": "Choker hitches derate to about 75% of vertical: the chart lists 0.48 t (960 lb) against the 1,300 lb vertical for the 1/4\" sling."
+      "explanation": "Choker hitches derate to about 75% of vertical: the chart lists 0.48 t (960 lb) against the 1,300 lb vertical for the 1/4\" sling. Source: the app's Charts page, Wire Rope Slings."
     },
     {
       "id": "mcx-4504",
@@ -10509,7 +10509,7 @@
         "3/4\" (5.6 t = 11,200 lb)"
       ],
       "answerIndex": 0,
-      "explanation": "Vertical capacity climbs 1,300 / 2,000 / 2,800 / 3,800 / 5,000 / 7,800 lb across the chart: the 11,200 lb 3/4\" row already covers 7,500 lb, but the 5/8\" row at 7,800 lb is the smallest listed diameter that carries the load."
+      "explanation": "Vertical capacity climbs 1,300 / 2,000 / 2,800 / 3,800 / 5,000 / 7,800 lb across the chart: the 11,200 lb 3/4\" row already covers 7,500 lb, but the 5/8\" row at 7,800 lb is the smallest listed diameter that carries the load. Source: the app's Charts page, Wire Rope Slings."
     },
     {
       "id": "mcx-4505",
@@ -10523,7 +10523,7 @@
         "About 1.1 tons"
       ],
       "answerIndex": 3,
-      "explanation": "Choker = about 75% of vertical: 1.4 t becomes about 1.1 t. The basket of the same sling runs about 2.9 t with vertical legs."
+      "explanation": "Choker = about 75% of vertical: 1.4 t becomes about 1.1 t. The basket of the same sling runs about 2.9 t with vertical legs. Source: the app's Charts page, Wire Rope Slings."
     },
     {
       "id": "mcx-4506",
@@ -10537,7 +10537,7 @@
         "3.9 tons"
       ],
       "answerIndex": 2,
-      "explanation": "Basket hitch with vertical legs doubles the vertical rating: 3.9 t vertical becomes about 7.8 t basket. The 15.6 t figure double-counts the doubling."
+      "explanation": "Basket hitch with vertical legs doubles the vertical rating: 3.9 t vertical becomes about 7.8 t basket. The 15.6 t figure double-counts the doubling. Source: the app's Charts page, Wire Rope Slings."
     },
     {
       "id": "mcx-4507",
@@ -10579,7 +10579,7 @@
         "4-1/2 to 1 for all"
       ],
       "answerIndex": 2,
-      "explanation": "Eye hooks run a 5:1 design factor across the chart; only alloy eye hooks 30 tons and larger drop to 4-1/2 to 1."
+      "explanation": "Eye hooks run a 5:1 design factor across the chart; only alloy eye hooks 30 tons and larger drop to 4-1/2 to 1. Source: the app's Charts page, Quenched & Tempered Hook Ratings."
     },
     {
       "id": "mcx-4602",
@@ -10593,7 +10593,7 @@
         "3 to 1"
       ],
       "answerIndex": 1,
-      "explanation": "Shank and swivel hooks are rated at a 4-1/2 to 1 design factor, one half-step under the eye hook's 5:1 - a chart pair-trap the exam plants."
+      "explanation": "Shank and swivel hooks are rated at a 4-1/2 to 1 design factor, one half-step under the eye hook's 5:1 - a chart pair-trap the exam plants. Source: the app's Charts page, Quenched & Tempered Hook Ratings."
     },
     {
       "id": "mcx-4603",
@@ -10607,7 +10607,7 @@
         "25 tons"
       ],
       "answerIndex": 0,
-      "explanation": "The chart's 1 in row lists 20 tons carbon (30 t alloy). Identify the hook style first, then read the matching column."
+      "explanation": "The chart's 1 in row lists 20 tons carbon (30 t alloy). Identify the hook style first, then read the matching column. Source: the app's Charts page, Quenched & Tempered Hook Ratings."
     },
     {
       "id": "mcx-4604",
@@ -10621,7 +10621,7 @@
         "Bolt type shackle"
       ],
       "answerIndex": 3,
-      "explanation": "Use a bolt type shackle for permanent installation; screw pins are for applications where the pin is removed regularly, and their tightness is checked before each lift."
+      "explanation": "Use a bolt type shackle for permanent installation; screw pins are for applications where the pin is removed regularly, and their tightness is checked before each lift. Source: the app's Charts page, Shackle Working Load Limits."
     },
     {
       "id": "mcx-4605",
@@ -10635,7 +10635,7 @@
         "Replace the screw pin after every lift for traceability"
       ],
       "answerIndex": 2,
-      "explanation": "The first care rule: insure the screw pin is tight before each lift - a loose screw pin is the classic dropped-load cause."
+      "explanation": "The first care rule: insure the screw pin is tight before each lift - a loose screw pin is the classic dropped-load cause. Source: the app's Charts page, Shackle Working Load Limits."
     },
     {
       "id": "mcx-4606",
@@ -10649,7 +10649,7 @@
         "Off-center, slow, and wet"
       ],
       "answerIndex": 1,
-      "explanation": "The chart bans sideloading, tip loading, and backloading of hooks. Chokers and baskets are sling hitches - hooks take the load in the saddle, in line."
+      "explanation": "The chart bans sideloading, tip loading, and backloading of hooks. Chokers and baskets are sling hitches - hooks take the load in the saddle, in line. Source: the app's Charts page, Quenched & Tempered Hook Ratings."
     },
     {
       "id": "mcx-4607",
@@ -10663,7 +10663,7 @@
         "45 degrees"
       ],
       "answerIndex": 0,
-      "explanation": "Shackle included angle tops out at 120 degrees; hooks limit at 90 degrees. The pair is a planted exam trap - memorize them as a set."
+      "explanation": "Shackle included angle tops out at 120 degrees; hooks limit at 90 degrees. The pair is a planted exam trap - memorize them as a set. Source: the app's Charts page, Shackle Working Load Limits."
     },
     {
       "id": "mcx-4608",
@@ -10677,7 +10677,7 @@
         "Use a screw pin or bolt type shackle to collect slings"
       ],
       "answerIndex": 3,
-      "explanation": "The chart directs using screw pin or bolt type shackles to collect (gather) slings at a master link - and forbids side loading round pin shackles."
+      "explanation": "The chart directs using screw pin or bolt type shackles to collect (gather) slings at a master link - and forbids side loading round pin shackles. Source: the app's Charts page, Shackle Working Load Limits."
     },
     {
       "id": "mcx-4701",
@@ -10691,7 +10691,7 @@
         "About 5.0 t"
       ],
       "answerIndex": 1,
-      "explanation": "Two legs at 60 degrees horizontal: LAF about 1.73, so 2.5 t x 1.73 = about 4.4 t. The chart lists the two-leg 60 degree column directly so you do not have to compute it."
+      "explanation": "Two legs at 60 degrees horizontal: LAF about 1.73, so 2.5 t x 1.73 = about 4.4 t. The chart lists the two-leg 60 degree column directly so you do not have to compute it. Source: the app's Charts page, Multi-Leg Bridle Capacities."
     },
     {
       "id": "mcx-4702",
@@ -10705,7 +10705,7 @@
         "About 4.4 t for the bridle"
       ],
       "answerIndex": 0,
-      "explanation": "Two legs at 45 degrees: each carries W / (2 x sin 45), so the bridle capacity = vertical WLL x 1.41. The chart's 45 degree column is exactly that multiplier applied."
+      "explanation": "Two legs at 45 degrees: each carries W / (2 x sin 45), so the bridle capacity = vertical WLL x 1.41. The chart's 45 degree column is exactly that multiplier applied. Source: the app's Charts page, Multi-Leg Bridle Capacities."
     },
     {
       "id": "mcx-4703",
@@ -10719,7 +10719,7 @@
         "The same as a single vertical leg"
       ],
       "answerIndex": 3,
-      "explanation": "The chart note states: the capacity of a bridle at a 30 degree horizontal is the same as a single vertical leg. Each leg carries the full load. Anything shallower than 30 degrees horizontal is not recommended."
+      "explanation": "The chart note states: the capacity of a bridle at a 30 degree horizontal is the same as a single vertical leg. Each leg carries the full load. Anything shallower than 30 degrees horizontal is not recommended. Source: the app's Charts page, Multi-Leg Bridle Capacities."
     },
     {
       "id": "mcx-4704",
@@ -10733,7 +10733,7 @@
         "Use the average of the two nearest columns"
       ],
       "answerIndex": 2,
-      "explanation": "The fine print: for sling angles other than those shown, use the rated load for the next lower angle, or a qualified person shall calculate the rated load. Never interpolate upward."
+      "explanation": "The fine print: for sling angles other than those shown, use the rated load for the next lower angle, or a qualified person shall calculate the rated load. Never interpolate upward. Source: the app's Charts page, Multi-Leg Bridle Capacities."
     },
     {
       "id": "mcx-4705",
@@ -10747,7 +10747,7 @@
         "Any angle is acceptable with four or more legs"
       ],
       "answerIndex": 1,
-      "explanation": "The chart: horizontal sling angles of less than 30 degrees are not recommended. Steeper legs concentrate load per leg; the LAF climbs steeply as the bridle flattens."
+      "explanation": "The chart: horizontal sling angles of less than 30 degrees are not recommended. Steeper legs concentrate load per leg; the LAF climbs steeply as the bridle flattens. Source: the app's Charts page, Multi-Leg Bridle Capacities."
     },
     {
       "id": "mcx-4706",
@@ -10761,7 +10761,7 @@
         "The D/d ratio does not apply to baskets"
       ],
       "answerIndex": 0,
-      "explanation": "Basket hitch capacity is based on a minimum D/d ratio of 25:1. Tight D/d around a small load bends the rope and drops the real capacity below the chart."
+      "explanation": "Basket hitch capacity is based on a minimum D/d ratio of 25:1. Tight D/d around a small load bends the rope and drops the real capacity below the chart. Source: the app's Charts page, Multi-Leg Bridle Capacities."
     },
     {
       "id": "mcx-4707",
@@ -10775,7 +10775,7 @@
         "120 degrees or greater"
       ],
       "answerIndex": 3,
-      "explanation": "The fine print: for a choker hitch, the angle of choke shall be 120 degrees or greater. Tight choke angles (small angle of choke) concentrate load and crush the rope at the bite."
+      "explanation": "The fine print: for a choker hitch, the angle of choke shall be 120 degrees or greater. Tight choke angles (small angle of choke) concentrate load and crush the rope at the bite. Source: the app's Charts page, Multi-Leg Bridle Capacities."
     },
     {
       "id": "mcx-4708",
@@ -10789,7 +10789,7 @@
         "Pin diameter must equal the nominal rope diameter exactly"
       ],
       "answerIndex": 2,
-      "explanation": "Ratings assume a pin no larger than half the natural eye length, or not less than the nominal sling diameter. An oversized pin stretches the eye and bends the rope over a wrong-radius saddle, changing the real capacity."
+      "explanation": "Ratings assume a pin no larger than half the natural eye length, or not less than the nominal sling diameter. An oversized pin stretches the eye and bends the rope over a wrong-radius saddle, changing the real capacity. Source: the app's Charts page, Wire Rope Slings."
     },
     {
       "id": "mcx-4709",
@@ -10803,7 +10803,7 @@
         "28 t"
       ],
       "answerIndex": 1,
-      "explanation": "The four-leg column at 60 degrees lists 14 t for 5/8 in. Note the exam caution: real four-leg lifts rarely share equally across all legs - many inspectors rate a four-leg with two-leg caution, but the chart's own geometric rating is 14 t."
+      "explanation": "The four-leg column at 60 degrees lists 14 t for 5/8 in. Note the exam caution: real four-leg lifts rarely share equally across all legs - many inspectors rate a four-leg with two-leg caution, but the chart's own geometric rating is 14 t. Source: the app's Charts page, Multi-Leg Bridle Capacities."
     },
     {
       "id": "mcx-4801",
@@ -10859,7 +10859,7 @@
         "Twice the line speed of a single-purchase system"
       ],
       "answerIndex": 2,
-      "explanation": "Double reeve runs 2:1 counterweight-to-batten load with extra sheaves top and bottom of the arbor. It provides no mechanical advantage — the operational advantage is half the arbor travel distance."
+      "explanation": "Double reeve runs 2:1 counterweight-to-batten load with extra sheaves top and bottom of the arbor. It provides no mechanical advantage — the operational advantage is half the arbor travel distance. Source: ANSI E1.4-1-2022 §2.15."
     },
     {
       "id": "mcx-4903",
@@ -10887,7 +10887,7 @@
         "Tare, deflection, depth"
       ],
       "answerIndex": 0,
-      "explanation": "P is average unit radial bearing pressure; T is wire rope tension, D is sheave tread diameter (at the groove bottom), and d is the rope's nominal diameter. Bigger D/d means less bearing pressure."
+      "explanation": "P is average unit radial bearing pressure; T is wire rope tension, D is sheave tread diameter (at the groove bottom), and d is the rope's nominal diameter. Bigger D/d means less bearing pressure. Source: ANSI E1.4-1-2022 §8.4, §2.58."
     },
     {
       "id": "mcx-4905",
@@ -11139,7 +11139,7 @@
         "Yearly, by a qualified person"
       ],
       "answerIndex": 2,
-      "explanation": "Table 4.2.2: Normal service requires monthly frequent inspections performed by a competent person. (Severe tightens to weekly-to-monthly; Standby drops to every 3 months; rental hoists are inspected before each next use.)"
+      "explanation": "Table 4.2.2: Normal service requires monthly frequent inspections performed by a competent person. (Severe tightens to weekly-to-monthly; Standby drops to every 3 months; rental hoists are inspected before each next use.) Source: ANSI E1.6-2-2020 §4.2.2, Table 4.2.2."
     },
     {
       "id": "mcx-4943",
@@ -11321,7 +11321,7 @@
         "Only after a mishap or repair — the system is otherwise assumed unchanged"
       ],
       "answerIndex": 1,
-      "explanation": "Systems are commissioned after each installation. At minimum the verifications confirm channel assignments are consistent throughout and the power removal device is functional, placing all connected controllers in a safe state."
+      "explanation": "Systems are commissioned after each installation. At minimum the verifications confirm channel assignments are consistent throughout and the power removal device is functional, placing all connected controllers in a safe state. Source: ANSI E1.6-5-2022 §9.9."
     },
     {
       "id": "mcx-4971",
@@ -11601,7 +11601,7 @@
         "Slowing the flight to half speed with no other measure"
       ],
       "answerIndex": 0,
-      "explanation": "Flying operators need an unobstructed view of the performer's flight path; when that fails, cameras and monitors, trained spotters, or infrared devices are acceptable substitutes as determined by the RA/RR process."
+      "explanation": "Flying operators need an unobstructed view of the performer's flight path; when that fails, cameras and monitors, trained spotters, or infrared devices are acceptable substitutes as determined by the RA/RR process. Source: ANSI E1.43-2025 §12.8.2.1."
     },
     {
       "id": "mcx-4996",
@@ -11867,7 +11867,7 @@
         "A qualified person; the hoist is removed from service during the inspection"
       ],
       "answerIndex": 3,
-      "explanation": "Annual inspections are conducted by a qualified person at least once every 12 months, with the hoist removed from service during the inspection - which also covers all regular criteria plus suspension components."
+      "explanation": "Annual inspections are conducted by a qualified person at least once every 12 months, with the hoist removed from service during the inspection - which also covers all regular criteria plus suspension components. Source: ANSI E1.67-2021 §4.4."
     },
     {
       "id": "mcx-5015",
@@ -11923,7 +11923,7 @@
         "Never while energized - de-energize first"
       ],
       "answerIndex": 3,
-      "explanation": "Electrical connections shall not be connected or disconnected when energized, and no power is applied to the hoist while the operator is away from the controls."
+      "explanation": "Electrical connections shall not be connected or disconnected when energized, and no power is applied to the hoist while the operator is away from the controls. Source: ANSI E1.6-3-2019 §9.1.1, §9.1.3."
     },
     {
       "id": "mcx-5019",
@@ -11993,7 +11993,7 @@
         "Two-person operation with key-switch controls"
       ],
       "answerIndex": 1,
-      "explanation": "Non-emergency operation shall be accomplished by a single person, and powered non-emergency operation incorporates hold-to-run controls - the operator stays at the controls the whole time."
+      "explanation": "Non-emergency operation shall be accomplished by a single person, and powered non-emergency operation incorporates hold-to-run controls - the operator stays at the controls the whole time. Source: ANSI E1.22-2022 §12.8, §12.9."
     },
     {
       "id": "mcx-5024",
@@ -12021,7 +12021,7 @@
         "95.8 Pa (2 psf)"
       ],
       "answerIndex": 3,
-      "explanation": "Guides on unframed curtains are designed and installed to withstand forces from a 95.8 Pa (2 psf) pressure differential applied to the curtain while maintaining overlap of the proscenium wall."
+      "explanation": "Guides on unframed curtains are designed and installed to withstand forces from a 95.8 Pa (2 psf) pressure differential applied to the curtain while maintaining overlap of the proscenium wall. Source: ANSI E1.22-2022 §6.11."
     },
     {
       "id": "mcx-5026",
@@ -12735,7 +12735,7 @@
         "ANSI E1.4-1"
       ],
       "answerIndex": 3,
-      "explanation": "ANSI E1.4-1 covers manual counterweight rigging systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+      "explanation": "ANSI E1.4-1 covers manual counterweight rigging systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.4-1-2022."
     },
     {
       "id": "mcr-003",
@@ -12749,7 +12749,7 @@
         "ANSI E1.4-1"
       ],
       "answerIndex": 2,
-      "explanation": "ANSI E1.4-2 covers statically suspended (dead-hung) rigging systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+      "explanation": "ANSI E1.4-2 covers statically suspended (dead-hung) rigging systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.4-2-2021."
     },
     {
       "id": "mcr-004",
@@ -12763,7 +12763,7 @@
         "ANSI E1.4-2"
       ],
       "answerIndex": 1,
-      "explanation": "ANSI E1.4-3 covers manually operated hoist rigging systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+      "explanation": "ANSI E1.4-3 covers manually operated hoist rigging systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.4-3-2020."
     },
     {
       "id": "mcr-005",
@@ -12777,7 +12777,7 @@
         "ANSI E1.4-3"
       ],
       "answerIndex": 0,
-      "explanation": "ANSI E1.6-1 covers powered hoist systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+      "explanation": "ANSI E1.6-1 covers powered hoist systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.6-1-2021."
     },
     {
       "id": "mcr-006",
@@ -12791,7 +12791,7 @@
         "ANSI E1.6-2"
       ],
       "answerIndex": 3,
-      "explanation": "ANSI E1.6-2 covers the design, inspection, and maintenance of electric chain hoists. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+      "explanation": "ANSI E1.6-2 covers the design, inspection, and maintenance of electric chain hoists. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.6-2-2020."
     },
     {
       "id": "mcr-007",
@@ -12805,7 +12805,7 @@
         "ANSI E1.6-2"
       ],
       "answerIndex": 2,
-      "explanation": "ANSI E1.6-3 covers the selection and use of serially manufactured chain hoists. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+      "explanation": "ANSI E1.6-3 covers the selection and use of serially manufactured chain hoists. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.6-3-2019."
     },
     {
       "id": "mcr-008",
@@ -12819,7 +12819,7 @@
         "ANSI E1.6-2"
       ],
       "answerIndex": 1,
-      "explanation": "ANSI E1.6-4 covers the design, inspection, and maintenance of portable fixed-speed chain hoist control systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+      "explanation": "ANSI E1.6-4 covers the design, inspection, and maintenance of portable fixed-speed chain hoist control systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.6-4-2022."
     },
     {
       "id": "mcr-009",
@@ -12833,7 +12833,7 @@
         "ANSI E1.6-1"
       ],
       "answerIndex": 0,
-      "explanation": "ANSI E1.6-5 covers the selection and use of portable fixed-speed chain hoist control systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+      "explanation": "ANSI E1.6-5 covers the selection and use of portable fixed-speed chain hoist control systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.6-5-2022."
     },
     {
       "id": "mcr-010",
@@ -12847,7 +12847,7 @@
         "ANSI E1.6-3"
       ],
       "answerIndex": 2,
-      "explanation": "ANSI E1.67 covers hand and lever-operated chain hoists. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+      "explanation": "ANSI E1.67 covers hand and lever-operated chain hoists. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.67-2021."
     },
     {
       "id": "mcr-011",
@@ -12861,7 +12861,7 @@
         "ANSI E1.2"
       ],
       "answerIndex": 1,
-      "explanation": "ANSI E1.8 covers loudspeaker enclosures intended for overhead suspension. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+      "explanation": "ANSI E1.8 covers loudspeaker enclosures intended for overhead suspension. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.8-2018 (R2023)."
     },
     {
       "id": "mcr-012",
@@ -12875,7 +12875,7 @@
         "ANSI E1.2"
       ],
       "answerIndex": 0,
-      "explanation": "ANSI E1.21 covers temporary structures for outdoor entertainment events. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+      "explanation": "ANSI E1.21 covers temporary structures for outdoor entertainment events. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.21-2024."
     },
     {
       "id": "mcr-013",
@@ -12889,7 +12889,7 @@
         "ANSI E1.22"
       ],
       "answerIndex": 3,
-      "explanation": "ANSI E1.22 covers fire safety curtain systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+      "explanation": "ANSI E1.22 covers fire safety curtain systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.22-2022."
     },
     {
       "id": "mcr-014",
@@ -12903,7 +12903,7 @@
         "ANSI E1.46"
       ],
       "answerIndex": 2,
-      "explanation": "ANSI E1.39 covers personal fall arrest systems on portable structures used in entertainment. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+      "explanation": "ANSI E1.39 covers personal fall arrest systems on portable structures used in entertainment. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.39-2021."
     },
     {
       "id": "mcr-015",
@@ -12917,7 +12917,7 @@
         "ANSI E1.42"
       ],
       "answerIndex": 1,
-      "explanation": "ANSI E1.43 covers performer flying systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+      "explanation": "ANSI E1.43 covers performer flying systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.43-2025."
     },
     {
       "id": "mcr-016",
@@ -12931,7 +12931,7 @@
         "ANSI E1.4-2"
       ],
       "answerIndex": 0,
-      "explanation": "ANSI E1.47 covers entertainment rigging system inspections (Level One and Level Two). Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+      "explanation": "ANSI E1.47 covers entertainment rigging system inspections (Level One and Level Two). Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.47-2020."
     },
     {
       "id": "mcr-017",
@@ -12945,7 +12945,7 @@
         "ANSI E1.50-1"
       ],
       "answerIndex": 3,
-      "explanation": "ANSI E1.50-1 covers temporary display system structures, such as LED walls. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+      "explanation": "ANSI E1.50-1 covers temporary display system structures, such as LED walls. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.50-1-2025."
     },
     {
       "id": "mcr-018",
@@ -12959,7 +12959,7 @@
         "ANSI E1.47"
       ],
       "answerIndex": 2,
-      "explanation": "ANSI E1.56 covers rigging support points in venues. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+      "explanation": "ANSI E1.56 covers rigging support points in venues. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.56-2026."
     },
     {
       "id": "mcr-019",
@@ -12973,7 +12973,7 @@
         "ANSI E1.53"
       ],
       "answerIndex": 1,
-      "explanation": "ANSI E1.15 covers the assembly and use of theatrical boom and base assemblies. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+      "explanation": "ANSI E1.15 covers the assembly and use of theatrical boom and base assemblies. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.15-2006 (R2021)."
     },
     {
       "id": "mcr-020",
@@ -14527,7 +14527,7 @@
         "1 and 2 only"
       ],
       "answerIndex": 2,
-      "explanation": "Round pin shackles must not be side loaded, and bolt-type shackles are used for permanent or long-term installations. Screw pins are fully tightened, and sling angles in a shackle are limited."
+      "explanation": "Round pin shackles must not be side loaded, and bolt-type shackles are used for permanent or long-term installations. Screw pins are fully tightened, and sling angles in a shackle are limited. Source: the app's Charts page, Shackle Working Load Limits."
     }
   ],
   "formulas": {
