@@ -3314,6 +3314,356 @@
    ],
    "answerIndex": 0,
    "explanation": "Screw pins must be tight before each lift (shackle care notes), and the load must be properly seated in the hook with the latch in place (ANSI E1.6-3-2019 §3.4.8). Paint and brand do not affect the rating."
+  },
+  {
+   "id": "mco-001",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "What does \"floating\" the object mean?",
+   "options": [
+    "Lifting it just clear of the floor to check that it hangs level and the rigging takes load evenly",
+    "Raising it straight to trim",
+    "Raising it halfway, then stopping",
+    "Rolling it into position on dollies"
+   ],
+   "answerIndex": 0,
+   "explanation": "Floating is the first step of the lift: take the load just off the floor so you can check level, load sharing, and the rigging before going higher. Outline topic: ETCP Candidate Handbook, Arena outline 2.C.1.a."
+  },
+  {
+   "id": "mco-002",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "Per the outline sequence, which two steps come BEFORE the bump check?\n1. Establish the lifting/lowering zone\n2. Verify trim\n3. Assign spotters, operators, and communications\n4. Bring the load to a controlled stop",
+   "options": [
+    "1 and 3 only",
+    "1 and 2 only",
+    "2 and 4 only",
+    "3 and 4 only"
+   ],
+   "answerIndex": 0,
+   "explanation": "The Arena outline order is: float, inspect, pre-movement inspection, assign movement tasks, establish the lifting/lowering zone, bump check, level, raise/lower rechecking level, verify load distribution, controlled stop, verify trim. Outline topic: ETCP Candidate Handbook, Arena outline 2.C.1."
+  },
+  {
+   "id": "mco-003",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "What must the hoist operator have before running the hoists?",
+   "options": [
+    "Acknowledgment that the hazard zone is clear and competent persons are in position to watch",
+    "Nothing beyond a radio check",
+    "The venue manager's signature",
+    "A green light from the lighting console"
+   ],
+   "answerIndex": 0,
+   "explanation": "Operation shall not be executed until the hoist operator has received and acknowledged that the hazard zone is clear and competent persons are in position to view the lift. Source: ANSI E1.6-5-2022 §9.1."
+  },
+  {
+   "id": "mco-004",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "What is a spotter's job during a lift?",
+   "options": [
+    "Watch an assigned area or point and call a stop if something goes wrong",
+    "Run a second hoist controller",
+    "Hold the load steady by hand",
+    "Count chain links as they pass"
+   ],
+   "answerIndex": 0,
+   "explanation": "Spotters are assigned movement tasks so every part of the load is watched; anyone can call a stop, and the operator must obey it. Outline topic: ETCP Candidate Handbook, Arena outline 2.C.1.d."
+  },
+  {
+   "id": "mco-005",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "What should be set up before a lift starts?",
+   "options": [
+    "A communication method everyone uses, including a clear stop command",
+    "Hand signals made up during the lift",
+    "Personal cell phones",
+    "Nothing; the operator just watches"
+   ],
+   "answerIndex": 0,
+   "explanation": "Communications are established before movement so spotters and operators can be heard, especially the stop command. Outline topic: ETCP Candidate Handbook, Arena outline 2.A.1.d, 2.C.1.d."
+  },
+  {
+   "id": "mco-006",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "What does a pre-movement inspection of the whole assembly check?",
+   "options": [
+    "All connections, pins, and safeties are secure, and nothing is loose on the load",
+    "Only the hoist motors",
+    "Only the floor marks",
+    "Only the paperwork"
+   ],
+   "answerIndex": 0,
+   "explanation": "Before the load moves, the whole assembly is checked: hardware connections, shackle pins, safeties, and anything that could fall. Outline topic: ETCP Candidate Handbook, Arena outline 2.C.1.c."
+  },
+  {
+   "id": "mco-007",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "Why recheck level while raising a truss on several hoists?",
+   "options": [
+    "Hoists do not run at exactly the same speed, so the load drifts out of level and shifts weight onto some points",
+    "Truss stretches as it rises",
+    "Level only matters at trim",
+    "The plot requires it, but it does not affect the loads"
+   ],
+   "answerIndex": 0,
+   "explanation": "Small speed differences add up over a long lift; an out-of-level load shifts weight onto some hoists, which can overload them. Outline topic: ETCP Candidate Handbook, Arena outline 2.C.1.h."
+  },
+  {
+   "id": "mco-008",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "After floating a 4-point truss, one corner is low. What do you do?",
+   "options": [
+    "Bump that hoist up in small steps until level, checking the loads",
+    "Raise the other three to match it",
+    "Ignore it; it levels out at trim",
+    "Add a sling on that corner"
+   ],
+   "answerIndex": 0,
+   "explanation": "Level the load at the float with small, controlled adjustments on the low point, watching load sharing, before raising further. Outline topic: ETCP Candidate Handbook, Arena outline 2.C.1.g."
+  },
+  {
+   "id": "mco-009",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "At trim, a load cell shows one point at 140% of its calculated load. What do you do?",
+   "options": [
+    "Stop, correct the load sharing, and do not leave it overloaded",
+    "Leave it; hoists have a design factor",
+    "Note it and check after the show",
+    "Add a safety to that point"
+   ],
+   "answerIndex": 0,
+   "explanation": "An unexpected overload means the load is not sharing as planned. Stop and correct it; a design factor is not spare capacity. Outline topic: ETCP Candidate Handbook, Arena outline 2.C.1.i; ANSI E1.6-3-2019 §7.2."
+  },
+  {
+   "id": "mco-010",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "Before a multi-hoist lift, what must you confirm about hoist speeds?",
+   "options": [
+    "All hoists run at the speed(s) the lift was designed for",
+    "Nothing; speed does not matter",
+    "The fastest hoist goes on the heaviest point",
+    "Speed is checked only after the lift"
+   ],
+   "answerIndex": 0,
+   "explanation": "Confirm all hoists in a lifting system are operating at the speed(s) intended in the design. Source: ANSI E1.6-3-2019 §9.1.7."
+  },
+  {
+   "id": "mco-011",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "The operator cannot see the load-cell display during a move. What is needed?",
+   "options": [
+    "An audible alarm or extra personnel to watch the loads",
+    "Nothing; check the loads at trim",
+    "Move faster to finish sooner",
+    "Turn the load cells off"
+   ],
+   "answerIndex": 0,
+   "explanation": "Load verification only reduces risk if loads are watched during the move; if the operator cannot see the display, an audible alarm or extra personnel is required. Source: ANSI E1.6-3-2019 §7.2 and its explanatory note."
+  },
+  {
+   "id": "mco-012",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "During a long multi-point lift, what is good practice?",
+   "options": [
+    "Stop now and then to make sure the load is moving as intended",
+    "Never stop once the load is moving",
+    "Speed up toward the end",
+    "Let a spotter run the controls"
+   ],
+   "answerIndex": 0,
+   "explanation": "While moving a load, ensure the lift is progressing in the intended manner and rate; on long lifts it may be necessary to stop periodically to check. Source: ANSI E1.6-3-2019 §10.1.8."
+  },
+  {
+   "id": "mco-013",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "Something unexpected happens mid-lift. What do you do?",
+   "options": [
+    "Stop, evaluate, and correct it before moving the load in any direction",
+    "Lower the load right away",
+    "Keep going to trim, then check",
+    "Raise it a bit to see if it clears"
+   ],
+   "answerIndex": 0,
+   "explanation": "Stop the lifting operation if something unexpected happens, evaluate, and implement corrective action before moving the load system in any direction. Source: ANSI E1.6-3-2019 §10.1.9."
+  },
+  {
+   "id": "mco-014",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "During the bump check, one hoist does not move. What do you do?",
+   "options": [
+    "Stop and find the cause before lifting",
+    "Lift anyway; it will catch up",
+    "Bump it harder",
+    "Unhook that point and lift on the rest"
+   ],
+   "answerIndex": 0,
+   "explanation": "The bump check exists to catch exactly this. A hoist that does not respond must be diagnosed and fixed before the load moves. Outline topic: ETCP Candidate Handbook, Arena outline 2.C.1.f."
+  },
+  {
+   "id": "mco-015",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "Per E1.6-5, which two must the installer do before operating under load?\n1. Do a full test bump of all chain hoists\n2. Paint-mark each chain at trim\n3. Confirm the power removal device cuts power to all connected hoists\n4. Run every hoist to its upper limit",
+   "options": [
+    "1 and 3 only",
+    "1 and 2 only",
+    "2 and 4 only",
+    "3 and 4 only"
+   ],
+   "answerIndex": 0,
+   "explanation": "Before operation under load, the installer verifies hoist direction, performs a full test bump of all hoists, corrects any phase reversal, and confirms the power removal device removes power to all connected hoists. Source: ANSI E1.6-5-2022 §9.2."
+  },
+  {
+   "id": "mco-016",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "Commissioning confirms that the hoists in the lift were inspected to which standards?",
+   "options": [
+    "ANSI E1.6-2 and E1.6-3",
+    "ANSI E1.2 only",
+    "ASME B30.9",
+    "ANSI E1.21"
+   ],
+   "answerIndex": 0,
+   "explanation": "Commissioning includes confirming that all chain hoists involved in the lifting operation have been inspected in compliance with ANSI E1.6-2 and E1.6-3. Source: ANSI E1.6-5-2022 §9.9."
+  },
+  {
+   "id": "mco-017",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "A single hoist runs on a local pickle with no remote power removal. What is highly recommended?",
+   "options": [
+    "A second operator within reach of a power removal switch",
+    "Nothing extra",
+    "Running it at half speed",
+    "Running it only from the floor"
+   ],
+   "answerIndex": 0,
+   "explanation": "If the local pickle has no way to remotely control the power removal circuit, an additional hoist operator should be positioned within reach of a power removal switch. Source: ANSI E1.6-5-2022 §6.2."
+  },
+  {
+   "id": "mco-018",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "How should a lift that needs several hoists be controlled?",
+   "options": [
+    "With a multi-channel control system",
+    "Separate pickles run by separate people",
+    "One pickle, moved from hoist to hoist",
+    "Any controller that fits the connectors"
+   ],
+   "answerIndex": 0,
+   "explanation": "Lifting operations requiring multiple hoists should be executed using a multi-channel control system. Source: ANSI E1.6-5-2022 §6.2."
+  },
+  {
+   "id": "mco-019",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "Per E1.6-3 section 8, which two are checked before operating under load?\n1. Hoist capacity and speed markings match the plan\n2. The hoist's paint is intact\n3. The load chain is not twisted, knotted, or choked\n4. The serial numbers are in order",
+   "options": [
+    "1 and 3 only",
+    "1 and 2 only",
+    "2 and 4 only",
+    "3 and 4 only"
+   ],
+   "answerIndex": 0,
+   "explanation": "Inspections prior to use include checking hoists for proper capacity and speed (§8.1.1, §3.4.2-3.4.3) and the chain for twists, knots, and chokes (§8.1.2, §3.4.5). Source: ANSI E1.6-3-2019 §8.1."
+  },
+  {
+   "id": "mco-020",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "What is a common cause of chain jams?",
+   "options": [
+    "Extra chain piling up on the hoist at the chain port",
+    "Running the hoist too slowly",
+    "Lubricated chain",
+    "An empty chain bag"
+   ],
+   "answerIndex": 0,
+   "explanation": "Precaution should be taken to prevent chain jams; a common cause is excess chain piling on the hoist at the chain port. Source: ANSI E1.6-3-2019 §9.1.6 and its explanatory note."
+  },
+  {
+   "id": "mco-021",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "A chain hoist is dropped during load-in. What happens?",
+   "options": [
+    "It is removed from service and inspected by a qualified person before use",
+    "Use it if it still runs",
+    "Bump test it and go",
+    "Note it in the log and keep using it"
+   ],
+   "answerIndex": 0,
+   "explanation": "Dropped or damaged hoists shall be removed from service and inspected by a qualified person designated by the hoist user before returning to service. Source: ANSI E1.6-3-2019 §11.2.3."
+  },
+  {
+   "id": "mco-022",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "May a chain hoist be lifted or moved by its electrical cables?",
+   "options": [
+    "No",
+    "Yes, if the cables are rated",
+    "Yes, for short moves",
+    "Only by the control cable"
+   ],
+   "answerIndex": 0,
+   "explanation": "The hoist shall not be lifted or moved by the electrical cables. Source: ANSI E1.6-3-2019 §11.2.2."
+  },
+  {
+   "id": "mco-023",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "Before raising a load to trim, what must be checked along the travel path?",
+   "options": [
+    "That it is clear of obstructions for the full travel: rigging, fixtures, scenery, and structure",
+    "Only the top 10 ft",
+    "Nothing, if the plot was checked",
+    "Only the floor below the load"
+   ],
+   "answerIndex": 0,
+   "explanation": "Verifying the travel path is part of completing the system; a load that snags on the way up can shift and overload points. Outline topic: ETCP Candidate Handbook, Arena outline 2.C.3.a."
+  },
+  {
+   "id": "mco-024",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "Whose signals does the hoist operator follow?",
+   "options": [
+    "Only designated persons, except that a stop signal from anyone is obeyed",
+    "Anyone on the crew",
+    "Only the production manager",
+    "Only the spotter closest to the load"
+   ],
+   "answerIndex": 0,
+   "explanation": "Respond to signals from designated persons only, except that the operator shall respond to a stop signal from anyone. Source: ANSI E1.6-3-2019 §10.1.3."
+  },
+  {
+   "id": "mco-025",
+   "domain": "I-C",
+   "topic": "Operations",
+   "question": "After a lift with a manual chain hoist, what happens to the load?",
+   "options": [
+    "It is moved onto static rigging and the hoist is taken out of the load path",
+    "It stays on the hoist for the show",
+    "The hand chain is tied off",
+    "The hoist stays in place with a safety added"
+   ],
+   "answerIndex": 0,
+   "explanation": "After the lifting operation, loads shall be transferred to a static rigging support with the manual chain hoist removed from the load path. Source: ANSI E1.67-2021 §12.1."
   }
  ],
  "lengthen": {
