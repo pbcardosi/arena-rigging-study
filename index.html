@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script>window.addEventListener("error",function(e){var b=document.getElementById("etcp-error-trap");if(!b){b=document.createElement("div");b.id="etcp-error-trap";b.style.cssText="position:fixed;top:0;left:0;right:0;z-index:9999;background:#7a1010;color:#fff;padding:8px 12px;font:12px monospace;white-space:pre-wrap";document.body.appendChild(b);}b.textContent=(b.textContent?b.textContent+"\n":"")+"JS error: "+(e.message||"?")+(e.filename?" @ "+e.filename.split("/").pop()+":"+e.lineno:"");});window.addEventListener("unhandledrejection",function(e){var b=document.getElementById("etcp-error-trap");if(!b){b=document.createElement("div");b.id="etcp-error-trap";b.style.cssText="position:fixed;top:0;left:0;right:0;z-index:9999;background:#7a1010;color:#fff;padding:8px 12px;font:12px monospace;white-space:pre-wrap";document.body.appendChild(b);}b.textContent=(b.textContent?b.textContent+"\n":"")+"Promise error: "+((e.reason&&e.reason.message)?e.reason.message:(e.reason||"?"));});</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
@@ -560,6 +561,6 @@
 </footer>
 
 <script src="data.js?v=54"></script>
-<script src="app.js?v=34"></script>
+<script src="app.js?v=35"></script>
 </body>
 </html>
