@@ -391,3 +391,19 @@ input[type="search"], select {
 
 /* combination-style questions list numbered statements on their own lines */
 #mcq-question, #quiz-question, .quiz-review-q { white-space: pre-line; }
+
+/* Mock exam: resume card, readiness trend, low-area rows, review explanations */
+.quiz-resume { margin-bottom: 1rem; display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.quiz-resume p { flex: 1 1 100%; margin: 0 0 .25rem; }
+.quiz-readiness { margin: 1rem 0; }
+.quiz-readiness h3 { margin: 0 0 .25rem; }
+.quiz-ready-score { margin: .25rem 0; }
+.quiz-ready-score strong { font-size: 1.4em; }
+.quiz-ready-verdict { margin: 0 0 .5rem; font-weight: 600; }
+.quiz-trend { width: 100%; max-width: 420px; height: 70px; display: block; }
+.quiz-trend-pass { stroke: currentColor; opacity: .35; stroke-dasharray: 4 4; }
+.quiz-trend-line { fill: none; stroke: currentColor; stroke-width: 2; opacity: .7; }
+.quiz-trend-dot.good { fill: #2e7d32; }
+.quiz-trend-dot.low { fill: #c62828; }
+.quiz-domain-low span:last-child { color: #c62828; font-weight: 600; }
+.quiz-review-exp { margin: .25rem 0 0; font-size: .92em; opacity: .85; white-space: pre-line; }

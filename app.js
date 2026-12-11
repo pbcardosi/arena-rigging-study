@@ -1256,6 +1256,20 @@ const QUIZ_CONFIG = {
   weak:     { durationMs: null, immediateFeedback: true },
 };
 let quizState = null;
+const QUIZ_SAVE_KEY = "etcp-arena-quiz-inprogress-v1";
+function saveQuizProgress() {
+  if (!quizState) return;
+  const { mode, questions, answers, flags, index, startedAt, durationMs } = quizState;
+  try { localStorage.setItem(QUIZ_SAVE_KEY, JSON.stringify({ mode, questions, answers, flags, index, startedAt, durationMs })); } catch { /* private mode */ }
+}
+function clearQuizProgress() { try { localStorage.removeItem(QUIZ_SAVE_KEY); } catch { /* private mode */ } }
+function loadQuizProgress() {
+  try {
+    const s = JSON.parse(localStorage.getItem(QUIZ_SAVE_KEY) || "null");
+    if (!s || !Array.isArray(s.questions) || !QUIZ_CONFIG[s.mode]) return null;
+    return s;
+  } catch { return null; }
+}
 
 function shuffled(list, rnd = Math.random) {
   const a = [...list];
@@ -1313,21 +1327,30 @@ function pickQuizQuestions(mode) {
   const overflow = shuffled(Object.values(pools).flat(), rnd);
   const target = mode === "exam" ? 150 : 50;
   while (picked.length < target && overflow.length) picked.push(overflow.shift());
-  return picked.map((q) => shuffleOptions(q, rnd));
+  // Like the real exam: 15 extra unscored pretest questions mixed in (165 presented, 150 scored).
+  const all = picked.map((q) => ({ ...q }));
+  if (mode === "exam") for (let i = 0; i < 15 && overflow.length; i++) all.push({ ...overflow.shift(), pretest: true });
+  // Weak-spot keeps the most-missed questions; every test is then shuffled so domains are mixed.
+  return shuffled(all, rnd).map((q) => shuffleOptions(q, rnd));
 }
-function startQuiz(mode) {
+function startQuiz(mode, resume) {
   if (!data.mcq || !data.mcq.length) return;
   if (quizState && quizState.timerId) clearInterval(quizState.timerId); // never leak a previous timer
-  const questions = pickQuizQuestions(mode);
   const cfg = QUIZ_CONFIG[mode];
-  quizState = {
-    mode, questions,
-    answers: questions.map(() => -1),
-    flags: questions.map(() => false),
-    paletteOpen: false,
-    index: 0, startedAt: Date.now(),
-    durationMs: cfg.durationMs, cfg, timerId: null,
-  };
+  if (resume) {
+    quizState = { ...resume, paletteOpen: false, cfg, timerId: null };
+  } else {
+    const questions = pickQuizQuestions(mode);
+    quizState = {
+      mode, questions,
+      answers: questions.map(() => -1),
+      flags: questions.map(() => false),
+      paletteOpen: false,
+      index: 0, startedAt: Date.now(),
+      durationMs: cfg.durationMs, cfg, timerId: null,
+    };
+  }
+  saveQuizProgress();
   document.querySelector("[data-panel='quiz'] #quiz-config").hidden = true;
   document.querySelector("[data-panel='quiz'] #quiz-results").hidden = true;
   document.querySelector("[data-panel='quiz'] #quiz-running").hidden = false;
@@ -1342,7 +1365,7 @@ function startQuiz(mode) {
       if (left <= 0) { finishQuiz(true); return; }
       renderQuizTimer(left);
     }, 1000);
-    renderQuizTimer(quizState.durationMs);
+    renderQuizTimer(quizState.durationMs - (Date.now() - quizState.startedAt));
   } else {
     $("#quiz-timer").textContent = "untimed";
   }
@@ -1396,6 +1419,7 @@ function renderQuizQuestion() {
   $("#quiz-next").disabled = quizState.index >= quizState.questions.length - 1;
   updateQuizFlagButton();
   updateQuizPalette();
+  saveQuizProgress();
 }
 function selectQuizOption(index) {
   quizState.answers[quizState.index] = index;
@@ -1410,6 +1434,7 @@ function selectQuizOption(index) {
     const inp = el.querySelector("input");
     if (inp) inp.checked = i === index;
   });
+  saveQuizProgress();
 }
 function quizCheck() {
   if (quizState.answers[quizState.index] === -1) {
@@ -1427,6 +1452,7 @@ function toggleQuizFlag() {
   quizState.flags[quizState.index] = !quizState.flags[quizState.index];
   updateQuizFlagButton();
   updateQuizPalette();
+  saveQuizProgress();
 }
 function updateQuizFlagButton() {
   const btn = $("#quiz-flag");
@@ -1463,14 +1489,18 @@ function updateQuizPalette() {
 function finishQuiz(timedOut) {
   if (!quizState) return;
   clearInterval(quizState.timerId);
+  clearQuizProgress();
   const counts = {}, correctD = {};
+  const scored = quizState.questions.filter((q) => !q.pretest);
+  const pretestN = quizState.questions.length - scored.length;
   quizState.questions.forEach((q, i) => {
+    if (q.pretest) return;
     if (counts[q.domain] === undefined) { counts[q.domain] = 0; correctD[q.domain] = 0; }
     counts[q.domain]++;
     if (quizState.answers[i] === q.answerIndex) correctD[q.domain]++;
   });
-  const totalQ = quizState.questions.length;
-  const totalOk = quizState.questions.reduce((n, q, i) => n + (quizState.answers[i] === q.answerIndex ? 1 : 0), 0);
+  const totalQ = scored.length;
+  const totalOk = quizState.questions.reduce((n, q, i) => n + (!q.pretest && quizState.answers[i] === q.answerIndex ? 1 : 0), 0);
   const pct = Math.round((totalOk / totalQ) * 100);
   const passed = pct >= 69;
   // Exam mode grades at the end: capture every miss as a review card. Practice mode
@@ -1496,33 +1526,37 @@ function finishQuiz(timedOut) {
     '<span class="quiz-score-number ' + (passed ? "pass" : "fail") + '">' + pct + '%</span>'
     + '<span class="quiz-score-frac">' + totalOk + " / " + totalQ + '</span>'
     + '<span class="quiz-score-verdict ' + (passed ? "pass" : "fail") + '">'
-    + (passed ? "Pass (demo)" : "Below demo threshold") + (timedOut ? " — time expired" : "") + '</span>';
+    + (passed ? "On pace to pass" : "Below passing pace") + (timedOut ? " — time expired" : "") + '</span>';
   const remaining = quizState.answers.filter((a) => a === -1).length;
-  $("#quiz-score-note").textContent = timedOut
+  $("#quiz-score-note").textContent = (timedOut
     ? "Time expired — unanswered questions graded incorrect."
     : remaining
       ? remaining + " question(s) left unanswered and graded incorrect."
-      : "All questions answered.";
+      : "All questions answered.")
+    + (pretestN ? " Like the real exam, " + pretestN + " of the " + quizState.questions.length + " questions were unscored pretest items (marked in the review)." : "")
+    + " ETCP sets the real pass point per exam form; 69% here is an estimate.";
   let rows = '<div class="quiz-domain-row quiz-domain-head"><span>Domain</span><span>Score</span><span>%</span></div>';
   for (const [d, name] of Object.entries(QUIZ_DOMAIN_NAMES)) {
     if (!counts[d]) continue;
     const dpct = Math.round((correctD[d] / counts[d]) * 100);
-    rows += '<div class="quiz-domain-row"><span>' + esc(name) + '</span><span>' + correctD[d] + " / " + counts[d] + '</span><span>' + dpct + '%</span></div>';
+    rows += '<div class="quiz-domain-row' + (dpct < 69 ? " quiz-domain-low" : "") + '"><span>' + esc(name) + '</span><span>' + correctD[d] + " / " + counts[d] + '</span><span>' + dpct + '%</span></div>';
   }
   $("#quiz-domain-table").innerHTML = rows;
   $("#quiz-review").innerHTML = quizState.questions.map((q, i) => {
     const sel = quizState.answers[i], ok = sel === q.answerIndex;
-    const flaggedNote = quizState.flags && quizState.flags[i] ? ' <span class="quiz-flag-note">(flagged for review)</span>' : "";
+    const flaggedNote = (quizState.flags && quizState.flags[i] ? ' <span class="quiz-flag-note">(flagged for review)</span>' : "")
+      + (q.pretest ? ' <span class="quiz-flag-note">(unscored pretest)</span>' : "");
     return '<div class="quiz-review-item ' + (ok ? "ok" : "bad") + '">'
       + '<p class="quiz-review-q">Q' + (i + 1) + ". " + esc(q.question) + flaggedNote + '</p>'
       + '<p class="quiz-review-ans ' + (ok ? "" : "bad") + '">Your answer: '
       + (sel === -1 ? "none" : QUIZ_LABEL(sel) + ". " + esc(q.options[sel]))
       + (ok ? " ✓" : " — Correct: " + QUIZ_LABEL(q.answerIndex) + ". " + esc(q.options[q.answerIndex]))
-      + '</p></div>';
+      + '</p>' + (q.explanation ? '<p class="quiz-review-exp">' + esc(q.explanation) + '</p>' : "") + '</div>';
   }).join("");
 }
 function exitQuiz() {
   if (quizState && quizState.timerId) clearInterval(quizState.timerId);
+  if (quizState && document.querySelector("[data-panel='quiz'] #quiz-results").hidden) saveQuizProgress();
   quizState = null;
   document.querySelector("[data-panel='quiz'] #quiz-running").hidden = true;
   document.querySelector("[data-panel='quiz'] #quiz-results").hidden = true;
@@ -1530,7 +1564,62 @@ function exitQuiz() {
   renderQuizHistory();
 }
 
+function renderQuizResume() {
+  const box = $("#quiz-resume");
+  if (!box) return;
+  const s = loadQuizProgress();
+  if (!s) { box.hidden = true; return; }
+  const left = s.durationMs ? s.durationMs - (Date.now() - s.startedAt) : null;
+  if (left !== null && left <= 0) {
+    // Time ran out while away: grade it like the real exam would.
+    startQuiz(s.mode, s); finishQuiz(true); return;
+  }
+  const answered = s.answers.filter((a) => a !== -1).length;
+  const name = s.mode === "exam" ? "Full exam" : s.mode === "weak" ? "Weak-spot test" : "Practice test";
+  $("#quiz-resume-text").textContent = name + " in progress: " + answered + " of " + s.questions.length + " answered"
+    + (left !== null ? ", " + Math.floor(left / 60000) + " min left on the clock." : ".");
+  box.hidden = false;
+}
+function renderReadiness() {
+  const el = $("#quiz-readiness");
+  if (!el) return;
+  const runs = quizHistory.filter((r) => r.total >= 40);
+  if (runs.length < 2) { el.hidden = true; return; }
+  el.hidden = false;
+  const avg = (list) => list.reduce((n, r) => n + r.pct, 0) / list.length;
+  const recent = runs.slice(-3), before = runs.slice(-6, -3);
+  const now = Math.round(avg(recent));
+  const diff = before.length ? Math.round(now - avg(before)) : null;
+  const pts = runs.slice(-10);
+  const w = 260, h = 60, x = (i) => pts.length === 1 ? w / 2 : 6 + (i * (w - 12)) / (pts.length - 1), y = (p) => h - 6 - ((h - 12) * p) / 100;
+  const line = pts.map((r, i) => x(i).toFixed(1) + "," + y(r.pct).toFixed(1)).join(" ");
+  const svg = '<svg class="quiz-trend" viewBox="0 0 ' + w + " " + h + '" role="img" aria-label="Recent test scores">'
+    + '<line x1="0" x2="' + w + '" y1="' + y(69) + '" y2="' + y(69) + '" class="quiz-trend-pass"/>'
+    + '<polyline points="' + line + '" class="quiz-trend-line"/>'
+    + pts.map((r, i) => '<circle cx="' + x(i) + '" cy="' + y(r.pct) + '" r="3" class="quiz-trend-dot ' + (r.pct >= 69 ? "good" : "low") + '"/>').join("")
+    + "</svg>";
+  const verdict = now >= 75 ? "Ready range" : now >= 69 ? "Borderline: right around the estimated pass point" : "Not yet: below the estimated pass point";
+  // Per-domain: recent 3 attempts vs the 3 before.
+  const dom = (list) => { const a = {}; for (const r of list) for (const [d, s] of Object.entries(r.domains || {})) { a[d] = a[d] || { c: 0, t: 0 }; a[d].c += s.c; a[d].t += s.t; } return a; };
+  const dn = dom(recent), db = dom(before);
+  let rows = "";
+  for (const [d, name] of Object.entries(QUIZ_DOMAIN_NAMES)) {
+    if (!dn[d] || !dn[d].t) continue;
+    const p = Math.round((dn[d].c / dn[d].t) * 100);
+    const pb = db[d] && db[d].t ? Math.round((db[d].c / db[d].t) * 100) : null;
+    const arrow = pb === null ? "" : p > pb ? " ▲" : p < pb ? " ▼" : " =";
+    rows += '<div class="quiz-domain-row' + (p < 69 ? " quiz-domain-low" : "") + '"><span>' + esc(name) + '</span><span>' + p + "%" + arrow + "</span></div>";
+  }
+  el.innerHTML = "<h3>Pass readiness</h3>"
+    + '<p class="quiz-ready-score"><strong>' + now + "%</strong> average of your last " + recent.length + " tests"
+    + (diff === null ? "" : " (" + (diff >= 0 ? "up " : "down ") + Math.abs(diff) + " from the 3 before)") + "</p>"
+    + '<p class="quiz-ready-verdict">' + esc(verdict) + "</p>" + svg
+    + '<p class="quiz-hist-note">Dashed line is the 69% estimate. Arrows compare each area with your previous 3 tests.</p>'
+    + '<div class="quiz-domain-table">' + rows + "</div>";
+}
 function renderQuizHistory() {
+  renderQuizResume();
+  renderReadiness();
   const wrap = $("#quiz-history");
   if (!wrap) return;
   if (!quizHistory.length) { wrap.hidden = true; return; }
@@ -1573,7 +1662,15 @@ function renderQuizHistory() {
   }
 }
 document.querySelectorAll("[data-quiz-start]").forEach((b) =>
-  b.addEventListener("click", () => startQuiz(b.dataset.quizStart)));
+  b.addEventListener("click", () => {
+    if (loadQuizProgress() && !window.confirm("You have a test in progress. Starting a new one discards it. Continue?")) return;
+    clearQuizProgress();
+    startQuiz(b.dataset.quizStart);
+  }));
+$("#quiz-resume-btn").addEventListener("click", () => { const s = loadQuizProgress(); if (s) startQuiz(s.mode, s); });
+$("#quiz-discard-btn").addEventListener("click", () => {
+  if (window.confirm("Discard the test in progress?")) { clearQuizProgress(); renderQuizResume(); }
+});
 $("#quiz-prev").addEventListener("click", () => { if (quizState && quizState.index > 0) { quizState.index--; renderQuizQuestion(); } });
 $("#quiz-next").addEventListener("click", () => { if (quizState && quizState.index < quizState.questions.length - 1) { quizState.index++; renderQuizQuestion(); } });
 $("#quiz-check").addEventListener("click", quizCheck);

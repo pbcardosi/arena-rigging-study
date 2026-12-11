@@ -24,7 +24,7 @@ python -m http.server 8000    # optional: serve locally (needed later for PWA/se
 | *Learn: Modules* | Module dashboard linking to flashcard decks |
 | *Drill: Flashcards* | SM-2 spaced repetition with due queue, "Review due cards", grading keys 1-4 |
 | *Drill: Multiple Choice* | 576-question drill with per-domain summary at the end; misses auto-enter SRS |
-| *Test: Exam and practice* | Full 150-question/3-hour exam simulation (new draw each time), a random 50-question practice test, and a weak-spot test that starts with your most-missed questions; fixed practice forms 1 and 2 remain as study-plan benchmarks; flagging + question palette |
+| *Test: Exam and practice* | Full 165-question/3-hour exam simulation (150 scored + 15 unscored pretest, new draw each time, resumable, pass-readiness trend), a random 50-question practice test, and a weak-spot test that starts with your most-missed questions; fixed practice forms 1 and 2 remain as study-plan benchmarks; flagging + question palette |
 | *Reference: Library* | All 83 standards with tier, edition status, and verification claims |
 | *Reference: Formulas* | The official ETCP Certified Rigger Formula Table, printable |
 | *Reference: Conflicts* | Teaching rules where sources disagree or data is held |
