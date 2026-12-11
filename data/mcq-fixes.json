@@ -94,7 +94,8 @@
   "mcx-2026",
   "mcx-2031",
   "mcq-030",
-  "mcx-4710"
+  "mcx-4710",
+  "mcx-4915"
  ],
  "domain": {
   "mcq-081": "P-C"
@@ -1211,11 +1212,6 @@
    "Every 6 months for all installed systems",
    "Annually by the venue's maintenance staff",
    "Only after the system has been modified"
-  ],
-  "mcx-4915": [
-   "Whenever the handles appear heavy duty and undamaged",
-   "For lighter boxes, if a safety cable is also attached",
-   "If the handles are rated by the venue's qualified person"
   ],
   "mcx-4923": [
    "Equal to or greater than 1.0X the static load",
@@ -4390,10 +4386,6 @@
   "mcx-4914": [
    "Annually by the venue's maintenance staff",
    "No less frequently than every 10 years, or after any modification"
-  ],
-  "mcx-4915": [
-   "If the handles are rated by the venue's qualified person",
-   "Whenever the handles look heavy duty, as long as a safety cable to the rigging point is also attached"
   ],
   "mcx-4931": [
    "Engagement requires the operator to hold a button until the load stops",

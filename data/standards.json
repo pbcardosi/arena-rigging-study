@@ -10960,20 +10960,6 @@
       "explanation": "Regular inspections follow ANSI E1.47's Frequency of Inspections Chart or a qualified person's determination — never less than every 5 years. Initial inspections happen at installation, before first use, and one year after. Source: ANSI E1.4-2-2021 §7.3.1; ANSI E1.47-2020 §7.2 chart."
     },
     {
-      "id": "mcx-4915",
-      "domain": "I-B",
-      "topic": "Static rigging hardware",
-      "question": "When may a loudspeaker enclosure's carry handles serve as the primary means of suspension?",
-      "options": [
-        "Only if the handles are designed, tested, and documented as rigging points by the enclosure manufacturer",
-        "Whenever the handles appear heavy duty and undamaged",
-        "For lighter boxes, if a safety cable is also attached",
-        "Whenever the handles look heavy duty, as long as a safety cable to the rigging point is also attached"
-      ],
-      "answerIndex": 0,
-      "explanation": "Carry-handle suspension is not permitted unless the handles are designed, tested, and documented as rigging points by the enclosure manufacturer. Otherwise purpose-built rigging hardware is required."
-    },
-    {
       "id": "mcx-4921",
       "domain": "M-B",
       "topic": "Hoist lifting media",
