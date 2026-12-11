@@ -8042,7 +8042,7 @@
         "They are the same when the legs are vertical",
         "Basket hitch is 200% of vertical hitch when D/d is adequate and angles are equal",
         "Basket hitch is 150% of vertical hitch at any angle, as long as D/d is at least 10:1",
-        "Basket hitch is 100% of vertical because both legs share one sling"
+        "Basket hitch is 50% of vertical because the sling bends around the load"
       ],
       "answerIndex": 1,
       "explanation": "A basket hitch doubles the capacity compared to a vertical hitch when both legs are vertical and D/d is adequate."
@@ -9703,7 +9703,7 @@
       "id": "mcx-3003",
       "domain": "I-B",
       "topic": "Hardware",
-      "question": "Per E1.8, how is WLL established for loudspeaker rigging components?",
+      "question": "Per E1.8, how is the WLL of a loudspeaker ENCLOSURE established?",
       "options": [
         "By a single proof test at twice the WLL in the hanging orientation, plus a calculation check by the manufacturer's engineer",
         "By destructive testing in each suspension orientation, with four repeats per configuration and variation within 10% of the mean",
@@ -10058,7 +10058,7 @@
         "180 degrees in all cases",
         "90 degrees, or less where the stage is narrow and fully visible",
         "135 degrees, or more if needed to cover the whole performance space",
-        "90 degrees"
+        "45 degrees, centered on the stage"
       ],
       "answerIndex": 2,
       "explanation": "E1.28 requires a minimum 135 degree pan for arenas and similar venues, or as necessary to include the entire performance space, whichever is greater. In theatres, the beam should simply reach from one side of the stage to the other unobstructed."
@@ -10560,7 +10560,7 @@
       "question": "Per ES1.7 section 5.4, which group is notified before the public when a weather hazard plan activates?",
       "options": [
         "The vendors and concession staff",
-        "The performers and their crews",
+        "Ticket holders already waiting in the parking lots",
         "The performers and their touring crews",
         "Security and crowd management personnel"
       ],
@@ -10882,7 +10882,7 @@
       "question": "Your bridle sits at an angle BETWEEN the chart's columns, say 52 degrees. What does the vendor fine print direct?",
       "options": [
         "Interpolate between the two nearest columns, or round to the closest column",
-        "Round the angle to the closest column, up or down",
+        "Use the next HIGHER angle column, since steeper legs are stronger",
         "Use the rated load for the next LOWER angle column, or have a qualified person calculate it",
         "Use the average of the two nearest columns"
       ],

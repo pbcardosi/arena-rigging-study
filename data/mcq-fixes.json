@@ -278,6 +278,9 @@
   "mcx-3011": {
    "question": "What is the purpose of a load-cell check when flying a loudspeaker array?",
    "explanation": "A verified load is a force confirmed by a calibrated load measurement system. Checking point loads confirms the actual forces match the calculations and stay within each component's capacity. This comes from E1.6-3, not the loudspeaker standard E1.8. Source: ANSI E1.6-3-2019 §2.21, §7.2."
+  },
+  "mcx-3003": {
+   "question": "Per E1.8, how is the WLL of a loudspeaker ENCLOSURE established?"
   }
  },
  "distractors": {
@@ -3602,7 +3605,7 @@
   [
    "mcq-180",
    "Basket hitch is 150% of vertical at any angle",
-   "Basket hitch is 100% of vertical because both legs share one sling"
+   "Basket hitch is 50% of vertical because the sling bends around the load"
   ],
   [
    "mcx-1021",
@@ -3767,7 +3770,7 @@
   [
    "mcx-4704",
    "Interpolate between the two nearest columns",
-   "Round the angle to the closest column, up or down"
+   "Use the next HIGHER angle column, since steeper legs are stronger"
   ],
   [
    "mcx-4943",
@@ -3838,6 +3841,16 @@
    "mcx-1065",
    "A list of keys needed to access each rigging area",
    "A plan showing which doors are locked during load-in"
+  ],
+  [
+   "mcx-4003",
+   "90 degrees",
+   "45 degrees, centered on the stage"
+  ],
+  [
+   "mcx-4406",
+   "The performers and their crews",
+   "Ticket holders already waiting in the parking lots"
   ]
  ]
 }
