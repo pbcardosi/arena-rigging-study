@@ -4019,7 +4019,7 @@
         "followspot",
         "planning-area"
       ],
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie1282022",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
         "module-3-plots-structures-and-power"
@@ -4038,7 +4038,7 @@
         "followspot",
         "loading"
       ],
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie1282022",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
         "module-3-plots-structures-and-power"
@@ -4057,7 +4057,7 @@
         "followspot",
         "electrical"
       ],
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie1282022",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
         "module-3-plots-structures-and-power"
@@ -4076,7 +4076,7 @@
         "followspot",
         "temporary-structures"
       ],
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie1282022",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
         "module-5-hardware-inspection"
@@ -4371,7 +4371,7 @@
         "osha"
       ],
       "back": "**1910.132** — PPE: proper fall protection gear.\n**1926.501** — duty to have fall protection: employers provide protection at height.\n**1926.251** — rigging equipment: mandates ANSI-standard compliance.\n**CPL 03-00-025** — the National Emphasis Program directive: **competent person oversight** for fall protection systems.",
-      "source_url": "https://osha.gov",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
         "module-6-access-fall-protection-and-law"
@@ -5373,7 +5373,7 @@
         "loads"
       ],
       "back": "**Indoor systems** resist a minimum **2 psf lateral load** applied to the **largest vertically projected area**.\n**Outdoor systems** face wind — but **indoor systems face pressure differentials** too: HVAC and open doors can create **momentary pressures that mimic outdoor wind loads**.",
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie1502025",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
         "module-3-plots-structures-and-power"
@@ -5391,7 +5391,7 @@
         "testing"
       ],
       "back": "Sample size: **not less than 1% or 3 pieces — whichever is greater**.\nTest results must be **repeatable across all material batches** where manufacturing processes vary material properties.\nExemplar test methods: **ASTM E330** (uniform static air pressure), **IBC §1714**, and the Aluminum Association's aluminum specifications testing.",
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie1502025",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
         "module-3-plots-structures-and-power"
@@ -5409,7 +5409,7 @@
         "risk-assessment"
       ],
       "back": "**Risk assessment** documented for **every installation site** — preferably by a **group of 2 or more competent persons**; when done by one individual, that person **must be a qualified person**.\n**Assembly, erection, use, and disassembly** follow the system instructions and OMP, run by **trained and competent persons**.\n**Personnel access** complies with **OSHA fall protection**; **ANSI E1.39** compliance is permitted; **rope access** only by **trained, certified rope technicians**.",
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie1502025",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
         "module-3-plots-structures-and-power"
@@ -5427,7 +5427,7 @@
         "testing"
       ],
       "back": "**New rigging points are proof tested** per this section and applicable standards.\n**Exceptions - no proof test needed**:\n• Fabricated-component point assemblies **designed by a qualified person**\n• **Detachable rigging hardware** forming a point, **installed by a qualified person**\n**Stingers**: assembled with **permanent terminations** and carry a **permanent WLL label**.",
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie56e2026",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
         "module-3-plots-structures-and-power"
@@ -5445,7 +5445,7 @@
         "verification"
       ],
       "back": "**Doubt about capacity** → engineering assessment: **structural analysis, an in-situ load test, or both**, per a qualified person.\n**Approval**: existing points are approved by a **registered design professional** — EXCEPT points made exclusively of **detachable hardware connected via clamps/slings (no drilling or welding)**, which a **qualified person** may approve.\nTest documentation goes to the facility owner and is maintained.",
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie56e2026",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
         "module-3-plots-structures-and-power"
@@ -5463,7 +5463,7 @@
         "labeling"
       ],
       "back": "**Permanent label**: the **WLL for all allowable load configurations** + the **allowable direction of applied load**; unique locations traceable to design documents.\n**Removal from service** triggers: missing/illegible ID, **cracks or breaks**, excessive wear/nicks/gouges, **stretched** links or fittings, **bent/twisted/deformed** fittings, **heat damage**, **excessive pitting or corrosion**, links that **won't hinge freely**, **weld splatter**, and hook-specific criteria.",
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie56e2026",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
         "module-3-plots-structures-and-power"
@@ -6950,7 +6950,7 @@
         "followspot",
         "planning-area"
       ],
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie1282022",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
         "module-3-plots-structures-and-power"
@@ -6969,7 +6969,7 @@
         "followspot",
         "loading"
       ],
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie1282022",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
         "module-3-plots-structures-and-power"
@@ -6988,7 +6988,7 @@
         "followspot",
         "electrical"
       ],
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie1282022",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
         "module-3-plots-structures-and-power"
@@ -7007,7 +7007,7 @@
         "followspot",
         "temporary-structures"
       ],
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie1282022",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
         "module-5-hardware-inspection"
@@ -7302,7 +7302,7 @@
         "osha"
       ],
       "back": "**1910.132** — PPE: proper fall protection gear.\n**1926.501** — duty to have fall protection: employers provide protection at height.\n**1926.251** — rigging equipment: mandates ANSI-standard compliance.\n**CPL 03-00-025** — the National Emphasis Program directive: **competent person oversight** for fall protection systems.",
-      "source_url": "https://osha.gov",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
         "module-6-access-fall-protection-and-law"
@@ -8304,7 +8304,7 @@
         "loads"
       ],
       "back": "**Indoor systems** resist a minimum **2 psf lateral load** applied to the **largest vertically projected area**.\n**Outdoor systems** face wind — but **indoor systems face pressure differentials** too: HVAC and open doors can create **momentary pressures that mimic outdoor wind loads**.",
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie1502025",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
         "module-3-plots-structures-and-power"
@@ -8322,7 +8322,7 @@
         "testing"
       ],
       "back": "Sample size: **not less than 1% or 3 pieces — whichever is greater**.\nTest results must be **repeatable across all material batches** where manufacturing processes vary material properties.\nExemplar test methods: **ASTM E330** (uniform static air pressure), **IBC §1714**, and the Aluminum Association's aluminum specifications testing.",
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie1502025",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
         "module-3-plots-structures-and-power"
@@ -8340,7 +8340,7 @@
         "risk-assessment"
       ],
       "back": "**Risk assessment** documented for **every installation site** — preferably by a **group of 2 or more competent persons**; when done by one individual, that person **must be a qualified person**.\n**Assembly, erection, use, and disassembly** follow the system instructions and OMP, run by **trained and competent persons**.\n**Personnel access** complies with **OSHA fall protection**; **ANSI E1.39** compliance is permitted; **rope access** only by **trained, certified rope technicians**.",
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie1502025",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
         "module-3-plots-structures-and-power"
@@ -8358,7 +8358,7 @@
         "testing"
       ],
       "back": "**New rigging points are proof tested** per this section and applicable standards.\n**Exceptions - no proof test needed**:\n• Fabricated-component point assemblies **designed by a qualified person**\n• **Detachable rigging hardware** forming a point, **installed by a qualified person**\n**Stingers**: assembled with **permanent terminations** and carry a **permanent WLL label**.",
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie56e2026",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
         "module-3-plots-structures-and-power"
@@ -8376,7 +8376,7 @@
         "verification"
       ],
       "back": "**Doubt about capacity** → engineering assessment: **structural analysis, an in-situ load test, or both**, per a qualified person.\n**Approval**: existing points are approved by a **registered design professional** — EXCEPT points made exclusively of **detachable hardware connected via clamps/slings (no drilling or welding)**, which a **qualified person** may approve.\nTest documentation goes to the facility owner and is maintained.",
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie56e2026",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
         "module-3-plots-structures-and-power"
@@ -8394,7 +8394,7 @@
         "labeling"
       ],
       "back": "**Permanent label**: the **WLL for all allowable load configurations** + the **allowable direction of applied load**; unique locations traceable to design documents.\n**Removal from service** triggers: missing/illegible ID, **cracks or breaks**, excessive wear/nicks/gouges, **stretched** links or fittings, **bent/twisted/deformed** fittings, **heat damage**, **excessive pitting or corrosion**, links that **won't hinge freely**, **weld splatter**, and hook-specific criteria.",
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie56e2026",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
         "module-3-plots-structures-and-power"
