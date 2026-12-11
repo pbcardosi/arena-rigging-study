@@ -96,7 +96,8 @@
   "mcq-030",
   "mcx-4710",
   "mcx-4915",
-  "mcx-4608"
+  "mcx-4608",
+  "mcq-063"
  ],
  "domain": {
   "mcq-081": "P-C"
@@ -384,6 +385,16 @@
    ],
    "answerIndex": 0,
    "explanation": "Eyebolts without shoulders shall only be used for in-line loads. Off-axis (angled) loads need shoulder eyebolts or swivel lifting rings, de-rated per the manufacturer. Source: ANSI E1.4-2-2021 §4.2.3.1, §4.2.3.4."
+  },
+  "mcq-023": {
+   "options": [
+    "4:1",
+    "3:1",
+    "6:1",
+    "5:1"
+   ],
+   "answerIndex": 0,
+   "explanation": "ASME B30.9 uses a 4:1 design factor for alloy steel chain slings. Wire rope and synthetic slings use 5:1. Source: ASME B30.9 Chapter 9-1 (design factor), as stated in Crosby's Grade 100 alloy chain catalog."
   }
  },
  "distractors": {
@@ -4266,7 +4277,7 @@
   ],
   "mcx-4006": [
    "500 psf, concentrated at the operator position",
-   "50 pounds per square foot over the entire platform surface"
+   "50 psf, the same as a permanent E1.28 position"
   ],
   "mcx-4007": [
    "Designed by the lighting crew chief; no evaluation is needed",
@@ -4274,7 +4285,7 @@
   ],
   "mcx-4008": [
    "To carry 50% of each load, since they never occur together",
-   "To carry whichever load is larger, since they are never applied at the same time"
+   "Twice the fall-arrest load, with no allowance for equipment"
   ],
   "mcx-4010": [
    "MEWP access only; ladders and stairs need no fall arrest",

@@ -6793,13 +6793,13 @@
       "topic": "Design factor",
       "question": "What is the minimum design factor for alloy chain slings per ASME B30.9?",
       "options": [
-        "6:1",
         "3:1",
-        "4:1",
-        "5:1"
+        "6:1",
+        "5:1",
+        "4:1"
       ],
       "answerIndex": 3,
-      "explanation": "ASME B30.9 specifies a minimum design factor of 5:1 for alloy chain slings."
+      "explanation": "ASME B30.9 uses a 4:1 design factor for alloy steel chain slings. Wire rope and synthetic slings use 5:1. Source: ASME B30.9 Chapter 9-1 (design factor), as stated in Crosby's Grade 100 alloy chain catalog."
     },
     {
       "id": "mcq-024",
@@ -7038,20 +7038,6 @@
       ],
       "answerIndex": 2,
       "explanation": "ASME B30.10 specifies hook removal if throat opening increases more than 5%. Source: ASME B30.10 hook removal criteria (5%, not to exceed 1/4 in, or per manufacturer)."
-    },
-    {
-      "id": "mcq-063",
-      "domain": "I-B",
-      "topic": "Fleet angle",
-      "question": "What is the maximum allowable fleet angle for wire rope on a drum per ASME B30.16?",
-      "options": [
-        "3 degrees",
-        "1.5 degrees",
-        "1 degree",
-        "2 degrees"
-      ],
-      "answerIndex": 1,
-      "explanation": "ASME B30.16 specifies a maximum fleet angle of 1.5 degrees for wire rope on drums."
     },
     {
       "id": "mcq-064",
@@ -9944,7 +9930,7 @@
       "question": "Per ANSI E1.66-2026, temporary followspot platforms must be designed for an allowable capacity of at least:",
       "options": [
         "50 psf over the entire platform surface",
-        "50 pounds per square foot over the entire platform surface",
+        "50 psf, the same as a permanent E1.28 position",
         "There is no minimum capacity requirement",
         "100 pounds per square foot over the entire platform surface"
       ],
@@ -9973,7 +9959,7 @@
       "options": [
         "No rating requirement applies to shared anchorages",
         "To carry the fall-arrest load and the equipment restraint load simultaneously",
-        "To carry whichever load is larger, since they are never applied at the same time",
+        "Twice the fall-arrest load, with no allowance for equipment",
         "To carry whichever load is larger at any moment"
       ],
       "answerIndex": 1,
