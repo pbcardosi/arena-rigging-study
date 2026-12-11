@@ -3940,6 +3940,76 @@
    ],
    "answerIndex": 0,
    "explanation": "Round pin shackles must not be side loaded, and bolt-type shackles are used for permanent or long-term installations. Screw pins are fully tightened, and sling angles in a shackle are limited. Source: the app's Charts page, Shackle Working Load Limits."
+  },
+  {
+   "id": "mcg-002",
+   "domain": "I-A",
+   "topic": "Layout",
+   "question": "Which two are ground rigger duties?\n1. Build bridles and points on the floor to the plot\n2. Send points up on the hand line\n3. Choke the basket around the beam\n4. Sign off the building's load limits",
+   "options": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 4 only",
+    "3 and 4 only"
+   ],
+   "answerIndex": 0,
+   "explanation": "The ground rigger builds the points on the floor and ties them onto the hand line. Wrapping the beam is the up rigger's job, and the building's limits come from the venue and the engineer. Outline topic: ETCP Candidate Handbook, Arena outline 2.A.1.a."
+  },
+  {
+   "id": "mcg-003",
+   "domain": "I-A",
+   "topic": "Layout",
+   "question": "Before a point goes up on the hand line, what should the ground rigger check?",
+   "options": [
+    "The point matches the plot: correct sling lengths, correct hardware, shackle pins tight",
+    "Only that the hand line knot is tied",
+    "Nothing, since the up rigger inspects it at the beam",
+    "That the hoist is already on the point"
+   ],
+   "answerIndex": 0,
+   "explanation": "The ground rigger is the last check before the point leaves the floor: right lengths and hardware for that point on the plot, and every shackle pin tight. Outline topics: ETCP Candidate Handbook, Arena outline 2.A.1.a, 2.B.1.b."
+  },
+  {
+   "id": "mct-001",
+   "domain": "M-B",
+   "topic": "Truss",
+   "question": "Two box trusses are the same material and span. One is 12\" and one is 20.5\". Which carries more load?",
+   "options": [
+    "The 20.5\", because its chords are farther apart, so it resists bending better",
+    "Both the same, since the material is the same",
+    "The 12\", because it weighs less",
+    "Whichever has more connection points"
+   ],
+   "answerIndex": 0,
+   "explanation": "A taller truss puts its chords farther apart, which gives far more bending strength on the same span. Height and material are the main factors in a truss's capacity. Outline topic: ETCP Candidate Handbook, Arena outline 3.B.1.a."
+  },
+  {
+   "id": "mct-002",
+   "domain": "M-B",
+   "topic": "Truss",
+   "question": "Two trusses have the same height and span. What else most changes how much they can carry?",
+   "options": [
+    "The material and the size of the chords",
+    "The finish (black or silver)",
+    "The length of each section",
+    "The brand of the connectors"
+   ],
+   "answerIndex": 0,
+   "explanation": "With height and span the same, capacity comes down to what the truss is made of and how big its chords are. Finish and section length do not change the rating. Outline topic: ETCP Candidate Handbook, Arena outline 3.B.1.a."
+  },
+  {
+   "id": "mct-003",
+   "domain": "P-A",
+   "topic": "Truss",
+   "question": "You double the span of the same truss. When bending controls the rating, about how much spread load (UDL) can it carry now?",
+   "options": [
+    "About one quarter as much",
+    "About half as much",
+    "The same amount",
+    "Twice as much"
+   ],
+   "answerIndex": 0,
+   "explanation": "Formula: bending in a simple span M = w × L² ÷ 8.\nStep 1: Twice the span means L² is 4 times bigger, so bending is 4 times bigger for the same load.\nStep 2: To keep the same bending, the load per foot must drop to 1 ÷ 4.\nCheck: always use the manufacturer's load chart for real numbers. Outline topic: ETCP Candidate Handbook, Arena outline 1.A.3.e, 3.B.1.a."
   }
  ],
  "lengthen": {
