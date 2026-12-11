@@ -156,14 +156,15 @@
    "explanation": "The legend on rigging drawings explains the symbols used so the crew can interpret each point. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
   },
   "mcq-087": {
+   "question": "Under ANSI E1.6-2 and E1.6-3, how often is an electric chain hoist inspected and load tested?",
    "options": [
-    "Periodic by a qualified person (yearly in normal service); frequent by a competent person at a service-class interval",
-    "Annual by a qualified person; frequent by a competent person prior to each use, logged on the hoist",
-    "Annual by the manufacturer; monthly by a competent person, logged after each tour",
-    "Every five years by a qualified person; no frequent inspections are required"
+    "Checked before each use; frequent inspection before each rental; full periodic inspection and load test at least yearly",
+    "Checked monthly by the operator; full periodic inspection and load test every five years",
+    "Checked only after a fault is reported; load tested only after a repair",
+    "Load tested before each use; full periodic inspection by the manufacturer every five years"
    ],
    "answerIndex": 0,
-   "explanation": "E1.6-2 sets inspection intervals by service class. Frequent inspections (Table 4.2.2) are done by a competent person: weekly to monthly for severe service, monthly for normal, every 3 months for standby, and before the next use or rental for rental hoists. Periodic inspections (Table 4.2.3) are done by a qualified person: every 3 months for severe service and yearly for normal, standby, and rental. \"Prior to each use\" is a common mistake. Source: ANSI E1.6-2-2020 §4.2.2-4.2.3, Tables 4.2.2-4.2.3."
+   "explanation": "Before operation under load, a person designated by the hoist user checks the hoist, including the E1.6-2 frequent-inspection items (E1.6-3 §8, §8.1.7). Rental hoists get the frequent inspection before their next use or rental (E1.6-2 §4.1.4). A qualified person performs the periodic inspection yearly in normal, standby, and rental service, every 3 months in severe service (E1.6-2 §4.2.3, Table 4.2.3), and hoists are load tested at least once a year (E1.6-2 §4.3.5). Source: ANSI E1.6-3-2019 §8; ANSI E1.6-2-2020 §4.1.4, §4.2.3, §4.3.5."
   },
   "mcq-192": {
    "options": [
@@ -188,7 +189,7 @@
    "explanation": "E1.6-3 permits load verification as a risk reduction technique for overload, but only to the extent the operator can continuously monitor all hoist loads and stop before anything is overloaded. Where the operator cannot watch the display, an audible alarm or extra personnel is needed. Source: ANSI E1.6-3-2019 §7.2."
   },
   "mcx-2023": {
-   "explanation": "E1.6-2 assigns frequent inspections (braking, hooks, load chain, limit switches, electrical, impact damage) to a competent person, at intervals set by the service class (monthly for normal service, before the next use or rental for rental hoists). Source: ANSI E1.6-2-2020 §4.2.2, Table 4.2.2."
+   "explanation": "E1.6-2 assigns frequent inspections (braking, hooks, load chain, limit switches, electrical, impact damage) to a competent person. E1.6-3 also requires those frequent-inspection items to be checked before the hoist is operated under load. Source: ANSI E1.6-2-2020 §4.2.2; ANSI E1.6-3-2019 §8.1.7."
   },
   "mcx-2034": {
    "question": "Per E1.6-1-2021, what load tests must a powered hoist system pass when it is tested after installation, a mishap, repair, or modification?",
