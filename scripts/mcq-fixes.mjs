@@ -1,6 +1,8 @@
 // Question-bank corrections layered on top of the upstream MCQ data.
 // The fixes live in data/mcq-fixes.json:
-//   drop        ids of duplicate questions to remove
+//   drop        ids of duplicate or title-recall questions to remove
+//   drop_flashcards  ids of flashcards to remove (generic "what is this standard" cards)
+//   flashcard_add_modules  card id -> extra module ids, so every module keeps a deck
 //   domain      id -> corrected exam sub-domain code
 //   replace     id -> fields to overwrite (question, options + answerIndex, explanation)
 //   distractors id -> three new wrong answers; they replace the wrong options in order,
@@ -27,6 +29,18 @@ export function rotateOptions(q) {
   const k = h % 4;
   if (k === 0) return q;
   return { ...q, options: q.options.map((_, i) => q.options[(i + k) % 4]), answerIndex: (q.answerIndex - k + 4) % 4 };
+}
+
+export function applyFlashcardFixes(cards, fixes) {
+  const drop = new Set(fixes.drop_flashcards || []);
+  const addModules = fixes.flashcard_add_modules || {};
+  return cards.filter((c) => !drop.has(c.id)).map((c) => {
+    const extra = addModules[c.id];
+    if (!extra) return c;
+    const ids = [...(c.module_ids || [])];
+    for (const m of extra) if (!ids.includes(m)) ids.push(m);
+    return { ...c, module_ids: ids };
+  });
 }
 
 export function applyMcqFixes(mcq, fixes, { rotateAdded = false } = {}) {

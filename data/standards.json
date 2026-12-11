@@ -2135,361 +2135,6 @@
   ],
   "flashcards": [
     {
-      "id": "card-ansi-es1-18",
-      "standard_id": "ansi-es1-18",
-      "designation": "ANSI ES1.18",
-      "front": "ANSI ES1.18: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Event Safety – Rigging. Edition/status: ES1.18-2022 current. Tier: Core (Core (ES1, not E1)). Domains: P-B risk; I-A layout; all domains management. App use: Who-is-in-charge, competent-person, and written-agreement scenarios",
-      "tags": [
-        "core",
-        "P-B",
-        "I-A",
-        "module-2-principles-and-ratings",
-        "module-3-plots-structures-and-power"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20ES1.18-2022.pdf",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-bsr-e1-70",
-      "standard_id": "bsr-e1-70",
-      "designation": "BSR E1.70",
-      "front": "BSR E1.70: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Selection and Use of Ground Supported Winch Stands and Towers in the Entertainment Industry. Edition/status: Draft — second public review Jul–Sep 2026; not a current ANSI edition. Tier: Draft (Draft). Domains: M-B ground-supported towers. App use: Watchlist card only: \"no current E1 winch-stand standard yet\"",
-      "tags": [
-        "draft",
-        "M-B",
-        "module-5-hardware-inspection",
-        "peripheral-contrast-deck",
-        "needs-reverification"
-      ],
-      "source_url": "https://plsn.com/newsroom/all-news/estas-technical-standards-program-documents-in-public-review",
-      "needs_reverification": true
-    },
-    {
-      "id": "card-bsr-e1-81",
-      "standard_id": "bsr-e1-81",
-      "designation": "BSR E1.81",
-      "front": "BSR E1.81: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Rigging System Signage Requirements. Edition/status: Draft — second public review 2026. Tier: Draft (Draft). Domains: P-B signage; I-B labelling. App use: Watchlist card only; signage currently lives inside other standards",
-      "tags": [
-        "draft",
-        "P-B",
-        "I-B",
-        "module-2-principles-and-ratings",
-        "module-4-installation-sequence",
-        "peripheral-contrast-deck",
-        "needs-reverification"
-      ],
-      "source_url": "https://plsn.com/newsroom/all-news/estas-technical-standards-program-documents-in-public-review",
-      "needs_reverification": true
-    },
-    {
-      "id": "card-asme-b30-16",
-      "standard_id": "asme-b30-16",
-      "designation": "ASME B30.16",
-      "front": "ASME B30.16: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Overhead Underhung and Stationary Hoists. Edition/status: B30.16-2022 current. Tier: Core (Core). Domains: I-C; M-B chain hoist. App use: Hoist frequent-vs-periodic inspection and boundary-rule deck",
-      "tags": [
-        "core",
-        "I-C",
-        "M-B",
-        "module-4-installation-sequence",
-        "module-5-hardware-inspection"
-      ],
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/b30-16-overhead-underhung-stationary-hoists",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-asme-b30-9",
-      "standard_id": "asme-b30-9",
-      "designation": "ASME B30.9",
-      "front": "ASME B30.9: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Slings. Edition/status: B30.9-2025 current. Tier: Core (Core). Domains: P-A bridle forces; I-B slings; M-B hardware. App use: Sling rated-load-by-hitch/angle and removal-criteria tables",
-      "tags": [
-        "core",
-        "P-A",
-        "I-B",
-        "M-B",
-        "module-1-formulas-and-forces",
-        "module-4-installation-sequence",
-        "module-5-hardware-inspection"
-      ],
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/b30-9-slings",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-asme-b30-10",
-      "standard_id": "asme-b30-10",
-      "designation": "ASME B30.10",
-      "front": "ASME B30.10: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Hooks. Edition/status: B30.10-2024 current. Tier: Core (Core). Domains: I-B attachments; M-B hardware. App use: Hook discard deck — must show B30 vs OSHA conflict (see below)",
-      "tags": [
-        "core",
-        "I-B",
-        "M-B",
-        "module-4-installation-sequence",
-        "module-5-hardware-inspection"
-      ],
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/b30-10-hooks",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-asme-b30-26",
-      "standard_id": "asme-b30-26",
-      "designation": "ASME B30.26",
-      "front": "ASME B30.26: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Rigging Hardware. Edition/status: B30.26-2026 current. Tier: Core (Core). Domains: I-B hardware; M-B shackles/eyebolts. App use: Shackle/eyebolt/clip/turnbuckle selection and >10% wear deck",
-      "tags": [
-        "core",
-        "I-B",
-        "M-B",
-        "module-4-installation-sequence",
-        "module-5-hardware-inspection"
-      ],
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/b30-26-rigging-hardware",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-asme-b30-30",
-      "standard_id": "asme-b30-30",
-      "designation": "ASME B30.30",
-      "front": "ASME B30.30: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Ropes. Edition/status: B30.30-2023 current. Tier: Core (Core). Domains: P-B efficiency/D/d; I-B wire rope; M-B rope. App use: Broken-wire, diameter-loss, and distortion discard tables",
-      "tags": [
-        "core",
-        "P-B",
-        "I-B",
-        "M-B",
-        "module-2-principles-and-ratings",
-        "module-4-installation-sequence",
-        "module-5-hardware-inspection"
-      ],
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/ropes",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-asme-bth-1",
-      "standard_id": "asme-bth-1",
-      "designation": "ASME BTH-1",
-      "front": "ASME BTH-1: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Design of Below-the-Hook Lifting Devices. Edition/status: BTH-1-2023 current. Tier: Reference (Reference). Domains: M-B design basis. App use: Why a rated lifter has a design category — reference explainer only",
-      "tags": [
-        "reference",
-        "M-B",
-        "module-5-hardware-inspection"
-      ],
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/design-of-below-the-hook-lifting-devices",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-asme-hst-1",
-      "standard_id": "asme-hst-1",
-      "designation": "ASME HST-1",
-      "front": "ASME HST-1: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Performance Standard for Electric Chain Hoists. Edition/status: HST-1-2023 current. Tier: Reference (Reference (HST)). Domains: M-B duty selection. App use: \"HST-1 = built/rated; B30.16 = inspect/use\" explainer",
-      "tags": [
-        "reference",
-        "M-B",
-        "module-5-hardware-inspection"
-      ],
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/performance-standard-for-electric-chain-hoists",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-asme-hst-2",
-      "standard_id": "asme-hst-2",
-      "designation": "ASME HST-2",
-      "front": "ASME HST-2: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Performance Standard for Hand Chain Manually Operated Chain Hoists. Edition/status: HST-2-2023 current. Tier: Reference (Reference (HST)). Domains: M-B manual hoists. App use: Manual-fall performance companion cards",
-      "tags": [
-        "reference",
-        "M-B",
-        "module-5-hardware-inspection"
-      ],
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/performance-standard-for-hand-chain-manually-operated-chain-hoists",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-asme-hst-3",
-      "standard_id": "asme-hst-3",
-      "designation": "ASME HST-3",
-      "front": "ASME HST-3: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Performance Standard for Lever Hoists. Edition/status: HST-3-2022 current. Tier: Reference (Reference (HST)). Domains: M-B lever hoists. App use: Lever-hoist performance companion to B30.21",
-      "tags": [
-        "reference",
-        "M-B",
-        "module-5-hardware-inspection"
-      ],
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/performance-standard-for-lever-hoists",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-asme-hst-4",
-      "standard_id": "asme-hst-4",
-      "designation": "ASME HST-4",
-      "front": "ASME HST-4: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Performance Standard for Overhead Electric Wire Rope Hoists. Edition/status: HST-4-2021 current. Tier: Reference (Reference (HST)). Domains: M-B wire-rope/drum hoists. App use: Venue wire-rope hoist duty explainer; H-labels not interchangeable with HST-1",
-      "tags": [
-        "reference",
-        "M-B",
-        "module-5-hardware-inspection"
-      ],
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/performance-standard-for-overhead-electric-wire-rope-hoists",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-asme-hst-5",
-      "standard_id": "asme-hst-5",
-      "designation": "ASME HST-5",
-      "front": "ASME HST-5: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Performance Standard for Air Chain Hoists. Edition/status: Heading lists HST-5-2024, body describes HST-5-2014 — conflict in notes. Tier: Reference (Reference (HST)). Domains: M-B pneumatic hoists. App use: Cite as \"see current ASME listing\" until verified",
-      "tags": [
-        "reference",
-        "M-B",
-        "module-5-hardware-inspection",
-        "needs-reverification"
-      ],
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/performance-standard-for-air-chain-hoists",
-      "needs_reverification": true
-    },
-    {
-      "id": "card-asme-hst-6",
-      "standard_id": "asme-hst-6",
-      "designation": "ASME HST-6",
-      "front": "ASME HST-6: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Performance Standard for Air Wire Rope Hoists. Edition/status: HST-6-2020 current. Tier: Reference (Reference (HST)). Domains: M-B completeness. App use: Name-for-completeness card only",
-      "tags": [
-        "reference",
-        "M-B",
-        "module-5-hardware-inspection"
-      ],
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/performance-standard-for-air-wire-rope-hoists",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-astm-a1023-a1023m",
-      "standard_id": "astm-a1023-a1023m",
-      "designation": "ASTM A1023/A1023M",
-      "front": "ASTM A1023/A1023M: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Standard Specification for Carbon Steel Wire Ropes for General Purposes. Edition/status: A1023/A1023M-21. Tier: Reference (Reference). Domains: M-B rope material. App use: Where catalogue breaking strengths come from explainer",
-      "tags": [
-        "reference",
-        "M-B",
-        "module-5-hardware-inspection"
-      ],
-      "source_url": "https://www.astm.org/a1023_a1023m-21.html",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-astm-a931",
-      "standard_id": "astm-a931",
-      "designation": "ASTM A931",
-      "front": "ASTM A931: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Standard Test Method for Tension Testing of Wire Ropes and Strand. Edition/status: A931-18. Tier: Reference (Reference). Domains: P-B efficiency/terminations. App use: Termination-efficiency concept card",
-      "tags": [
-        "reference",
-        "P-B",
-        "module-2-principles-and-ratings"
-      ],
-      "source_url": "https://www.astm.org/a0931-18.html",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-astm-a906-a952",
-      "standard_id": "astm-a906-a952",
-      "designation": "ASTM A906 / A952",
-      "front": "ASTM A906 / A952: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Grade 80/100 Alloy Steel Chain Slings; Forged Lifting Components and Welded Attachment Links — named in relation lists only. Edition/status: Editions/scopes not verified in notes. Tier: Reference (Reference — unverified). Domains: M-B sling components. App use: Hold from scored content until publisher listing verified",
-      "tags": [
-        "reference",
-        "M-B",
-        "module-5-hardware-inspection",
-        "needs-reverification"
-      ],
-      "source_url": "https://standards.iteh.ai/catalog/standards/astm/1bf0c479-be9b-4680-8a3e-1eed608fc86f/astm-a973-a973m-01",
-      "needs_reverification": true
-    },
-    {
-      "id": "card-fed-rr-w-410",
-      "standard_id": "fed-rr-w-410",
-      "designation": "Fed. RR-W-410",
-      "front": "Fed. RR-W-410: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Wire Rope and Strand. Edition/status: Rev. H (2015) retrieved; current letter after H not confirmed via ASSIST in notes. Tier: Reference (Reference). Domains: M-B catalogue language. App use: IPS/EIPS catalogue glossary entry; verify ASSIST before hard-coding",
-      "tags": [
-        "reference",
-        "M-B",
-        "module-5-hardware-inspection",
-        "needs-reverification"
-      ],
-      "source_url": "https://www.bergencable.com/wp-content/uploads/specs/wire_rope_cable/rr-w-410__wire_rope_and_strand_federal_specification.pdf",
-      "needs_reverification": true
-    },
-    {
-      "id": "card-fed-rr-c-271",
-      "standard_id": "fed-rr-c-271",
-      "designation": "Fed. RR-C-271",
-      "front": "Fed. RR-C-271: What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Chains and Attachments, Carbon and Alloy Steel. Edition/status: Rev. H, 2022, active. Tier: Reference (Reference). Domains: M-B shackle stamps. App use: \"RR-C-271 IVB\" and pin-class catalogue decoder",
-      "tags": [
-        "reference",
-        "M-B",
-        "module-5-hardware-inspection"
-      ],
-      "source_url": "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=51283",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-osha-1926-subpart-m-1926-500-503",
-      "standard_id": "osha-1926-subpart-m-1926-500-503",
-      "designation": "OSHA 1926 Subpart M (1926.500–.503)",
-      "front": "OSHA 1926 Subpart M (1926.500–.503): What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Construction Fall Protection. Edition/status: Current CFR. Tier: Core (Core (law)). Domains: P-B; I-A; M-A. App use: 6-foot construction fall-trigger cards paired with 1910.140 physics",
-      "tags": [
-        "core",
-        "P-B",
-        "I-A",
-        "M-A",
-        "module-2-principles-and-ratings",
-        "module-3-plots-structures-and-power",
-        "module-6-access-fall-protection-and-law"
-      ],
-      "source_url": "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-M",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-ibc-ch-31-asce-7-aisc-360-adm-by-reference",
-      "standard_id": "ibc-ch-31-asce-7-aisc-360-adm-by-reference",
-      "designation": "IBC Ch. 31 + ASCE 7 / AISC 360 / ADM (by reference)",
-      "front": "IBC Ch. 31 + ASCE 7 / AISC 360 / ADM (by reference): What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Temporary structures and environmental loads; steel and aluminum design frameworks referenced by E1.21. Edition/status: IBC 2024 in notes; ASCE 7-22 cited in E1.21-2023 references; adopted edition varies. Tier: Reference (Reference (interface)). Domains: P-A environmental; P-C permits/plots. App use: House-steel/load-chart reading and escalate-to-engineer scenarios",
-      "tags": [
-        "reference",
-        "P-A",
-        "P-C",
-        "module-1-formulas-and-forces",
-        "module-3-plots-structures-and-power"
-      ],
-      "source_url": "https://codes.iccsafe.org/content/IBC2024P1/chapter-31-special-construction",
-      "needs_reverification": false
-    },
-    {
-      "id": "card-wrtb-manufacturer-manuals-catalogues-cmco-crosby-kito-crosby-hoist-o-m",
-      "standard_id": "wrtb-manufacturer-manuals-catalogues-cmco-crosby-kito-crosby-hoist-o-m",
-      "designation": "WRTB / Manufacturer manuals & catalogues (CMCO, Crosby/Kito Crosby, hoist O&M)",
-      "front": "WRTB / Manufacturer manuals & catalogues (CMCO, Crosby/Kito Crosby, hoist O&M): What is this standard, and how is it used for ETCP Arena Rigging?",
-      "back": "Wire Rope User's and Sling User's Manuals; hoist and hardware O&M, WLL and gauge data. Edition/status: Model/catalogue-specific; CMCO/Crosby 2024–2026 web material in notes. Tier: Reference (Reference). Domains: P-B manufacturer recommendations; M-B all hardware. App use: Product WLL/gauge/discard deferrals — never taught as \"the standard\"",
-      "tags": [
-        "reference",
-        "P-B",
-        "M-B",
-        "module-2-principles-and-ratings",
-        "module-5-hardware-inspection"
-      ],
-      "source_url": "https://wireropeexchange.com/wire-rope-users-manual-available-on-digital-media/",
-      "needs_reverification": false
-    },
-    {
       "id": "card-e1-1-01",
       "standard_id": "ansi-e1-1",
       "designation": "ANSI E1.1-2024",
@@ -2562,7 +2207,8 @@
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
-        "module-6-access-fall-protection-and-law"
+        "module-6-access-fall-protection-and-law",
+        "module-2-principles-and-ratings"
       ]
     },
     {
@@ -3022,7 +2668,8 @@
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
-        "module-1-formulas-and-forces"
+        "module-1-formulas-and-forces",
+        "module-2-principles-and-ratings"
       ]
     },
     {
@@ -3150,7 +2797,8 @@
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
-        "module-3-plots-structures-and-power"
+        "module-3-plots-structures-and-power",
+        "module-2-principles-and-ratings"
       ]
     },
     {
@@ -3168,7 +2816,8 @@
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
-        "module-3-plots-structures-and-power"
+        "module-3-plots-structures-and-power",
+        "module-2-principles-and-ratings"
       ]
     },
     {
@@ -3353,7 +3002,8 @@
       ],
       "back": "Wire rope slings **6x19 / 6x36 EIPS IWRC, mechanical splice**, based on a **5:1 design factor** per ASME B30.9.\n**Vertical hitch**: 1/4\" = 0.65 t (1,300 lb) through 3/4\" = 5.6 t (11,200 lb)\n**Choker hitch**: about **75% of vertical** (5:1 chart: 0.74/0.65)\n**Basket hitch (vertical legs)**: about **200% of vertical** (1.3/0.65)\nThe same chart pairs every diameter across the three hitches, so capacity lookups stay in one column family.",
       "module_ids": [
-        "module-5-hardware-inspection"
+        "module-5-hardware-inspection",
+        "module-2-principles-and-ratings"
       ]
     },
     {
@@ -3405,7 +3055,8 @@
       ],
       "back": "**Eye hooks: 5:1** design factor (alloy 30 t and larger: 4-1/2 to 1).\n**Shank and swivel hooks: 4-1/2 to 1**.\nRating scale (carbon/alloy tons): 3/8 in = 2/3, 1/2 in = 5/7, 5/8 in = 7-1/2/11, 3/4 in = 10/15, 1 in = 20/30, 1-1/4 in = 30/45.\n**Never**: side load, tip load, or back load a hook.\nMaximum included angle for hooks: **90 degrees**.",
       "module_ids": [
-        "module-5-hardware-inspection"
+        "module-5-hardware-inspection",
+        "module-2-principles-and-ratings"
       ]
     },
     {
@@ -3422,7 +3073,8 @@
       ],
       "back": "The chart rates shank and swivel hooks at a **4-1/2 to 1 design factor** while eye hooks run **5 to 1**.\nSo the same nominal size carries less on an eye hook than on a swivel hook: 3/8 in = 2 t carbon either way, but 1 in = **20 t shank/swivel** vs the eye-hook row's 20 t carbon at 1 in (check the column, never the size alone).\nThroat opening and the deformation indicator (A-A) are listed per size so a bent hook can be spotted against its original dimensions.",
       "module_ids": [
-        "module-5-hardware-inspection"
+        "module-5-hardware-inspection",
+        "module-2-principles-and-ratings"
       ]
     },
     {
@@ -3440,7 +3092,8 @@
       ],
       "back": "The two-leg columns run **60 degrees = LAF 1.73, 45 degrees = 1.41, 30 degrees = 1.0** times the single-leg vertical WLL.\nChart anchors: 1/4 in two-leg = 1.1/0.92/0.65 t; **1/2 in two-leg = 4.4/3.6/2.5 t; 5/8 in = 6.8/5.5/3.9 t; 3/4 in = 9.7/7.9/5.6 t**.\nThe pattern is pure trigonometry: each leg carries W / (2 x sin(angle from horizontal)), so the capacity of the bridle = vertical WLL x 2 x sin(angle).\nThe same three angles repeat across the 2-leg, 3-leg, and 4-leg columns of the chart.",
       "module_ids": [
-        "module-5-hardware-inspection"
+        "module-5-hardware-inspection",
+        "module-2-principles-and-ratings"
       ]
     },
     {
@@ -3531,7 +3184,8 @@
       "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.4-1-2022.pdf",
       "needs_reverification": false,
       "module_ids": [
-        "module-5-hardware-inspection"
+        "module-5-hardware-inspection",
+        "peripheral-contrast-deck"
       ]
     },
     {
@@ -3550,7 +3204,8 @@
       "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.4-1-2022.pdf",
       "needs_reverification": false,
       "module_ids": [
-        "module-5-hardware-inspection"
+        "module-5-hardware-inspection",
+        "peripheral-contrast-deck"
       ]
     },
     {
@@ -3569,7 +3224,8 @@
       "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.4-1-2022.pdf",
       "needs_reverification": false,
       "module_ids": [
-        "module-5-hardware-inspection"
+        "module-5-hardware-inspection",
+        "peripheral-contrast-deck"
       ]
     },
     {
@@ -3588,7 +3244,8 @@
       "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.4-1-2022.pdf",
       "needs_reverification": false,
       "module_ids": [
-        "module-5-hardware-inspection"
+        "module-5-hardware-inspection",
+        "peripheral-contrast-deck"
       ]
     },
     {
@@ -3608,7 +3265,8 @@
       "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.4-1-2022.pdf",
       "needs_reverification": false,
       "module_ids": [
-        "module-5-hardware-inspection"
+        "module-5-hardware-inspection",
+        "peripheral-contrast-deck"
       ]
     },
     {
@@ -3627,7 +3285,8 @@
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
-        "module-5-hardware-inspection"
+        "module-5-hardware-inspection",
+        "peripheral-contrast-deck"
       ]
     },
     {
@@ -3646,7 +3305,8 @@
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
-        "module-5-hardware-inspection"
+        "module-5-hardware-inspection",
+        "peripheral-contrast-deck"
       ]
     },
     {
@@ -3665,7 +3325,8 @@
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
-        "module-5-hardware-inspection"
+        "module-5-hardware-inspection",
+        "peripheral-contrast-deck"
       ]
     },
     {
@@ -3684,7 +3345,8 @@
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
-        "module-5-hardware-inspection"
+        "module-5-hardware-inspection",
+        "peripheral-contrast-deck"
       ]
     },
     {
@@ -3703,7 +3365,8 @@
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
-        "module-5-hardware-inspection"
+        "module-5-hardware-inspection",
+        "peripheral-contrast-deck"
       ]
     },
     {
@@ -4207,7 +3870,8 @@
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
-        "module-6-access-fall-protection-and-law"
+        "module-6-access-fall-protection-and-law",
+        "peripheral-contrast-deck"
       ]
     },
     {
@@ -4225,7 +3889,9 @@
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
-        "module-6-access-fall-protection-and-law"
+        "module-6-access-fall-protection-and-law",
+        "module-2-principles-and-ratings",
+        "peripheral-contrast-deck"
       ]
     },
     {
@@ -4243,7 +3909,8 @@
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
-        "module-6-access-fall-protection-and-law"
+        "module-6-access-fall-protection-and-law",
+        "peripheral-contrast-deck"
       ]
     },
     {
@@ -4261,7 +3928,8 @@
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
-        "module-6-access-fall-protection-and-law"
+        "module-6-access-fall-protection-and-law",
+        "peripheral-contrast-deck"
       ]
     },
     {
@@ -4423,7 +4091,8 @@
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
-        "module-5-hardware-inspection"
+        "module-5-hardware-inspection",
+        "module-2-principles-and-ratings"
       ]
     },
     {
@@ -4551,7 +4220,8 @@
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
-        "module-5-hardware-inspection"
+        "module-5-hardware-inspection",
+        "module-2-principles-and-ratings"
       ]
     },
     {
@@ -7314,104 +6984,6 @@
       "explanation": "PFAS stands for Personal Fall Arrest System."
     },
     {
-      "id": "mcq-037",
-      "domain": "P-B",
-      "topic": "Fall protection",
-      "question": "What is the purpose of E1.39?",
-      "options": [
-        "PFAS on permanent building structures and catwalks",
-        "Fall protection for construction work",
-        "PFAS on portable structures in entertainment",
-        "Rope access on portable structures"
-      ],
-      "answerIndex": 2,
-      "explanation": "ANSI E1.39 covers Selection and Use of PFAS on Portable Structures Used in the Entertainment Industry."
-    },
-    {
-      "id": "mcq-038",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What is the purpose of B30.9?",
-      "options": [
-        "Overhead Underhung Hoists",
-        "Slings",
-        "Hooks",
-        "Ropes"
-      ],
-      "answerIndex": 1,
-      "explanation": "ASME B30.9 covers Slings."
-    },
-    {
-      "id": "mcq-039",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What is the purpose of B30.10?",
-      "options": [
-        "Hooks",
-        "Slings",
-        "Ropes",
-        "Rigging Hardware"
-      ],
-      "answerIndex": 0,
-      "explanation": "ASME B30.10 covers Hooks."
-    },
-    {
-      "id": "mcq-040",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What is the purpose of B30.26?",
-      "options": [
-        "Slings",
-        "Hooks",
-        "Rigging Hardware",
-        "Ropes"
-      ],
-      "answerIndex": 2,
-      "explanation": "ASME B30.26 covers Rigging Hardware."
-    },
-    {
-      "id": "mcq-041",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What is the purpose of B30.16?",
-      "options": [
-        "Overhead and Gantry Cranes",
-        "Overhead Underhung and Stationary Hoists",
-        "Overhead and Gantry Cranes (Top Running Bridge)",
-        "Monorails and Underhung Cranes"
-      ],
-      "answerIndex": 1,
-      "explanation": "ASME B30.16 covers Overhead Underhung and Stationary Hoists."
-    },
-    {
-      "id": "mcq-042",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What is the purpose of B30.21?",
-      "options": [
-        "Lever Hoists",
-        "Slings",
-        "Ropes",
-        "Overhead Hoists"
-      ],
-      "answerIndex": 0,
-      "explanation": "ASME B30.21 covers Lever Hoists."
-    },
-    {
-      "id": "mcq-043",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What is the purpose of B30.30?",
-      "options": [
-        "Hooks",
-        "Slings",
-        "Overhead Hoists",
-        "Ropes"
-      ],
-      "answerIndex": 3,
-      "explanation": "ASME B30.30 covers Ropes."
-    },
-    {
       "id": "mcq-044",
       "domain": "P-B",
       "topic": "Fall protection",
@@ -7438,202 +7010,6 @@
       ],
       "answerIndex": 1,
       "explanation": "ANSI E1.39 requires minimum anchorage strength of 22.2 kN (5,000 lb) per person unless certified by a qualified person."
-    },
-    {
-      "id": "mcq-046",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What is the purpose of E1.8?",
-      "options": [
-        "Loudspeaker Enclosures Intended for Overhead Suspension",
-        "Overhead Mounting of Luminaires and Portable Devices",
-        "Temporary Structures for Outdoor Entertainment Events",
-        "Design, Manufacture and Use of Aluminum Trusses and Towers"
-      ],
-      "answerIndex": 0,
-      "explanation": "ANSI E1.8 covers Loudspeaker Enclosures Intended for Overhead Suspension."
-    },
-    {
-      "id": "mcq-047",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What is the purpose of E1.21?",
-      "options": [
-        "Requirements for Temporary Display System Structures",
-        "Safety Requirements for Special Event Structures Used Indoors",
-        "Safety Requirements for Special Event Structures Used for Outdoor Entertainment",
-        "Temporary Structures Used for Technical Production of Outdoor Entertainment Events"
-      ],
-      "answerIndex": 3,
-      "explanation": "ANSI E1.21 covers Temporary Structures Used for Technical Production of Outdoor Entertainment Events."
-    },
-    {
-      "id": "mcq-048",
-      "domain": "P-B",
-      "topic": "Fall protection",
-      "question": "What is the purpose of E1.1?",
-      "options": [
-        "Loudspeaker Enclosures",
-        "Rigging Hardware",
-        "Wire Rope Ladders",
-        "Aluminum Trusses and Towers"
-      ],
-      "answerIndex": 2,
-      "explanation": "ANSI E1.1 covers Construction and Use of Wire Rope Ladders."
-    },
-    {
-      "id": "mcq-049",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What is the purpose of E1.2?",
-      "options": [
-        "Loudspeaker Enclosures",
-        "Aluminum Trusses and Towers",
-        "Wire Rope Ladders",
-        "Temporary Structures"
-      ],
-      "answerIndex": 1,
-      "explanation": "ANSI E1.2 covers Design, Manufacture and Use of Aluminum Trusses and Towers."
-    },
-    {
-      "id": "mcq-050",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What is the purpose of E1.6-1?",
-      "options": [
-        "Aluminum Trusses",
-        "Temporary Structures",
-        "Wire Rope Ladders",
-        "Powered Hoist Systems"
-      ],
-      "answerIndex": 3,
-      "explanation": "ANSI E1.6-1 covers Powered Hoist Systems."
-    },
-    {
-      "id": "mcq-051",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What is the purpose of E1.6-2?",
-      "options": [
-        "Selection and Use of Serially Manufactured Chain Hoists",
-        "Selection and Use of Portable Electric Chain Hoist Controls",
-        "Design, Inspection and Maintenance of Electric Chain Hoists",
-        "Design, Inspection and Maintenance of Hand Chain Hoists"
-      ],
-      "answerIndex": 2,
-      "explanation": "ANSI E1.6-2 covers Design, Inspection and Maintenance of Electric Chain Hoists for the Entertainment Industry."
-    },
-    {
-      "id": "mcq-052",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What is the purpose of E1.6-3?",
-      "options": [
-        "Design, Inspection and Maintenance of Electric Chain Hoists",
-        "Selection and Use of Serially Manufactured Chain Hoists",
-        "Design, Manufacture and Use of Aluminum Trusses and Towers",
-        "Selection and Use of Portable Chain Hoist Control Systems"
-      ],
-      "answerIndex": 1,
-      "explanation": "ANSI E1.6-3 covers Selection and Use of Serially Manufactured Chain Hoists in the Entertainment Industry."
-    },
-    {
-      "id": "mcq-053",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What is the purpose of E1.67?",
-      "options": [
-        "Hand and Lever-Operated Chain Hoists",
-        "Powered Hoist Systems for Entertainment",
-        "Manually Operated Hoist Rigging Systems",
-        "Serially Manufactured Electric Chain Hoists"
-      ],
-      "answerIndex": 0,
-      "explanation": "ANSI E1.67 covers Hand and Lever-Operated Chain Hoists in the Entertainment Industry."
-    },
-    {
-      "id": "mcq-054",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What is the purpose of E1.4-3?",
-      "options": [
-        "Statically Suspended Rigging Systems",
-        "Manual Counterweight Rigging Systems",
-        "Hand and Lever-Operated Chain Hoists",
-        "Manually Operated Hoist Rigging Systems"
-      ],
-      "answerIndex": 3,
-      "explanation": "ANSI E1.4-3 covers Manually Operated Hoist Rigging Systems."
-    },
-    {
-      "id": "mcq-055",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What is the purpose of E1.4-2?",
-      "options": [
-        "Manual Counterweight Rigging Systems",
-        "Manually Operated Hoist Rigging Systems",
-        "Statically Suspended Rigging Systems",
-        "Temporary Display System Structures"
-      ],
-      "answerIndex": 2,
-      "explanation": "ANSI E1.4-2 covers Statically Suspended Rigging Systems."
-    },
-    {
-      "id": "mcq-056",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What is the purpose of E1.4-1?",
-      "options": [
-        "Statically Suspended Rigging Systems",
-        "Manual Counterweight Rigging Systems",
-        "Manually Operated Hoist Rigging Systems",
-        "Hand and Lever-Operated Chain Hoists"
-      ],
-      "answerIndex": 1,
-      "explanation": "ANSI E1.4-1 covers Manual Counterweight Rigging Systems."
-    },
-    {
-      "id": "mcq-057",
-      "domain": "P-B",
-      "topic": "Fall protection",
-      "question": "What is the purpose of E1.47?",
-      "options": [
-        "Recommended Guidelines for Entertainment Rigging System Inspections",
-        "Recommended Practices for the Assembly and Use of Boom and Base Assemblies",
-        "Temporary Structures Used for Outdoor Entertainment Events",
-        "Requirements for Rigging Support Points in Venues"
-      ],
-      "answerIndex": 0,
-      "explanation": "ANSI E1.47 covers Recommended Guidelines for Entertainment Rigging System Inspections."
-    },
-    {
-      "id": "mcq-058",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What is the purpose of E1.56?",
-      "options": [
-        "Fire Safety Curtains",
-        "Wire Rope Ladders",
-        "Temporary Structures",
-        "Rigging Support Points"
-      ],
-      "answerIndex": 3,
-      "explanation": "ANSI E1.56 covers Entertainment Technology - Rigging Support Points."
-    },
-    {
-      "id": "mcq-059",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What is the purpose of E1.43?",
-      "options": [
-        "Entertainment Lifts",
-        "Fire Safety Curtains",
-        "Performer Flying Systems",
-        "Wire Rope Ladders"
-      ],
-      "answerIndex": 2,
-      "explanation": "ANSI E1.43 covers Entertainment Technology - Performer Flying Systems."
     },
     {
       "id": "mcq-060",
@@ -7804,62 +7180,6 @@
       "explanation": "ETCP Arena electrical verification is limited to voltage, phasing, connections, and system capacity. DMX programming is not included."
     },
     {
-      "id": "mcq-074",
-      "domain": "I-A",
-      "topic": "NEC articles",
-      "question": "Which NEC article covers theaters, audience areas, and performance areas?",
-      "options": [
-        "Article 590",
-        "Article 520",
-        "Article 525",
-        "Article 530"
-      ],
-      "answerIndex": 1,
-      "explanation": "NEC Article 520 covers theaters, audience areas, and performance areas."
-    },
-    {
-      "id": "mcq-075",
-      "domain": "I-A",
-      "topic": "NEC articles",
-      "question": "Which NEC article covers carnivals, circuses, and fairs?",
-      "options": [
-        "Article 525",
-        "Article 520",
-        "Article 530",
-        "Article 590"
-      ],
-      "answerIndex": 0,
-      "explanation": "NEC Article 525 covers carnivals, circuses, fairs, and similar events."
-    },
-    {
-      "id": "mcq-076",
-      "domain": "I-A",
-      "topic": "NEC articles",
-      "question": "Which NEC article covers temporary installations?",
-      "options": [
-        "Article 520",
-        "Article 525",
-        "Article 530",
-        "Article 590"
-      ],
-      "answerIndex": 3,
-      "explanation": "NEC Article 590 covers temporary installations."
-    },
-    {
-      "id": "mcq-077",
-      "domain": "I-A",
-      "topic": "NEC articles",
-      "question": "Which NEC article covers motion picture and television studios?",
-      "options": [
-        "Article 525",
-        "Article 590",
-        "Article 530",
-        "Article 520"
-      ],
-      "answerIndex": 2,
-      "explanation": "NEC Article 530 covers motion picture and television studios."
-    },
-    {
       "id": "mcq-078",
       "domain": "P-C",
       "topic": "Drawing and schedules",
@@ -7970,76 +7290,6 @@
       ],
       "answerIndex": 1,
       "explanation": "E1.6-2 requires periodic inspection records to be retained for a minimum of 36 months."
-    },
-    {
-      "id": "mcq-090",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What does ASTM A413 cover?",
-      "options": [
-        "Alloy Steel Chain",
-        "Wire Rope",
-        "Synthetic Slings",
-        "Carbon Steel Chain"
-      ],
-      "answerIndex": 3,
-      "explanation": "ASTM A413 covers Carbon Steel Chain - NOT for overhead lifting."
-    },
-    {
-      "id": "mcq-091",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What does ASTM A391 cover?",
-      "options": [
-        "Grade 100 Alloy Steel Chain",
-        "Carbon Steel Chain",
-        "Grade 80 Alloy Steel Chain",
-        "Carbon Steel Wire Ropes"
-      ],
-      "answerIndex": 2,
-      "explanation": "ASTM A391 covers Grade 80 Alloy Steel Chain - rated for overhead lifting."
-    },
-    {
-      "id": "mcq-092",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What does ASTM A931 cover?",
-      "options": [
-        "Carbon Steel Wire Ropes for General Purposes",
-        "Tension Testing of Wire Ropes and Strand",
-        "Grade 80 Alloy Steel Chain Slings",
-        "Grade 100 Alloy Steel Chain"
-      ],
-      "answerIndex": 1,
-      "explanation": "ASTM A931 covers Tension Testing of Wire Ropes and Strand."
-    },
-    {
-      "id": "mcq-093",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What does ASTM A1023 cover?",
-      "options": [
-        "Carbon Steel Wire Ropes for General Purposes",
-        "Tension Testing of Wire Ropes and Strand",
-        "Grade 80 and Grade 100 Alloy Steel Chain Slings",
-        "Grade 100 Alloy Steel Chain"
-      ],
-      "answerIndex": 0,
-      "explanation": "ASTM A1023 covers Standard Specification for Carbon Steel Wire Ropes for General Purposes."
-    },
-    {
-      "id": "mcq-096",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "What does ASME BTH-1 cover?",
-      "options": [
-        "Below-the-Hook Lifting Devices (operation)",
-        "Design of Below-the-Hook Lifting Devices",
-        "Overhead Underhung and Stationary Hoists",
-        "Personnel Lifting Systems"
-      ],
-      "answerIndex": 1,
-      "explanation": "ASME BTH-1 covers Design of Below-the-Hook Lifting Devices."
     },
     {
       "id": "mcq-097",
@@ -8222,76 +7472,6 @@
       ],
       "answerIndex": 2,
       "explanation": "NFPA 79 limits control circuit voltages to 120 VAC or 250 VDC."
-    },
-    {
-      "id": "mcq-115",
-      "domain": "M-B",
-      "topic": "Chain hoists",
-      "question": "What is E1.6-4?",
-      "options": [
-        "Selection and Use of Portable Fixed Speed Electric Chain Hoist Control Systems in the Entertainment Industry",
-        "Design, Inspection and Maintenance of Portable Fixed Speed Electric Chain Hoist Control Systems",
-        "Design, Inspection and Maintenance of Electric Chain Hoists for Entertainment",
-        "Selection and Use of Serially Manufactured Chain Hoists in Entertainment"
-      ],
-      "answerIndex": 1,
-      "explanation": "ANSI E1.6-4 covers Design, Inspection and Maintenance of Portable Fixed Speed Electric Chain Hoist Control Systems."
-    },
-    {
-      "id": "mcq-116",
-      "domain": "M-B",
-      "topic": "Chain hoists",
-      "question": "What is E1.6-5?",
-      "options": [
-        "Selection and Use of Portable Fixed Speed Electric Chain Hoist Control Systems",
-        "Design, Inspection and Maintenance of Portable Fixed Speed Electric Chain Hoist Control Systems",
-        "Selection and Use of Serially Manufactured Chain Hoists",
-        "Design, Inspection and Maintenance of Electric Chain Hoists"
-      ],
-      "answerIndex": 0,
-      "explanation": "ANSI E1.6-5 covers Selection and Use of Portable Fixed Speed Electric Chain Hoist Control Systems."
-    },
-    {
-      "id": "mcq-127",
-      "domain": "M-B",
-      "topic": "Wire rope",
-      "question": "What is B30.20?",
-      "options": [
-        "Below-the-Hook Lifting Devices",
-        "Overhead Underhung and Stationary Hoists",
-        "Rigging Hardware",
-        "Lever Hoists"
-      ],
-      "answerIndex": 0,
-      "explanation": "ASME B30.20 covers Below-the-Hook Lifting Devices."
-    },
-    {
-      "id": "mcq-128",
-      "domain": "M-B",
-      "topic": "Wire rope",
-      "question": "What is B30.7?",
-      "options": [
-        "Ropes",
-        "Hooks",
-        "Slings",
-        "Winches"
-      ],
-      "answerIndex": 3,
-      "explanation": "ASME B30.7 covers Winches."
-    },
-    {
-      "id": "mcq-132",
-      "domain": "M-B",
-      "topic": "Rigging materials",
-      "question": "What is ASTM A973?",
-      "options": [
-        "Carbon Steel Chain",
-        "Wire Rope",
-        "Grade 100 Alloy Steel Chain",
-        "Grade 80 Alloy Steel Chain"
-      ],
-      "answerIndex": 2,
-      "explanation": "ASTM A973 covers Grade 100 Alloy Steel Chain - rated for overhead lifting."
     },
     {
       "id": "mcq-133",
@@ -8924,48 +8104,6 @@
       "explanation": "ETCP sequence: float, inspect, assign crew, establish zone, bump check."
     },
     {
-      "id": "mcq-184",
-      "domain": "M-A",
-      "topic": "Fall protection",
-      "question": "Which standard covers fall protection from theatrical stages?",
-      "options": [
-        "1910.140",
-        "E1.46",
-        "E1.39",
-        "Z359"
-      ],
-      "answerIndex": 1,
-      "explanation": "ANSI E1.46 covers Standard for the Prevention of Falls from Theatrical Stages and Raised Performance Platforms (audience side)."
-    },
-    {
-      "id": "mcq-185",
-      "domain": "M-A",
-      "topic": "Fall protection",
-      "question": "Which standard covers wire rope ladders?",
-      "options": [
-        "E1.1",
-        "E1.46",
-        "E1.39",
-        "Z359"
-      ],
-      "answerIndex": 0,
-      "explanation": "ANSI E1.1 covers Construction and Use of Wire Rope Ladders."
-    },
-    {
-      "id": "mcq-186",
-      "domain": "M-A",
-      "topic": "PPE",
-      "question": "Which OSHA standard covers PPE requirements?",
-      "options": [
-        "1910.147",
-        "1926.251",
-        "1910.184",
-        "1910.132"
-      ],
-      "answerIndex": 3,
-      "explanation": "OSHA 1910.132 covers general PPE requirements including hazard assessment."
-    },
-    {
       "id": "mcq-187",
       "domain": "M-B",
       "topic": "Chain hoists",
@@ -9078,20 +8216,6 @@
       "explanation": "E1.43 covers statically hung, manually driven, mechanized, and automated performer flying systems; excludes flying the general public."
     },
     {
-      "id": "mcq-196",
-      "domain": "P-B",
-      "topic": "Fire safety",
-      "question": "What does E1.22 cover?",
-      "options": [
-        "Fire Safety Curtain Systems",
-        "Powered Curtain Machines",
-        "Requirements for Temporary Display System Structures",
-        "Selection and Use of Fire Retardant Stage Drapery"
-      ],
-      "answerIndex": 0,
-      "explanation": "ANSI E1.22 covers Fire Safety Curtain Systems."
-    },
-    {
       "id": "mcq-197",
       "domain": "P-B",
       "topic": "Fire safety",
@@ -9118,20 +8242,6 @@
       ],
       "answerIndex": 2,
       "explanation": "E1.22 requires periodic user testing at least once every 30 performances but not less than once every 3 months."
-    },
-    {
-      "id": "mcq-199",
-      "domain": "P-B",
-      "topic": "Displays",
-      "question": "What does E1.50-1 cover?",
-      "options": [
-        "Performer Flying Systems",
-        "Requirements for Temporary Display System Structures",
-        "Construction and Use of Wire Rope Ladders",
-        "Safety Requirements for Special Event Structures"
-      ],
-      "answerIndex": 1,
-      "explanation": "ANSI E1.50-1 covers Requirements for Temporary Display System Structures."
     },
     {
       "id": "mcq-200",
@@ -9566,20 +8676,6 @@
       ],
       "answerIndex": 3,
       "explanation": "Mismatched pinouts can reverse phase, causing wrong-direction motor output, shorts, or open circuits."
-    },
-    {
-      "id": "mcx-1033",
-      "domain": "I-A",
-      "topic": "NEC articles",
-      "question": "Which NEC article governs wiring in theatres and performance areas?",
-      "options": [
-        "Article 555",
-        "Article 690",
-        "Article 520",
-        "Article 515"
-      ],
-      "answerIndex": 2,
-      "explanation": "NEC Article 520 covers Theaters, Audience Areas of Motion Picture and Television Studios, Performance Areas, and Similar Locations."
     },
     {
       "id": "mcx-1036",

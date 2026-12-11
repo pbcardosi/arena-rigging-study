@@ -122,8 +122,9 @@ if (dropped) {
 }
 
 // Layer the app-side question-bank corrections (duplicates, distractors, new math items).
-import { applyMcqFixes, loadMcqFixes } from "./mcq-fixes.mjs";
+import { applyFlashcardFixes, applyMcqFixes, loadMcqFixes } from "./mcq-fixes.mjs";
 {
+  payload.flashcards = applyFlashcardFixes(payload.flashcards, loadMcqFixes());
   const { mcq, problems } = applyMcqFixes(payload.mcq, loadMcqFixes());
   if (problems.length) {
     console.error("FAIL: mcq fixes\n  " + problems.join("\n  "));

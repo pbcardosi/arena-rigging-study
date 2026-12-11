@@ -5,7 +5,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { applyMcqFixes, loadMcqFixes } from "./mcq-fixes.mjs";
+import { applyFlashcardFixes, applyMcqFixes, loadMcqFixes } from "./mcq-fixes.mjs";
 
 const appDir = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dataJs = join(appDir, "data.js");
@@ -17,6 +17,8 @@ const header = src.slice(0, start);
 const json = src.slice(start + marker.length).trim().replace(/;$/, "");
 const payload = JSON.parse(json);
 
+const cardsBefore = payload.flashcards.length;
+payload.flashcards = applyFlashcardFixes(payload.flashcards, loadMcqFixes());
 const before = payload.mcq.length;
 const { mcq, problems } = applyMcqFixes(payload.mcq, loadMcqFixes(), { rotateAdded: true });
 if (problems.length) {
@@ -27,4 +29,4 @@ payload.mcq = mcq;
 
 writeFileSync(dataJs, `${header}${marker}${JSON.stringify(payload)};\n`);
 writeFileSync(join(appDir, "data", "standards.json"), JSON.stringify(payload, null, 2) + "\n");
-console.log(`mcq fixes: ${before} -> ${mcq.length} questions; wrote data.js and data/standards.json`);
+console.log(`fixes: ${before} -> ${mcq.length} questions, ${cardsBefore} -> ${payload.flashcards.length} flashcards; wrote data.js and data/standards.json`);

@@ -1,19 +1,51 @@
 {
  "_note": "Question-bank corrections applied on top of the upstream MCQ data by scripts/mcq-fixes.mjs (build) and scripts/apply-mcq-fixes.mjs (patch existing data.js). Added 2026-12-11.",
  "drop": [
+  "mcq-037",
+  "mcq-038",
+  "mcq-039",
+  "mcq-040",
+  "mcq-041",
+  "mcq-042",
+  "mcq-043",
+  "mcq-046",
+  "mcq-047",
+  "mcq-048",
+  "mcq-049",
+  "mcq-050",
+  "mcq-051",
+  "mcq-052",
+  "mcq-053",
+  "mcq-054",
+  "mcq-055",
+  "mcq-056",
+  "mcq-057",
+  "mcq-058",
+  "mcq-059",
   "mcq-065",
   "mcq-066",
+  "mcq-074",
+  "mcq-075",
+  "mcq-076",
+  "mcq-077",
   "mcq-083",
   "mcq-084",
   "mcq-085",
   "mcq-086",
+  "mcq-090",
+  "mcq-091",
+  "mcq-092",
+  "mcq-093",
   "mcq-094",
   "mcq-095",
+  "mcq-096",
   "mcq-098",
   "mcq-111",
   "mcq-112",
   "mcq-113",
   "mcq-114",
+  "mcq-115",
+  "mcq-116",
   "mcq-117",
   "mcq-118",
   "mcq-119",
@@ -24,18 +56,27 @@
   "mcq-124",
   "mcq-125",
   "mcq-126",
+  "mcq-127",
+  "mcq-128",
   "mcq-129",
   "mcq-130",
   "mcq-131",
+  "mcq-132",
   "mcq-134",
   "mcq-154",
   "mcq-156",
   "mcq-158",
   "mcq-162",
   "mcq-174",
+  "mcq-184",
+  "mcq-185",
+  "mcq-186",
   "mcq-194",
+  "mcq-196",
+  "mcq-199",
   "mcx-1001",
   "mcx-1015",
+  "mcx-1033",
   "mcx-1034",
   "mcx-1035"
  ],
@@ -78,70 +119,10 @@
    "8.0 kN (1,800 lb)",
    "2.0 kN (450 lb)"
   ],
-  "mcq-037": [
-   "PFAS on permanent building structures",
-   "Fall protection for construction work",
-   "Rope access on portable structures"
-  ],
-  "mcq-040": [
-   "Slings",
-   "Hooks",
-   "Ropes"
-  ],
-  "mcq-041": [
-   "Overhead and Gantry Cranes",
-   "Below-the-Hook Lifting Devices",
-   "Monorails and Underhung Cranes"
-  ],
   "mcq-044": [
    "1.5 m (59 in)",
    "3.0 m (118 in)",
    "0.6 m (24 in)"
-  ],
-  "mcq-046": [
-   "Overhead Mounting of Luminaires and Portable Devices",
-   "Temporary Structures for Outdoor Entertainment Events",
-   "Design, Manufacture and Use of Aluminum Trusses and Towers"
-  ],
-  "mcq-047": [
-   "Requirements for Temporary Display System Structures",
-   "Safety Requirements for Special Event Structures Used Indoors",
-   "Design, Manufacture and Use of Aluminum Trusses and Towers for Events"
-  ],
-  "mcq-051": [
-   "Selection and Use of Serially Manufactured Chain Hoists",
-   "Selection and Use of Portable Electric Chain Hoist Controls",
-   "Design, Inspection and Maintenance of Hand Chain Hoists"
-  ],
-  "mcq-052": [
-   "Design, Inspection and Maintenance of Electric Chain Hoists",
-   "Design, Manufacture and Use of Aluminum Trusses and Towers",
-   "Selection and Use of Portable Chain Hoist Control Systems"
-  ],
-  "mcq-053": [
-   "Powered Hoist Systems for Entertainment",
-   "Manually Operated Hoist Rigging Systems",
-   "Serially Manufactured Electric Chain Hoists"
-  ],
-  "mcq-054": [
-   "Statically Suspended Rigging Systems",
-   "Manual Counterweight Rigging Systems",
-   "Hand and Lever-Operated Chain Hoists"
-  ],
-  "mcq-055": [
-   "Manual Counterweight Rigging Systems",
-   "Manually Operated Hoist Rigging Systems",
-   "Temporary Display System Structures"
-  ],
-  "mcq-056": [
-   "Statically Suspended Rigging Systems",
-   "Manually Operated Hoist Rigging Systems",
-   "Hand and Lever-Operated Chain Hoists"
-  ],
-  "mcq-057": [
-   "Design, Manufacture and Use of Aluminum Trusses and Towers",
-   "Temporary Structures Used for Outdoor Entertainment Events",
-   "Requirements for Rigging Support Points in Venues"
   ],
   "mcq-069": [
    "Confirm the hoist motor reaches full speed",
@@ -182,26 +163,6 @@
    "Monthly by a competent person; annual by the manufacturer",
    "Every five years by a qualified person; no pre-use check",
    "Annual by a competent person; frequent checks optional"
-  ],
-  "mcq-091": [
-   "Grade 100 Alloy Steel Chain",
-   "Carbon Steel Chain",
-   "Carbon Steel Wire Ropes"
-  ],
-  "mcq-092": [
-   "Carbon Steel Wire Ropes for General Purposes",
-   "Grade 80 Alloy Steel Chain Slings",
-   "Grade 100 Alloy Steel Chain"
-  ],
-  "mcq-093": [
-   "Tension Testing of Wire Ropes and Strand",
-   "Grade 80 and Grade 100 Alloy Steel Chain Slings",
-   "Grade 100 Alloy Steel Chain"
-  ],
-  "mcq-096": [
-   "Below-the-Hook Lifting Devices (operation)",
-   "Overhead Underhung and Stationary Hoists",
-   "Personnel Lifting Systems"
   ],
   "mcq-100": [
    "0.6 m (24 in)",
@@ -257,21 +218,6 @@
    "480 volts AC for control circuits",
    "240 volts AC for control circuits",
    "24 volts DC for all control circuits"
-  ],
-  "mcq-115": [
-   "Selection and Use of Portable Fixed Speed Electric Chain Hoist Control Systems",
-   "Design, Inspection and Maintenance of Electric Chain Hoists for Entertainment",
-   "Selection and Use of Serially Manufactured Chain Hoists in Entertainment"
-  ],
-  "mcq-116": [
-   "Design, Inspection and Maintenance of Portable Fixed Speed Electric Chain Hoist Control Systems",
-   "Selection and Use of Serially Manufactured Chain Hoists",
-   "Design, Inspection and Maintenance of Electric Chain Hoists"
-  ],
-  "mcq-127": [
-   "Overhead Underhung and Stationary Hoists",
-   "Rigging Hardware",
-   "Lever Hoists"
   ],
   "mcq-135": [
    "The production manager's approved hanging plot",
@@ -433,11 +379,6 @@
    "Automated performer flying systems only; manual are excluded",
    "Statically hung performer systems only; mechanized excluded"
   ],
-  "mcq-196": [
-   "Powered Curtain Machines",
-   "Requirements for Temporary Display System Structures",
-   "Selection and Use of Fire Retardant Stage Drapery"
-  ],
   "mcq-197": [
    "25-50 mm/sec (1-2 in/sec)",
    "1,000-1,500 mm/sec (39-59 in/sec)",
@@ -447,11 +388,6 @@
    "At least weekly, regardless of performances",
    "At least annually, by the curtain manufacturer",
    "Once every 100 performances or every 12 months"
-  ],
-  "mcq-199": [
-   "Performer Flying Systems",
-   "Construction and Use of Wire Rope Ladders",
-   "Safety Requirements for Special Event Structures"
   ],
   "mcq-200": [
    "Not less than 8 based on ultimate strength or 3 based on yield",
@@ -2058,22 +1994,6 @@
   }
  ],
  "lengthen": {
-  "mcq-037": [
-   "PFAS on permanent building structures",
-   "PFAS on permanent building structures and catwalks"
-  ],
-  "mcq-041": [
-   "Below-the-Hook Lifting Devices",
-   "Overhead and Gantry Cranes (Top Running Bridge)"
-  ],
-  "mcq-047": [
-   "Design, Manufacture and Use of Aluminum Trusses and Towers for Events",
-   "Safety Requirements for Special Event Structures Used for Outdoor Entertainment"
-  ],
-  "mcq-057": [
-   "Design, Manufacture and Use of Aluminum Trusses and Towers",
-   "Recommended Practices for the Assembly and Use of Boom and Base Assemblies"
-  ],
   "mcq-078": [
    "Drawing number, scale, and the client's approval stamp",
    "Event, venue, scale, drawing number, client approval stamp, hoist inventory, crew list, and the date of the advance"
@@ -2101,10 +2021,6 @@
   "mcq-106": [
    "Datum is optional; dimensions may be from any wall",
    "Datum is optional; dimensions may be taken from any wall, column, or seat row"
-  ],
-  "mcq-115": [
-   "Selection and Use of Portable Fixed Speed Electric Chain Hoist Control Systems",
-   "Selection and Use of Portable Fixed Speed Electric Chain Hoist Control Systems in the Entertainment Industry"
   ],
   "mcq-135": [
    "Manufacturer catalog ratings for the hoists only",
@@ -2873,6 +2789,107 @@
   "mcx-5035": [
    "A single deflection value that applies to all spans and loads",
    "A single maximum deflection value that applies to every span and load combination"
+  ]
+ },
+ "drop_flashcards": [
+  "card-ansi-es1-18",
+  "card-bsr-e1-70",
+  "card-bsr-e1-81",
+  "card-asme-b30-16",
+  "card-asme-b30-9",
+  "card-asme-b30-10",
+  "card-asme-b30-26",
+  "card-asme-b30-30",
+  "card-asme-bth-1",
+  "card-asme-hst-1",
+  "card-asme-hst-2",
+  "card-asme-hst-3",
+  "card-asme-hst-4",
+  "card-asme-hst-5",
+  "card-asme-hst-6",
+  "card-astm-a1023-a1023m",
+  "card-astm-a931",
+  "card-astm-a906-a952",
+  "card-fed-rr-w-410",
+  "card-fed-rr-c-271",
+  "card-osha-1926-subpart-m-1926-500-503",
+  "card-ibc-ch-31-asce-7-aisc-360-adm-by-reference",
+  "card-wrtb-manufacturer-manuals-catalogues-cmco-crosby-kito-crosby-hoist-o-m"
+ ],
+ "_note_title_recall": "2026-12-11: removed \"what does standard X cover\" recall items (owner request): generic per-standard flashcards and title-matching questions. The Library still lists every standard.",
+ "flashcard_add_modules": {
+  "card-e1-1-04": [
+   "module-2-principles-and-ratings"
+  ],
+  "card-e1-21-01": [
+   "module-2-principles-and-ratings"
+  ],
+  "card-e1-56-01": [
+   "module-2-principles-and-ratings"
+  ],
+  "card-e1-56-02": [
+   "module-2-principles-and-ratings"
+  ],
+  "card-sling-wll-01": [
+   "module-2-principles-and-ratings"
+  ],
+  "card-hook-shackle-care-02": [
+   "module-2-principles-and-ratings"
+  ],
+  "card-hook-shackle-care-03": [
+   "module-2-principles-and-ratings"
+  ],
+  "card-bridle-angles-01": [
+   "module-2-principles-and-ratings"
+  ],
+  "card-e1-43-02": [
+   "module-2-principles-and-ratings",
+   "peripheral-contrast-deck"
+  ],
+  "card-e1-67-05": [
+   "module-2-principles-and-ratings"
+  ],
+  "card-e1-2-04": [
+   "module-2-principles-and-ratings"
+  ],
+  "card-e1-4-1-04": [
+   "peripheral-contrast-deck"
+  ],
+  "card-e1-4-1-05": [
+   "peripheral-contrast-deck"
+  ],
+  "card-e1-4-1-06": [
+   "peripheral-contrast-deck"
+  ],
+  "card-e1-4-1-07": [
+   "peripheral-contrast-deck"
+  ],
+  "card-e1-4-1-08": [
+   "peripheral-contrast-deck"
+  ],
+  "card-e1-4-3-04": [
+   "peripheral-contrast-deck"
+  ],
+  "card-e1-4-3-05": [
+   "peripheral-contrast-deck"
+  ],
+  "card-e1-4-3-06": [
+   "peripheral-contrast-deck"
+  ],
+  "card-e1-4-3-07": [
+   "peripheral-contrast-deck"
+  ],
+  "card-e1-4-3-08": [
+   "peripheral-contrast-deck"
+  ],
+  "card-e1-43-01": [
+   "peripheral-contrast-deck"
+  ],
+  "card-e1-43-03": [
+   "peripheral-contrast-deck"
+  ],
+  "card-e1-43-04": [
+   "peripheral-contrast-deck"
   ]
  }
 }
