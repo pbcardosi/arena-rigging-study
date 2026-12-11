@@ -320,7 +320,7 @@ input[type="search"], select {
 }
 
 /* standards study track + grouped lessons */
-.lesson-group-head { margin: var(--space-3) 0 var(--space-2); font-size: 1.1rem; color: var(--muted); letter-spacing: 0.03em; }
+.lesson-group-head { grid-column: 1 / -1; margin: var(--space-3) 0 var(--space-2); font-size: 1.1rem; color: var(--muted); letter-spacing: 0.03em; }
 .strack-list { display: grid; gap: var(--space-2); }
 .track-row { display: grid; grid-template-columns: 1fr auto; gap: var(--space-2); align-items: center; background: var(--surface-soft); border: 1px solid var(--line); border-radius: var(--radius-small); padding: var(--space-2) 0.9rem; }
 .track-row h3 { margin: 0; font-size: 1rem; }
