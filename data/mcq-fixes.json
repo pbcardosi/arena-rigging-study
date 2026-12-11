@@ -95,7 +95,8 @@
   "mcx-2031",
   "mcq-030",
   "mcx-4710",
-  "mcx-4915"
+  "mcx-4915",
+  "mcx-4608"
  ],
  "domain": {
   "mcq-081": "P-C"
@@ -1142,11 +1143,6 @@
    "Back off the screw pin one turn so it can rotate freely",
    "Hand-tight is enough; tightening with a tool damages threads",
    "Replace the screw pin after every lift for traceability"
-  ],
-  "mcx-4608": [
-   "Use a round pin shackle so the slings can slide together",
-   "Collect slings directly on the hook without a shackle",
-   "Use any shackle, as long as it is side loaded evenly"
   ],
   "mcx-4701": [
    "About 3.6 t",
@@ -4969,7 +4965,6 @@
   "mcx-4604": "Source: the app's Charts page, Shackle Working Load Limits.",
   "mcx-4605": "Source: the app's Charts page, Shackle Working Load Limits.",
   "mcx-4607": "Source: the app's Charts page, Shackle Working Load Limits.",
-  "mcx-4608": "Source: the app's Charts page, Shackle Working Load Limits.",
   "mcx-4601": "Source: the app's Charts page, Quenched & Tempered Hook Ratings.",
   "mcx-4602": "Source: the app's Charts page, Quenched & Tempered Hook Ratings.",
   "mcx-4603": "Source: the app's Charts page, Quenched & Tempered Hook Ratings.",
