@@ -1548,7 +1548,9 @@ $("#lesson-flashcards").addEventListener("click", () => {
 
 /* ---------- init ---------- */
 $("[data-stat='standards']").textContent = String(data.standards.length);
-$("[data-stat='modules']").textContent = String(data.modules.filter((m) => m.number <= 6).length);
+$("[data-stat='lessons']").textContent = String(data.lessons.lessons.length);
+const statMcq = $("[data-stat='mcq']");
+if (statMcq) statMcq.textContent = String(data.mcq.length);
 const stampEl = $("#library-stamp");
 if (stampEl && data.metadata && data.metadata.library_check) {
   const c = data.metadata.library_check;
