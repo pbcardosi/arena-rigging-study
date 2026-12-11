@@ -13478,6 +13478,202 @@
       ],
       "answerIndex": 2,
       "explanation": "Bridle chart: 1/2\" two-leg at 60 degrees = 4.4 t, and the whole load passes through the collecting shackle. Shackle chart: 5/8\" carbon = 3-1/4 t, so the shackle limits the assembly to 3-1/4 t. (3.6 t is the 45 degree bridle value.) Source: the app's Charts page (bridle and shackle charts)."
+    },
+    {
+      "id": "mcd-001",
+      "domain": "P-C",
+      "topic": "Drawing and schedules",
+      "question": "The hanging plot calls for a 2,400 lb point, but the venue allows 2,000 lb per point on that beam. What is the right move?",
+      "options": [
+        "Hang it, since venue beam limits already include a safety factor",
+        "Add a steel safety to the point and proceed",
+        "Split the load across two points with a bridle, or get the venue or engineer of record to approve it",
+        "Use a 2-ton hoist so the point is rated for the load"
+      ],
+      "answerIndex": 2,
+      "explanation": "A venue's per-point limit is the limit; a bigger hoist or a safety does not change what the beam can carry. Reduce the load on that point (for example, bridle it to two points that are each within the limit) or get written approval from the venue or its engineer of record. Outline topic: ETCP Candidate Handbook, Arena outline 1.C.2."
+    },
+    {
+      "id": "mcd-002",
+      "domain": "P-C",
+      "topic": "Drawing and schedules",
+      "question": "A 1,600 lb load is bridled evenly to two beams that are each rated 1,000 lb. What vertical load does each beam receive?",
+      "options": [
+        "400 lb",
+        "800 lb",
+        "1,600 lb",
+        "1,000 lb"
+      ],
+      "answerIndex": 1,
+      "explanation": "An even bridle splits the vertical load: 1,600 lb / 2 = 800 lb per beam, within each 1,000 lb rating. (The bridle legs also pull sideways on the beams, so check that the venue rating covers the leg angle.) Outline topic: ETCP Candidate Handbook, Arena outline 1.C.2."
+    },
+    {
+      "id": "mcd-003",
+      "domain": "P-C",
+      "topic": "Drawing and schedules",
+      "question": "A plot point lands directly under an HVAC duct. What do you do?",
+      "options": [
+        "Offset the point with a bridle or other steel, then update the plot and recheck the loads",
+        "Drop the chain past the duct and let it rub",
+        "Hang the point from the duct's hanger rod",
+        "Leave it; ducts are designed for incidental contact"
+      ],
+      "answerIndex": 0,
+      "explanation": "Building obstructions are resolved on the plot: move or bridle the point to clear the obstruction, then update the drawing and recheck the loads, because moving a point changes the load distribution. Outline topic: ETCP Candidate Handbook, Arena outline 1.C.2."
+    },
+    {
+      "id": "mcd-004",
+      "domain": "P-C",
+      "topic": "Drawing and schedules",
+      "question": "A venue structural drawing labels a beam \"W14x30.\" What does that mean?",
+      "options": [
+        "A beam 14 ft long, weighing 30 lb",
+        "A 14 in wide flange, rated for 30 kips",
+        "A 14-gauge beam spanning 30 ft",
+        "A wide-flange beam about 14 in deep, weighing 30 lb per foot"
+      ],
+      "answerIndex": 3,
+      "explanation": "Steel shapes are labeled type, nominal depth in inches, and weight per foot. W14x30 is a wide-flange (W) shape about 14 in deep that weighs 30 lb per linear foot. The label does not give a rigging capacity. Outline topic: ETCP Candidate Handbook, Arena outline 1.C.3."
+    },
+    {
+      "id": "mcd-005",
+      "domain": "P-C",
+      "topic": "Drawing and schedules",
+      "question": "You know a beam's size from the venue's structural drawings. What does that tell you about how much you can hang from it?",
+      "options": [
+        "Any wide-flange beam can take one 1-ton point",
+        "Divide the beam's weight per foot by 2",
+        "Nothing by itself; get allowable rigging loads from the venue or its engineer of record",
+        "Use the steel-table capacity for that shape"
+      ],
+      "answerIndex": 2,
+      "explanation": "Allowable load depends on span, connections, existing loads, and how the building was designed, not just the shape. Rigging capacities come from the venue's published limits or its engineer of record. Outline topic: ETCP Candidate Handbook, Arena outline 1.C.3."
+    },
+    {
+      "id": "mcd-006",
+      "domain": "P-C",
+      "topic": "Drawing and schedules",
+      "question": "Steel is at 70 ft, the truss trims at 30 ft, and the motors hang at the steel. Ignoring hardware, about how much chain reaches from the motor down to the truss?",
+      "options": [
+        "100 ft",
+        "40 ft",
+        "30 ft",
+        "60 ft"
+      ],
+      "answerIndex": 1,
+      "explanation": "Chain needed is the drop from the hoist to the pickup: 70 ft - 30 ft = 40 ft (plus slings and hardware in real life). Check that the hoist's chain length covers the drop at the lowest position you need. Outline topic: ETCP Candidate Handbook, Arena outline 1.C.5."
+    },
+    {
+      "id": "mcd-007",
+      "domain": "P-C",
+      "topic": "Drawing and schedules",
+      "question": "A hanging plot point carries 3,200 lb. You have 1-ton and 2-ton chain hoists. Which do you use?",
+      "options": [
+        "A 2-ton hoist (4,000 lb)",
+        "A 1-ton hoist, since the load is static",
+        "Two 1-ton hoists side by side on the same point",
+        "A 1-ton hoist backed up by a steel safety"
+      ],
+      "answerIndex": 0,
+      "explanation": "A 1-ton hoist is rated 2,000 lb, less than 3,200 lb. A 2-ton hoist (4,000 lb) covers it. Two hoists on one point will not share the load evenly, and a safety does not add lifting capacity. Outline topic: ETCP Candidate Handbook, Arena outline 1.C.5."
+    },
+    {
+      "id": "mcd-008",
+      "domain": "P-C",
+      "topic": "Drawing and schedules",
+      "question": "When you make a hanging plot, what must each point show so the crew and venue can check it?",
+      "options": [
+        "The hoist serial number only",
+        "The crew member assigned to the point",
+        "Which truck the hoist travels in",
+        "Point ID, location from the datum, and the load on the point"
+      ],
+      "answerIndex": 3,
+      "explanation": "A usable hanging plot identifies each point, locates it from a reference (datum) so it can be marked on the floor, and gives the load so it can be checked against the building limits. Outline topic: ETCP Candidate Handbook, Arena outline 1.C.6."
+    },
+    {
+      "id": "mcd-009",
+      "domain": "P-C",
+      "topic": "Drawing and schedules",
+      "question": "Twelve chain hoists drawing 4.6 A each will run at the same time. What is the total running current?",
+      "options": [
+        "27.6 A",
+        "110.4 A",
+        "55.2 A",
+        "4.6 A"
+      ],
+      "answerIndex": 2,
+      "explanation": "Total running current = 12 x 4.6 A = 55.2 A. Compare it with the supply, and remember the supply also has to handle the startup (inrush) surge. Outline topic: ETCP Candidate Handbook, Arena outline 1.C.7."
+    },
+    {
+      "id": "mcd-010",
+      "domain": "P-C",
+      "topic": "Drawing and schedules",
+      "question": "Twelve hoists drawing 4.6 A each will run together on a 50 A three-phase feed. Is the feed adequate?",
+      "options": [
+        "No; 55.2 A running already exceeds 50 A, before counting startup surge",
+        "Yes; three-phase triples it to 150 A",
+        "Yes; only half the hoists will run at once",
+        "Yes; startup surge does not count"
+      ],
+      "answerIndex": 0,
+      "explanation": "12 x 4.6 A = 55.2 A per phase running, more than the 50 A feed. A three-phase rating is per phase, not tripled, and the supply must also cover startup surge, so you need a larger feed or must split the hoists across feeds. Outline topic: ETCP Candidate Handbook, Arena outline 1.C.7."
+    },
+    {
+      "id": "mcd-011",
+      "domain": "P-C",
+      "topic": "Drawing and schedules",
+      "question": "The truss as assembled does not match the stamped engineering drawing. What do you do?",
+      "options": [
+        "Fly it if it is under the truss load chart",
+        "The crew chief can approve the change",
+        "Add safeties and fly it",
+        "Stop; do not fly it until it matches or the engineer approves the change"
+      ],
+      "answerIndex": 3,
+      "explanation": "A stamped drawing is an engineer's approval of a specific configuration. If the assembly differs, the approval does not cover it: correct the assembly or get the engineer to review and approve the change. Outline topic: ETCP Candidate Handbook, Arena outline 1.C.8."
+    },
+    {
+      "id": "mcd-012",
+      "domain": "P-C",
+      "topic": "Drawing and schedules",
+      "question": "A truss chart allows 60 lb/ft spread evenly on a 30 ft span. Your fixtures total 1,500 lb, spread evenly. Is that within the chart?",
+      "options": [
+        "No; 1,500 x 30 = 45,000 lb exceeds the chart",
+        "Yes, but only if everything hangs at center",
+        "Yes; 1,500 / 30 = 50 lb/ft, under the 60 allowed",
+        "No; 1,500 lb is more than 60"
+      ],
+      "answerIndex": 2,
+      "explanation": "Convert the load to the chart's units: 1,500 lb / 30 ft = 50 lb/ft, under 60 lb/ft. Also check whether the chart's value already deducts the truss's own weight. (The chart numbers in this question are an example, not a real truss.) Outline topic: ETCP Candidate Handbook, Arena outline 1.C.9."
+    },
+    {
+      "id": "mcd-013",
+      "domain": "P-C",
+      "topic": "Drawing and schedules",
+      "question": "The same truss chart allows a single 900 lb point load at center span. You want to hang one 1,000 lb projector at midspan. Is it OK?",
+      "options": [
+        "Yes; center loads are always allowed",
+        "No; it exceeds the center point limit, even though the total is under the spread-load capacity",
+        "Yes; 1,000 lb is under the 1,800 lb spread-load total",
+        "Yes, if you add a safety to the projector"
+      ],
+      "answerIndex": 1,
+      "explanation": "A concentrated load bends a truss far more than the same weight spread out, so charts list a separate, lower center point load. 1,000 lb exceeds the 900 lb point limit. (Example chart numbers, not a real truss.) Outline topic: ETCP Candidate Handbook, Arena outline 1.C.9."
+    },
+    {
+      "id": "mcd-014",
+      "domain": "P-C",
+      "topic": "Drawing and schedules",
+      "question": "During layout, a marked point is 3 ft off from the plot and lands in an audience aisle. What do you do?",
+      "options": [
+        "Stop and resolve it with the production rigger and the plot before hanging",
+        "Shift it until it looks right",
+        "Hang it as marked",
+        "Fix it after the show"
+      ],
+      "answerIndex": 0,
+      "explanation": "A mismatch between the floor marks and the plot is a hazard to resolve before anything goes up: confirm the correct location with the production rigger and update the plot or marks. Outline topic: ETCP Candidate Handbook, Arena outline 1.C.1."
     }
   ],
   "formulas": {
