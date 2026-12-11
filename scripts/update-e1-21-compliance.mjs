@@ -29,7 +29,7 @@ const claims = [
   "anchors, ballast and guy wires shall be clearly marked and protected from traffic",
   "recorded at regular intervals",
   "electrically grounded",
-  "engineer the temporary structure to withstand the design wind loads as-is",
+  "engineering the temporary structure to withstand the design wind loads as-is",
   "dead load. the self-weight of the temporary structure",
   "effective wind surface area",
   "5 psf uniformly distributed",
