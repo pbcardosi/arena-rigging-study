@@ -407,3 +407,4 @@ input[type="search"], select {
 .quiz-trend-dot.low { fill: #c62828; }
 .quiz-domain-low span:last-child { color: #c62828; font-weight: 600; }
 .quiz-review-exp { margin: .25rem 0 0; font-size: .92em; opacity: .85; white-space: pre-line; }
+.mcq-exp { display: block; margin-top: .4rem; white-space: pre-line; }

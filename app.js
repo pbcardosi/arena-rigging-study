@@ -1147,8 +1147,8 @@ function checkMCQAnswer() {
   feedback.className = `mcq-feedback ${isCorrect ? "correct" : "incorrect"}`;
   const letter = (i) => String.fromCharCode(65 + i);
   feedback.innerHTML = isCorrect
-    ? `<strong>Correct:</strong> ${esc(letter(card.answerIndex))}. ${esc(card.options[card.answerIndex])} ${esc(card.explanation).split(';').slice(-1).join('') || ''}`
-    : `<strong>Incorrect:</strong> You selected ${esc(letter(selectedIndex))}. The correct answer is ${esc(letter(card.answerIndex))}. ${esc(card.explanation).split(';').slice(-1).join('') || ''}`;
+    ? `<strong>Correct:</strong> ${esc(letter(card.answerIndex))}. ${esc(card.options[card.answerIndex])}<span class="mcq-exp">${esc(card.explanation || "")}</span>`
+    : `<strong>Incorrect:</strong> You selected ${esc(letter(selectedIndex))}. The correct answer is ${esc(letter(card.answerIndex))}. ${esc(card.options[card.answerIndex])}<span class="mcq-exp">${esc(card.explanation || "")}</span>`;
 
   checkBtn.textContent = "Next";
   if (!isCorrect) captureMistake(card);
@@ -1404,8 +1404,9 @@ function renderQuizQuestion() {
     const ok = selIdx === q.answerIndex;
     fb.hidden = false;
     fb.className = "mcq-feedback " + (ok ? "correct" : "incorrect");
-    fb.innerHTML = ok ? "<strong>Correct.</strong>"
-      : "<strong>Incorrect.</strong> Correct: " + QUIZ_LABEL(q.answerIndex) + ". " + esc(q.options[q.answerIndex]);
+    fb.innerHTML = (ok ? "<strong>Correct.</strong>"
+      : "<strong>Incorrect.</strong> Correct: " + QUIZ_LABEL(q.answerIndex) + ". " + esc(q.options[q.answerIndex]))
+      + (q.explanation ? '<span class="mcq-exp">' + esc(q.explanation) + "</span>" : "");
     checkBtn.hidden = true;
   } else {
     fb.hidden = true;
