@@ -1313,7 +1313,7 @@ function renderLibrary() {
       <div class="meta-line">Domains: ${formatCard(s.domains_raw)}</div>
       <p>${formatCard(s.title)}</p>
       ${readableList(s.app_use)}
-      ${s.source_url ? `<p class="meta-line">Source: ${s.source_url.includes("tsp.esta.org/tsp/documents/published_docs")
+      ${s.source_url ? `<p class="meta-line">Source: ${s.source_url.includes("tsp.esta.org/tsp/documents")
         ? `<a href="${esc(s.source_url)}" target="_blank" rel="noreferrer">Official PDF — free download from ESTA TSP (EULA applies)</a>`
         : `<a href="${esc(s.source_url)}" target="_blank" rel="noreferrer">${esc(s.source_url)}</a>`}</p>` : ""}
     </article>`).join("") || `<p>No standards match these filters.</p>`;

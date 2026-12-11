@@ -423,7 +423,7 @@
         "module-5-hardware-inspection"
       ],
       "app_use": "Flown PA rated-point and labelling recognition cards; §5: enclosure min DF 10 vs ultimate as tested, suspension hardware min DF 5 vs ultimate, no fewer than two suspension points per overhead application, threaded fasteners resist loosening, corrosion resistant for moisture exposure; §7: destructive test to determine WLL, tested in each suspension orientation, four repeats per configuration/orientation, variation ≤10% from mean; §6: permanent product ID marking (manufacturer, location, product number, serial/batch, WLL, self-weight, suspension instructions, classification); all structural load path components traceable by serialization/batch/lot",
-      "source_url": "https://etcp.esta.org/certify/educational_rigger.html",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false
     },
     {
@@ -443,7 +443,7 @@
         "peripheral-contrast-deck"
       ],
       "app_use": "Boom-and-base overturning and ballast basics cards; scope: ground-supported variable/fixed-height lighting fixture suspension devices (excludes towers, lift structures, tripod stands, caster-based stands, non-ground-supported); outdoor use only if evaluated by qualified person; acceptable uses: single fixture ≤35% of assembly weight, multiple fixtures ≤50% of assembly weight evenly distributed; design factor ≥2.5 (stress-to-failure); stability: 5-degree slope test, horizontal force test (tip min 10° off vertical without damage); supplementary stabilizing: base fastening, supplementary base weights, guy wires (≥3 unless qualified person approves fewer); inspection: competent person performs periodic inspections (as recommended by manufacturer or as determined by competent person); removal from use: fails to meet requirements, unsuitable, requires repair, repaired component fails requirements, poses unacceptable risk; labeling: ANSI Z535.3/Z535.4, weight label if component self-weight represents lifting hazard, permanently affixed label on bases and vertical members instructing to read safety documentation",
-      "source_url": "https://etcp.esta.org/certify/educational_rigger.html",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false
     },
     {
@@ -466,7 +466,7 @@
         "module-5-hardware-inspection"
       ],
       "app_use": "Outdoor roof/tower wind, payload, and lock-off scenario cards; scope: ground-supported temporary structures for outdoor technical production (excludes public-access tents/food vendor tents, modular floor staging independent of structures); reference standards: IBC 2024, ASCE 7-22, E1.2, ES1.7, ES1.19, ADM2020, AISC 360; design: min DF 1.5 against overturning/sliding, impact factor 1.25 for active hoisting, superimposed live load 5 psf (300 lbs min) on roof/overhead, snow/ice per ASCE 7/IBC; wind: 0.65 velocity pressure reduction for ≤180 day duration, min 40 mph 3-second gust for wind-effect mitigation; stability: ballast min DF 1.5 against uplift/slippage, guy-wire/cross-bracing WLL ≥ design loads; ground: presumptive soil bearing per IBC 3103.6.2/Table 1806.2; manufacturing: welders per AWS B2.1, components traceable by serialization/batch/lot; inspection: detailed hands-on by qualified person at purchase and at least annually (records kept until removal from service), visual by competent person before each use, qualified person after incident; repair/removal: failed/suspected damaged → removed from service and marked, qualified person assesses return-to-service, damaged beyond repair → permanently removed; §7 OMP required: weather hazard mitigation per ES1.7, on-site anemometer monitoring, designated person with overall on-site responsibility",
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie1212024",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false
     },
     {
@@ -592,7 +592,7 @@
         "module-4-installation-sequence"
       ],
       "app_use": "Manual chain/lever hoist lifting-vs-pulling contrast cards; §3 design: factor of safety ≥4:1 vs rated load, hand chain/operating lever withstand 3x lift force, hook yields visibly before failure (latches required), brake stops/holds load when actuating force removed, direction selector prevents unintended lowering, chain overtravel restraint; §4 inspection: regular by competent person before each use (brake, hooks/throat/latch, load chain wear/corrosion, hoist body deformation, mechanisms, connecting components), annual by qualified person every 12 months (hoist removed from service during inspection; adds suspension components, brake wear/glazing/oil contamination, internal components, lift wheel, hand chain wear/length, link-by-link load chain stretch/damage, hook retaining nuts/pins/welds, chain guide, bearings, load test at 125% rated capacity if manufacturer approves); §4.6 removal: questionable results/visible damage/suspected damage → removed from service; unrepairable → permanently removed; damaged hoists marked; repairs by qualified person; §5 labeling: rated capacity, manufacturer/model, unique serial number, O&M manual; §6 system: anchorage design load ≥ sum of anticipated loads, load distribution evaluated on multi-hoist systems; §8 risk reduction process required before all lifting operations",
-      "source_url": "https://tsp.esta.org/tsp/working_groups/RIG/rig.html",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false
     },
     {
@@ -656,7 +656,7 @@
         "module-6-access-fall-protection-and-law"
       ],
       "app_use": "PFAS anchorage on truss/scaffold, rollout, and rescue-duty cards; §4: anchorage min 22.2 kN (5,000 lb) per person unless certified by qualified person; certified anchorage supports twice max arresting force (DF ≥2.1); MAF limited to 4.0 kN (900 lb); energy absorber limits deceleration distance to 1.07 m (42 in); max FFD 1.83 m (6 ft) for HLL systems; connector min breaking strength 22.2 kN (5,000 lb), proof tested; hoist anchorage rated ≥8.90 kN (2,000 lb), loaded ≤50% rated capacity when used as PFAS anchorage; §7: written rescue plan required; §8: inspection by competent person prior to each use, competent person other than user at least annually; removal criteria: absent/illegible labels, defects/damage, alteration, fading/discoloration, over-stress conditions, torn stitching, activation of fall indicators; repairs only by manufacturer or qualified representative",
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie1392021",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false
     },
     {
@@ -700,7 +700,7 @@
         "module-5-hardware-inspection"
       ],
       "app_use": "Flown/ground-stacked LED wall suspension and wind-sail cards; scope: temporary modular display systems (LED, video, self-illuminating) including overhead suspensions, ground-supported stands, wall-mounting; projection screens excluded; reference standards: E1.1, E1.2, E1.4-1/-2, E1.6-1/-2/-3, E1.8, E1.15, E1.21, E1.39, NFPA 70, Z359, Z459.1, Aluminum Design Manual, AWS D1.1/D1.2, AISC 360; design: suspension load path DF ≥5 ultimate or ≥2 yield, minimum 2 suspension points per overhead application unless qualified person approves, lateral load 2 psf of vertically projected area for indoor systems; WLL published by designer/OEM; markings: material strength/grade/rating per component; inspection: prior to first use and before every subsequent use, after environmental events; manufacturer criteria govern; personnel access per OSHA fall protection / E1.39 permitted; OMP required governing load-in/use/load-out; risk assessment documented (2+ competent persons or qualified person alone)",
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie1502025",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false
     },
     {
@@ -721,7 +721,7 @@
         "module-5-hardware-inspection"
       ],
       "app_use": "Primary/secondary mounting and safety-bond checklist",
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie1532025",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false
     },
     {
@@ -871,7 +871,7 @@
         "peripheral-contrast-deck"
       ],
       "app_use": "Hoist inventory/show-file transfer recognition card",
-      "source_url": "https://tsp.esta.org/tsp/working_groups/RIG/rig.html",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false
     },
     {
@@ -955,7 +955,7 @@
         "peripheral-contrast-deck"
       ],
       "app_use": "Portable deck/riser payload and sideways-force cards",
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie1622021r2026",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false
     },
     {
@@ -995,7 +995,7 @@
         "peripheral-contrast-deck"
       ],
       "app_use": "Parade/mobile-stage fall-recognition card",
-      "source_url": "https://tsp.esta.org/tsp/StandardsWatch/Swatch05a2021.pdf",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false
     },
     {
@@ -1017,7 +1017,7 @@
         "peripheral-contrast-deck"
       ],
       "app_use": "Followspot planning and temporary-position safety cards; E1.28: position types by throw distance (Type 1 up to 80 ft, Type 2 80 to 150 ft, Type 3 over 150 ft), planning area per spot and operator (48/66/100 sq ft), arena tilt 30 to 55 degrees, arena pan 135 degrees minimum, live load 50 psf with 2,000 lb point load in 1 sq ft, deflection live span/600 and total span/480, fall restraint per OSHA 29 CFR 1926.751/760 when railings are removable or openings are unprotected, railings per OSHA 1910.23(c), power by type (Type 1: 120 V 20 A NEMA 5-20/L5-20; Type 2: 208/240 V 20 A NEMA L6-20; Type 3: 208/240 V 30 A NEMA L6-30), overcurrent at the position for Types 2 and 3, comfort zone 50 to 90 F, heat load from all supplied power plus operator. E1.66-2026: positions designed by qualified persons and evaluated by a registered design professional, temporary platforms 100 psf minimum, earth-anchor proof tests at each installation, shared anchorage must carry fall arrest and equipment restraint simultaneously, PFAS mandatory with all vertical access (wire rope ladders per E1.1), edge protection per OSHA with performance-side exception, fall restraint alternative per Z359.3, cabling per NEC Article 520, indoor-rated gear outdoors per E1.58 with 30 mA ground-fault protection recommended, operate per the OMP, evacuate outdoor positions when lightning threatens, inspections before first use.",
-      "source_url": "https://webstore.ansi.org/standards/esta/ansie1282022",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false
     },
     {
@@ -2035,7 +2035,7 @@
         "module-4-installation-sequence"
       ],
       "app_use": "Lifecycle checklists, drawing-convention cards, determinate/indeterminate deck — paraphrased only, local regulations prevail",
-      "source_url": null,
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false
     }
   ],
