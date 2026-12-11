@@ -121,6 +121,17 @@ if (dropped) {
   console.log(`mcq: dropped ${dropped} malformed entr${dropped === 1 ? "y" : "ies"}`);
 }
 
+// Layer the app-side question-bank corrections (duplicates, distractors, new math items).
+import { applyMcqFixes, loadMcqFixes } from "./mcq-fixes.mjs";
+{
+  const { mcq, problems } = applyMcqFixes(payload.mcq, loadMcqFixes());
+  if (problems.length) {
+    console.error("FAIL: mcq fixes\n  " + problems.join("\n  "));
+    process.exit(1);
+  }
+  payload.mcq = mcq;
+}
+
 // Deterministically rotate each question's options so the correct answer is not
 // always in the same slot (writer convention was answerIndex 0). Rotation amount
 // comes from the question id, so builds are reproducible.

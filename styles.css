@@ -373,3 +373,18 @@ input[type="search"], select {
 .assign-tasks { margin: 0.5rem 0 0; padding-left: 1.1rem; }
 .assign-tasks li { margin-bottom: 0.25rem; list-style: none; }
 .assign-tasks .button-link, .assign-tasks .button-ghost { font-size: 0.9rem; padding: 0.15rem 0.3rem; }
+
+/* phones: keep the header to one short row so content starts higher */
+@media (max-width: 560px) {
+  .header-row { gap: var(--space-1); padding-block: var(--space-1); }
+  .header-brand { flex: 0 1 auto; gap: 0.35rem; }
+  .header-spacer { display: none; }
+  .wordmark { font-size: 0.95rem; white-space: nowrap; }
+  .wordmark-long { display: none; }
+  nav { flex-wrap: nowrap; gap: 0; margin-left: auto; }
+  nav button { padding: 0.35rem 0.45rem; font-size: 0.9rem; }
+}
+@media (max-width: 430px) {
+  .wordmark { display: none; }
+  nav { margin-left: 0; flex: 1; justify-content: space-between; }
+}

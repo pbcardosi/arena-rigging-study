@@ -484,8 +484,15 @@ $("#group-menu").addEventListener("click", (e) => {
   if (!item) return;
   showView(item.dataset.view);
 });
+function setHeroVisible(show) {
+  const hero = $(".hero");
+  if (hero) hero.hidden = !show;
+}
 function showView(name) {
   $$("[data-panel]").forEach((p) => { p.hidden = p.dataset.panel !== name; });
+  // The welcome banner belongs to the home (lessons list) only; elsewhere it pushes
+  // the content you came for below the fold on a phone.
+  setHeroVisible(name === "lessons" && !openLessonId);
   closeGroupMenu();
   if (location.hash !== `#${name}`) history.replaceState(null, "", `#${name}`);
   window.scrollTo({ top: 0 });
@@ -1238,11 +1245,15 @@ const QUIZ_WEIGHTS = {
   exam:     { "P-A": 25, "P-B": 15, "P-C": 10, "I-A": 10, "I-B": 25, "I-C": 25, "M-A": 10, "M-B": 30 },
   practice1:{ "P-A": 8,  "P-B": 5,  "P-C": 3,  "I-A": 3,  "I-B": 8,  "I-C": 8,  "M-A": 3,  "M-B": 12 },
   practice2:{ "P-A": 8,  "P-B": 5,  "P-C": 3,  "I-A": 3,  "I-B": 8,  "I-C": 8,  "M-A": 3,  "M-B": 12 },
+  practice: { "P-A": 8,  "P-B": 5,  "P-C": 3,  "I-A": 3,  "I-B": 8,  "I-C": 8,  "M-A": 3,  "M-B": 12 },
+  weak:     { "P-A": 8,  "P-B": 5,  "P-C": 3,  "I-A": 3,  "I-B": 8,  "I-C": 8,  "M-A": 3,  "M-B": 12 },
 };
 const QUIZ_CONFIG = {
   exam:     { durationMs: 3 * 60 * 60 * 1000, immediateFeedback: false },
   practice1:{ durationMs: null, immediateFeedback: true },
   practice2:{ durationMs: null, immediateFeedback: true },
+  practice: { durationMs: null, immediateFeedback: true },
+  weak:     { durationMs: null, immediateFeedback: true },
 };
 let quizState = null;
 
@@ -1271,11 +1282,28 @@ function shuffleOptions(q, rnd) {
   return { ...q, options: order.map((i) => q.options[i]), answerIndex: order.indexOf(q.answerIndex) };
 }
 
+// Weak-spot order: questions you've missed most (by miss rate), then ones you've never
+// answered, then the rest. Shuffled within each group so the order still varies.
+function weakSpotOrder(list, rnd) {
+  const missed = [], unseen = [], rest = [];
+  for (const q of shuffled(list, rnd)) {
+    const st = itemStats[q.id];
+    if (!st || !st.a) unseen.push(q);
+    else if (st.c < st.a) missed.push(q);
+    else rest.push(q);
+  }
+  const missRate = (q) => 1 - itemStats[q.id].c / itemStats[q.id].a;
+  missed.sort((a, b) => missRate(b) - missRate(a));
+  return [...missed, ...unseen, ...rest];
+}
 function pickQuizQuestions(mode) {
   const weights = QUIZ_WEIGHTS[mode];
+  // Practice forms 1 and 2 stay fixed so study-plan benchmarks compare like with like.
+  // Everything else is a fresh draw, so repeat attempts test knowledge, not memory.
   const rnd = mulberry32(mode === "practice1" ? 101 : mode === "practice2" ? 202 : Math.floor(Math.random() * 1e9));
+  const order = mode === "weak" ? (list) => weakSpotOrder(list, rnd) : (list) => shuffled(list, rnd);
   const pools = {};
-  for (const d of Object.keys(weights)) pools[d] = shuffled(data.mcq.filter((q) => q.domain === d), rnd);
+  for (const d of Object.keys(weights)) pools[d] = order(data.mcq.filter((q) => q.domain === d));
   const picked = [];
   for (const [domain, n] of Object.entries(weights)) {
     const take = Math.min(n, pools[domain].length);
@@ -1318,7 +1346,8 @@ function startQuiz(mode) {
   } else {
     $("#quiz-timer").textContent = "untimed";
   }
-  window.scrollTo(0, 0);
+  const running = $("#quiz-running");
+  if (running) running.scrollIntoView({ block: "start" }); else window.scrollTo(0, 0);
 }
 const QUIZ_LABEL = (i) => String.fromCharCode(65 + i);
 function renderQuizTimer(msLeft) {
@@ -1509,7 +1538,7 @@ function renderQuizHistory() {
   $("#quiz-hist-list").innerHTML = quizHistory.slice(-8).reverse().map((r) => {
     const d = new Date(r.at);
     const when = d.toLocaleDateString() + " " + d.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
-    const label = r.mode === "exam" ? "Full exam" : r.mode === "practice1" ? "Practice 1" : r.mode === "practice2" ? "Practice 2" : r.mode;
+    const label = r.mode === "exam" ? "Full exam" : r.mode === "practice1" ? "Practice 1" : r.mode === "practice2" ? "Practice 2" : r.mode === "practice" ? "Practice (random)" : r.mode === "weak" ? "Weak-spot test" : r.mode;
     const cls = r.pct >= 69 ? "good" : "low";
     return '<div class="quiz-hist-row">'
       + '<span class="quiz-hist-date">' + esc(label) + ", " + esc(when) + (r.timedOut ? ", time expired" : "") + '</span>'
@@ -1813,6 +1842,7 @@ function openLesson(id) {
   const l = f && f.lessons.find((x) => x.id === id);
   if (!l) return;
   openLessonId = id;
+  setHeroVisible(false);
   $("#lessons-head").hidden = true;
   $("#lessons-list").hidden = true;
   $("#lesson-reader").hidden = false;
@@ -1832,6 +1862,7 @@ function openLesson(id) {
 }
 function closeLesson() {
   openLessonId = null;
+  setHeroVisible(true);
   $("#lesson-reader").hidden = true;
   $("#lessons-head").hidden = false;
   $("#lessons-list").hidden = false;

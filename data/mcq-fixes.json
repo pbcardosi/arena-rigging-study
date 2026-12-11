@@ -1,0 +1,2878 @@
+{
+ "_note": "Question-bank corrections applied on top of the upstream MCQ data by scripts/mcq-fixes.mjs (build) and scripts/apply-mcq-fixes.mjs (patch existing data.js). Added 2026-12-11.",
+ "drop": [
+  "mcq-065",
+  "mcq-066",
+  "mcq-083",
+  "mcq-084",
+  "mcq-085",
+  "mcq-086",
+  "mcq-094",
+  "mcq-095",
+  "mcq-098",
+  "mcq-111",
+  "mcq-112",
+  "mcq-113",
+  "mcq-114",
+  "mcq-117",
+  "mcq-118",
+  "mcq-119",
+  "mcq-120",
+  "mcq-121",
+  "mcq-122",
+  "mcq-123",
+  "mcq-124",
+  "mcq-125",
+  "mcq-126",
+  "mcq-129",
+  "mcq-130",
+  "mcq-131",
+  "mcq-134",
+  "mcq-154",
+  "mcq-156",
+  "mcq-158",
+  "mcq-162",
+  "mcq-174",
+  "mcq-194",
+  "mcx-1001",
+  "mcx-1015",
+  "mcx-1034",
+  "mcx-1035"
+ ],
+ "domain": {
+  "mcq-078": "P-C",
+  "mcq-079": "P-C",
+  "mcq-080": "P-C",
+  "mcq-081": "P-C"
+ },
+ "replace": {
+  "mcq-141": {
+   "question": "On a symmetric two-leg bridle, at what leg angle does each leg carry tension equal to the full load weight?",
+   "options": [
+    "30 degrees from horizontal (60 degrees from vertical)",
+    "60 degrees from horizontal (30 degrees from vertical)",
+    "45 degrees from horizontal (45 degrees from vertical)",
+    "90 degrees from horizontal (legs hanging vertical)"
+   ],
+   "answerIndex": 0,
+   "explanation": "Each leg's tension is T = W / (2 x sin(angle from horizontal)). At 30 degrees from horizontal, sin(30) = 0.5, so T = W / (2 x 0.5) = W: each leg carries the full load weight. At 60 degrees from horizontal each leg carries about 0.58W; with vertical legs each carries 0.5W. This is why vendor charts say a bridle at 30 degrees horizontal has the same capacity as a single vertical leg."
+  },
+  "mcq-005": {
+   "options": [
+    "67.4 lbs",
+    "674 lbs",
+    "30 lbs",
+    "3,000 lbs"
+   ],
+   "answerIndex": 1
+  }
+ },
+ "distractors": {
+  "mcq-028": [
+   "Weekly, logged by the operator",
+   "Monthly, by a qualified person",
+   "Only at the annual periodic inspection"
+  ],
+  "mcq-031": [
+   "6.0 kN (1,350 lb)",
+   "8.0 kN (1,800 lb)",
+   "2.0 kN (450 lb)"
+  ],
+  "mcq-037": [
+   "PFAS on permanent building structures",
+   "Fall protection for construction work",
+   "Rope access on portable structures"
+  ],
+  "mcq-040": [
+   "Slings",
+   "Hooks",
+   "Ropes"
+  ],
+  "mcq-041": [
+   "Overhead and Gantry Cranes",
+   "Below-the-Hook Lifting Devices",
+   "Monorails and Underhung Cranes"
+  ],
+  "mcq-044": [
+   "1.5 m (59 in)",
+   "3.0 m (118 in)",
+   "0.6 m (24 in)"
+  ],
+  "mcq-046": [
+   "Overhead Mounting of Luminaires and Portable Devices",
+   "Temporary Structures for Outdoor Entertainment Events",
+   "Design, Manufacture and Use of Aluminum Trusses and Towers"
+  ],
+  "mcq-047": [
+   "Requirements for Temporary Display System Structures",
+   "Safety Requirements for Special Event Structures Used Indoors",
+   "Design, Manufacture and Use of Aluminum Trusses and Towers for Events"
+  ],
+  "mcq-051": [
+   "Selection and Use of Serially Manufactured Chain Hoists",
+   "Selection and Use of Portable Electric Chain Hoist Controls",
+   "Design, Inspection and Maintenance of Hand Chain Hoists"
+  ],
+  "mcq-052": [
+   "Design, Inspection and Maintenance of Electric Chain Hoists",
+   "Design, Manufacture and Use of Aluminum Trusses and Towers",
+   "Selection and Use of Portable Chain Hoist Control Systems"
+  ],
+  "mcq-053": [
+   "Powered Hoist Systems for Entertainment",
+   "Manually Operated Hoist Rigging Systems",
+   "Serially Manufactured Electric Chain Hoists"
+  ],
+  "mcq-054": [
+   "Statically Suspended Rigging Systems",
+   "Manual Counterweight Rigging Systems",
+   "Hand and Lever-Operated Chain Hoists"
+  ],
+  "mcq-055": [
+   "Manual Counterweight Rigging Systems",
+   "Manually Operated Hoist Rigging Systems",
+   "Temporary Display System Structures"
+  ],
+  "mcq-056": [
+   "Statically Suspended Rigging Systems",
+   "Manually Operated Hoist Rigging Systems",
+   "Hand and Lever-Operated Chain Hoists"
+  ],
+  "mcq-057": [
+   "Design, Manufacture and Use of Aluminum Trusses and Towers",
+   "Temporary Structures Used for Outdoor Entertainment Events",
+   "Requirements for Rigging Support Points in Venues"
+  ],
+  "mcq-069": [
+   "Confirm the hoist motor reaches full speed",
+   "Settle the truss before the final trim",
+   "Mark the floor position under each point"
+  ],
+  "mcq-070": [
+   "Nothing; level is set once at the start",
+   "Recheck only after the show is over",
+   "Lower and re-level from the floor each time"
+  ],
+  "mcq-072": [
+   "Verify voltage only; phasing is set by the venue",
+   "Verify connections and cable labels only",
+   "Verify hoist capacity only; power is the electrician's"
+  ],
+  "mcq-078": [
+   "Event name, venue, date, and the rigger's signature",
+   "Drawing number, scale, and the client's approval stamp",
+   "Venue name, north arrow, and total show weight only"
+  ],
+  "mcq-079": [
+   "A symbol by hoist type; designations are optional",
+   "A sequential number only, no legend needed",
+   "A color code matched to the hoist schedule"
+  ],
+  "mcq-080": [
+   "Venue name, address, and loading dock location",
+   "Seating layout and audience sightlines only",
+   "House lighting positions and FOH location only"
+  ],
+  "mcq-081": [
+   "Object dimensions against the stage plot",
+   "Object weight against the trucking manifest",
+   "Object trim heights against the lighting plot"
+  ],
+  "mcq-087": [
+   "Monthly by a competent person; annual by the manufacturer",
+   "Every five years by a qualified person; no pre-use check",
+   "Annual by a competent person; frequent checks optional"
+  ],
+  "mcq-091": [
+   "Grade 100 Alloy Steel Chain",
+   "Carbon Steel Chain",
+   "Carbon Steel Wire Ropes"
+  ],
+  "mcq-092": [
+   "Carbon Steel Wire Ropes for General Purposes",
+   "Grade 80 Alloy Steel Chain Slings",
+   "Grade 100 Alloy Steel Chain"
+  ],
+  "mcq-093": [
+   "Tension Testing of Wire Ropes and Strand",
+   "Grade 80 and Grade 100 Alloy Steel Chain Slings",
+   "Grade 100 Alloy Steel Chain"
+  ],
+  "mcq-096": [
+   "Below-the-Hook Lifting Devices (operation)",
+   "Overhead Underhung and Stationary Hoists",
+   "Personnel Lifting Systems"
+  ],
+  "mcq-100": [
+   "0.6 m (24 in)",
+   "2.0 m (79 in)",
+   "1.5 m (59 in)"
+  ],
+  "mcq-101": [
+   "3.66 m (12 ft)",
+   "1.22 m (4 ft)",
+   "2.44 m (8 ft)"
+  ],
+  "mcq-102": [
+   "Specifies CAD layers, line weights, and file formats",
+   "Specifies color schemes for each hoist type",
+   "Specifies font sizes and sheet sizes for plots"
+  ],
+  "mcq-103": [
+   "Numbering by hoist size, no legend required",
+   "A color code per hoist type; designations optional",
+   "A symbol only, with labels added on site"
+  ],
+  "mcq-104": [
+   "Designation and location only; loads go on the schedule",
+   "Total static load per point, with no dynamic values",
+   "Location and hoist model only; loads are calculated on site"
+  ],
+  "mcq-105": [
+   "Venue name, address, and loading dock location",
+   "Seating layout and audience sightlines only",
+   "House lighting positions and FOH location only"
+  ],
+  "mcq-106": [
+   "Datum is optional; dimensions may be from any wall",
+   "Datum is required only for outdoor venues",
+   "Datum is set on site by the head rigger"
+  ],
+  "mcq-107": [
+   "Optional when the scale is written",
+   "Only required for outdoor venues",
+   "Required only on drawings not to scale"
+  ],
+  "mcq-108": [
+   "Connections only; voltage is checked by the venue",
+   "Voltage only; phasing is set at the factory",
+   "Hoist capacity only; power is the electrician's"
+  ],
+  "mcq-109": [
+   "24V AC or 48V DC per NFPA 70",
+   "12V DC only, for all control stations",
+   "208V AC or 480V AC per NFPA 79"
+  ],
+  "mcq-110": [
+   "480 volts AC for control circuits",
+   "240 volts AC for control circuits",
+   "24 volts DC for all control circuits"
+  ],
+  "mcq-115": [
+   "Selection and Use of Portable Fixed Speed Electric Chain Hoist Control Systems",
+   "Design, Inspection and Maintenance of Electric Chain Hoists for Entertainment",
+   "Selection and Use of Serially Manufactured Chain Hoists in Entertainment"
+  ],
+  "mcq-116": [
+   "Design, Inspection and Maintenance of Portable Fixed Speed Electric Chain Hoist Control Systems",
+   "Selection and Use of Serially Manufactured Chain Hoists",
+   "Design, Inspection and Maintenance of Electric Chain Hoists"
+  ],
+  "mcq-127": [
+   "Overhead Underhung and Stationary Hoists",
+   "Rigging Hardware",
+   "Lever Hoists"
+  ],
+  "mcq-135": [
+   "The production manager's approved hanging plot",
+   "Manufacturer catalog ratings for the hoists only",
+   "The previous tour's venue advance notes"
+  ],
+  "mcq-136": [
+   "One of several regulatory examples listed",
+   "A reference for Canadian venues only",
+   "Not mentioned; only ANSI standards are named"
+  ],
+  "mcq-138": [
+   "5:1 for all components, including supplemental structure",
+   "3:1 for attachment hardware, 5:1 for structure vs. yield",
+   "8:1 for suspension media, 2:1 for all other components"
+  ],
+  "mcq-139": [
+   "Fixed at 5:1 on ultimate for all loads",
+   "Fixed at 8:1 for any truss used overhead",
+   "Fixed at 3:1 on yield for aluminum alloys"
+  ],
+  "mcq-140": [
+   "Each holds 2X the static load",
+   "Each holds 1.25X the dynamic load",
+   "Together they hold 1.5X the static load"
+  ],
+  "mcq-144": [
+   "Underloading all points so the load swings",
+   "Overloading the structure only during lowering",
+   "Points sharing load equally, hiding a bad hoist"
+  ],
+  "mcq-145": [
+   "Static",
+   "Dead",
+   "Shock"
+  ],
+  "mcq-148": [
+   "A concentrated load applied at midspan",
+   "A load applied at each panel point",
+   "A load that changes as the truss moves"
+  ],
+  "mcq-150": [
+   "The angle between the two legs of a bridle",
+   "The angle of the rope from horizontal at the load",
+   "The angle between the drum and the head block"
+  ],
+  "mcq-151": [
+   "Detach the load and release the crew",
+   "Return to the bump check and re-level",
+   "Lower the load to working height"
+  ],
+  "mcq-152": [
+   "Radio channels assigned after the lift starts",
+   "The load cell readout is calibrated",
+   "The venue has signed the rigging plot"
+  ],
+  "mcq-153": [
+   "E-stop is for servicing; LOTO is for operational stops",
+   "LOTO replaces E-stop on portable hoist systems",
+   "Both are operational stops; neither isolates energy"
+  ],
+  "mcq-155": [
+   "Counterweight systems and dead-hung battens",
+   "Powered hoists and their control systems",
+   "Temporary truss and portable structures"
+  ],
+  "mcq-157": [
+   "Design of points in permanent building steel",
+   "Load ratings and labeling of support points",
+   "Inspection and documentation of support points"
+  ],
+  "mcq-161": [
+   "20 psf (97.6 kg/m2)",
+   "2 psf (9.8 kg/m2)",
+   "10 psf (48.8 kg/m2)"
+  ],
+  "mcq-163": [
+   "Each hoist rated >= 4.45 kN (1,000 lb), loaded <= 75% of rated capacity",
+   "Each hoist rated >= 22.2 kN (5,000 lb), loaded <= 100% of rated capacity",
+   "Any rated hoist may be used if it has two brakes"
+  ],
+  "mcq-169": [
+   "Tension decreases",
+   "Tension stays the same",
+   "Tension is halved"
+  ],
+  "mcq-171": [
+   "Any decrease over 5%",
+   "Any decrease over 10%",
+   "Any decrease over 15%"
+  ],
+  "mcq-173": [
+   "Monthly while in storage",
+   "Annually by the manufacturer",
+   "Only after a fall arrest"
+  ],
+  "mcq-175": [
+   "Datum is optional on venue drawings",
+   "Datum is shown only for outdoor venues",
+   "Datum is marked on site, not on the drawing"
+  ],
+  "mcq-176": [
+   "Location only; loads are listed on the schedule",
+   "Total static load only, for the whole drawing",
+   "Designation and hoist model only"
+  ],
+  "mcq-177": [
+   "Required for voltage only; phase is set on site",
+   "Not required; electrical goes on separate plots",
+   "Required for frequency and plug type only"
+  ],
+  "mcq-180": [
+   "They are the same when the legs are vertical",
+   "Basket hitch is 75% of vertical due to the bend",
+   "Basket hitch is 150% of vertical at any angle"
+  ],
+  "mcq-181": [
+   "Raise to trim and release spotters",
+   "Lower the load and reset the chain",
+   "Detach the safety and run to trim"
+  ],
+  "mcq-182": [
+   "Raise the load straight to full trim",
+   "Detach and re-hang the safety cables",
+   "Re-float the object to check balance"
+  ],
+  "mcq-188": [
+   "0.5X of the characteristic load",
+   "1.5X of the static load",
+   "2.0X of the rated load"
+  ],
+  "mcq-189": [
+   "One, with an independent overload clutch",
+   "Three, all engaging on control release",
+   "Two, both released by the same signal"
+  ],
+  "mcq-190": [
+   "50% of minimum yield strength (either method)",
+   "10% of ultimate (empirical) or 25% (calculated)",
+   "33% of ultimate strength, regardless of method"
+  ],
+  "mcq-191": [
+   "200% of rated capacity",
+   "100% of rated capacity",
+   "150% of rated capacity"
+  ],
+  "mcq-192": [
+   "5X ultimate static for all components",
+   "2X yield in shear, 2X bearing, 3X ultimate",
+   "8X ultimate static, no yield requirement"
+  ],
+  "mcq-193": [
+   "Every 5 years; rental units only before storage",
+   "Weekly by the user; no annual inspection",
+   "Only after a fault or a dropped controller"
+  ],
+  "mcq-195": [
+   "Performer flying systems, including flying audience members",
+   "Automated performer flying systems only; manual are excluded",
+   "Statically hung performer systems only; mechanized excluded"
+  ],
+  "mcq-196": [
+   "Powered Curtain Machines",
+   "Requirements for Temporary Display System Structures",
+   "Selection and Use of Fire Retardant Stage Drapery"
+  ],
+  "mcq-197": [
+   "25-50 mm/sec (1-2 in/sec)",
+   "1,000-1,500 mm/sec (39-59 in/sec)",
+   "Free fall, then braked over the last 8 ft"
+  ],
+  "mcq-198": [
+   "At least weekly, regardless of performances",
+   "At least annually, by the curtain manufacturer",
+   "Once every 100 performances or every 12 months"
+  ],
+  "mcq-199": [
+   "Performer Flying Systems",
+   "Construction and Use of Wire Rope Ladders",
+   "Safety Requirements for Special Event Structures"
+  ],
+  "mcq-200": [
+   "Not less than 8 based on ultimate strength or 3 based on yield",
+   "Not less than 3 based on ultimate strength or 1.5 based on yield",
+   "Not less than 10 based on ultimate, with no yield check"
+  ],
+  "mcx-1002": [
+   "Increases capacity to about 125% of vertical",
+   "No effect when the choke angle is over 90 degrees",
+   "Reduces capacity to about 50% of vertical WLL"
+  ],
+  "mcx-1004": [
+   "Two broken wires in one strand, or any kink",
+   "Six broken wires in one lay or three in one strand",
+   "Any single broken wire anywhere in the sling"
+  ],
+  "mcx-1005": [
+   "Faded color with the ID tag still legible",
+   "Slight fuzzing on the surface from normal use",
+   "Dirt or paint on the sling body"
+  ],
+  "mcx-1006": [
+   "All clips with the saddle on the dead (tail) end",
+   "Saddles alternated between live and dead ends",
+   "Saddle on the live end for the first clip only"
+  ],
+  "mcx-1008": [
+   "Scratched finish, or the pin turns freely in the bow",
+   "Wear over 25% of diameter; small nicks are acceptable",
+   "After any single lift at its full rated load"
+  ],
+  "mcx-1009": [
+   "Remove when body diameter reduction exceeds 25%",
+   "Remove when the pin turns freely in the body",
+   "Remove when the finish or galvanizing is worn"
+  ],
+  "mcx-1010": [
+   "At any angle, as long as the bolt is fully seated",
+   "Perpendicular to the plane of the eye",
+   "Twisted 45 degrees to share load with the threads"
+  ],
+  "mcx-1011": [
+   "Increase the load weight the slings can lift",
+   "Allow shorter slings without changing tension",
+   "Eliminate the need for shackles at the load"
+  ],
+  "mcx-1016": [
+   "Increased rope strength from tighter strands",
+   "Reduced fatigue, as the rope flexes less",
+   "No effect, as long as the rope is lubricated"
+  ],
+  "mcx-1017": [
+   "Lifting loads vertically at short distances",
+   "Locking the pin of a shackle under load",
+   "Connecting chain to a hook without a link"
+  ],
+  "mcx-1019": [
+   "A test of the E-stop circuit with no load attached",
+   "A check that the load cell reads zero before lifting",
+   "Raising the load to full trim to check for clearance"
+  ],
+  "mcx-1020": [
+   "To share the static load evenly with the hoist chain",
+   "To limit how far the hoist can travel down",
+   "To ground the truss for electrical safety"
+  ],
+  "mcx-1021": [
+   "Attach the safety backups to the load",
+   "Inspect the floor grid for marks",
+   "Bump-check each hoist one more time"
+  ],
+  "mcx-1022": [
+   "E-stop is for servicing; LOTO stops the show",
+   "LOTO is not used in entertainment rigging",
+   "They are the same thing under different names"
+  ],
+  "mcx-1023": [
+   "Each motor is wired to its own separate circuit",
+   "Phasing only matters for hoists over 1 ton",
+   "Motors alternate direction to balance the truss"
+  ],
+  "mcx-1024": [
+   "Only the paint on the truss may be scratched",
+   "The hoists will run at different speeds",
+   "Lift time increases but loads stay the same"
+  ],
+  "mcx-1025": [
+   "Use the E-stop at trim height every time",
+   "Let the brake stop the load on its own",
+   "Stop each hoist one at a time in sequence"
+  ],
+  "mcx-1026": [
+   "Only for permanent installed hoist systems",
+   "Only for single-point, determinate lifts",
+   "Required only when the AHJ asks for it"
+  ],
+  "mcx-1027": [
+   "A force reported by the client's weight list",
+   "A force estimated by the crew from the plot",
+   "A force calculated by rigging software only"
+  ],
+  "mcx-1028": [
+   "Power stays on so the hoist can respond quickly",
+   "Power may stay on if the E-stop is reachable",
+   "Power may stay on if a spotter is watching"
+  ],
+  "mcx-1029": [
+   "Continue the lift to avoid shock loading",
+   "Detach the safety backup and re-try",
+   "Reset the controller and resume if no alarm"
+  ],
+  "mcx-1030": [
+   "Verifying cable connections",
+   "Verifying supply voltage",
+   "Verifying motor phasing"
+  ],
+  "mcx-1031": [
+   "The controller has been tested by the venue",
+   "The crew size matches the number of hoists",
+   "The control cable length is under 100 ft"
+  ],
+  "mcx-1032": [
+   "No risk; hoist pinouts are standardized",
+   "Cosmetic connector damage only",
+   "A small reduction in hoist speed"
+  ],
+  "mcx-1036": [
+   "Swap two wires in the control circuit",
+   "Run in reverse and relabel the controller",
+   "Replace the hoist motor before continuing"
+  ],
+  "mcx-1037": [
+   "No bonding is needed if the controller has rubber feet",
+   "Bonding is optional except in wet locations",
+   "Each hoist is grounded to the steel it hangs from"
+  ],
+  "mcx-1038": [
+   "To meet the fire code for cable runs",
+   "To size the E-stop circuit breaker",
+   "To reduce the crew needed for the lift"
+  ],
+  "mcx-1039": [
+   "Minimum anchorage strength of 44.5 kN (10,000 lb) per person",
+   "Minimum anchorage strength of 4.4 kN (1,000 lb) per person",
+   "Minimum anchorage strength of 13.3 kN (3,000 lb) per person"
+  ],
+  "mcx-1040": [
+   "A harness and a rescue rope, without an anchorage",
+   "A body belt, an anchorage, and a positioning lanyard",
+   "A guardrail, a toe board, and a safety net"
+  ],
+  "mcx-1041": [
+   "6 feet (1.8 m) above a lower level",
+   "10 feet (3.0 m) above a lower level",
+   "20 feet (6.1 m) above a lower level"
+  ],
+  "mcx-1042": [
+   "4 feet (1.2 m) above a lower level",
+   "10 feet (3.0 m) above a lower level",
+   "15 feet (4.6 m) above a lower level"
+  ],
+  "mcx-1043": [
+   "Only when visibly damaged, by the user",
+   "Annually by the user; no pre-use check needed",
+   "At purchase and every five years by the maker"
+  ],
+  "mcx-1044": [
+   "Reused if a quick visual check looks okay",
+   "Discarded right away with no inspection",
+   "Returned to service after the next annual check"
+  ],
+  "mcx-1045": [
+   "Each hoist rated >= 1.33 kN (300 lb); any load up to rated capacity",
+   "Each hoist rated >= 4.45 kN (1,000 lb), loaded <= 75% of rated capacity",
+   "Any rated hoist is acceptable if it has two independent brakes"
+  ],
+  "mcx-1046": [
+   "ANSI E1.21 Temporary Structures",
+   "NFPA 70 National Electrical Code",
+   "ANSI A10.32 Construction Fall Protection"
+  ],
+  "mcx-1047": [
+   "A fixed-length lanyard with a built-in shock absorber",
+   "A manual winch used to raise a worker after a fall",
+   "A rope grab that slides freely on a vertical lifeline"
+  ],
+  "mcx-1048": [
+   "Two climbers maximum, 250 lbs each",
+   "Manufacturer name and serial number only",
+   "Maximum climb height and date of last load test"
+  ],
+  "mcx-1049": [
+   "100 feet (30.5 m)",
+   "25 feet (7.6 m)",
+   "No limit with a rest platform"
+  ],
+  "mcx-1050": [
+   "Buy the PPE that the crew has used before",
+   "Ask each employee what PPE they prefer",
+   "Wait for an incident report before choosing"
+  ],
+  "mcx-1051": [
+   "Hard hat and gloves only; fall arrest is optional",
+   "Safety glasses only, since tools are tethered",
+   "Steel-toe boots and a hi-vis vest only"
+  ],
+  "mcx-1052": [
+   "A building code term for dead load",
+   "A factor that is always 1.0 for chain hoists",
+   "A sling rating reduction for choker hitches"
+  ],
+  "mcx-1053": [
+   "Tension decreases as the legs spread wider",
+   "Tension stays constant; only the angle changes",
+   "Tension drops to zero as the legs flatten out"
+  ],
+  "mcx-1054": [
+   "4,000 lbs per leg",
+   "4,619 lbs per leg",
+   "16,000 lbs per leg"
+  ],
+  "mcx-1055": [
+   "Indeterminate structures are lighter and less stable",
+   "Load shifting only matters on outdoor structures",
+   "Indeterminate hoists run at different speeds"
+  ],
+  "mcx-1056": [
+   "The total load acting at the center of gravity",
+   "A load spread evenly across a structural member",
+   "A load that rotates around a fixed point"
+  ],
+  "mcx-1057": [
+   "A slow constant load applied over a long period",
+   "A load spread evenly along the length of a truss",
+   "The weight of the rope or chain itself"
+  ],
+  "mcx-1062": [
+   "Datum is optional; walls may be used instead",
+   "Datum is shown only on theatre drawings",
+   "Datum is marked on site, not on the drawing"
+  ],
+  "mcx-1063": [
+   "Only the manufacturer's default trim",
+   "Trim heights are optional on rigging drawings",
+   "Trim heights go on the lighting plot only"
+  ],
+  "mcx-1064": [
+   "Voltage only; the rest is set on site",
+   "Motor brand and controller model only",
+   "Nothing electrical; that is a separate plot"
+  ],
+  "mcx-1065": [
+   "A list of keys needed to access each rigging area",
+   "A list of key personnel and their phone numbers",
+   "A plan showing which doors are locked during load-in"
+  ],
+  "mcx-1066": [
+   "Location only; loads go on the schedule",
+   "Load only; points are identified on site",
+   "Designation and hoist model only"
+  ],
+  "mcx-1067": [
+   "The client's emailed weight list",
+   "Verbal approval from the venue manager",
+   "The previous event's hanging plot"
+  ],
+  "mcx-1068": [
+   "To list the crew assigned to each point",
+   "To show the venue and production logos",
+   "To record revision dates for the drawing"
+  ],
+  "mcx-2000": [
+   "The venue manager, before the doors open",
+   "The hoist operator, only for lifts over 1 ton",
+   "No risk assessment is required for chain hoists"
+  ],
+  "mcx-2001": [
+   "Yes, up to 50% of the hoist's rated capacity",
+   "Yes, if a qualified person is present",
+   "Only for loads under 500 lb (227 kg)"
+  ],
+  "mcx-2002": [
+   "Kept at full extension so the bag can't overfill",
+   "Lubricated between every lift during the show",
+   "Wrapped at least twice around the load as a choke"
+  ],
+  "mcx-2007": [
+   "Chain bag size, corrected by swapping bags if needed",
+   "Brake noise level, corrected by adjusting the brake",
+   "Paint and label condition, corrected before use"
+  ],
+  "mcx-2009": [
+   "Power removal sounds an alarm but leaves hoists on",
+   "Power removal stops only the hoist that is selected",
+   "Multichannel systems have no power removal function"
+  ],
+  "mcx-2010": [
+   "Annually, by the manufacturer only",
+   "Only when it is visibly damaged",
+   "Once per tour, at the first load-in"
+  ],
+  "mcx-2011": [
+   "Only the up/down buttons and cable length",
+   "Only the fuse and the power indicator light",
+   "Only the label and the connector color"
+  ],
+  "mcx-2014": [
+   "Category 1 stop, a controlled ramp-down before power removal",
+   "Category 2 stop, holding power applied after stopping",
+   "A signal to the controller to slow the hoists"
+  ],
+  "mcx-2016": [
+   "Using more than three pins for control",
+   "Using keyed connectors on control cables",
+   "Using the same pinout as the hoist maker"
+  ],
+  "mcx-2017": [
+   "Repaired after the tour, kept in use until then",
+   "Used at reduced capacity with a warning label",
+   "Marked with tape and kept as a spare"
+  ],
+  "mcx-2018": [
+   "Only the sales invoice and warranty card",
+   "Only the manual, kept with the controller",
+   "Only service records from the last 12 months"
+  ],
+  "mcx-2019": [
+   "Hoist model numbers and the crew schedule",
+   "The insurance certificate and venue contract",
+   "Truck pack list and load-in timeline"
+  ],
+  "mcx-2020": [
+   "No component may be stressed beyond 40% of ultimate strength",
+   "No component may be stressed beyond 60% of yield strength",
+   "No component may be stressed beyond 50% of yield (empirical)"
+  ],
+  "mcx-2021": [
+   "At least 1.0 times the rated load",
+   "At least 1.25 times the rated load",
+   "At least 3 times the rated load"
+  ],
+  "mcx-2022": [
+   "Light, Medium, and Heavy duty only",
+   "Indoor, Outdoor, and Touring only",
+   "Static, Dynamic, and Overhead only"
+  ],
+  "mcx-2026": [
+   "Used right away at reduced rated capacity",
+   "Destroyed and replaced with a new hoist",
+   "Cleaned and repainted, then returned to use"
+  ],
+  "mcx-2027": [
+   "Only a cosmetic check between rentals",
+   "A full teardown after every rental",
+   "No inspection; renters inspect before use"
+  ],
+  "mcx-2029": [
+   "A static hold test at 200% of WLL",
+   "The chain proof test at 1.5 times rated load",
+   "The brake slip test with no load attached"
+  ],
+  "mcx-2030": [
+   "Rated capacity, model name, purchase date, and owner's name only",
+   "Model name, chain length, and date of last inspection only",
+   "Rated capacity and serial number only; other data goes in the manual"
+  ],
+  "mcx-2031": [
+   "Ultimate at least 2X static load; no yield requirement",
+   "Yield at least 1.5X in shear and bearing; ultimate at least 3X",
+   "Yield at least 10X everywhere, for all hoist components"
+  ],
+  "mcx-2033": [
+   "One brake is enough if it engages automatically when control is released and holds 1.5X static load",
+   "At least two devices, both released and held by external power, each holding 1.0X static load",
+   "At least two devices; a rope tie may serve as the second one if it holds 1.1X static load"
+  ],
+  "mcx-2034": [
+   "An E-stop test in the down direction only; load tests are done only after repairs",
+   "Static load test at 1.25X WLL only; dynamic and E-stop tests are done by the manufacturer",
+   "Dynamic test at 2X WLL at maximum speed; no static or E-stop test is required"
+  ],
+  "mcx-2035": [
+   "2:1 versus rated load",
+   "5:1 versus rated load",
+   "8:1 versus rated load"
+  ],
+  "mcx-2036": [
+   "Hold the load only in the up direction",
+   "Need a locking pin to hold the load",
+   "Be released by hand before the chain moves"
+  ],
+  "mcx-2037": [
+   "Every 6 months by the operator, with the hoist left rigged in use",
+   "Every 12 months by a competent person, while the hoist stays in service",
+   "Only when damage is reported, by the rental company"
+  ],
+  "mcx-2038": [
+   "Kept in service at 50% of its rated load until the next annual inspection",
+   "Repaired on site by whoever is available, then returned to use",
+   "Tagged for repair but used for light loads until the shop is ready"
+  ],
+  "mcx-2040": [
+   "The supply is single phase, since portable hoists only run on single phase",
+   "The supply matches the venue's previous show, so no new check is needed",
+   "The connector fits; voltage is checked by the hoist's own protection"
+  ],
+  "mcx-3001": [
+   "5 versus ultimate strength",
+   "8 versus yield strength",
+   "2.5 versus ultimate strength"
+  ],
+  "mcx-3003": [
+   "By calculation alone, using a 5:1 design factor on the material's yield strength",
+   "By a single proof test at twice the WLL in the hanging orientation only",
+   "By averaging the ratings of similar enclosures from other manufacturers"
+  ],
+  "mcx-3004": [
+   "Manufacturer and product number only; ratings are in the manual",
+   "WLL and self-weight only, on a removable tag",
+   "Product number, price code, and date of manufacture"
+  ],
+  "mcx-3006": [
+   "By the rental invoice and the truck pack list",
+   "By color coding the components by size",
+   "By the crew's show report for each event"
+  ],
+  "mcx-3007": [
+   "To halve the load each point carries",
+   "To keep left and right arrays at matching trim",
+   "To meet electrical code for cable support"
+  ],
+  "mcx-3010": [
+   "Any hardware on site that is at least rated for the enclosure weight",
+   "Hardware with a 2:1 design factor, since the enclosure carries the 10:1",
+   "No hardware requirement; the WLL covers the enclosure alone"
+  ],
+  "mcx-3011": [
+   "To measure the array's total sound pressure level",
+   "To balance the electrical phases for the amplifiers",
+   "To set the array's vertical splay angles"
+  ],
+  "mcx-3012": [
+   "The audio engineer's system design notes",
+   "The venue rental agreement and house rules",
+   "The lighting plot for the event"
+  ],
+  "mcx-3015": [
+   "310 lb per rail, or 1,240 lb combined",
+   "1,000 lb per rail, or 4,000 lb combined",
+   "5,000 lb per rail, or 20,000 lb combined"
+  ],
+  "mcx-3019": [
+   "Surface dust or light corrosion on the rails",
+   "Paint wear on the rungs from normal climbing",
+   "An ID tag that has faded but is still legible"
+  ],
+  "mcx-3021": [
+   "Cosmetic scratches or discoloration of the tubes",
+   "Only broken welds; dents are acceptable if small",
+   "Only missing ID tags; physical damage is a judgment call"
+  ],
+  "mcx-3022": [
+   "It stays rigged and in service while inspected",
+   "Only its connectors are checked; tubes are skipped",
+   "It is load tested to 150% of the load table"
+  ],
+  "mcx-3023": [
+   "No more than 50% of the assembly weight",
+   "No more than 75% of the assembly weight",
+   "No more than 25% of the stand's rated load"
+  ],
+  "mcx-3024": [
+   "At least two",
+   "At least four",
+   "At least six"
+  ],
+  "mcx-4005": [
+   "20 A, 120 V with a NEMA 5-20 receptacle",
+   "20 A, 208 or 240 V with a NEMA L6-20 receptacle",
+   "60 A, 480 V three-phase, hardwired"
+  ],
+  "mcx-4007": [
+   "Designed by the lighting crew chief; no evaluation is needed",
+   "Designed by the rental house; evaluated by the client",
+   "Designed and built by the venue electrician alone"
+  ],
+  "mcx-4010": [
+   "MEWP access only; ladders and stairs need no fall arrest",
+   "No fall arrest is required on followspot platforms",
+   "Stair access only; ladders are not permitted"
+  ],
+  "mcx-4102": [
+   "Slings made with Grade 100 chain",
+   "Proof testing of finished assemblies",
+   "Mechanically assembled slings"
+  ],
+  "mcx-4104": [
+   "Electric chain hoists for vertical lifting of freely suspended loads",
+   "Manual lever hoists used for pulling and lifting",
+   "Electric wire rope hoists with trolley suspension"
+  ],
+  "mcx-4301": [
+   "6 feet (1.8 m) or more above a lower level",
+   "10 feet (3 m) or more above a lower level",
+   "Any height, but only for ladders and stairs"
+  ],
+  "mcx-4302": [
+   "4 feet (1.2 m) or more above a lower level",
+   "15 feet (4.6 m) or more above a lower level",
+   "Any height above the ground or floor"
+  ],
+  "mcx-4304": [
+   "2,000 pounds (8.9 kN) per component",
+   "10,000 pounds (44.5 kN) total for any number of employees",
+   "1,800 pounds (8 kN) per employee attached"
+  ],
+  "mcx-4305": [
+   "Cannot free fall more than 10 feet (3 m) if the lanyard has an absorber",
+   "Never leaves the platform, as a restraint system would do",
+   "Cannot free fall more than 12 feet (3.7 m) with lanyard stretch"
+  ],
+  "mcx-4306": [
+   "Six randomly distributed broken wires in one rope lay, or three in one strand",
+   "Three broken wires of any kind anywhere in the sling body",
+   "Two randomly distributed broken wires in six rope diameters"
+  ],
+  "mcx-4307": [
+   "10 percent of the overall rope diameter",
+   "One-half of the original outside wire diameter",
+   "Any visible wear on the outside wires"
+  ],
+  "mcx-4308": [
+   "A visual inspection by the rigger before each use",
+   "A magnetic particle inspection of fittings and eyes",
+   "A destructive test of a sample sling to failure"
+  ],
+  "mcx-4309": [
+   "Four randomly distributed broken wires appear in 30 rope diameters",
+   "Ten randomly distributed broken wires appear in one rope lay",
+   "Two randomly distributed broken wires appear in six rope diameters"
+  ],
+  "mcx-4310": [
+   "Ten randomly distributed broken wires in one rope lay",
+   "Five broken wires in one strand in one rope lay",
+   "Six randomly distributed broken wires in one rope lay"
+  ],
+  "mcx-4311": [
+   "By three or more clips with the saddles on the live end",
+   "By any clip arrangement rated at full rope capacity",
+   "By a knot, if backed up with two wire rope clips"
+  ],
+  "mcx-4312": [
+   "Two wires are broken anywhere in six rope diameters",
+   "Any single wire is broken anywhere in the length",
+   "Wear reaches one-third of the outside wire diameter"
+  ],
+  "mcx-4313": [
+   "Any employee who works near or operates the machine or equipment being serviced",
+   "The employer's safety officer, who issues the locks and tags for the site",
+   "The vendor who installed the equipment and knows its energy sources"
+  ],
+  "mcx-4314": [
+   "Signage at each energy source and a lock for each worker",
+   "A written permit at the venue office and annual training",
+   "Lockout devices, tags, and a list of authorized employees"
+  ],
+  "mcx-4315": [
+   "Buy standard PPE for every worker, then adjust after the first incident or complaint",
+   "Let each employee choose PPE based on what they have used on other jobs",
+   "Delegate PPE selection to the venue, since it controls the work site"
+  ],
+  "mcx-4316": [
+   "Both: six in one lay or three in one strand",
+   "Sling: six in one lay or three in one strand. Crane rope: ten in one lay or five in one strand",
+   "Both: ten in one lay or five in one strand"
+  ],
+  "mcx-4403": [
+   "15 minutes have passed with no thunder heard from the stage",
+   "The rain stops and the lightning detector shows fewer strikes",
+   "10 minutes have passed and the stage manager approves"
+  ],
+  "mcx-4405": [
+   "Whoever is nearest the stage when the hazard is spotted",
+   "The headliner's stage manager, on advice from the promoter",
+   "The local fire marshal, who must be on site for any outdoor event"
+  ],
+  "mcx-4406": [
+   "The vendors and concession staff",
+   "The performers and their crews",
+   "The insurance carrier and promoter"
+  ],
+  "mcx-4407": [
+   "For events that last under one hour and have a single stage",
+   "When cell phones are prohibited for staff during the show",
+   "When the forecast shows less than a 20 percent chance of storms"
+  ],
+  "mcx-4408": [
+   "Wind has stayed below the trigger thresholds for at least 10 minutes",
+   "Wind drops to half of the trigger threshold for any period",
+   "The rigging crew re-inspects the roof and agrees to resume"
+  ],
+  "mcx-4409": [
+   "Using the ambient air temperature forecast",
+   "Using the heat index from the local weather service",
+   "Using the relative humidity reading alone"
+  ],
+  "mcx-4503": [
+   "About 2,600 lb, twice vertical",
+   "About 1,300 lb, the same as vertical",
+   "About 650 lb, exactly half of vertical"
+  ],
+  "mcx-4505": [
+   "About 1.4 tons",
+   "About 2.9 tons",
+   "About 0.7 tons"
+  ],
+  "mcx-4507": [
+   "Inner wire rope coating - a lubricant that prevents broken wires from forming",
+   "International wire rope code - a rating label that applies a 5:1 design factor",
+   "Integrated wire rope clip - it allows clip eyes at full rated capacity"
+  ],
+  "mcx-4508": [
+   "The eye is formed with wire rope clips installed per the maker's torque",
+   "The eye is hand-tucked and then wrapped with a protective sleeve",
+   "The eye is knotted and then served with seizing wire at the throat"
+  ],
+  "mcx-4605": [
+   "Back off the screw pin one turn so it can rotate freely",
+   "Hand-tight is enough; tightening with a tool damages threads",
+   "Replace the screw pin after every lift for traceability"
+  ],
+  "mcx-4608": [
+   "Use a round pin shackle so the slings can slide together",
+   "Collect slings directly on the hook without a shackle",
+   "Use any shackle, as long as it is side loaded evenly"
+  ],
+  "mcx-4701": [
+   "About 3.6 t",
+   "About 2.5 t",
+   "About 5.0 t"
+  ],
+  "mcx-4702": [
+   "About 5.0 t for the bridle",
+   "About 2.5 t for the bridle",
+   "About 4.4 t for the bridle"
+  ],
+  "mcx-4703": [
+   "Twice the capacity of a single vertical leg",
+   "Half the capacity of a single vertical leg",
+   "Nothing; bridles at 30 degrees are prohibited"
+  ],
+  "mcx-4704": [
+   "Use the rated load for the next higher angle column",
+   "Interpolate between the two nearest columns",
+   "Use the average of the two nearest columns"
+  ],
+  "mcx-4705": [
+   "Angles of less than 60 degrees are prohibited",
+   "Angles down to 15 degrees are fine with shackles",
+   "Any angle is acceptable with four or more legs"
+  ],
+  "mcx-4708": [
+   "Any pin may be used, as long as it fits inside the eye easily",
+   "Pin diameter must be at least twice the nominal sling diameter",
+   "Pin diameter must equal the nominal rope diameter exactly"
+  ],
+  "mcx-4710": [
+   "The third leg carries nothing, so the chart adds only a small margin",
+   "Three legs always carry exactly 1.5 times two legs by definition",
+   "It is a printing simplification; the true value is twice two legs"
+  ],
+  "mcx-4802": [
+   "A fixed guardrail at the top landing of the ladder",
+   "A second climber at the base to spot the climber",
+   "A safety net rigged beneath the full height of the ladder"
+  ],
+  "mcx-4901": [
+   "Whenever any weight at all is added to the batten",
+   "When the batten load differs from the counterweight by more than 5 kg (10 lbs)",
+   "When the batten is not level at its working trim"
+  ],
+  "mcx-4902": [
+   "A 1:1 ratio with twice the mechanical advantage",
+   "Half the counterweight needed for the same batten load",
+   "Twice the line speed of a single-purchase system"
+  ],
+  "mcx-4903": [
+   "Nothing if the bridge is below 6 feet above the stage floor",
+   "Railings on every side including arbor access, with no exceptions",
+   "Toe plates only, at least 2 in (5 cm) high, with no railings"
+  ],
+  "mcx-4911": [
+   "Malleable clips, if used for lighter loads",
+   "Any clips, if they have a 5:1 design factor",
+   "Cast clips, if they are double-nutted"
+  ],
+  "mcx-4913": [
+   "Common hardware substitutes are fine if grade-matched",
+   "Side loading up to 10% of rated load is allowed",
+   "Any orientation, with the manufacturer's de-rating"
+  ],
+  "mcx-4914": [
+   "Every 6 months for all installed systems",
+   "Annually by the venue's maintenance staff",
+   "Only after the system has been modified"
+  ],
+  "mcx-4915": [
+   "Whenever the handles appear heavy duty and undamaged",
+   "For lighter boxes, if a safety cable is also attached",
+   "If the handles are rated by the venue's qualified person"
+  ],
+  "mcx-4923": [
+   "Equal to or greater than 1.0X the static load",
+   "Equal to or greater than 5X the characteristic load",
+   "Equal to or greater than 1.25X the WLL"
+  ],
+  "mcx-4924": [
+   "Annually, regardless of any events or changes",
+   "Before initial use only, then never again",
+   "Only after major structural work on the building"
+  ],
+  "mcx-4931": [
+   "Only the motor brake engages, and only when drive power is removed",
+   "Engagement requires the operator to hold a button until the load stops",
+   "Both devices need an electric signal from the controller to engage"
+  ],
+  "mcx-4932": [
+   "Stopping and holding 1.25X the static load",
+   "Stopping and holding 1.0X the rated WLL",
+   "Stopping and holding 1.33X the peak load"
+  ],
+  "mcx-4933": [
+   "Latching toggle — the hoist stays enabled until the switch is turned off",
+   "Key switch — the hoist stays armed for the whole shift once turned on",
+   "Timed enable — the hoist stays armed for a set period after a press"
+  ],
+  "mcx-4935": [
+   "At half the WLL, at any one rated speed and acceleration",
+   "At 1X the WLL, at maximum rated speed and acceleration only",
+   "At 1.33X the peak load, at maximum rated speed only"
+  ],
+  "mcx-4943": [
+   "A competent person; records retained for 12 months after inspection",
+   "The manufacturer only; no record retention is required",
+   "A qualified person; records retained 5 years after the last inspection"
+  ],
+  "mcx-4944": [
+   "The hook must be cast steel with a rated design factor of 10:1 or more",
+   "The hook must never show deformation and is replaced on a monthly schedule",
+   "The hook must have cracks weld-repaired and retested before reuse"
+  ],
+  "mcx-4945": [
+   "Run the frequent-inspection list only, then return it to the rental pool",
+   "Replace the load chain and brake pads before any use, then load test it",
+   "Nothing beyond a visual check by the operator before the first lift"
+  ],
+  "mcx-4951": [
+   "Only after a fault or an incident event",
+   "Annually, as arranged by the venue",
+   "Never, for portable touring systems"
+  ],
+  "mcx-4952": [
+   "Momentary buttons that spring back as soon as they are released, colored any color",
+   "Wireless-only activation, so operators can stop hoists from anywhere in the venue",
+   "Double-key authorization for every press, to prevent accidental power removal"
+  ],
+  "mcx-4953": [
+   "Only a status light shows the fault; the system keeps running",
+   "The contactor latches closed until the controller is serviced",
+   "The hoist continues to run under low-voltage control only"
+  ],
+  "mcx-4954": [
+   "Control and power may share one connector if the pins are labeled, with ground on any free pin",
+   "Polarity is irrelevant on control circuits, so any pinout may be used if it is labeled on the cable",
+   "Control connectors may adapt to any pinout with a certified adapter, and ground may carry COMMON"
+  ],
+  "mcx-4955": [
+   "An immediate total power lockout with no override possible",
+   "Automatic replacement of the chain by the manufacturer",
+   "A monthly fault report sent to the hoist manufacturer"
+  ],
+  "mcx-4961": [
+   "The rating applies only to the heaviest single hoist connected to the controller",
+   "Only the total controller rating matters; output channels are not rated separately",
+   "The rating does not apply to low-voltage pickle control systems at all"
+  ],
+  "mcx-4962": [
+   "For the steady running current only, since inrush lasts under a second",
+   "For half the connected load, since hoists rarely run at full load",
+   "By the fuse rating of the outlets available at the venue"
+  ],
+  "mcx-4963": [
+   "Each controller keeps its own GO/RUN and its own power removal device",
+   "GO/RUN may come from any station; each controller has its own power removal",
+   "GO/RUN from one station; power removal stays per-hoist, never group-wide"
+  ],
+  "mcx-4964": [
+   "Allow the pickle and the console to operate the hoist together",
+   "Bypass the hoist's overload protection for the storage run",
+   "Run the hoist at a higher speed for faster packing"
+  ],
+  "mcx-4965": [
+   "Only when the operator changes — channel assignments are checked by the new operator",
+   "Once a year at the annual inspection — the power removal device is tested then",
+   "Only after a mishap or repair — the system is otherwise assumed unchanged"
+  ],
+  "mcx-4973": [
+   "A single shock load equal to 10 times the WLL",
+   "Repeated drops of a test weight onto the rigging",
+   "Cycling at exactly the WLL for 10,000 cycles"
+  ],
+  "mcx-4974": [
+   "Any change to the cabinet finish or paint color",
+   "Moving the product line to a new factory location",
+   "Renewal of the product's mark on an annual basis"
+  ],
+  "mcx-4975": [
+   "Five-year cycle, matching typical rental fleet life",
+   "No minimum cycle; markings are replaced as they wear",
+   "One-year cycle, renewed with each production batch"
+  ],
+  "mcx-4982": [
+   "Doubling the ballast on every tower leg of the structure",
+   "AHJ approval on the day of the event, based on the forecast",
+   "A 24-hour forecast of clear skies before each show day"
+  ],
+  "mcx-4983": [
+   "SDC A and B require double the seismic load; C-F use 100% of IBC 1613",
+   "All categories require full IBC 1613 seismic design with no reduction",
+   "Seismic design never applies to temporary structures of any category"
+  ],
+  "mcx-4984": [
+   "The lifting devices shall stay engaged during the event",
+   "Guy wires shall be removed once the structure is erected",
+   "Ballast shall be rated to double as the lifting device"
+  ],
+  "mcx-4985": [
+   "Checked once before doors open, then recorded at the end of the day",
+   "Monitored only if the AHJ requires it in the permit conditions",
+   "Recorded after the event so the data is available for reporting"
+  ],
+  "mcx-4986": [
+   "Rescue equipment on site, with procedures decided at the time of a fall",
+   "A verbal rescue policy given at the daily safety meeting",
+   "A call to local emergency services as the only rescue method"
+  ],
+  "mcx-4987": [
+   "No limit, as long as each user has an energy absorber",
+   "Two users per span as the default for portable structures",
+   "As many users as there are anchorage points on the line"
+  ],
+  "mcx-4988": [
+   "Only the manufacturer's brochure, kept in the office",
+   "The written rescue plan alone, posted at the access point",
+   "A load test certificate for the lifeline cable only"
+  ],
+  "mcx-4989": [
+   "Always permitted without review, since workers know their own gear",
+   "Banned outright on all portable structures under the standard",
+   "Allowed only if the gear has new tags from the last 12 months"
+  ],
+  "mcx-4990": [
+   "Any line with a 5,000 lb rating",
+   "Any rated static kernmantle line",
+   "Any rope of the diameter on the device"
+  ],
+  "mcx-4991": [
+   "One deliberate action, with the hardware normally closed",
+   "A countdown delay built into an electronic release",
+   "A key held by the flying safety supervisor"
+  ],
+  "mcx-4992": [
+   "A gearbox alone qualifies as a load securing device rated at 1.25X WLL",
+   "One securing device is enough when the hoist has a rated motor brake",
+   "At least two securing devices are needed, each rated to 2X the peak load"
+  ],
+  "mcx-4993": [
+   "Only the venue and the authority having jurisdiction",
+   "Only the rigging crew who operate the system",
+   "Only the production manager and the director"
+  ],
+  "mcx-4994": [
+   "Static at 4X WLL; dynamic at 5X WLL at maximum speed",
+   "Static at 1X WLL; dynamic at 2X WLL at minimum speed",
+   "Both static and dynamic at 2X the peak load"
+  ],
+  "mcx-4995": [
+   "Flying from memory of the path, after rehearsal sign-off",
+   "Hand signals from any crew member who can see the performer",
+   "Slowing the flight to half speed with no other measure"
+  ],
+  "mcx-4996": [
+   "Every 5 years only, with no post-installation inspection",
+   "Annually, with no requirement after installation or repair",
+   "Only when the date of the last inspection is unknown"
+  ],
+  "mcx-4997": [
+   "Level One covers motorized equipment only; Level Two covers manual equipment only",
+   "Level Two always comes first; Level One follows as a lighter review from the floor",
+   "Level One is the annual inspection; Level Two is the monthly hands-on inspection"
+  ],
+  "mcx-4998": [
+   "That the e-stop works at maximum speed only",
+   "That the e-stop button is red on a yellow background",
+   "That the e-stop is within reach of the operator position"
+  ],
+  "mcx-4999": [
+   "1 year or 2,000 hours operating line sets and powered hoists during performances",
+   "Any 5 years of work in the theatre industry, including stage management",
+   "A current certified rigger card, regardless of hours or type of experience"
+  ],
+  "mcx-5000": [
+   "It is repaired on the spot by the inspector",
+   "The venue schedules a repair within 30 days",
+   "It is noted in the report for the next annual visit"
+  ],
+  "mcx-5001": [
+   "No lateral load is required for indoor systems",
+   "5 psf over the screen area only",
+   "10 psf over the full height of the tower"
+  ],
+  "mcx-5002": [
+   "One sample per shipment, regardless of size",
+   "All units in the first production batch",
+   "5% of each batch, with no minimum count"
+  ],
+  "mcx-5003": [
+   "Performed by the LED manufacturer only, once per product line, and kept on file",
+   "Done verbally at the site by the crew chief; no written record is required",
+   "Documented only for outdoor installations; indoor sites need no assessment"
+  ],
+  "mcx-5005": [
+   "A torque-witness stamp on each fastener",
+   "Paint marking across each joint",
+   "A QR code linking to the assembly manual"
+  ],
+  "mcx-5006": [
+   "Any point welded on site by a certified welder, and points on existing building steel",
+   "Points made from stinger assemblies, and points made from beam clamps",
+   "None; all new points must always be proof tested before use"
+  ],
+  "mcx-5008": [
+   "A visual inspection by the head rigger replaces any engineering assessment",
+   "The point is removed from use permanently and a new point is installed",
+   "The point is assumed good if it has a label and shows no visible damage"
+  ],
+  "mcx-5009": [
+   "The venue's fire plan and evacuation route",
+   "Only the point's serial number and install date",
+   "The rigging company's name and phone number"
+  ],
+  "mcx-5010": [
+   "Padding between a beam clamp and the flange",
+   "A wire tying a hook to the load sling",
+   "A type of rigging point inspection report"
+  ],
+  "mcx-5011": [
+   "2 to 1 on any component, assuming a competent operator",
+   "8 to 1 on the load chain only; 4 to 1 elsewhere",
+   "5 to 1 on the hook and load chain only"
+  ],
+  "mcx-5012": [
+   "The lever withstands the force needed to lift the rated load",
+   "The lever withstands 10 times the operator's maximum force",
+   "There is no lever strength requirement in the standard"
+  ],
+  "mcx-5013": [
+   "Any container that fits, attached with wire to the hoist body, sized for the slack chain",
+   "Designed by the user, holding at least half the chain length, rated for the chain only",
+   "No requirements if the container is used only briefly during the load-in"
+  ],
+  "mcx-5014": [
+   "A competent person; the hoist stays in service",
+   "The manufacturer only; no downtime is needed",
+   "The hoist owner, during normal operation"
+  ],
+  "mcx-5015": [
+   "The LHZ applies only to indoor venues with an audience present",
+   "No restriction is needed when qualified operators run the hoists",
+   "Only the operator decides who may enter the LHZ during lifts"
+  ],
+  "mcx-5017": [
+   "Run each hoist at full speed briefly to test it, then move the load in one continuous run",
+   "Never bump — start the move under load so all hoists share it from the start",
+   "Bump only hoists rated over 1 ton, using quick repeated taps to confirm direction"
+  ],
+  "mcx-5018": [
+   "Any time, if wearing insulated gloves",
+   "Only by the hoist owner or rental house",
+   "During low-speed operation only"
+  ],
+  "mcx-5022": [
+   "By the operator controlling the hand line, slowing the curtain by feel",
+   "By letting the curtain land on a bumper at full speed, then braking",
+   "By removing counterweight or adding curtain-side weight to slow the fall"
+  ],
+  "mcx-5023": [
+   "Two-person operation with key switches",
+   "Hand-line-only operation, never powered",
+   "Unattended push-button operation allowed"
+  ],
+  "mcx-5024": [
+   "At least once a year, during the annual qualified-person inspection",
+   "At least weekly, regardless of the number of performances",
+   "Only after a fire event or a false alarm closes the curtain"
+  ],
+  "mcx-5026": [
+   "It must resist tipping when a moving fixture pans at full speed on the end of the boom",
+   "It must remain upright at any boom height regardless of the horizontal force applied",
+   "It must survive a 45 degree tilt from vertical without the fixture hitting the floor"
+  ],
+  "mcx-5027": [
+   "Apply a guy wire system first, then add base weights, then fasten the base",
+   "Add supplementary base weights first, then guy wires, then fasten the base",
+   "Any method chosen by the assembler, as long as the tip test is passed"
+  ],
+  "mcx-5028": [
+   "Any floor works if enough supplementary base weight is added",
+   "Carpeted surfaces are preferred because they grip the base",
+   "Surface type matters only for outdoor installations"
+  ],
+  "mcx-5029": [
+   "Place heavier loads as far from the base as possible",
+   "Distribute loads by fixture wattage, not by weight",
+   "Balance does not matter on certified boom bases"
+  ],
+  "mcx-5030": [
+   "Sun exposure and finish fading only",
+   "Nothing; indoor rules carry over",
+   "Traffic control around the base only"
+  ],
+  "mcx-5031": [
+   "D1.6 for stainless steel only",
+   "D14.3 for earthmoving equipment",
+   "D17.1 for aerospace aluminum"
+  ],
+  "mcx-5032": [
+   "Grind the weld smooth and repeat the ring test",
+   "Weld over the suspect area, then ring test again",
+   "Nothing; the ring test is advisory only"
+  ],
+  "mcx-5033": [
+   "Round the stated factor to the nearest whole number for clarity",
+   "State the factor only when the purchasing engineer requests it",
+   "Remove the factor, since design factors may not be published"
+  ],
+  "mcx-5034": [
+   "Roundness of the bolt holes in the end plates",
+   "Weld quality along the main chords",
+   "Thickness of the anodized coating"
+  ],
+  "mcx-5035": [
+   "A single deflection value that applies to all spans and loads",
+   "Nothing; deflection is not addressed in the User Information",
+   "Only lateral deflection values for wind on outdoor spans"
+  ]
+ },
+ "add": [
+  {
+   "id": "mcm-001",
+   "domain": "P-A",
+   "topic": "Bridle leg tension",
+   "question": "Two beams at the same height are 20 ft apart. A 2,000 lb load hangs from a bridle whose apex is 8 ft horizontally from beam 1 and 15 ft below the beams. What is the tension in the leg to beam 1?",
+   "options": [
+    "1,360 lb",
+    "907 lb",
+    "1,200 lb",
+    "1,133 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "Vertical share at beam 1 = W x D2H / S = 2,000 x 12 / 20 = 1,200 lb. Leg 1 length = sqrt(8^2 + 15^2) = 17.00 ft. Tension = vertical share x L1 / V = 1,200.0 x 17.00 / 15 = 1,360 lb. Common mistakes: using beam 1's own distance (gives 907), or forgetting the L/V factor (gives 1,200)."
+  },
+  {
+   "id": "mcm-002",
+   "domain": "P-A",
+   "topic": "Bridle leg tension",
+   "question": "Two beams at the same height are 24 ft apart. A 1,500 lb load hangs from a bridle whose apex is 10 ft horizontally from beam 1 and 12 ft below the beams. What is the tension in the leg to beam 1?",
+   "options": [
+    "1,139 lb",
+    "814 lb",
+    "875 lb",
+    "976 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "Vertical share at beam 1 = W x D2H / S = 1,500 x 14 / 24 = 875 lb. Leg 1 length = sqrt(10^2 + 12^2) = 15.62 ft. Tension = vertical share x L1 / V = 875.0 x 15.62 / 12 = 1,139 lb. Common mistakes: using beam 1's own distance (gives 814), or forgetting the L/V factor (gives 875)."
+  },
+  {
+   "id": "mcm-003",
+   "domain": "P-A",
+   "topic": "Bridle leg tension",
+   "question": "Two beams at the same height are 30 ft apart. A 3,000 lb load hangs from a bridle whose apex is 12 ft horizontally from beam 1 and 16 ft below the beams. What is the tension in the leg to beam 1?",
+   "options": [
+    "2,250 lb",
+    "1,500 lb",
+    "1,800 lb",
+    "1,875 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "Vertical share at beam 1 = W x D2H / S = 3,000 x 18 / 30 = 1,800 lb. Leg 1 length = sqrt(12^2 + 16^2) = 20.00 ft. Tension = vertical share x L1 / V = 1,800.0 x 20.00 / 16 = 2,250 lb. Common mistakes: using beam 1's own distance (gives 1,500), or forgetting the L/V factor (gives 1,800)."
+  },
+  {
+   "id": "mcm-004",
+   "domain": "P-A",
+   "topic": "Bridle leg tension",
+   "question": "Two beams at the same height are 16 ft apart. A 2,400 lb load hangs from a bridle whose apex is 6 ft horizontally from beam 1 and 9 ft below the beams. What is the tension in the leg to beam 1?",
+   "options": [
+    "1,803 lb",
+    "1,082 lb",
+    "1,500 lb",
+    "1,442 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "Vertical share at beam 1 = W x D2H / S = 2,400 x 10 / 16 = 1,500 lb. Leg 1 length = sqrt(6^2 + 9^2) = 10.82 ft. Tension = vertical share x L1 / V = 1,500.0 x 10.82 / 9 = 1,803 lb. Common mistakes: using beam 1's own distance (gives 1,082), or forgetting the L/V factor (gives 1,500)."
+  },
+  {
+   "id": "mcm-005",
+   "domain": "P-A",
+   "topic": "Bridle leg tension",
+   "question": "Two beams at the same height are 18 ft apart. A 1,200 lb load hangs from a bridle whose apex is 5 ft horizontally from beam 1 and 10 ft below the beams. What is the tension in the leg to beam 1?",
+   "options": [
+    "969 lb",
+    "373 lb",
+    "867 lb",
+    "671 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "Vertical share at beam 1 = W x D2H / S = 1,200 x 13 / 18 = 867 lb. Leg 1 length = sqrt(5^2 + 10^2) = 11.18 ft. Tension = vertical share x L1 / V = 866.7 x 11.18 / 10 = 969 lb. Common mistakes: using beam 1's own distance (gives 373), or forgetting the L/V factor (gives 867)."
+  },
+  {
+   "id": "mcm-006",
+   "domain": "P-A",
+   "topic": "Bridle leg tension",
+   "question": "Two beams at the same height are 25 ft apart. A 4,000 lb load hangs from a bridle whose apex is 10 ft horizontally from beam 1 and 20 ft below the beams. What is the tension in the leg to beam 1?",
+   "options": [
+    "2,683 lb",
+    "1,789 lb",
+    "2,400 lb",
+    "2,236 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "Vertical share at beam 1 = W x D2H / S = 4,000 x 15 / 25 = 2,400 lb. Leg 1 length = sqrt(10^2 + 20^2) = 22.36 ft. Tension = vertical share x L1 / V = 2,400.0 x 22.36 / 20 = 2,683 lb. Common mistakes: using beam 1's own distance (gives 1,789), or forgetting the L/V factor (gives 2,400)."
+  },
+  {
+   "id": "mcm-007",
+   "domain": "P-A",
+   "topic": "Bridle leg tension",
+   "question": "Two beams at the same height are 20 ft apart. A 1,800 lb load hangs from a bridle whose apex is 6 ft horizontally from beam 1 and 12 ft below the beams. What is the tension in the leg to beam 1?",
+   "options": [
+    "1,409 lb",
+    "604 lb",
+    "1,260 lb",
+    "1,006 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "Vertical share at beam 1 = W x D2H / S = 1,800 x 14 / 20 = 1,260 lb. Leg 1 length = sqrt(6^2 + 12^2) = 13.42 ft. Tension = vertical share x L1 / V = 1,260.0 x 13.42 / 12 = 1,409 lb. Common mistakes: using beam 1's own distance (gives 604), or forgetting the L/V factor (gives 1,260)."
+  },
+  {
+   "id": "mcm-008",
+   "domain": "P-A",
+   "topic": "Bridle leg tension",
+   "question": "Two beams at the same height are 30 ft apart. A 2,500 lb load hangs from a bridle whose apex is 9 ft horizontally from beam 1 and 15 ft below the beams. What is the tension in the leg to beam 1?",
+   "options": [
+    "2,041 lb",
+    "875 lb",
+    "1,750 lb",
+    "1,458 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "Vertical share at beam 1 = W x D2H / S = 2,500 x 21 / 30 = 1,750 lb. Leg 1 length = sqrt(9^2 + 15^2) = 17.49 ft. Tension = vertical share x L1 / V = 1,750.0 x 17.49 / 15 = 2,041 lb. Common mistakes: using beam 1's own distance (gives 875), or forgetting the L/V factor (gives 1,750)."
+  },
+  {
+   "id": "mcm-009",
+   "domain": "P-A",
+   "topic": "Bridle leg tension",
+   "question": "A 1,800 lb load hangs centered on a two-leg bridle. Each leg is 12 ft long and the apex is 9 ft below the beams. What is the tension in each leg?",
+   "options": [
+    "1,200 lb",
+    "900 lb",
+    "2,400 lb",
+    "675 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "Each leg carries half the load vertically (900 lb). Tension = (W / 2) x L / V = 900 x 12 / 9 = 1,200 lb."
+  },
+  {
+   "id": "mcm-010",
+   "domain": "P-A",
+   "topic": "Bridle leg tension",
+   "question": "A 2,600 lb load hangs centered on a two-leg bridle. Each leg is 10 ft long and the apex is 6 ft below the beams. What is the tension in each leg?",
+   "options": [
+    "2,167 lb",
+    "1,300 lb",
+    "4,333 lb",
+    "780 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "Each leg carries half the load vertically (1,300 lb). Tension = (W / 2) x L / V = 1,300 x 10 / 6 = 2,167 lb."
+  },
+  {
+   "id": "mcm-011",
+   "domain": "P-A",
+   "topic": "Bridle leg tension",
+   "question": "A 900 lb load hangs centered on a two-leg bridle. Each leg is 15 ft long and the apex is 12 ft below the beams. What is the tension in each leg?",
+   "options": [
+    "562 lb",
+    "450 lb",
+    "1,125 lb",
+    "360 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "Each leg carries half the load vertically (450 lb). Tension = (W / 2) x L / V = 450 x 15 / 12 = 562 lb."
+  },
+  {
+   "id": "mcm-012",
+   "domain": "P-A",
+   "topic": "Bridle leg tension",
+   "question": "A 3,200 lb load hangs centered on a two-leg bridle. Each leg is 8 ft long and the apex is 5 ft below the beams. What is the tension in each leg?",
+   "options": [
+    "2,560 lb",
+    "1,600 lb",
+    "5,120 lb",
+    "1,000 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "Each leg carries half the load vertically (1,600 lb). Tension = (W / 2) x L / V = 1,600 x 8 / 5 = 2,560 lb."
+  },
+  {
+   "id": "mcm-013",
+   "domain": "P-A",
+   "topic": "Bridle leg tension",
+   "question": "A 1,400 lb load hangs centered on a two-leg bridle. Each leg is 14 ft long and the apex is 7 ft below the beams. What is the tension in each leg?",
+   "options": [
+    "1,400 lb",
+    "700 lb",
+    "2,800 lb",
+    "350 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "Each leg carries half the load vertically (700 lb). Tension = (W / 2) x L / V = 700 x 14 / 7 = 1,400 lb."
+  },
+  {
+   "id": "mcm-014",
+   "domain": "P-A",
+   "topic": "Bridle leg length",
+   "question": "A bridle leg runs 8 ft vertically and 6 ft horizontally from the beam to the apex. How long is the leg?",
+   "options": [
+    "10.00 ft",
+    "14.00 ft",
+    "5.29 ft",
+    "16.67 ft"
+   ],
+   "answerIndex": 0,
+   "explanation": "L = sqrt(V^2 + H^2) = sqrt(8^2 + 6^2) = 10.00 ft (ETCP formula table)."
+  },
+  {
+   "id": "mcm-015",
+   "domain": "P-A",
+   "topic": "Bridle leg length",
+   "question": "A bridle leg runs 12 ft vertically and 9 ft horizontally from the beam to the apex. How long is the leg?",
+   "options": [
+    "15.00 ft",
+    "21.00 ft",
+    "7.94 ft",
+    "25.00 ft"
+   ],
+   "answerIndex": 0,
+   "explanation": "L = sqrt(V^2 + H^2) = sqrt(12^2 + 9^2) = 15.00 ft (ETCP formula table)."
+  },
+  {
+   "id": "mcm-016",
+   "domain": "P-A",
+   "topic": "Bridle leg length",
+   "question": "A bridle leg runs 12 ft vertically and 5 ft horizontally from the beam to the apex. How long is the leg?",
+   "options": [
+    "13.00 ft",
+    "17.00 ft",
+    "10.91 ft",
+    "33.80 ft"
+   ],
+   "answerIndex": 0,
+   "explanation": "L = sqrt(V^2 + H^2) = sqrt(12^2 + 5^2) = 13.00 ft (ETCP formula table)."
+  },
+  {
+   "id": "mcm-017",
+   "domain": "P-A",
+   "topic": "Bridle leg length",
+   "question": "A bridle leg runs 10 ft vertically and 7 ft horizontally from the beam to the apex. How long is the leg?",
+   "options": [
+    "12.21 ft",
+    "17.00 ft",
+    "7.14 ft",
+    "21.29 ft"
+   ],
+   "answerIndex": 0,
+   "explanation": "L = sqrt(V^2 + H^2) = sqrt(10^2 + 7^2) = 12.21 ft (ETCP formula table)."
+  },
+  {
+   "id": "mcm-018",
+   "domain": "P-A",
+   "topic": "Bridle leg length",
+   "question": "A bridle leg runs 9 ft vertically and 4 ft horizontally from the beam to the apex. How long is the leg?",
+   "options": [
+    "9.85 ft",
+    "13.00 ft",
+    "8.06 ft",
+    "24.25 ft"
+   ],
+   "answerIndex": 0,
+   "explanation": "L = sqrt(V^2 + H^2) = sqrt(9^2 + 4^2) = 9.85 ft (ETCP formula table)."
+  },
+  {
+   "id": "mcm-019",
+   "domain": "P-A",
+   "topic": "Load distribution",
+   "question": "A 2,400 lb load hangs from two hoists 20 ft apart. Its center of gravity is 5 ft from hoist A. How much does hoist A carry?",
+   "options": [
+    "1,800 lb",
+    "600 lb",
+    "1,200 lb",
+    "2,400 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "Hoist A carries W x (distance from CG to hoist B) / span = 2,400 x 15 / 20 = 1,800 lb. The hoist closer to the CG carries more."
+  },
+  {
+   "id": "mcm-020",
+   "domain": "P-A",
+   "topic": "Load distribution",
+   "question": "A 1,800 lb load hangs from two hoists 24 ft apart. Its center of gravity is 10 ft from hoist A. How much does hoist A carry?",
+   "options": [
+    "1,050 lb",
+    "750 lb",
+    "900 lb",
+    "1,800 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "Hoist A carries W x (distance from CG to hoist B) / span = 1,800 x 14 / 24 = 1,050 lb. The hoist closer to the CG carries more."
+  },
+  {
+   "id": "mcm-021",
+   "domain": "P-A",
+   "topic": "Load distribution",
+   "question": "A 5,000 lb load hangs from two hoists 40 ft apart. Its center of gravity is 15 ft from hoist A. How much does hoist A carry?",
+   "options": [
+    "3,125 lb",
+    "1,875 lb",
+    "2,500 lb",
+    "5,000 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "Hoist A carries W x (distance from CG to hoist B) / span = 5,000 x 25 / 40 = 3,125 lb. The hoist closer to the CG carries more."
+  },
+  {
+   "id": "mcm-022",
+   "domain": "P-A",
+   "topic": "Load distribution",
+   "question": "A 3,300 lb load hangs from two hoists 30 ft apart. Its center of gravity is 12 ft from hoist A. How much does hoist A carry?",
+   "options": [
+    "1,980 lb",
+    "1,320 lb",
+    "1,650 lb",
+    "3,300 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "Hoist A carries W x (distance from CG to hoist B) / span = 3,300 x 18 / 30 = 1,980 lb. The hoist closer to the CG carries more."
+  },
+  {
+   "id": "mcm-023",
+   "domain": "P-A",
+   "topic": "Load distribution",
+   "question": "A 1,500 lb load hangs from two hoists 25 ft apart. Its center of gravity is 7 ft from hoist A. How much does hoist A carry?",
+   "options": [
+    "1,080 lb",
+    "420 lb",
+    "750 lb",
+    "1,500 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "Hoist A carries W x (distance from CG to hoist B) / span = 1,500 x 18 / 25 = 1,080 lb. The hoist closer to the CG carries more."
+  },
+  {
+   "id": "mcm-024",
+   "domain": "P-A",
+   "topic": "Shock load",
+   "question": "A 500 lb load free falls 2 ft and is stopped over 0.5 ft. Using F = (W x Df / Ds) + W, what is the peak force?",
+   "options": [
+    "2,500 lb",
+    "2,000 lb",
+    "625 lb",
+    "1,250 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "F = (500 x 2 / 0.5) + 500 = 2,000 + 500 = 2,500 lb. Don't forget to add the static weight."
+  },
+  {
+   "id": "mcm-025",
+   "domain": "P-A",
+   "topic": "Shock load",
+   "question": "A 300 lb load free falls 3 ft and is stopped over 0.25 ft. Using F = (W x Df / Ds) + W, what is the peak force?",
+   "options": [
+    "3,900 lb",
+    "3,600 lb",
+    "325 lb",
+    "975 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "F = (300 x 3 / 0.25) + 300 = 3,600 + 300 = 3,900 lb. Don't forget to add the static weight."
+  },
+  {
+   "id": "mcm-026",
+   "domain": "P-A",
+   "topic": "Shock load",
+   "question": "A 1,000 lb load free falls 1.5 ft and is stopped over 0.5 ft. Using F = (W x Df / Ds) + W, what is the peak force?",
+   "options": [
+    "4,000 lb",
+    "3,000 lb",
+    "1,333 lb",
+    "2,000 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "F = (1,000 x 1.5 / 0.5) + 1,000 = 3,000 + 1,000 = 4,000 lb. Don't forget to add the static weight."
+  },
+  {
+   "id": "mcm-027",
+   "domain": "P-A",
+   "topic": "Shock load",
+   "question": "A 250 lb load free falls 4 ft and is stopped over 0.5 ft. Using F = (W x Df / Ds) + W, what is the peak force?",
+   "options": [
+    "2,250 lb",
+    "2,000 lb",
+    "281 lb",
+    "1,125 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "F = (250 x 4 / 0.5) + 250 = 2,000 + 250 = 2,250 lb. Don't forget to add the static weight."
+  },
+  {
+   "id": "mcm-028",
+   "domain": "P-A",
+   "topic": "Load distribution",
+   "question": "A 30 ft truss weighing 9 lb/ft carries 6 fixtures of 40 lb each, spaced evenly and centered. It hangs from one hoist at each end. What does each hoist carry (ignoring hoist and cable weight)?",
+   "options": [
+    "255 lb",
+    "510 lb",
+    "375 lb",
+    "128 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "Total = 30 x 9 + 6 x 40 = 510 lb. A symmetric load on two end supports splits evenly: 255 lb each."
+  },
+  {
+   "id": "mcm-029",
+   "domain": "P-A",
+   "topic": "Load distribution",
+   "question": "A 40 ft truss weighing 11 lb/ft carries 8 fixtures of 55 lb each, spaced evenly and centered. It hangs from one hoist at each end. What does each hoist carry (ignoring hoist and cable weight)?",
+   "options": [
+    "440 lb",
+    "880 lb",
+    "660 lb",
+    "220 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "Total = 40 x 11 + 8 x 55 = 880 lb. A symmetric load on two end supports splits evenly: 440 lb each."
+  },
+  {
+   "id": "mcm-030",
+   "domain": "P-A",
+   "topic": "Load distribution",
+   "question": "A 20 ft truss weighing 8 lb/ft carries 4 fixtures of 65 lb each, spaced evenly and centered. It hangs from one hoist at each end. What does each hoist carry (ignoring hoist and cable weight)?",
+   "options": [
+    "210 lb",
+    "420 lb",
+    "340 lb",
+    "105 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "Total = 20 x 8 + 4 x 65 = 420 lb. A symmetric load on two end supports splits evenly: 210 lb each."
+  },
+  {
+   "id": "mcm-031",
+   "domain": "P-A",
+   "topic": "Design factor",
+   "question": "A component has a minimum breaking strength of 26,000 lb. With a 5:1 design factor, what is its WLL?",
+   "options": [
+    "5,200 lb",
+    "130,000 lb",
+    "4,333 lb",
+    "20,800 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "WLL = breaking strength / design factor = 26,000 / 5 = 5,200 lb."
+  },
+  {
+   "id": "mcm-032",
+   "domain": "P-A",
+   "topic": "Design factor",
+   "question": "A component has a minimum breaking strength of 18,000 lb. With a 4:1 design factor, what is its WLL?",
+   "options": [
+    "4,500 lb",
+    "72,000 lb",
+    "3,600 lb",
+    "13,500 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "WLL = breaking strength / design factor = 18,000 / 4 = 4,500 lb."
+  },
+  {
+   "id": "mcm-033",
+   "domain": "P-A",
+   "topic": "Design factor",
+   "question": "A component has a minimum breaking strength of 50,000 lb. With a 8:1 design factor, what is its WLL?",
+   "options": [
+    "6,250 lb",
+    "400,000 lb",
+    "5,556 lb",
+    "43,750 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "WLL = breaking strength / design factor = 50,000 / 8 = 6,250 lb."
+  },
+  {
+   "id": "mcm-034",
+   "domain": "P-A",
+   "topic": "Unit conversion",
+   "question": "A hoist is rated at 750 kg. What is that in pounds?",
+   "options": [
+    "1,653 lb",
+    "340 lb",
+    "1,500 lb",
+    "7,358 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "750 kg x 2.205 = 1,653 lb. (Multiplying by 9.81 gives newtons, not pounds.)"
+  },
+  {
+   "id": "mcm-035",
+   "domain": "P-A",
+   "topic": "Unit conversion",
+   "question": "A hoist is rated at 1,250 kg. What is that in pounds?",
+   "options": [
+    "2,756 lb",
+    "567 lb",
+    "2,500 lb",
+    "12,262 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "1,250 kg x 2.205 = 2,756 lb. (Multiplying by 9.81 gives newtons, not pounds.)"
+  },
+  {
+   "id": "mcm-036",
+   "domain": "P-A",
+   "topic": "Sling hitches",
+   "question": "A sling is rated 2,200 lb in a vertical hitch. About what is its capacity in a choker hitch?",
+   "options": [
+    "1,650 lb",
+    "2,200 lb",
+    "1,100 lb",
+    "4,400 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "A choker hitch derates to about 75% of vertical: 2,200 x 0.75 = 1,650 lb."
+  },
+  {
+   "id": "mcm-037",
+   "domain": "P-A",
+   "topic": "Sling hitches",
+   "question": "A sling is rated 3,400 lb in a vertical hitch. About what is its capacity in a choker hitch?",
+   "options": [
+    "2,550 lb",
+    "3,400 lb",
+    "1,700 lb",
+    "6,800 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "A choker hitch derates to about 75% of vertical: 3,400 x 0.75 = 2,550 lb."
+  },
+  {
+   "id": "mcm-038",
+   "domain": "P-A",
+   "topic": "Sling hitches",
+   "question": "A sling rated 2,200 lb vertical is used in a basket hitch with both legs vertical and adequate D/d. What is its capacity?",
+   "options": [
+    "4,400 lb",
+    "2,200 lb",
+    "3,300 lb",
+    "1,650 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "A basket hitch with vertical legs carries twice the vertical rating: 2,200 x 2 = 4,400 lb."
+  },
+  {
+   "id": "mcm-039",
+   "domain": "P-A",
+   "topic": "Sling hitches",
+   "question": "A sling rated 3,400 lb vertical is used in a basket hitch with both legs vertical and adequate D/d. What is its capacity?",
+   "options": [
+    "6,800 lb",
+    "3,400 lb",
+    "5,100 lb",
+    "2,550 lb"
+   ],
+   "answerIndex": 0,
+   "explanation": "A basket hitch with vertical legs carries twice the vertical rating: 3,400 x 2 = 6,800 lb."
+  }
+ ],
+ "lengthen": {
+  "mcq-037": [
+   "PFAS on permanent building structures",
+   "PFAS on permanent building structures and catwalks"
+  ],
+  "mcq-041": [
+   "Below-the-Hook Lifting Devices",
+   "Overhead and Gantry Cranes (Top Running Bridge)"
+  ],
+  "mcq-047": [
+   "Design, Manufacture and Use of Aluminum Trusses and Towers for Events",
+   "Safety Requirements for Special Event Structures Used for Outdoor Entertainment"
+  ],
+  "mcq-057": [
+   "Design, Manufacture and Use of Aluminum Trusses and Towers",
+   "Recommended Practices for the Assembly and Use of Boom and Base Assemblies"
+  ],
+  "mcq-078": [
+   "Drawing number, scale, and the client's approval stamp",
+   "Event, venue, scale, drawing number, client approval stamp, hoist inventory, crew list, and the date of the advance"
+  ],
+  "mcq-080": [
+   "Venue name, address, and loading dock location",
+   "Venue name and address, loading dock, house power locations, seating layout, and backstage room assignments"
+  ],
+  "mcq-087": [
+   "Monthly by a competent person; annual by the manufacturer",
+   "Annual by the manufacturer; monthly by a competent person, logged after each tour"
+  ],
+  "mcq-102": [
+   "Specifies CAD layers, line weights, and file formats",
+   "Specifies CAD layers, line weights, sheet sizes, and file formats for exchange"
+  ],
+  "mcq-104": [
+   "Location and hoist model only; loads are calculated on site",
+   "Designation, location, hoist model, chain length, and motor voltage; loads go on the schedule"
+  ],
+  "mcq-105": [
+   "Venue name, address, and loading dock location",
+   "Venue name and address, loading dock, house power, seating layout, and backstage room assignments"
+  ],
+  "mcq-106": [
+   "Datum is optional; dimensions may be from any wall",
+   "Datum is optional; dimensions may be taken from any wall, column, or seat row"
+  ],
+  "mcq-115": [
+   "Selection and Use of Portable Fixed Speed Electric Chain Hoist Control Systems",
+   "Selection and Use of Portable Fixed Speed Electric Chain Hoist Control Systems in the Entertainment Industry"
+  ],
+  "mcq-135": [
+   "Manufacturer catalog ratings for the hoists only",
+   "The production manager's hanging plot and the venue's house rules"
+  ],
+  "mcq-138": [
+   "5:1 for all components, including supplemental structure",
+   "5:1 for supplemental structure vs ultimate, 3:1 vs yield, 8:1 for attachment hardware and vertical suspension media"
+  ],
+  "mcq-139": [
+   "Fixed at 3:1 on yield for aluminum alloys",
+   "Fixed at 5:1 on ultimate strength for all aluminum truss loads"
+  ],
+  "mcq-144": [
+   "Points sharing load equally, hiding a bad hoist",
+   "Underloading every point so the load swings during the move"
+  ],
+  "mcq-148": [
+   "A concentrated load applied at midspan",
+   "A concentrated load applied at the midspan of a truss"
+  ],
+  "mcq-150": [
+   "The angle of the rope from horizontal at the load",
+   "The angle between the two legs of a bridle measured at the apex point"
+  ],
+  "mcq-153": [
+   "E-stop is for servicing; LOTO is for operational stops",
+   "E-stop is for servicing with energy isolation; LOTO is for operational stops"
+  ],
+  "mcq-155": [
+   "Counterweight systems and dead-hung battens",
+   "Counterweight systems, dead-hung battens, and motorized hoists"
+  ],
+  "mcq-157": [
+   "Inspection and documentation of support points",
+   "Load ratings of support points, labeling of points, proof testing of new points, and inspection records"
+  ],
+  "mcq-163": [
+   "Each hoist rated >= 22.2 kN (5,000 lb), loaded <= 100% of rated capacity",
+   "Each hoist rated capacity >= 22.2 kN (5,000 lb), loaded <= 100% of rated capacity for PFAS anchorage"
+  ],
+  "mcq-169": [
+   "Tension stays the same",
+   "Tension decreases gradually"
+  ],
+  "mcq-175": [
+   "Datum is marked on site, not on the drawing",
+   "Drawing shows datum only for outdoor venues; indoor venues use the stage edge"
+  ],
+  "mcq-176": [
+   "Location only; loads are listed on the schedule",
+   "Designation, location, hoist model, chain length, and motor voltage for each point"
+  ],
+  "mcq-177": [
+   "Required for voltage only; phase is set on site",
+   "Required including voltage and plug type only; frequency and phase are set on site"
+  ],
+  "mcq-180": [
+   "Basket hitch is 75% of vertical due to the bend",
+   "Basket hitch is 150% of vertical hitch at any angle, as long as D/d is at least 10:1"
+  ],
+  "mcq-182": [
+   "Raise the load straight to full trim",
+   "Raise the load straight to full trim without stopping"
+  ],
+  "mcq-190": [
+   "10% of ultimate (empirical) or 25% (calculated)",
+   "25% of minimum ultimate strength (empirical) or 20% (calculated)"
+  ],
+  "mcq-193": [
+   "Every 5 years; rental units only before storage",
+   "Every 5 years or manufacturer frequency; rental units inspected only before they go into storage"
+  ],
+  "mcq-195": [
+   "Automated performer flying systems only; manual are excluded",
+   "Automated and mechanized performer flying systems only; manually driven and static hung systems are excluded"
+  ],
+  "mcq-198": [
+   "At least annually, by the curtain manufacturer",
+   "At least once every 100 performances but not less than once every 12 months"
+  ],
+  "mcx-1004": [
+   "Six broken wires in one lay or three in one strand",
+   "Six broken wires in one rope lay or three broken wires in one strand"
+  ],
+  "mcx-1005": [
+   "Slight fuzzing on the surface from normal use",
+   "Slight surface fuzzing, a faded ID tag, or some dirt from normal use"
+  ],
+  "mcx-1006": [
+   "All clips with the saddle on the dead (tail) end",
+   "All clips placed with saddle on the dead (tail) side of the rope, nuts on the live side"
+  ],
+  "mcx-1008": [
+   "Wear over 25% of diameter; small nicks are acceptable",
+   "Wear exceeding 25% of original diameter; small nicks and a bent pin are acceptable"
+  ],
+  "mcx-1009": [
+   "Remove when body diameter reduction exceeds 25%",
+   "Remove when shackle body diameter reduction exceeds 25%"
+  ],
+  "mcx-1011": [
+   "Allow shorter slings without changing tension",
+   "Raise the load's center of gravity above the pick points so the load can't tip during the lift"
+  ],
+  "mcx-1016": [
+   "Increased rope strength from tighter strands",
+   "Increased rope strength as the strands compact around the core"
+  ],
+  "mcx-1017": [
+   "Lifting loads vertically at short distances",
+   "Locking the pin of a shackle so it can't back out under load"
+  ],
+  "mcx-1019": [
+   "A check that the load cell reads zero before lifting",
+   "A full-speed run of every hoist to trim height to confirm the load clears all obstructions"
+  ],
+  "mcx-1020": [
+   "To share the static load evenly with the hoist chain",
+   "To share the static load with the hoist chain so each carries half during operation"
+  ],
+  "mcx-1021": [
+   "Attach the safety backups to the load",
+   "Bump-check each hoist one more time at trim"
+  ],
+  "mcx-1022": [
+   "They are the same thing under different names",
+   "E-stop isolates energy during servicing or maintenance; LOTO is for immediate operational stops"
+  ],
+  "mcx-1023": [
+   "Each motor is wired to its own separate circuit",
+   "Each motor connected to the controller is wired to its own separate circuit breaker"
+  ],
+  "mcx-1024": [
+   "Only the paint on the truss may be scratched",
+   "The hoists will run at different speeds and finish at uneven times"
+  ],
+  "mcx-1025": [
+   "Stop each hoist one at a time in sequence",
+   "Release the controls and let each hoist brake stop the load on its own"
+  ],
+  "mcx-1026": [
+   "Only for permanent installed hoist systems",
+   "Recommended only for permanent installed systems; not needed for touring multi-point lifts"
+  ],
+  "mcx-1027": [
+   "A force reported by the client's weight list",
+   "A force calculated by rigging software from the weight list"
+  ],
+  "mcx-1028": [
+   "Power stays on so the hoist can respond quickly",
+   "Power may stay applied while the operator is away if a spotter is watching"
+  ],
+  "mcx-1029": [
+   "Reset the controller and resume if no alarm",
+   "Reset the controller and resume the lift if no alarm is showing"
+  ],
+  "mcx-1031": [
+   "The controller has been tested by the venue",
+   "The control cable length is under 100 ft from the hoist"
+  ],
+  "mcx-1032": [
+   "No risk; hoist pinouts are standardized",
+   "A small reduction in hoist speed and some extra heat in the motor"
+  ],
+  "mcx-1036": [
+   "Run in reverse and relabel the controller",
+   "Swap two wires in the control circuit (not the power circuit) before continuing"
+  ],
+  "mcx-1037": [
+   "No bonding is needed if the controller has rubber feet",
+   "Each hoist shall be grounded to the steel or truss it hangs from"
+  ],
+  "mcx-1038": [
+   "To reduce the crew needed for the lift",
+   "To meet fire code limits on the length of temporary cable runs"
+  ],
+  "mcx-1039": [
+   "Minimum anchorage strength of 44.5 kN (10,000 lb) per person",
+   "Minimum anchorage ultimate strength of 13.3 kN (3,000 lb) per person"
+  ],
+  "mcx-1040": [
+   "A body belt, an anchorage, and a positioning lanyard",
+   "A body belt, an anchorage, and a positioning lanyard designed to hold a worker in place"
+  ],
+  "mcx-1043": [
+   "Annually by the user; no pre-use check needed",
+   "Before each use by a competent person other than the user, and by the manufacturer every 5 years"
+  ],
+  "mcx-1044": [
+   "Returned to service after the next annual check",
+   "Returned to service if the user's visual check finds no damage, then noted at the next annual inspection"
+  ],
+  "mcx-1045": [
+   "Each hoist rated >= 4.45 kN (1,000 lb), loaded <= 75% of rated capacity",
+   "Each hoist rated capacity >= 4.45 kN (1,000 lb), loaded <= 75% of rated capacity for PFAS anchorage"
+  ],
+  "mcx-1047": [
+   "A fixed-length lanyard with a built-in shock absorber",
+   "A lanyard that extends and retracts with the worker and tears a stitched pack to slow a fall over 6 ft"
+  ],
+  "mcx-1048": [
+   "Maximum climb height and date of last load test",
+   "Two climbers maximum, 250 lbs each, plus manufacturer and date"
+  ],
+  "mcx-1050": [
+   "Wait for an incident report before choosing",
+   "Buy standard PPE for every worker, then adjust it after the first incident"
+  ],
+  "mcx-1051": [
+   "Hard hat and gloves only; fall arrest is optional",
+   "Hard hat, gloves, and steel-toe boots; fall arrest only when working on the grid itself"
+  ],
+  "mcx-1052": [
+   "A factor that is always 1.0 for chain hoists",
+   "A reduction applied to a sling's rating when it is used in a choker hitch"
+  ],
+  "mcx-1053": [
+   "Tension stays constant; only the angle changes",
+   "Tension decreases, approaching zero as legs approach horizontal"
+  ],
+  "mcx-1055": [
+   "Indeterminate structures are lighter and less stable",
+   "Indeterminate structures use lighter hoists, so any shift is more likely to overload the smallest hoist"
+  ],
+  "mcx-1056": [
+   "A load spread evenly across a structural member",
+   "The total load of a structural member, acting at its center of gravity"
+  ],
+  "mcx-1057": [
+   "A load spread evenly along the length of a truss",
+   "A slow, constant load applied over a long period of time"
+  ],
+  "mcx-1062": [
+   "Datum is optional; walls may be used instead",
+   "Datum is optional; dimensions may be taken from any wall or column"
+  ],
+  "mcx-1063": [
+   "Trim heights are optional on rigging drawings",
+   "The manufacturer's default trim height for each hoist type"
+  ],
+  "mcx-1064": [
+   "Nothing electrical; that is a separate plot",
+   "Voltage and plug type only; phase and frequency are set on site"
+  ],
+  "mcx-1065": [
+   "A plan showing which doors are locked during load-in",
+   "A list of keys needed to reach each rigging area, with the person who holds each key"
+  ],
+  "mcx-1066": [
+   "Load only; points are identified on site",
+   "Designation, location, hoist model, chain length, and motor voltage for each point"
+  ],
+  "mcx-1067": [
+   "Verbal approval from the venue manager",
+   "The production's own hanging plot and weight list"
+  ],
+  "mcx-1068": [
+   "To record revision dates for the drawing",
+   "To list the crew assigned to each point and their radio channel"
+  ],
+  "mcx-2000": [
+   "No risk assessment is required for chain hoists",
+   "The hoist operator, and only for lifts over 1 ton or over the audience"
+  ],
+  "mcx-2001": [
+   "Yes, up to 50% of the hoist's rated capacity",
+   "Yes - the hook latch may support up to 50% of the rated load"
+  ],
+  "mcx-2002": [
+   "Wrapped at least twice around the load as a choke",
+   "Kept at full extension so the chain bag can never overfill during a lift"
+  ],
+  "mcx-2007": [
+   "Chain bag size, corrected by swapping bags if needed",
+   "Direction of movement, corrected by swapping wires in the control circuit if needed"
+  ],
+  "mcx-2010": [
+   "Once per tour, at the first load-in",
+   "Annually, by the manufacturer, and whenever it is visibly damaged"
+  ],
+  "mcx-2011": [
+   "Only the fuse and the power indicator light",
+   "Only the up/down buttons, the cable length, and the label color"
+  ],
+  "mcx-2014": [
+   "Category 1 stop, a controlled ramp-down before power removal",
+   "Category 1 stop, a controlled ramp-down before power removal by relay"
+  ],
+  "mcx-2017": [
+   "Repaired after the tour, kept in use until then",
+   "Marked with tape and kept in use at reduced capacity until it can be repaired"
+  ],
+  "mcx-2018": [
+   "Only service records from the last 12 months",
+   "Only the manual and the service records from the last 12 months"
+  ],
+  "mcx-2019": [
+   "The insurance certificate and venue contract",
+   "Hoist model numbers, the crew schedule, and the truck pack list"
+  ],
+  "mcx-2020": [
+   "No component may be stressed beyond 40% of ultimate strength",
+   "No component may be stressed beyond 40% of minimum ultimate strength (empirical) or 33% (calculated)"
+  ],
+  "mcx-2021": [
+   "At least 1.25 times the rated load",
+   "At least 1.25 times the rated load to the chain parts"
+  ],
+  "mcx-2022": [
+   "Light, Medium, and Heavy duty only",
+   "Light, Normal, Heavy, Touring, and Out of Service"
+  ],
+  "mcx-2026": [
+   "Cleaned and repainted, then returned to use",
+   "Used right away at reduced rated capacity until its next annual inspection"
+  ],
+  "mcx-2027": [
+   "No inspection; renters inspect before use",
+   "A full teardown inspection after every rental, and a load test before each new rental"
+  ],
+  "mcx-2030": [
+   "Rated capacity and serial number only; other data goes in the manual",
+   "Rated capacity, model name, purchase date, owner's name, chain length, and date of last inspection"
+  ],
+  "mcx-2031": [
+   "Yield at least 1.5X in shear and bearing; ultimate at least 3X",
+   "Yield at least 1.5X for shear and 3X for bearing; ultimate at least 5X static load"
+  ],
+  "mcx-2033": [
+   "One brake is enough if it engages automatically when control is released and holds 1.5X static load",
+   "At least two devices; both engage only on power removal; either may use external power to engage; each holds 1.0X static load"
+  ],
+  "mcx-2034": [
+   "Static load test at 1.25X WLL only; dynamic and E-stop tests are done by the manufacturer",
+   "Static load test at 1.25X WLL and dynamic test at 1.25X WLL at maximum speed only; the E-stop is tested down only"
+  ],
+  "mcx-2036": [
+   "Be released by hand before the chain moves",
+   "Hold the load only in the up direction until released"
+  ],
+  "mcx-2037": [
+   "Every 12 months by a competent person, while the hoist stays in service",
+   "Every 12 months by a competent person, with the hoist left in service during inspection"
+  ],
+  "mcx-2038": [
+   "Kept in service at 50% of its rated load until the next annual inspection",
+   "Tagged for repair; repaired on site by any competent crew member; unrepairable units sold as scrap"
+  ],
+  "mcx-2040": [
+   "The supply is single phase, since portable hoists only run on single phase",
+   "Voltage matches the venue's previous show, with the same breaker size used last time, so no new check is needed"
+  ],
+  "mcx-3003": [
+   "By calculation alone, using a 5:1 design factor on the material's yield strength",
+   "By a single proof test at twice the WLL in the hanging orientation, plus a calculation check by the manufacturer's engineer"
+  ],
+  "mcx-3004": [
+   "Manufacturer and product number only; ratings are in the manual",
+   "Manufacturer, product number, price code, date of sale, and the dealer's contact details; WLL and weight are in the manual"
+  ],
+  "mcx-3010": [
+   "Hardware with a 2:1 design factor, since the enclosure carries the 10:1",
+   "Any hardware on site rated at least for the enclosure weight, installed by a competent person"
+  ],
+  "mcx-3011": [
+   "To balance the electrical phases for the amplifiers",
+   "To set the array's vertical splay angles and measure its total trim height"
+  ],
+  "mcx-3012": [
+   "The venue rental agreement and house rules",
+   "The audio engineer's system design and prediction notes"
+  ],
+  "mcx-3019": [
+   "An ID tag that has faded but is still legible",
+   "Surface dust, light corrosion on the rails, or paint wear on the rungs from climbing"
+  ],
+  "mcx-3021": [
+   "Only missing ID tags; physical damage is a judgment call",
+   "Cosmetic scratches, discoloration, or anodizing wear on the tubes; welds are checked only after an incident"
+  ],
+  "mcx-4003": [
+   "There is no pan angle guidance in E1.28",
+   "90 degrees, or less where the stage is narrow and fully visible"
+  ],
+  "mcx-4004": [
+   "100 psf distributed, plus a 2,000 lb point load applied at the same time",
+   "100 psf distributed, plus a 2,000 lb point load within a 1 sq ft area applied concurrently"
+  ],
+  "mcx-4006": [
+   "500 psf, concentrated at the operator position",
+   "50 pounds per square foot over the entire platform surface"
+  ],
+  "mcx-4007": [
+   "Designed by the lighting crew chief; no evaluation is needed",
+   "Designed by the rental house, evaluated by the client's production manager"
+  ],
+  "mcx-4008": [
+   "To carry 50% of each load, since they never occur together",
+   "To carry whichever load is larger, since they are never applied at the same time"
+  ],
+  "mcx-4010": [
+   "MEWP access only; ladders and stairs need no fall arrest",
+   "Wire rope ladders only; other vertical access systems need no fall arrest system"
+  ],
+  "mcx-4101": [
+   "A973 for Grade 80 and A391 for Grade 100",
+   "A413/A413M for Grade 80 chain and A391/A391M for Grade 100 chain"
+  ],
+  "mcx-4102": [
+   "Proof testing of finished assemblies",
+   "Slings assembled with Grade 100 alloy chain"
+  ],
+  "mcx-4104": [
+   "Electric chain hoists for vertical lifting of freely suspended loads",
+   "Electric and air powered wire rope hoists for lifting of freely suspended loads"
+  ],
+  "mcx-4306": [
+   "Six randomly distributed broken wires in one rope lay, or three in one strand",
+   "Six randomly distributed broken wires in one rope lay, or three broken wires in one strand in one rope lay"
+  ],
+  "mcx-4308": [
+   "A magnetic particle inspection of fittings and eyes",
+   "A destructive tension test of a sample sling performed by an independent lab"
+  ],
+  "mcx-4309": [
+   "Four randomly distributed broken wires appear in 30 rope diameters",
+   "Ten randomly distributed broken wires appear in one rope lay, or five in one strand in one lay"
+  ],
+  "mcx-4310": [
+   "Ten randomly distributed broken wires in one rope lay",
+   "Six randomly distributed broken wires in one rope lay, or three in one strand in one lay"
+  ],
+  "mcx-4311": [
+   "By three or more clips with the saddles on the live end",
+   "By wire rope clips with the saddles on the live end, or by a knot backed up with a clip"
+  ],
+  "mcx-4312": [
+   "Two wires are broken anywhere in six rope diameters",
+   "Total visible broken wires exceed 25 percent of the total number of wires"
+  ],
+  "mcx-4313": [
+   "Any employee who works near or operates the machine or equipment being serviced",
+   "A person who operates machines or equipment that is being serviced, but does not apply locks or tags"
+  ],
+  "mcx-4314": [
+   "Lockout devices, tags, and a list of authorized employees",
+   "Lockout devices, warning tags, and an annual list of authorized employees"
+  ],
+  "mcx-4315": [
+   "Buy standard PPE for every worker, then adjust after the first incident or complaint",
+   "Let each employee choose the PPE they used on other jobs, then review it after the first incident or complaint"
+  ],
+  "mcx-4403": [
+   "The rain stops and the lightning detector shows fewer strikes",
+   "15 minutes have passed with no thunder heard at the stage, or the stage manager approves the restart"
+  ],
+  "mcx-4406": [
+   "The insurance carrier and promoter",
+   "The performers and their touring crews"
+  ],
+  "mcx-4407": [
+   "When the forecast shows less than a 20 percent chance of storms",
+   "When the event lasts under one hour and has a single stage and a single radio channel"
+  ],
+  "mcx-4408": [
+   "Wind has stayed below the trigger thresholds for at least 10 minutes",
+   "Wind has dropped to half of the trigger thresholds for any period, or the stage manager approves the restart"
+  ],
+  "mcx-4503": [
+   "About 650 lb, exactly half of vertical",
+   "About 1,300 lb, the same as the vertical rating"
+  ],
+  "mcx-4507": [
+   "International wire rope code - a rating label that applies a 5:1 design factor",
+   "Inner wire rope coating - a lubricant layer that stops broken wires from forming in use"
+  ],
+  "mcx-4508": [
+   "The eye is formed with wire rope clips installed per the maker's torque",
+   "The eye is formed with wire rope clips torqued to the maker's value rather than a swaged sleeve"
+  ],
+  "mcx-4704": [
+   "Use the rated load for the next higher angle column",
+   "Interpolate between the two nearest columns, or round to the closest column"
+  ],
+  "mcx-4708": [
+   "Pin diameter must be at least twice the nominal sling diameter",
+   "Pin diameter at least equal to the natural eye length, and never smaller than twice the sling diameter"
+  ],
+  "mcx-4710": [
+   "The third leg carries nothing, so the chart adds only a small margin",
+   "Three legs always carry exactly 1.5 times two legs because each leg takes one third of the load"
+  ],
+  "mcx-4802": [
+   "A safety net rigged beneath the full height of the ladder",
+   "A fixed guardrail at the top landing and a spotter at the base"
+  ],
+  "mcx-4901": [
+   "When the batten load differs from the counterweight by more than 5 kg (10 lbs)",
+   "When the batten load differs from its counterweight equipment by more than 45 kg (100 lbs)"
+  ],
+  "mcx-4902": [
+   "Half the counterweight needed for the same batten load",
+   "A 1:2 counterweight-to-load ratio and an arbor that travels twice the batten distance — a 2:1 mechanical advantage"
+  ],
+  "mcx-4903": [
+   "Railings on every side including arbor access, with no exceptions",
+   "Toe plates at least 2 in (5 cm) high only; railings are not required on loading or operating bridges"
+  ],
+  "mcx-4904": [
+   "Torque, track diameter, drum diameter",
+   "Torque, travel distance, drum diameter, line speed"
+  ],
+  "mcx-4905": [
+   "Softening normal batten contact at the floor",
+   "Softening normal arbor contact at the top and bottom of travel"
+  ],
+  "mcx-4911": [
+   "Any clips, if they have a 5:1 design factor",
+   "Malleable iron clips installed per the manufacturer's instructions, for lighter loads only"
+  ],
+  "mcx-4913": [
+   "Common hardware substitutes are fine if grade-matched",
+   "Side loads up to 10% allowed, and parts may be replaced with grade-matched hardware"
+  ],
+  "mcx-4914": [
+   "Annually by the venue's maintenance staff",
+   "No less frequently than every 10 years, or after any modification"
+  ],
+  "mcx-4915": [
+   "If the handles are rated by the venue's qualified person",
+   "Whenever the handles look heavy duty, as long as a safety cable to the rigging point is also attached"
+  ],
+  "mcx-4931": [
+   "Engagement requires the operator to hold a button until the load stops",
+   "Both devices engage only when the E-stop is pressed; releasing the controls leaves them disengaged"
+  ],
+  "mcx-4933": [
+   "Latching toggle — the hoist stays enabled until the switch is turned off",
+   "Key switch — the hoist stays enabled for the whole shift once a supervisor turns the key"
+  ],
+  "mcx-4935": [
+   "At 1X the WLL, at maximum rated speed and acceleration only",
+   "At minimum 1.25X the WLL, at maximum rated speed and acceleration only"
+  ],
+  "mcx-4943": [
+   "A qualified person; records retained 5 years after the last inspection",
+   "A competent person; records retained at least 12 months after each inspection"
+  ],
+  "mcx-4944": [
+   "The hook must never show deformation and is replaced on a monthly schedule",
+   "The hook must be cast steel with a rated design factor of 10:1, so it never visibly deforms before failure"
+  ],
+  "mcx-4945": [
+   "Run the frequent-inspection list only, then return it to the rental pool",
+   "Tag it with the serial number; complete the frequent-inspection list only, then return it to the rental pool"
+  ],
+  "mcx-4952": [
+   "Momentary buttons that spring back as soon as they are released, colored any color",
+   "Momentary buttons that spring back on release, so power returns automatically once the hazard is cleared"
+  ],
+  "mcx-4954": [
+   "Polarity is irrelevant on control circuits, so any pinout may be used if it is labeled on the cable",
+   "Control and power may share one connector if the pins are labeled, with UP/DOWN pins and ground used for COMMON where needed"
+  ],
+  "mcx-4955": [
+   "An immediate total power lockout with no override possible",
+   "An immediate lockout of all hoists on the system that only the manufacturer can reset"
+  ],
+  "mcx-4961": [
+   "Only the total controller rating matters; output channels are not rated separately",
+   "Only the largest single hoist must stay within the rating; channels and totals are not checked"
+  ],
+  "mcx-4962": [
+   "For the steady running current only, since inrush lasts under a second",
+   "For the total steady running current of all hoists, since motor inrush lasts under a second"
+  ],
+  "mcx-4963": [
+   "GO/RUN may come from any station; each controller has its own power removal",
+   "GO/RUN from each controller's own station, and one power removal device per controller in the group"
+  ],
+  "mcx-4965": [
+   "Only when the operator changes — channel assignments are checked by the new operator",
+   "Once a year at the annual inspection — channel assignments and the power removal device are tested then"
+  ],
+  "mcx-4972": [
+   "Integrated rigging bars the manufacturer rated",
+   "Integrated rigging hardware supplied by the manufacturer"
+  ],
+  "mcx-4973": [
+   "Repeated drops of a test weight onto the rigging",
+   "A single shock load equal to 10 times the enclosure's WLL"
+  ],
+  "mcx-4974": [
+   "Moving the product line to a new factory location",
+   "Any change to the cabinet finish, grille, or paint color of the enclosure"
+  ],
+  "mcx-4975": [
+   "No minimum cycle; markings are replaced as they wear",
+   "Minimum five-year cycle, matching the typical life of a rental fleet"
+  ],
+  "mcx-4982": [
+   "AHJ approval on the day of the event, based on the forecast",
+   "Being able to add ballast or guy the structure within 24 hours of a hurricane watch"
+  ],
+  "mcx-4984": [
+   "Guy wires shall be removed once the structure is erected",
+   "The lifting devices shall stay engaged and hold the structure during the event"
+  ],
+  "mcx-4985": [
+   "Checked once before doors open, then recorded at the end of the day",
+   "Checked once before doors open, and continuously monitored only if the AHJ requires it"
+  ],
+  "mcx-4986": [
+   "Rescue equipment on site, with procedures decided at the time of a fall",
+   "A verbal rescue policy, given at the daily safety meeting, plus a call to emergency services"
+  ],
+  "mcx-4987": [
+   "Two users per span as the default for portable structures",
+   "Two, unless the PFAS is certified by a qualified person for more users"
+  ],
+  "mcx-4988": [
+   "The written rescue plan alone, posted at the access point",
+   "The manufacturer's brochure, the rescue plan, and a load test certificate for the line"
+  ],
+  "mcx-4989": [
+   "Always permitted without review, since workers know their own gear",
+   "Banned outright on portable structures; only employer-issued gear that the controlling employer has tagged may be used"
+  ],
+  "mcx-4990": [
+   "Any rope of the diameter on the device",
+   "Any rated static line with a 5,000 lb rating"
+  ],
+  "mcx-4991": [
+   "One deliberate action, with the hardware normally closed",
+   "One deliberate action, plus a visual check by the flying supervisor"
+  ],
+  "mcx-4992": [
+   "At least two securing devices are needed, each rated to 2X the peak load",
+   "A gearbox alone qualifies as a load securing device, and securing devices rate 1.1X WLL"
+  ],
+  "mcx-4994": [
+   "Static at 4X WLL; dynamic at 5X WLL at maximum speed",
+   "Static at 1.25X WLL; dynamic at minimum rated speed with 1.5X WLL"
+  ],
+  "mcx-4995": [
+   "Hand signals from any crew member who can see the performer",
+   "Slowing the flight to half speed and relying on the performer's own signals"
+  ],
+  "mcx-4996": [
+   "Annually, with no requirement after installation or repair",
+   "Immediately after installation only, and then every 5 years"
+  ],
+  "mcx-4997": [
+   "Level Two always comes first; Level One follows as a lighter review from the floor",
+   "Level One is hands-on with access equipment; Level Two runs from accessible positions like galleries and catwalks"
+  ],
+  "mcx-4998": [
+   "That the e-stop is within reach of the operator position",
+   "That the e-stop disconnects power to the control circuit, which then stops the motor"
+  ],
+  "mcx-4999": [
+   "1 year or 2,000 hours operating line sets and powered hoists during performances",
+   "3 years or 5,000 hours of any rigging experience, including operating line sets and hoists during performances"
+  ],
+  "mcx-5002": [
+   "One sample per shipment, regardless of size",
+   "Not less than 5% or 10 pieces, whichever is smaller"
+  ],
+  "mcx-5003": [
+   "Performed by the LED manufacturer only, once per product line, and kept on file",
+   "Documented once per product line by the manufacturer; any single competent person may update it for each site"
+  ],
+  "mcx-5006": [
+   "Any point welded on site by a certified welder, and points on existing building steel",
+   "Points welded on site by a certified welder, and points made from stinger or beam clamp assemblies"
+  ],
+  "mcx-5008": [
+   "A visual inspection by the head rigger replaces any engineering assessment",
+   "A visual inspection by a competent person, and a proof test only if visible damage is found"
+  ],
+  "mcx-5009": [
+   "Only the point's serial number and install date",
+   "The point's serial number, install date, and the installer's contact information"
+  ],
+  "mcx-5010": [
+   "Padding between a beam clamp and the flange",
+   "A wire that ties a hook latch closed on the load sling"
+  ],
+  "mcx-5012": [
+   "The lever withstands the force needed to lift the rated load",
+   "The lever withstands 10 times the force a typical operator can apply"
+  ],
+  "mcx-5013": [
+   "Any container that fits, attached with wire to the hoist body, sized for the slack chain",
+   "Designed by the user, holding at least half the chain length, with attachments rated for the chain weight only"
+  ],
+  "mcx-5014": [
+   "A competent person; the hoist stays in service",
+   "A competent person; the hoist stays in service while inspected"
+  ],
+  "mcx-5015": [
+   "No restriction is needed when qualified operators run the hoists",
+   "Restrict access to the LHZ only when the load is over the audience; evacuation is the venue's job"
+  ],
+  "mcx-5017": [
+   "Run each hoist at full speed briefly to test it, then move the load in one continuous run",
+   "Bump only hoists rated over 1 ton, using quick repeated taps opposite to the direction of travel to confirm direction"
+  ],
+  "mcx-5019": [
+   "Slightly off-center for better lifting angle",
+   "Slightly off-center so the load clears the structure"
+  ],
+  "mcx-5021": [
+   "The e-stop pauses the closing until reset",
+   "The e-stop must override and cancel the emergency closing"
+  ],
+  "mcx-5022": [
+   "By removing counterweight or adding curtain-side weight to slow the fall",
+   "By an operator slowing the curtain with the hand line, or by removing counterweight before the last 8 ft"
+  ],
+  "mcx-5023": [
+   "Unattended push-button operation allowed",
+   "Two-person operation with key-switch controls"
+  ],
+  "mcx-5024": [
+   "At least once a year, during the annual qualified-person inspection",
+   "At least once every 100 performances, but no less than once every 12 months"
+  ],
+  "mcx-5026": [
+   "It must resist tipping when a moving fixture pans at full speed on the end of the boom",
+   "It must stay upright when a sudden horizontal push at the top of the stand tips it 45 degrees off vertical, without damage"
+  ],
+  "mcx-5027": [
+   "Apply a guy wire system first, then add base weights, then fasten the base",
+   "Add supplementary base weights first, then apply a guy wire system, then fasten the base to the mounting surface"
+  ],
+  "mcx-5028": [
+   "Any floor works if enough supplementary base weight is added",
+   "Assemblies may mount on any surface, including carpet, as long as extra base weight is added"
+  ],
+  "mcx-5029": [
+   "Place heavier loads as far from the base as possible",
+   "Place the heaviest loads at the end of the boom so the moments counter the base weight"
+  ],
+  "mcx-5030": [
+   "Traffic control around the base only",
+   "Sun exposure and finish fading only"
+  ],
+  "mcx-5031": [
+   "D14.3 for earthmoving equipment",
+   "D1.6 for stainless and D17.1 for aluminum"
+  ],
+  "mcx-5032": [
+   "Weld over the suspect area, then ring test again",
+   "Grind the weld smooth, then repeat the ring test until it sounds clear"
+  ],
+  "mcx-5033": [
+   "Round the stated factor to the nearest whole number for clarity",
+   "State the factor only on request, since design factors are kept confidential by the engineer"
+  ],
+  "mcx-5034": [
+   "Roundness of the bolt holes in the end plates",
+   "Weld quality along the main chords at each panel point"
+  ],
+  "mcx-5035": [
+   "A single deflection value that applies to all spans and loads",
+   "A single maximum deflection value that applies to every span and load combination"
+  ]
+ }
+}

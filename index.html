@@ -23,7 +23,7 @@
       <button type="button" id="app-menu-btn" class="menu-btn" aria-haspopup="true" aria-expanded="false" aria-controls="app-menu" aria-label="App menu">
         <img src="icon-192.png?v=2" alt="" width="24" height="24">
       </button>
-      <a class="wordmark" href="#lessons">Arena Rigging Study Aid</a>
+      <a class="wordmark" href="#lessons">Arena Rigging<span class="wordmark-long"> Study Aid</span></a>
     </div>
     <nav aria-label="Study groups">
       <button type="button" data-group="learn" aria-haspopup="true" aria-expanded="false">Learn</button>
@@ -48,7 +48,7 @@
 <main class="container">
   <section class="hero" id="top">
     <h1>Learning Arena Rigging, standard by standard.</h1>
-    <p class="hero-sentence">Learn the core curriculum, then master 20 verified standards — with lessons, flashcards, 500 questions, and the inspection charts at hand.</p>
+    <p class="hero-sentence">Learn the core curriculum, then master 20 verified standards — with lessons, flashcards, 500+ practice questions, and the inspection charts at hand.</p>
     <div class="hero-actions">
       <button type="button" class="button-primary" data-start-session>Start lessons</button>
       <button type="button" class="button-link" data-go="strack">Study by standard</button>
@@ -57,7 +57,8 @@
     <p class="hero-stats">
       <span><strong data-stat="standards">83</strong> standards</span>
       <span><strong data-stat="lessons">28</strong> lessons</span>
-      <span><strong>150</strong> exam questions + <strong data-stat="mcq">500</strong> practice</span>
+      <span><strong data-stat="mcq">502</strong> practice questions</span>
+      <span><strong>150</strong>-question timed exam</span>
       <span><strong data-stat="known">0</strong> cards marked known</span>
     </p>
   </section>
@@ -285,14 +286,14 @@
           <button type="button" class="button-primary" data-quiz-start="exam">Start full exam</button>
         </article>
         <article class="module-card quiz-start-card">
-          <h3>Practice Test 1</h3>
-          <p class="module-meta">50 questions, untimed, instant feedback</p>
-          <button type="button" class="button-primary" data-quiz-start="practice1">Start practice 1</button>
+          <h3>Practice Test</h3>
+          <p class="module-meta">50 questions in exam proportions, a new mix every time, untimed, instant feedback</p>
+          <button type="button" class="button-primary" data-quiz-start="practice">Start practice test</button>
         </article>
         <article class="module-card quiz-start-card">
-          <h3>Practice Test 2</h3>
-          <p class="module-meta">50 questions, untimed, instant feedback</p>
-          <button type="button" class="button-primary" data-quiz-start="practice2">Start practice 2</button>
+          <h3>Weak-Spot Test</h3>
+          <p class="module-meta">50 questions in exam proportions, starting with the ones you've missed most, then ones you haven't seen</p>
+          <button type="button" class="button-primary" data-quiz-start="weak">Start weak-spot test</button>
         </article>
       </div>
       <div class="quiz-history" id="quiz-history" hidden>

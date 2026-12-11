@@ -118,3 +118,25 @@ console.log("ok app-menu: icon dropdown navigation + file items wired");
 const dupScripts = ["app.js", "data.js"].filter((f) => (html.match(new RegExp(`src="${f}`, "g")) || []).length !== 1);
 if (dupScripts.length) fail(`duplicate script include(s): ${dupScripts.join(", ")}`);
 console.log(`ok ${data.standards.length} standards, ${data.flashcards.length} flashcards (incl. ${data.detailed_flashcards?.length} detailed), ${data.conflicts_and_gaps.length} conflicts, ${data.icoper.sections.length} ICOPER sections`);
+
+// Question-bank quality: no repeats, every question counts toward a test, and the
+// right answer isn't given away by being the longest option.
+{
+  const outline = new Set(data.exam_outline.domains.flatMap((d) => d.subdomains.map((s) => s.code)));
+  const stray = data.mcq.filter((q) => !outline.has(q.domain)).map((q) => q.id);
+  if (stray.length) fail(`questions outside the exam outline (never used in tests): ${stray.join(", ")}`);
+  const seen = new Map();
+  for (const q of data.mcq) {
+    const k = q.question.toLowerCase().replace(/\s+/g, " ").trim();
+    if (seen.has(k)) fail(`duplicate question: ${seen.get(k)} and ${q.id}`);
+    seen.set(k, q.id);
+    if (new Set(q.options).size !== 4) fail(`${q.id}: options are not 4 distinct answers`);
+  }
+  const longest = data.mcq.filter((q) => {
+    const c = q.options[q.answerIndex].length;
+    return q.options.every((o, i) => i === q.answerIndex || o.length < c);
+  }).length;
+  const share = longest / data.mcq.length;
+  if (share > 0.45) fail(`right answer is the longest option in ${(share * 100).toFixed(0)}% of questions`);
+  console.log(`ok mcq quality: ${data.mcq.length} questions, no duplicates, right answer longest in ${(share * 100).toFixed(0)}%`);
+}

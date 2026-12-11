@@ -11,7 +11,8 @@ Double-click `index.html`. No build step, no install, no network needed. Progres
 ```
 node scripts/build-data.mjs   # regenerate data.js + data/standards.json from ../etcp-arena-app-data/
 node scripts/smoke.mjs        # data integrity + wiring assertions
-npm test                      # both of the above
+npm test                      # smoke test only (works without the upstream data folder)
+node scripts/apply-mcq-fixes.mjs  # apply data/mcq-fixes.json to the built data.js without a full rebuild
 python -m http.server 8000    # optional: serve locally (needed later for PWA/service worker)
 ```
 
@@ -22,8 +23,8 @@ python -m http.server 8000    # optional: serve locally (needed later for PWA/se
 | *Learn: Lessons* | One lesson per scored sub-domain (P-A..M-B), grounded in verified sources |
 | *Learn: Modules* | Module dashboard linking to flashcard decks |
 | *Drill: Flashcards* | SM-2 spaced repetition with due queue, "Review due cards", grading keys 1-4 |
-| *Drill: Multiple Choice* | 377-question drill with per-domain summary at the end; misses auto-enter SRS |
-| *Test: Exam and practice* | Full 150-question/3-hour exam simulation + two 50-question practice tests; flagging + question palette |
+| *Drill: Multiple Choice* | 502-question drill with per-domain summary at the end; misses auto-enter SRS |
+| *Test: Exam and practice* | Full 150-question/3-hour exam simulation (new draw each time), a random 50-question practice test, and a weak-spot test that starts with your most-missed questions; fixed practice forms 1 and 2 remain as study-plan benchmarks; flagging + question palette |
 | *Reference: Library* | All 83 standards with tier, edition status, and verification claims |
 | *Reference: Formulas* | The official ETCP Certified Rigger Formula Table, printable |
 | *Reference: Conflicts* | Teaching rules where sources disagree or data is held |
@@ -35,11 +36,14 @@ python -m http.server 8000    # optional: serve locally (needed later for PWA/se
 etcp-arena-app-data/            # hand-maintained upstream data
   standards.json                # 83 standards (master library + conflicts + icoper + modules)
   flashcards.json, detailed_flashcards.json
-  mcq.json (200 base)  +  mcq-extra.json (177 appended)
+  mcq.json (200 base)  +  mcq-extra.json (appended)
+
+mcq-fixes.json (in this repo, data/)  # duplicates removed, giveaway wrong answers rewritten,
+                                      # bridle-angle answer corrected, 39 computed rigging-math items added
   lessons.json, formulas.json
         |
         v
-scripts/build-data.mjs          # merges + validates + derives data.js, data/standards.json
+scripts/build-data.mjs          # merges + validates + applies data/mcq-fixes.json + derives data.js, data/standards.json
         |
         v
 app.js + index.html + styles.css   # the app; data.js is generated, never hand-edit
@@ -66,7 +70,7 @@ Service workers do not run from `file://`. The PWA pieces are already in place (
    - **GitHub Pages**: create a repository, copy the folder contents, enable Pages.
    - **Netlify / Cloudflare Pages**: drag-and-drop the folder.
    - **Local server**: `npm start` (python http.server on port 8000), installable on your LAN while running.
-2. Open the site once in a browser; the service worker caches the shell (index/app/data/styles + the data payload), so every view and all 377 questions work offline afterward.
+2. Open the site once in a browser; the service worker caches the shell (index/app/data/styles + the data payload), so every view and all 502 questions work offline afterward.
 3. Use the browser's "Install app" (Chrome/Edge/Safari share sheet) to add it to the home screen.
 4. Data note: offline install still uses per-browser localStorage - export your backup before moving devices.
 

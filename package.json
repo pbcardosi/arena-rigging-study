@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "build-data": "node scripts/build-data.mjs",
-    "test": "node scripts/build-data.mjs && node scripts/smoke.mjs",
+    "test": "node scripts/smoke.mjs",
+    "apply-fixes": "node scripts/apply-mcq-fixes.mjs",
     "start": "python -m http.server 8000"
   }
 }
