@@ -22,7 +22,7 @@ const claims = [
   "effective means to summon rescue personnel",
   "the minimum anchorage strength requirements",
   "the maximum number of simultaneous users",
-  "the minimum required fall clearance distance",
+  "minimum required fall clearance distance",
   "personally-owned harnesses, lanyards, and connectors are permitted",
   "the controlling employer has the right to refuse",
   "approved by the fall arrester manufacturer",
