@@ -7236,48 +7236,6 @@
       "explanation": "NEC Article 530 covers motion picture and television studios."
     },
     {
-      "id": "mcq-078",
-      "domain": "P-C",
-      "topic": "Drawing and schedules",
-      "question": "What must be included on a rigging drawing title block per ICOPER drawing conventions?",
-      "options": [
-        "Event name, venue, date, and the rigger's signature",
-        "Event, client, venue, responsible person, weight determination method, scale, drawing number, draftsperson, version, date, status",
-        "Event, venue, scale, drawing number, client approval stamp, hoist inventory, crew list, and the date of the advance",
-        "Venue name, north arrow, and total show weight only"
-      ],
-      "answerIndex": 1,
-      "explanation": "The title block must include the event or production, client, venue and venue address, the person responsible for the rigging design, how listed weights were determined, scale, drawing number and draftsperson, version number and date, and drawing status. Source: ICOPER Version 2.0 §2.2."
-    },
-    {
-      "id": "mcq-079",
-      "domain": "P-C",
-      "topic": "Drawing and schedules",
-      "question": "What must point symbols on rigging drawings include per ICOPER drawing conventions?",
-      "options": [
-        "Unique alphanumeric designation and legend",
-        "A symbol by hoist type; designations are optional",
-        "A sequential number only, no legend needed",
-        "A color code matched to the hoist schedule"
-      ],
-      "answerIndex": 0,
-      "explanation": "ICOPER requires points to be shown with symbols and unique alphanumeric designations plus a legend. Source: ICOPER Version 2.0 §2.3.1-2.3.2. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
-    },
-    {
-      "id": "mcq-080",
-      "domain": "P-C",
-      "topic": "Drawing and schedules",
-      "question": "What must venue-specific drawings show per ICOPER drawing conventions?",
-      "options": [
-        "Venue name and address, loading dock, house power locations, seating layout, and backstage room assignments",
-        "Seating layout and audience sightlines only",
-        "Structural elements, anchors, support heights, beam capacities, overhead obstructions, key plan, north",
-        "House lighting positions and FOH location only"
-      ],
-      "answerIndex": 2,
-      "explanation": "ICOPER requires detailed venue-specific information on rigging drawings. Source: ICOPER Version 2.0 §2.5. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
-    },
-    {
       "id": "mcq-081",
       "domain": "P-C",
       "topic": "Drawing and schedules",
@@ -7402,62 +7360,6 @@
       ],
       "answerIndex": 0,
       "explanation": "ANSI E1.39 limits maximum free fall distance to 1.83 m (6 ft). Source: ANSI E1.39-2021 §6.5.1."
-    },
-    {
-      "id": "mcq-102",
-      "domain": "P-C",
-      "topic": "Drawing and schedules",
-      "question": "What do ICOPER drawing conventions require regarding rigging drawings?",
-      "options": [
-        "Specifies CAD layers, line weights, sheet sizes, and file formats for exchange",
-        "Specifies color schemes for each hoist type",
-        "Specifies font sizes and sheet sizes for plots",
-        "Specifies title block, point symbols, and venue-specific drawing requirements"
-      ],
-      "answerIndex": 3,
-      "explanation": "ICOPER specifies detailed rigging drawing requirements including title block, symbols, and venue data. Source: ICOPER Version 2.0 §2.2-2.5. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
-    },
-    {
-      "id": "mcq-104",
-      "domain": "P-C",
-      "topic": "Drawing and schedules",
-      "question": "What do ICOPER drawing conventions require regarding point-specific data?",
-      "options": [
-        "Designation and location only; loads go on the schedule",
-        "Designation, location, static load, peak dynamic load, moving loads, total static load",
-        "Total static load per point, with no dynamic values",
-        "Designation, location, hoist model, chain length, and motor voltage; loads go on the schedule"
-      ],
-      "answerIndex": 1,
-      "explanation": "ICOPER requires comprehensive point-specific data on rigging drawings. Source: ICOPER Version 2.0 §2.4. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
-    },
-    {
-      "id": "mcq-106",
-      "domain": "P-C",
-      "topic": "Drawing and schedules",
-      "question": "What do ICOPER drawing conventions require regarding datum?",
-      "options": [
-        "Datum is optional; dimensions may be taken from any wall, column, or seat row",
-        "Datum is required only for outdoor venues",
-        "Datum is set on site by the head rigger",
-        "Establishes datum and datum axis lines, coordinates from datum, units"
-      ],
-      "answerIndex": 3,
-      "explanation": "ICOPER requires datum and datum axis lines, coordinates from datum, and units on rigging drawings. Source: ICOPER Version 2.0 §2.3.4-2.3.6. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
-    },
-    {
-      "id": "mcq-107",
-      "domain": "P-C",
-      "topic": "Drawing and schedules",
-      "question": "What do ICOPER drawing conventions require about a graphic scale bar?",
-      "options": [
-        "Optional when the scale is written in the title block",
-        "Only required for outdoor venues",
-        "Required on all rigging drawings",
-        "Required only on drawings that are not to scale"
-      ],
-      "answerIndex": 2,
-      "explanation": "All rigging drawings must show a scale bar, a graphic representation of the scale used. Source: ICOPER Version 2.0 §2.3.7."
     },
     {
       "id": "mcq-109",
@@ -7990,20 +7892,6 @@
       ],
       "answerIndex": 1,
       "explanation": "ANSI E1.1 requires inspection of wires rope ladders prior to each installation. Source: ANSI E1.1-2024 §7, §10."
-    },
-    {
-      "id": "mcq-177",
-      "domain": "P-C",
-      "topic": "Hanging plots",
-      "question": "What do ICOPER drawing conventions require on rigging drawings regarding electrical supply?",
-      "options": [
-        "Required including voltage and plug type only; frequency and phase are set on site",
-        "Required including voltage, frequency, phase, current and connection method",
-        "Not required; electrical goes on separate plots",
-        "Required for frequency and plug type only"
-      ],
-      "answerIndex": 1,
-      "explanation": "ICOPER requires electrical supply information including voltage, frequency, phase, current and connection method on rigging drawings. Source: ICOPER Version 2.0 §2.3.9. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
     },
     {
       "id": "mcq-178",
@@ -9073,43 +8961,15 @@
       "id": "mcx-1063",
       "domain": "P-C",
       "topic": "Hanging plots",
-      "question": "Per ICOPER drawing conventions, what height must every rigging drawing show?",
+      "question": "Per E1.4-2, what must be shown for trim height on rigging drawings?",
       "options": [
-        "The trim height of each fixture, measured from the stage deck",
-        "The required hook height, measured from the venue floor to the upper hook",
-        "The manufacturer's default trim height for each hoist type",
-        "No heights; trim heights go on the lighting plot only"
+        "Only manufacturer trim",
+        "Required hook height (trim height) for each suspension point",
+        "Trim height optional",
+        "Never shown"
       ],
       "answerIndex": 1,
-      "explanation": "All rigging drawings must indicate the required hook height: the distance from the venue floor to the upper hook. (ICOPER defines trim height separately, as the vertical distance from a datum to a point on a suspended object.) Source: ICOPER Version 2.0 §2.3.8."
-    },
-    {
-      "id": "mcx-1065",
-      "domain": "P-C",
-      "topic": "Hanging plots",
-      "question": "Per ICOPER drawing conventions, what is a key plan on multi-location venue drawings?",
-      "options": [
-        "A plan showing which doors are locked during load-in",
-        "A list of key personnel and their phone numbers",
-        "A list of keys needed to reach each rigging area, with the person who holds each key",
-        "A small overview map showing the relationship of rigging areas within the venue"
-      ],
-      "answerIndex": 3,
-      "explanation": "A key plan is a small-scale overview that orients the viewer where multiple rigging areas exist. Source: ICOPER Version 2.0 §2.5.5. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
-    },
-    {
-      "id": "mcx-1068",
-      "domain": "P-C",
-      "topic": "Hanging plots",
-      "question": "Per ICOPER drawing conventions, what is a legend for on rigging drawings?",
-      "options": [
-        "To explain the symbols used for each type of point (hoist type, capacity, etc.)",
-        "To record revision dates and approvals for the drawing",
-        "To show the venue and production logos",
-        "To list the crew assigned to each point and their radio channel"
-      ],
-      "answerIndex": 0,
-      "explanation": "The legend on rigging drawings explains the symbols used so the crew can interpret each point. Source: ICOPER Version 2.0 §2.3.2. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+      "explanation": "E1.4-2 requires the required hook height (trim height) shown for each suspension point."
     },
     {
       "id": "mcx-2000",

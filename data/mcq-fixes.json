@@ -24,6 +24,9 @@
   "mcq-059",
   "mcq-065",
   "mcq-066",
+  "mcq-078",
+  "mcq-079",
+  "mcq-080",
   "mcq-083",
   "mcq-084",
   "mcq-085",
@@ -36,8 +39,12 @@
   "mcq-095",
   "mcq-096",
   "mcq-098",
+  "mcq-102",
   "mcq-103",
+  "mcq-104",
   "mcq-105",
+  "mcq-106",
+  "mcq-107",
   "mcq-108",
   "mcq-111",
   "mcq-112",
@@ -69,6 +76,7 @@
   "mcq-174",
   "mcq-175",
   "mcq-176",
+  "mcq-177",
   "mcq-194",
   "mcq-196",
   "mcq-199",
@@ -79,15 +87,14 @@
   "mcx-1035",
   "mcx-1062",
   "mcx-1064",
+  "mcx-1065",
   "mcx-1066",
   "mcx-1067",
+  "mcx-1068",
   "mcx-2026",
   "mcx-2031"
  ],
  "domain": {
-  "mcq-078": "P-C",
-  "mcq-079": "P-C",
-  "mcq-080": "P-C",
   "mcq-081": "P-C"
  },
  "replace": {
@@ -110,64 +117,6 @@
     "3,000 lbs"
    ],
    "answerIndex": 1
-  },
-  "mcq-078": {
-   "question": "What must be included on a rigging drawing title block per ICOPER drawing conventions?",
-   "explanation": "The title block must include the event or production, client, venue and venue address, the person responsible for the rigging design, how listed weights were determined, scale, drawing number and draftsperson, version number and date, and drawing status. Source: ICOPER Version 2.0 §2.2."
-  },
-  "mcq-079": {
-   "question": "What must point symbols on rigging drawings include per ICOPER drawing conventions?",
-   "explanation": "ICOPER requires points to be shown with symbols and unique alphanumeric designations plus a legend. Source: ICOPER Version 2.0 §2.3.1-2.3.2. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
-  },
-  "mcq-080": {
-   "question": "What must venue-specific drawings show per ICOPER drawing conventions?",
-   "explanation": "ICOPER requires detailed venue-specific information on rigging drawings. Source: ICOPER Version 2.0 §2.5. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
-  },
-  "mcq-102": {
-   "question": "What do ICOPER drawing conventions require regarding rigging drawings?",
-   "explanation": "ICOPER specifies detailed rigging drawing requirements including title block, symbols, and venue data. Source: ICOPER Version 2.0 §2.2-2.5. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
-  },
-  "mcq-104": {
-   "question": "What do ICOPER drawing conventions require regarding point-specific data?",
-   "explanation": "ICOPER requires comprehensive point-specific data on rigging drawings. Source: ICOPER Version 2.0 §2.4. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
-  },
-  "mcq-106": {
-   "question": "What do ICOPER drawing conventions require regarding datum?",
-   "explanation": "ICOPER requires datum and datum axis lines, coordinates from datum, and units on rigging drawings. Source: ICOPER Version 2.0 §2.3.4-2.3.6. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
-  },
-  "mcq-107": {
-   "question": "What do ICOPER drawing conventions require about a graphic scale bar?",
-   "explanation": "All rigging drawings must show a scale bar, a graphic representation of the scale used. Source: ICOPER Version 2.0 §2.3.7.",
-   "options": [
-    "Required on all rigging drawings",
-    "Optional when the scale is written in the title block",
-    "Only required for outdoor venues",
-    "Required only on drawings that are not to scale"
-   ],
-   "answerIndex": 0
-  },
-  "mcq-177": {
-   "question": "What do ICOPER drawing conventions require on rigging drawings regarding electrical supply?",
-   "explanation": "ICOPER requires electrical supply information including voltage, frequency, phase, current and connection method on rigging drawings. Source: ICOPER Version 2.0 §2.3.9. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
-  },
-  "mcx-1063": {
-   "question": "Per ICOPER drawing conventions, what height must every rigging drawing show?",
-   "explanation": "All rigging drawings must indicate the required hook height: the distance from the venue floor to the upper hook. (ICOPER defines trim height separately, as the vertical distance from a datum to a point on a suspended object.) Source: ICOPER Version 2.0 §2.3.8.",
-   "options": [
-    "The required hook height, measured from the venue floor to the upper hook",
-    "The trim height of each fixture, measured from the stage deck",
-    "The manufacturer's default trim height for each hoist type",
-    "No heights; trim heights go on the lighting plot only"
-   ],
-   "answerIndex": 0
-  },
-  "mcx-1065": {
-   "question": "Per ICOPER drawing conventions, what is a key plan on multi-location venue drawings?",
-   "explanation": "A key plan is a small-scale overview that orients the viewer where multiple rigging areas exist. Source: ICOPER Version 2.0 §2.5.5. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
-  },
-  "mcx-1068": {
-   "question": "Per ICOPER drawing conventions, what is a legend for on rigging drawings?",
-   "explanation": "The legend on rigging drawings explains the symbols used so the crew can interpret each point. Source: ICOPER Version 2.0 §2.3.2. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
   },
   "mcq-087": {
    "question": "Under ANSI E1.6-2 and E1.6-3, how often is an electric chain hoist inspected and load tested?",
@@ -314,21 +263,6 @@
    "Verify connections and cable labels only",
    "Verify hoist capacity only; power is the electrician's"
   ],
-  "mcq-078": [
-   "Event name, venue, date, and the rigger's signature",
-   "Drawing number, scale, and the client's approval stamp",
-   "Venue name, north arrow, and total show weight only"
-  ],
-  "mcq-079": [
-   "A symbol by hoist type; designations are optional",
-   "A sequential number only, no legend needed",
-   "A color code matched to the hoist schedule"
-  ],
-  "mcq-080": [
-   "Venue name, address, and loading dock location",
-   "Seating layout and audience sightlines only",
-   "House lighting positions and FOH location only"
-  ],
   "mcq-100": [
    "0.6 m (24 in)",
    "2.0 m (79 in)",
@@ -338,21 +272,6 @@
    "3.66 m (12 ft)",
    "1.22 m (4 ft)",
    "2.44 m (8 ft)"
-  ],
-  "mcq-102": [
-   "Specifies CAD layers, line weights, and file formats",
-   "Specifies color schemes for each hoist type",
-   "Specifies font sizes and sheet sizes for plots"
-  ],
-  "mcq-104": [
-   "Designation and location only; loads go on the schedule",
-   "Total static load per point, with no dynamic values",
-   "Location and hoist model only; loads are calculated on site"
-  ],
-  "mcq-106": [
-   "Datum is optional; dimensions may be from any wall",
-   "Datum is required only for outdoor venues",
-   "Datum is set on site by the head rigger"
   ],
   "mcq-109": [
    "24V AC or 48V DC per NFPA 70",
@@ -453,11 +372,6 @@
    "Monthly while in storage",
    "Annually by the manufacturer",
    "Only after a fall arrest"
-  ],
-  "mcq-177": [
-   "Required for voltage only; phase is set on site",
-   "Not required; electrical goes on separate plots",
-   "Required for frequency and plug type only"
   ],
   "mcq-180": [
    "They are the same when the legs are vertical",
@@ -738,16 +652,6 @@
    "A slow constant load applied over a long period",
    "A load spread evenly along the length of a truss",
    "The weight of the rope or chain itself"
-  ],
-  "mcx-1065": [
-   "A list of keys needed to access each rigging area",
-   "A list of key personnel and their phone numbers",
-   "A plan showing which doors are locked during load-in"
-  ],
-  "mcx-1068": [
-   "To list the crew assigned to each point",
-   "To show the venue and production logos",
-   "To record revision dates for the drawing"
   ],
   "mcx-2000": [
    "The venue manager, before the doors open",
@@ -2531,26 +2435,6 @@
   }
  ],
  "lengthen": {
-  "mcq-078": [
-   "Drawing number, scale, and the client's approval stamp",
-   "Event, venue, scale, drawing number, client approval stamp, hoist inventory, crew list, and the date of the advance"
-  ],
-  "mcq-080": [
-   "Venue name, address, and loading dock location",
-   "Venue name and address, loading dock, house power locations, seating layout, and backstage room assignments"
-  ],
-  "mcq-102": [
-   "Specifies CAD layers, line weights, and file formats",
-   "Specifies CAD layers, line weights, sheet sizes, and file formats for exchange"
-  ],
-  "mcq-104": [
-   "Location and hoist model only; loads are calculated on site",
-   "Designation, location, hoist model, chain length, and motor voltage; loads go on the schedule"
-  ],
-  "mcq-106": [
-   "Datum is optional; dimensions may be from any wall",
-   "Datum is optional; dimensions may be taken from any wall, column, or seat row"
-  ],
   "mcq-135": [
    "Manufacturer catalog ratings for the hoists only",
    "The production manager's hanging plot and the venue's house rules"
@@ -2594,10 +2478,6 @@
   "mcq-169": [
    "Tension stays the same",
    "Tension decreases gradually"
-  ],
-  "mcq-177": [
-   "Required for voltage only; phase is set on site",
-   "Required including voltage and plug type only; frequency and phase are set on site"
   ],
   "mcq-180": [
    "Basket hitch is 75% of vertical due to the bend",
@@ -2766,14 +2646,6 @@
   "mcx-1057": [
    "A load spread evenly along the length of a truss",
    "A slow, constant load applied over a long period of time"
-  ],
-  "mcx-1065": [
-   "A plan showing which doors are locked during load-in",
-   "A list of keys needed to reach each rigging area, with the person who holds each key"
-  ],
-  "mcx-1068": [
-   "To record revision dates for the drawing",
-   "To list the crew assigned to each point and their radio channel"
   ],
   "mcx-2000": [
    "No risk assessment is required for chain hoists",
@@ -3663,11 +3535,6 @@
    "A load that grows slowly as rain collects on a roof"
   ],
   [
-   "mcx-1068",
-   "To list the crew assigned to each point",
-   "To record revision dates and approvals for the drawing"
-  ],
-  [
    "mcx-2000",
    "The hoist operator, only for lifts over 1 ton",
    "The venue's house electrician, for powered lifts only"
@@ -3838,11 +3705,6 @@
    "Straightness of the diagonals between panel points"
   ],
   [
-   "mcx-1065",
-   "A list of keys needed to access each rigging area",
-   "A plan showing which doors are locked during load-in"
-  ],
-  [
    "mcx-4003",
    "90 degrees",
    "45 degrees, centered on the stage"
@@ -3852,5 +3714,6 @@
    "The performers and their crews",
    "Ticket holders already waiting in the parking lots"
   ]
- ]
+ ],
+ "_note_drawings": "2026-12-11: owner decision — ICOPER is bonus material, not on the ETCP exam. ICOPER-derived drawing questions removed; mcx-1063 restored to the owner's original version."
 }
