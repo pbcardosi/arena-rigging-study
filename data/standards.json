@@ -386,7 +386,7 @@
       "id": "ansi-e1-2",
       "designation": "ANSI E1.2",
       "title": "Entertainment Technology – Design, Manufacture and Use of Aluminum Trusses and Towers",
-      "edition_status": "E1.2-2021 current; verified against E1.2-2021 text supplied by user (approved by ANSI BSR 06 May 2021)",
+      "edition_status": "E1.2-2021 current; verified against E1.2-2021 text supplied by user (approved by ANSI BSR 06 May 2021); compliance lesson and welding/documentation cards verified clause-by-clause against the published ANSI E1.2-2021 text (licensed user copy; extract in research_notes) December 2026",
       "tier": "Core",
       "tier_raw": "Core — ETCP-official",
       "etcp_official": true,
@@ -5702,6 +5702,63 @@
       "module_ids": [
         "module-5-hardware-inspection"
       ]
+    },
+    {
+      "id": "card-e1-2-03",
+      "standard_id": "ansi-e1-2",
+      "designation": "ANSI E1.2-2021",
+      "front": "What welding and weld-testing rules does E1.2-2021 set for aluminum truss manufacture?",
+      "tags": [
+        "core",
+        "etcp-official",
+        "m-b",
+        "truss",
+        "welding"
+      ],
+      "back": "**Every welder producing modules is certified** per **AWS D1.1/D1.1M (steel)** and **D1.2/D1.2M (aluminum)**; welding follows the same code suite (procedures qualified per **B2.1**).\nAfter fabrication, **weld soundness** is checked — suspect sound leads to **NDT dye-penetrant testing**, with **repairs as required**.\nFabrication inspection verifies the product **matches the design drawings**.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-5-hardware-inspection"
+      ]
+    },
+    {
+      "id": "card-e1-2-04",
+      "standard_id": "ansi-e1-2",
+      "designation": "ANSI E1.2-2021",
+      "front": "What does E1.2-2021's User Information carry, and what happens if a design factor is declared?",
+      "tags": [
+        "core",
+        "etcp-official",
+        "m-b",
+        "truss",
+        "documentation"
+      ],
+      "back": "The **User Information** carries: permitted loads (single vs repetitive use), **theoretical maximum deflection at each load-span combination**, extent of **dynamic loading** consideration, and **storage/handling/transport** plus recommended connection hardware.\nThe user **obtains, reads, and keeps it on file** — and operates within its limitations.\nIf a **design factor** is stated, the manufacturer **clearly declares which condition it applies to**, backed by engineering documentation.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-5-hardware-inspection"
+      ]
+    },
+    {
+      "id": "card-e1-2-05",
+      "standard_id": "ansi-e1-2",
+      "designation": "ANSI E1.2-2021",
+      "front": "Which E1.2-2021 definitions matter for inspection work?",
+      "tags": [
+        "core",
+        "etcp-official",
+        "m-b",
+        "truss",
+        "definitions"
+      ],
+      "back": "**Chord** — the element carrying axial forces (flexural, axial, or combined)\n**Camber / sweep** — **intended** radiused deviations (vs a **bent member**: unintended)\n**Flare (drift) test** — checks tube-wall integrity on drawn seamless aluminum tubes (**ASTM B210**)\n**Incident** — damage sustained **or possibly sustained** — the trigger for post-event inspection.\nTruss deflections are **calculated for the stated load conditions**, covering eccentricities in connections.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-5-hardware-inspection"
+      ]
     }
   ],
   "icoper": {
@@ -8570,6 +8627,63 @@
         "inspection"
       ],
       "back": "A **competent person performs periodic inspections**; components failing the document are **removed from service** and evaluated for repair.\n**Placement**: assemblies sit **out of high-traffic areas** and uncontrolled public access.\n**Outdoor use** adds **wind loading and ground stability** concerns to any safety evaluation; torsional fixture loads are **fully resisted**.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-5-hardware-inspection"
+      ]
+    },
+    {
+      "id": "card-e1-2-03",
+      "standard_id": "ansi-e1-2",
+      "designation": "ANSI E1.2-2021",
+      "front": "What welding and weld-testing rules does E1.2-2021 set for aluminum truss manufacture?",
+      "tags": [
+        "core",
+        "etcp-official",
+        "m-b",
+        "truss",
+        "welding"
+      ],
+      "back": "**Every welder producing modules is certified** per **AWS D1.1/D1.1M (steel)** and **D1.2/D1.2M (aluminum)**; welding follows the same code suite (procedures qualified per **B2.1**).\nAfter fabrication, **weld soundness** is checked — suspect sound leads to **NDT dye-penetrant testing**, with **repairs as required**.\nFabrication inspection verifies the product **matches the design drawings**.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-5-hardware-inspection"
+      ]
+    },
+    {
+      "id": "card-e1-2-04",
+      "standard_id": "ansi-e1-2",
+      "designation": "ANSI E1.2-2021",
+      "front": "What does E1.2-2021's User Information carry, and what happens if a design factor is declared?",
+      "tags": [
+        "core",
+        "etcp-official",
+        "m-b",
+        "truss",
+        "documentation"
+      ],
+      "back": "The **User Information** carries: permitted loads (single vs repetitive use), **theoretical maximum deflection at each load-span combination**, extent of **dynamic loading** consideration, and **storage/handling/transport** plus recommended connection hardware.\nThe user **obtains, reads, and keeps it on file** — and operates within its limitations.\nIf a **design factor** is stated, the manufacturer **clearly declares which condition it applies to**, backed by engineering documentation.",
+      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
+      "needs_reverification": false,
+      "module_ids": [
+        "module-5-hardware-inspection"
+      ]
+    },
+    {
+      "id": "card-e1-2-05",
+      "standard_id": "ansi-e1-2",
+      "designation": "ANSI E1.2-2021",
+      "front": "Which E1.2-2021 definitions matter for inspection work?",
+      "tags": [
+        "core",
+        "etcp-official",
+        "m-b",
+        "truss",
+        "definitions"
+      ],
+      "back": "**Chord** — the element carrying axial forces (flexural, axial, or combined)\n**Camber / sweep** — **intended** radiused deviations (vs a **bent member**: unintended)\n**Flare (drift) test** — checks tube-wall integrity on drawn seamless aluminum tubes (**ASTM B210**)\n**Incident** — damage sustained **or possibly sustained** — the trigger for post-event inspection.\nTruss deflections are **calculated for the stated load conditions**, covering eccentricities in connections.",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
@@ -15508,6 +15622,76 @@
       ],
       "answerIndex": 1,
       "explanation": "Outdoor environments add concerns - wind loading, ground stability, and more - that any application safety evaluation must consider, on top of the indoor rules."
+    },
+    {
+      "id": "mcx-5031",
+      "domain": "M-B",
+      "topic": "Aluminum truss",
+      "question": "Which AWS welding codes certify truss manufacture welders under E1.2-2021?",
+      "options": [
+        "D1.1 for steel and D1.2 for aluminum",
+        "D1.6 for stainless only",
+        "D14.3 for broadcasting",
+        "Any AWS code qualifies"
+      ],
+      "answerIndex": 0,
+      "explanation": "All welders producing aluminum truss modules are certified in accordance with AWS D1.1/D1.1M (Structural Welding Code - Steel) and D1.2/D1.2M (Structural Welding Code - Aluminum), with qualified procedures under B2.1."
+    },
+    {
+      "id": "mcx-5032",
+      "domain": "M-B",
+      "topic": "Aluminum truss",
+      "question": "A weld on an aluminum truss module sounds doubtful in the ring test. What does E1.2-2021 require next?",
+      "options": [
+        "Grind it smooth and ship it",
+        "Weld over the suspect area without inspection",
+        "Nothing - sound testing is optional",
+        "Further testing by NDT dye penetration, then repair as required"
+      ],
+      "answerIndex": 3,
+      "explanation": "Welds whose sound test leaves doubt are tested further using the NDT dye-penetrant method and repaired as required - the escalation is mandatory, not cosmetic."
+    },
+    {
+      "id": "mcx-5033",
+      "domain": "M-B",
+      "topic": "Aluminum truss",
+      "question": "If the E1.2-2021 User Information states a design factor, what must the manufacturer do?",
+      "options": [
+        "Round it to the nearest whole number",
+        "State it only when the engineer requests",
+        "Clearly state which condition the design factor refers to, backed by engineering documentation",
+        "Remove it from all documentation"
+      ],
+      "answerIndex": 2,
+      "explanation": "If the User Information includes a design factor statement, the manufacturer shall clearly state what condition it refers to and provide engineering documentation supporting the claim."
+    },
+    {
+      "id": "mcx-5034",
+      "domain": "M-B",
+      "topic": "Aluminum truss",
+      "question": "What does the flare test (drift test) check on aluminum truss tubes?",
+      "options": [
+        "Bolt hole roundness",
+        "Structural integrity of the tube wall on drawn seamless aluminum tubes",
+        "Weld quality along the chords",
+        "Coating thickness"
+      ],
+      "answerIndex": 1,
+      "explanation": "The flare test / drift test on drawn seamless aluminum round tubes verifies the structural integrity of the tube wall, per ASTM B210."
+    },
+    {
+      "id": "mcx-5035",
+      "domain": "M-B",
+      "topic": "Aluminum truss",
+      "question": "What does the E1.2-2021 User Information provide about truss deflection?",
+      "options": [
+        "Theoretical maximum truss deflection expected at each given load and span combination",
+        "A single deflection value for all spans",
+        "Notting - deflection is not addressed",
+        "Only lateral deflection values"
+      ],
+      "answerIndex": 0,
+      "explanation": "User Information includes the theoretical maximum truss deflection expected for each given load and span combination - alongside single/repetitive-use loads and dynamic loading treatment."
     }
   ],
   "formulas": {
@@ -16716,6 +16900,41 @@
           "Assemblies sit out of high-traffic and uncontrolled-public areas",
           "Competent-person periodic inspections; failing components removed from service for repair evaluation",
           "Outdoor use adds wind loading and ground stability to the evaluation"
+        ]
+      },
+      {
+        "id": "lesson-e12",
+        "domain": "M-B",
+        "module_id": "module-5-hardware-inspection",
+        "title": "Aluminum trusses and towers — ANSI E1.2-2021",
+        "minutes": 10,
+        "intro": "The manufacture and care rules behind aluminum truss per ANSI E1.2-2021: AWS-certified welding, the ring-and-dye testing sequence, documentation that carries the deflections and design factors, and the inspection cadence that keeps modules honest.",
+        "sections": [
+          {
+            "heading": "Design and documentation",
+            "body": "Engineering analysis accounts for **eccentricities in element and module connections**, and **deflections are calculated for the load conditions in the User Information**.\nThat **User Information carries the theoretical maximum truss deflection at each given load-and-span combination**, whether the loads suit single or repetitive use, how dynamic loading was treated, and the proper **storage, handling, and transport** methods with recommended connection hardware.\n**Design factors**: if the User Information declares one, the manufacturer **clearly states what condition it refers to** and backs it with engineering documentation.\n**The user obtains, reads, and keeps the User Information on file** — and uses assembled systems **within its stated limitations**."
+          },
+          {
+            "heading": "Manufacture: welders and welding",
+            "body": "**Every welder producing modules is certified** in accordance with the **AWS standards**: **D1.1** (Structural Welding Code – Steel) and **D1.2 (Structural Welding Code – Aluminum)**, with welding procedures qualified under **B2.1**.\n**Weld soundness** is checked after fabrication — and where a sound test raises doubt, further testing uses the **NDT dye-penetrant method**, with repairs as required.\nFabrication inspection verifies the product **matches the design drawings**; coatings and finishes follow only the techniques the design accounted for."
+          },
+          {
+            "heading": "Vocabulary worth its own card",
+            "body": "**Chord**: the module element carrying **axial forces** from flexural, axial, or combined loading\n**Camber / sweep**: **intended** vertical/lateral deviations (radiused) — versus a **bent member**, an unintended deviation\n**Flare (drift) test**: on drawn seamless aluminum round tubes, checks **structural integrity of the tube wall** per ASTM B210\n**Incident**: damage that has **or may have** been sustained — the trigger word for post-event inspection"
+          },
+          {
+            "heading": "Inspection cadence",
+            "body": "**Regular inspection: by a competent person before each use**; **annual inspection: by a qualified person every 12 months**, with the module **removed from service during the inspection**.\n**Rejection criteria**: twist/rack/bend of any component; missing elements; deformities, dents, and abrasion; connection defects (plates, forks, spigots, hole roundness); weld defects (**breaks, cracks, deformities**) — **unrepairable modules leave service permanently**.\n**Permanent installations** get their own inspection regime per the standard's Section 6.5."
+          }
+        ],
+        "key_points": [
+          "All welders certified per AWS D1.1 (steel) and D1.2 (aluminum); welding follows the same code suite",
+          "Suspect weld soundness escalates to dye-penetrant NDT, with required repairs",
+          "User Information carries deflections per load-and-span, dynamic-loading treatment, and handling rules - keep it on file and operate within it",
+          "Any design-factor statement must say which condition it refers to, backed by engineering documentation",
+          "Deflections calculated for the stated load conditions, including eccentricities",
+          "Rejection criteria: twist/rack/bend, missing elements, dents/abrasion, connection and weld defects - unrepairable modules leave permanently",
+          "Regular inspection before each use (competent person); annual inspection by a qualified person with the module out of service"
         ]
       }
     ]
