@@ -93,7 +93,8 @@
   "mcx-1068",
   "mcx-2026",
   "mcx-2031",
-  "mcq-030"
+  "mcq-030",
+  "mcx-4710"
  ],
  "domain": {
   "mcq-081": "P-C"
@@ -1175,11 +1176,6 @@
    "Any pin may be used, as long as it fits inside the eye easily",
    "Pin diameter must be at least twice the nominal sling diameter",
    "Pin diameter must equal the nominal rope diameter exactly"
-  ],
-  "mcx-4710": [
-   "The third leg carries nothing, so the chart adds only a small margin",
-   "Three legs always carry exactly 1.5 times two legs by definition",
-   "It is a printing simplification; the true value is twice two legs"
   ],
   "mcx-4802": [
    "A fixed guardrail at the top landing of the ladder",
@@ -4362,10 +4358,6 @@
   "mcx-4708": [
    "Pin diameter must be at least twice the nominal sling diameter",
    "Pin diameter at least equal to the natural eye length, and never smaller than twice the sling diameter"
-  ],
-  "mcx-4710": [
-   "The third leg carries nothing, so the chart adds only a small margin",
-   "Three legs always carry exactly 1.5 times two legs because each leg takes one third of the load"
   ],
   "mcx-4802": [
    "A safety net rigged beneath the full height of the ladder",

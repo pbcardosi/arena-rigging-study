@@ -10806,20 +10806,6 @@
       "explanation": "The four-leg column at 60 degrees lists 14 t for 5/8 in. Note the exam caution: real four-leg lifts rarely share equally across all legs - many inspectors rate a four-leg with two-leg caution, but the chart's own geometric rating is 14 t."
     },
     {
-      "id": "mcx-4710",
-      "domain": "M-B",
-      "topic": "Bridle angles",
-      "question": "Why does the chart give three-leg bridles MORE capacity than two-leg, but LESS than twice it, at the same angle and size?",
-      "options": [
-        "Three legs always carry exactly 1.5 times two legs because each leg takes one third of the load",
-        "Three legs always carry exactly 1.5 times two legs by definition",
-        "It is a printing simplification; the true value is twice two legs",
-        "Three legs share the load unevenly - the chart assumes the third adds efficiency but not a full share"
-      ],
-      "answerIndex": 3,
-      "explanation": "Chart example: 5/8 in at 60 degrees: two-leg 6.8 t, three-leg 10 t, four-leg 14 t. Three legs gain about 1.5x because exact load-sharing across three points is geometrically indeterminate - the same indeterminacy logic the exam applies to indeterminate rigging systems."
-    },
-    {
       "id": "mcx-4801",
       "domain": "M-A",
       "topic": "Fall protection",
