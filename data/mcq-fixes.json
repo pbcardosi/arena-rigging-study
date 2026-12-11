@@ -371,6 +371,19 @@
   "mcx-4502": {
    "question": "Per the trade chart, a 1/2\" wire rope sling rates 2.5 tons vertical. What basket hitch (vertical legs) capacity does the same chart give?",
    "explanation": "A basket hitch with vertical legs about doubles the vertical rating. Read the same 1/2\" row, basket column: 5.1 t."
+  },
+  "mcx-4995": {
+   "question": "When a flying operator's view of the flight path is obstructed, what does E1.43-2025 permit?"
+  },
+  "mcx-1010": {
+   "options": [
+    "In line with the bolt's shank only (no angled loads)",
+    "At any angle, as long as the bolt is fully seated",
+    "Perpendicular to the plane of the eye",
+    "Twisted 45 degrees to share load with the threads"
+   ],
+   "answerIndex": 0,
+   "explanation": "Eyebolts without shoulders shall only be used for in-line loads. Off-axis (angled) loads need shoulder eyebolts or swivel lifting rings, de-rated per the manufacturer. Source: ANSI E1.4-2-2021 §4.2.3.1, §4.2.3.4."
   }
  },
  "distractors": {
@@ -2101,7 +2114,7 @@
    "id": "mcr-001",
    "domain": "P-B",
    "topic": "Which standard applies",
-   "question": "Which standard covers aluminum trusses and towers (design, manufacture, and use)?",
+   "question": "Which standard covers aluminum portable structures, such as trusses and towers (design, manufacture, and use)?",
    "options": [
     "ANSI E1.2",
     "ANSI E1.21",
@@ -2109,7 +2122,7 @@
     "ANSI E1.50-1"
    ],
    "answerIndex": 0,
-   "explanation": "ANSI E1.2 covers aluminum trusses and towers (design, manufacture, and use). Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+   "explanation": "ANSI E1.2 is Design, Manufacture and Use of Aluminum Portable Structures (trusses, towers, and related hardware). Source: title of ANSI E1.2-2021."
   },
   {
    "id": "mcr-002",
