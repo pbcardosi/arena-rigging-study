@@ -48,5 +48,6 @@ for (const s of std.standards) {
 }
 
 writeFileSync(dPath, JSON.stringify(detailed, null, 2) + "\n", "utf8");
+writeFileSync(bPath, JSON.stringify(basic, null, 2) + "\n", "utf8");
 writeFileSync(sPath, JSON.stringify(std, null, 2) + "\n", "utf8");
 console.log("changed " + changed + " card links");
