@@ -113,47 +113,61 @@
   },
   "mcq-078": {
    "question": "What must be included on a rigging drawing title block per ICOPER drawing conventions?",
-   "explanation": "ICOPER specifies detailed title block requirements for rigging drawings. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+   "explanation": "The title block must include the event or production, client, venue and venue address, the person responsible for the rigging design, how listed weights were determined, scale, drawing number and draftsperson, version number and date, and drawing status. Source: ICOPER Version 2.0 §2.2."
   },
   "mcq-079": {
    "question": "What must point symbols on rigging drawings include per ICOPER drawing conventions?",
-   "explanation": "ICOPER requires points to be shown with symbols and unique alphanumeric designations plus a legend. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+   "explanation": "ICOPER requires points to be shown with symbols and unique alphanumeric designations plus a legend. Source: ICOPER Version 2.0 §2.3.1-2.3.2. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
   },
   "mcq-080": {
    "question": "What must venue-specific drawings show per ICOPER drawing conventions?",
-   "explanation": "ICOPER requires detailed venue-specific information on rigging drawings. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+   "explanation": "ICOPER requires detailed venue-specific information on rigging drawings. Source: ICOPER Version 2.0 §2.5. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
   },
   "mcq-102": {
    "question": "What do ICOPER drawing conventions require regarding rigging drawings?",
-   "explanation": "ICOPER specifies detailed rigging drawing requirements including title block, symbols, and venue data. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+   "explanation": "ICOPER specifies detailed rigging drawing requirements including title block, symbols, and venue data. Source: ICOPER Version 2.0 §2.2-2.5. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
   },
   "mcq-104": {
    "question": "What do ICOPER drawing conventions require regarding point-specific data?",
-   "explanation": "ICOPER requires comprehensive point-specific data on rigging drawings. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+   "explanation": "ICOPER requires comprehensive point-specific data on rigging drawings. Source: ICOPER Version 2.0 §2.4. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
   },
   "mcq-106": {
    "question": "What do ICOPER drawing conventions require regarding datum?",
-   "explanation": "ICOPER requires datum and datum axis lines, coordinates from datum, and units on rigging drawings. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+   "explanation": "ICOPER requires datum and datum axis lines, coordinates from datum, and units on rigging drawings. Source: ICOPER Version 2.0 §2.3.4-2.3.6. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
   },
   "mcq-107": {
-   "question": "What do ICOPER drawing conventions require regarding graphic scale bar?",
-   "explanation": "ICOPER requires graphic scale bar on rigging drawings. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+   "question": "What do ICOPER drawing conventions require about a graphic scale bar?",
+   "explanation": "All rigging drawings must show a scale bar, a graphic representation of the scale used. Source: ICOPER Version 2.0 §2.3.7.",
+   "options": [
+    "Required on all rigging drawings",
+    "Optional when the scale is written in the title block",
+    "Only required for outdoor venues",
+    "Required only on drawings that are not to scale"
+   ],
+   "answerIndex": 0
   },
   "mcq-177": {
    "question": "What do ICOPER drawing conventions require on rigging drawings regarding electrical supply?",
-   "explanation": "ICOPER requires electrical supply information including voltage, frequency, phase, current and connection method on rigging drawings. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+   "explanation": "ICOPER requires electrical supply information including voltage, frequency, phase, current and connection method on rigging drawings. Source: ICOPER Version 2.0 §2.3.9. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
   },
   "mcx-1063": {
-   "question": "Per ICOPER drawing conventions, what must be shown for trim height on rigging drawings?",
-   "explanation": "ICOPER requires the required hook height (trim height) shown for each suspension point. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+   "question": "Per ICOPER drawing conventions, what height must every rigging drawing show?",
+   "explanation": "All rigging drawings must indicate the required hook height: the distance from the venue floor to the upper hook. (ICOPER defines trim height separately, as the vertical distance from a datum to a point on a suspended object.) Source: ICOPER Version 2.0 §2.3.8.",
+   "options": [
+    "The required hook height, measured from the venue floor to the upper hook",
+    "The trim height of each fixture, measured from the stage deck",
+    "The manufacturer's default trim height for each hoist type",
+    "No heights; trim heights go on the lighting plot only"
+   ],
+   "answerIndex": 0
   },
   "mcx-1065": {
    "question": "Per ICOPER drawing conventions, what is a key plan on multi-location venue drawings?",
-   "explanation": "A key plan is a small-scale overview that orients the viewer where multiple rigging areas exist. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+   "explanation": "A key plan is a small-scale overview that orients the viewer where multiple rigging areas exist. Source: ICOPER Version 2.0 §2.5.5. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
   },
   "mcx-1068": {
    "question": "Per ICOPER drawing conventions, what is a legend for on rigging drawings?",
-   "explanation": "The legend on rigging drawings explains the symbols used so the crew can interpret each point. Source: ICOPER section 2.0, Drawing Conventions. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
+   "explanation": "The legend on rigging drawings explains the symbols used so the crew can interpret each point. Source: ICOPER Version 2.0 §2.3.2. (Earlier versions of this question cited ANSI E1.4-2, which has no drawing requirements.)"
   },
   "mcq-087": {
    "question": "Under ANSI E1.6-2 and E1.6-3, how often is an electric chain hoist inspected and load tested?",
@@ -336,11 +350,6 @@
    "Datum is optional; dimensions may be from any wall",
    "Datum is required only for outdoor venues",
    "Datum is set on site by the head rigger"
-  ],
-  "mcq-107": [
-   "Optional when the scale is written",
-   "Only required for outdoor venues",
-   "Required only on drawings not to scale"
   ],
   "mcq-109": [
    "24V AC or 48V DC per NFPA 70",
@@ -726,11 +735,6 @@
    "A slow constant load applied over a long period",
    "A load spread evenly along the length of a truss",
    "The weight of the rope or chain itself"
-  ],
-  "mcx-1063": [
-   "Only the manufacturer's default trim",
-   "Trim heights are optional on rigging drawings",
-   "Trim heights go on the lighting plot only"
   ],
   "mcx-1065": [
    "A list of keys needed to access each rigging area",
@@ -2759,10 +2763,6 @@
   "mcx-1057": [
    "A load spread evenly along the length of a truss",
    "A slow, constant load applied over a long period of time"
-  ],
-  "mcx-1063": [
-   "Trim heights are optional on rigging drawings",
-   "The manufacturer's default trim height for each hoist type"
   ],
   "mcx-1065": [
    "A plan showing which doors are locked during load-in",
