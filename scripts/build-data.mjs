@@ -13,7 +13,16 @@ if (!payload.flashcards) {
   const cardsSrc = join(appDir, "..", "etcp-arena-app-data", "flashcards.json");
   payload.flashcards = JSON.parse(readFileSync(cardsSrc, "utf8"));
 }
-// ICOPER section deck lives upstream as icoper.json; merge it for the ICOPER view.
+// JS syntax gate: a broken app.js must fail the build, not the candidate.
+import { execFileSync } from "node:child_process";
+try {
+  execFileSync("node", ["--check", "app.js"], { cwd: appDir });
+  console.log("ok js: app.js parses cleanly");
+} catch (e) {
+  console.error("FAIL: app.js syntax error — build aborted. " + (e.stderr ? e.stderr.toString().split("\n")[0] : e.message));
+  process.exit(1);
+}
+
 if (!payload.icoper) {
   const icoperSrc = join(appDir, "..", "etcp-arena-app-data", "icoper.json");
   payload.icoper = JSON.parse(readFileSync(icoperSrc, "utf8"));

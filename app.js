@@ -897,7 +897,8 @@ function exportStudentStatus() {
   lines.push("", "FLAGS (" + flagIds.length + "):");
   flagIds.forEach((id) => {
     const q = (typeof data !== "undefined" && data.mcq.find((x) => x.id === id)) || null;
-    lines.push(flagIds.length ? "- [" + id + "] " + (q ? q.topic + ": " + q.question.slice(0, 100) : id) + (flagged[id] && flagged[id].flaggedAt ? " (flagged " + flagged[id].flaggedAt.slice(0, 10) + ")" : ""));
+    const label = "- [" + id + "] " + (q ? q.topic + ": " + q.question.slice(0, 100) : id) + (flagged[id] && flagged[id].flaggedAt ? " (flagged " + flagged[id].flaggedAt.slice(0, 10) + ")" : "");
+    lines.push(label);
   });
   const st = data.mcq.filter((q) => itemStats[q.id]);
   const attempts = st.reduce((n, q) => n + itemStats[q.id].a || 0, 0);
