@@ -13198,6 +13198,286 @@
       ],
       "answerIndex": 1,
       "explanation": "ASTM A1023 covers carbon steel wire ropes for general purposes. Knowing which standard to reach for is tested; the Library has each standard's scope and edition."
+    },
+    {
+      "id": "mcw-001",
+      "domain": "I-B",
+      "topic": "Wire rope sling WLL",
+      "question": "Per the wire rope sling chart, what is the vertical-hitch WLL of a single 1/2\" sling?",
+      "options": [
+        "1.9 t (3,800 lb)",
+        "5.1 t (10,200 lb)",
+        "3.9 t (7,800 lb)",
+        "2.5 t (5,000 lb)"
+      ],
+      "answerIndex": 3,
+      "explanation": "Read the 1/2\" row, vertical column: 2.5 t (5,000 lb). 1.9 t is the choker column, 5.1 t is the basket column, and 3.9 t is the 5/8\" vertical. Source: the app's Charts page, Wire Rope Slings (6x19/6x36 EIPS IWRC, mechanical splice, 5:1)."
+    },
+    {
+      "id": "mcw-002",
+      "domain": "I-B",
+      "topic": "Wire rope sling WLL",
+      "question": "You need to choke a 2,000 lb load with a single wire rope sling. Per the chart, what is the smallest diameter that works?",
+      "options": [
+        "1/4\" (basket 2,600 lb)",
+        "7/16\" (choker 2,800 lb)",
+        "3/8\" (choker 2,200 lb)",
+        "5/16\" (vertical 2,000 lb)"
+      ],
+      "answerIndex": 2,
+      "explanation": "Use the choker column, not vertical: 1/4\" = 960 lb, 5/16\" = 1,480 lb, 3/8\" = 2,200 lb. The 5/16\" sling is rated 2,000 lb vertical, but choking cuts it to about 75%. 7/16\" works but is not the smallest. Source: the app's Charts page, Wire Rope Slings (6x19/6x36 EIPS IWRC, mechanical splice, 5:1)."
+    },
+    {
+      "id": "mcw-003",
+      "domain": "I-B",
+      "topic": "Wire rope sling WLL",
+      "question": "A 3,500 lb load hangs on one wire rope sling in a vertical hitch. Per the chart, what is the smallest diameter that carries it?",
+      "options": [
+        "5/16\" (2,000 lb)",
+        "7/16\" (3,800 lb)",
+        "3/8\" (2,800 lb)",
+        "1/2\" (5,000 lb)"
+      ],
+      "answerIndex": 1,
+      "explanation": "Vertical column: 3/8\" = 2,800 lb (too small), 7/16\" = 3,800 lb (carries 3,500 lb). 1/2\" also works but is not the smallest. Source: the app's Charts page, Wire Rope Slings (6x19/6x36 EIPS IWRC, mechanical splice, 5:1)."
+    },
+    {
+      "id": "mcw-004",
+      "domain": "I-B",
+      "topic": "Wire rope sling WLL",
+      "question": "Per the chart, what is the basket-hitch WLL (vertical legs) of a single 7/16\" wire rope sling?",
+      "options": [
+        "3.9 t (7,800 lb)",
+        "1.9 t (3,800 lb)",
+        "1.4 t (2,800 lb)",
+        "5.1 t (10,200 lb)"
+      ],
+      "answerIndex": 0,
+      "explanation": "7/16\" row, basket column: 3.9 t (7,800 lb), about twice the 1.9 t vertical rating. 1.4 t is the choker column; 5.1 t is the 1/2\" basket. Source: the app's Charts page, Wire Rope Slings (6x19/6x36 EIPS IWRC, mechanical splice, 5:1)."
+    },
+    {
+      "id": "mcw-005",
+      "domain": "I-B",
+      "topic": "Wire rope sling WLL",
+      "question": "Per the chart, what is the choker-hitch WLL of a single 3/4\" wire rope sling?",
+      "options": [
+        "5.6 t (11,200 lb)",
+        "11.2 t (22,400 lb)",
+        "2.9 t (5,800 lb)",
+        "4.1 t (8,200 lb)"
+      ],
+      "answerIndex": 3,
+      "explanation": "3/4\" row, choker column: 4.1 t (8,200 lb). 5.6 t is the 3/4\" vertical, 11.2 t the 3/4\" basket, and 2.9 t the 5/8\" choker. Source: the app's Charts page, Wire Rope Slings (6x19/6x36 EIPS IWRC, mechanical splice, 5:1)."
+    },
+    {
+      "id": "mcw-006",
+      "domain": "I-B",
+      "topic": "Bridle capacity",
+      "question": "Per the bridle chart, what capacity does a two-leg bridle of 3/8\" wire rope provide at a 60 degree horizontal angle?",
+      "options": [
+        "1.4 t",
+        "2.8 t",
+        "2.5 t",
+        "2.0 t"
+      ],
+      "answerIndex": 2,
+      "explanation": "3/8\" row, two-leg, 60 degree column: 2.5 t. 2.0 t is the 45 degree column and 1.4 t the 30 degree column (same as one vertical leg). 2.8 t (two times 1.4 t) ignores the angle. Source: the app's Charts page, Multi-Leg Bridle Capacities (Certified Slings load-limits page)."
+    },
+    {
+      "id": "mcw-007",
+      "domain": "I-B",
+      "topic": "Bridle capacity",
+      "question": "A 4,500 lb load hangs on a two-leg wire rope bridle at 45 degrees horizontal. Per the bridle chart, what is the smallest listed rope size that carries it?",
+      "options": [
+        "5/8\" (5.5 t = 11,000 lb)",
+        "1/2\" (3.6 t = 7,200 lb)",
+        "3/8\" (2.0 t = 4,000 lb)",
+        "1/4\" (0.92 t = 1,840 lb)"
+      ],
+      "answerIndex": 1,
+      "explanation": "Two-leg, 45 degree column: 3/8\" = 2.0 t (4,000 lb), too small; 1/2\" = 3.6 t (7,200 lb) carries 4,500 lb. 5/8\" works but is not the smallest. Source: the app's Charts page, Multi-Leg Bridle Capacities (Certified Slings load-limits page)."
+    },
+    {
+      "id": "mcw-008",
+      "domain": "I-B",
+      "topic": "Bridle capacity",
+      "question": "A two-leg bridle of 1/2\" wire rope sits at 52 degrees horizontal. Which capacity should you take from the bridle chart?",
+      "options": [
+        "3.6 t, from the 45 degree column",
+        "4.4 t, from the 60 degree column",
+        "About 4.0 t, interpolated between columns",
+        "2.5 t, from the 30 degree column"
+      ],
+      "answerIndex": 0,
+      "explanation": "The chart's fine print says to use the rated load for the next LOWER listed angle, or have a qualified person calculate it. 52 degrees falls between 45 and 60, so use the 45 degree value, 3.6 t. Source: the app's Charts page, Multi-Leg Bridle Capacities (Certified Slings load-limits page)."
+    },
+    {
+      "id": "mcw-009",
+      "domain": "I-B",
+      "topic": "Bridle capacity",
+      "question": "Per the bridle chart, what capacity do FOUR legs of 3/8\" wire rope provide at 60 degrees horizontal?",
+      "options": [
+        "3.7 t",
+        "2.5 t",
+        "5.6 t",
+        "5.0 t"
+      ],
+      "answerIndex": 3,
+      "explanation": "3/8\" row, four-leg, 60 degree column: 5.0 t. 3.7 t is the three-leg value, 2.5 t the two-leg value, and 5.6 t (four times 1.4 t) ignores the angle. Source: the app's Charts page, Multi-Leg Bridle Capacities (Certified Slings load-limits page)."
+    },
+    {
+      "id": "mcw-010",
+      "domain": "I-B",
+      "topic": "Bridle capacity",
+      "question": "Per the large-diameter chart (6x37 IWRC), what capacity does a two-leg bridle of 1-1/2\" rope provide at 60 degrees horizontal?",
+      "options": [
+        "21 t",
+        "37 t",
+        "30 t",
+        "42 t"
+      ],
+      "answerIndex": 1,
+      "explanation": "1-1/2\" row, two-leg 60 degree column: 37 t. 30 t is the 45 degree column, 42 t is the basket column, and 21 t is the single vertical leg (also the 30 degree value). Source: the app's Charts page, Multi-Leg Bridle Capacities (Certified Slings load-limits page)."
+    },
+    {
+      "id": "mcw-011",
+      "domain": "M-B",
+      "topic": "Shackle WLL",
+      "question": "Per the shackle chart, what is the WLL of a 5/8\" carbon shackle?",
+      "options": [
+        "3-1/4 t",
+        "4-3/4 t",
+        "2 t",
+        "5 t"
+      ],
+      "answerIndex": 0,
+      "explanation": "5/8\" row, carbon column: 3-1/4 t. 4-3/4 t is the 3/4\" carbon, 2 t the 1/2\" carbon, and 5 t the 5/8\" alloy. Source: the app's Charts page, Shackle Working Load Limits (RR-C-271, Crosby G-209/G-2130 pattern)."
+    },
+    {
+      "id": "mcw-012",
+      "domain": "M-B",
+      "topic": "Shackle WLL",
+      "question": "A rigging point carries a 2-ton (4,000 lb) load. Per the chart, what is the smallest carbon shackle you can use?",
+      "options": [
+        "7/16\" (1-1/2 t)",
+        "5/8\" (3-1/4 t)",
+        "3/8\" (1 t)",
+        "1/2\" (2 t)"
+      ],
+      "answerIndex": 3,
+      "explanation": "Carbon column: 7/16\" = 1-1/2 t (too small), 1/2\" = 2 t (carries 2 t). 5/8\" works but is not the smallest. Source: the app's Charts page, Shackle Working Load Limits (RR-C-271, Crosby G-209/G-2130 pattern)."
+    },
+    {
+      "id": "mcw-013",
+      "domain": "M-B",
+      "topic": "Shackle WLL",
+      "question": "A point load is 2,500 lb. Per the chart, what is the smallest carbon shackle that carries it?",
+      "options": [
+        "5/16\" (3/4 t = 1,500 lb)",
+        "1/2\" (2 t = 4,000 lb)",
+        "7/16\" (1-1/2 t = 3,000 lb)",
+        "3/8\" (1 t = 2,000 lb)"
+      ],
+      "answerIndex": 2,
+      "explanation": "Convert first: 2,500 lb = 1.25 t. Carbon column: 3/8\" = 1 t (too small), 7/16\" = 1-1/2 t (carries it). 1/2\" works but is not the smallest. Source: the app's Charts page, Shackle Working Load Limits (RR-C-271, Crosby G-209/G-2130 pattern)."
+    },
+    {
+      "id": "mcw-014",
+      "domain": "M-B",
+      "topic": "Shackle WLL",
+      "question": "Per the shackle chart, what is the WLL of a 3/4\" ALLOY shackle?",
+      "options": [
+        "6-1/2 t",
+        "7 t",
+        "4-3/4 t",
+        "9-1/2 t"
+      ],
+      "answerIndex": 1,
+      "explanation": "3/4\" row, alloy column: 7 t. 4-3/4 t is the 3/4\" carbon value, 9-1/2 t the 7/8\" alloy, and 6-1/2 t the 7/8\" carbon. Always read the material column that matches the stamp on the shackle. Source: the app's Charts page, Shackle Working Load Limits (RR-C-271, Crosby G-209/G-2130 pattern)."
+    },
+    {
+      "id": "mcw-015",
+      "domain": "M-B",
+      "topic": "Shackle WLL",
+      "question": "Per the shackle chart, what is the WLL of a 1\" carbon shackle?",
+      "options": [
+        "8-1/2 t",
+        "9-1/2 t",
+        "6-1/2 t",
+        "12-1/2 t"
+      ],
+      "answerIndex": 0,
+      "explanation": "1\" row, carbon column: 8-1/2 t. 9-1/2 t is the 1-1/8\" carbon, 6-1/2 t the 7/8\" carbon, and 12-1/2 t the 1\" alloy. Source: the app's Charts page, Shackle Working Load Limits (RR-C-271, Crosby G-209/G-2130 pattern)."
+    },
+    {
+      "id": "mcw-016",
+      "domain": "M-B",
+      "topic": "Shackle WLL",
+      "question": "A point must carry 12,000 lb. Per the chart, what is the smallest carbon shackle that carries it?",
+      "options": [
+        "3/4\" (4-3/4 t = 9,500 lb)",
+        "1\" (8-1/2 t = 17,000 lb)",
+        "5/8\" (3-1/4 t = 6,500 lb)",
+        "7/8\" (6-1/2 t = 13,000 lb)"
+      ],
+      "answerIndex": 3,
+      "explanation": "Convert first: 12,000 lb = 6 t. Carbon column: 3/4\" = 4-3/4 t (too small), 7/8\" = 6-1/2 t (carries 6 t). 1\" works but is not the smallest. Source: the app's Charts page, Shackle Working Load Limits (RR-C-271, Crosby G-209/G-2130 pattern)."
+    },
+    {
+      "id": "mcw-017",
+      "domain": "M-B",
+      "topic": "Shackle WLL",
+      "question": "Per the shackle chart, what is the WLL of a 1-1/4\" carbon shackle?",
+      "options": [
+        "9-1/2 t",
+        "18 t",
+        "12 t",
+        "13-1/2 t"
+      ],
+      "answerIndex": 2,
+      "explanation": "1-1/4\" row, carbon column: 12 t. 13-1/2 t is the 1-3/8\" carbon, 9-1/2 t the 1-1/8\" carbon, and 18 t the 1-1/4\" alloy. Source: the app's Charts page, Shackle Working Load Limits (RR-C-271, Crosby G-209/G-2130 pattern)."
+    },
+    {
+      "id": "mcw-018",
+      "domain": "M-B",
+      "topic": "Shackle WLL",
+      "question": "You want a carbon shackle at least as strong as a 3/4\" wire rope sling in a vertical hitch (5.6 t). Per the charts, what is the smallest that matches?",
+      "options": [
+        "5/8\" (3-1/4 t)",
+        "7/8\" (6-1/2 t)",
+        "3/4\" (4-3/4 t)",
+        "1\" (8-1/2 t)"
+      ],
+      "answerIndex": 1,
+      "explanation": "The sling chart gives 3/4\" vertical = 5.6 t. On the shackle chart's carbon column, 3/4\" = 4-3/4 t (weaker than the sling), 7/8\" = 6-1/2 t (stronger). A same-size shackle is not automatically as strong as the sling. Source: the app's Charts page, Shackle Working Load Limits (RR-C-271, Crosby G-209/G-2130 pattern)."
+    },
+    {
+      "id": "mcw-019",
+      "domain": "M-B",
+      "topic": "Weakest link",
+      "question": "A 1/2\" wire rope sling (vertical) hangs from a 1/2\" carbon shackle. Per the charts, what is the WLL of the assembly?",
+      "options": [
+        "2 t, limited by the shackle",
+        "2.5 t, limited by the sling",
+        "4.5 t, the two ratings added",
+        "2.25 t, the average of the two"
+      ],
+      "answerIndex": 0,
+      "explanation": "An assembly is only as strong as its weakest component. Sling chart: 1/2\" vertical = 2.5 t. Shackle chart: 1/2\" carbon = 2 t. The shackle limits the assembly to 2 t. Source: the app's Charts page (wire rope sling and shackle charts)."
+    },
+    {
+      "id": "mcw-020",
+      "domain": "M-B",
+      "topic": "Weakest link",
+      "question": "A two-leg bridle of 1/2\" wire rope at 60 degrees is collected in a single 5/8\" carbon shackle. Per the charts, what limits the assembly, and to what?",
+      "options": [
+        "The bridle, at 3.6 t",
+        "Neither; the assembly is good for 7.65 t",
+        "The shackle, at 3-1/4 t",
+        "The bridle, at 4.4 t"
+      ],
+      "answerIndex": 2,
+      "explanation": "Bridle chart: 1/2\" two-leg at 60 degrees = 4.4 t, and the whole load passes through the collecting shackle. Shackle chart: 5/8\" carbon = 3-1/4 t, so the shackle limits the assembly to 3-1/4 t. (3.6 t is the 45 degree bridle value.) Source: the app's Charts page (bridle and shackle charts)."
     }
   ],
   "formulas": {
