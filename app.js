@@ -478,6 +478,9 @@ function renderAbout() {
   const el = $("#about-body");
   if (!el || !data.metadata) return;
   const lc = data.metadata.library_check || {};
+  if (data.metadata.handbook_verification) {
+    el.insertAdjacentHTML("afterbegin", `<p class="about-handbook"><strong>Verified against the ETCP Candidate Handbook:</strong> the Arena outline weights (P 50 / I 60 / M&E 40 = 150 scored), the 165/150+15 pretest structure, and the Angoff pass-point method match this app's exam simulation; deep-dive lessons carry the outline items they serve, and enrichment lessons are labeled beyond the published outline. Verified December 2026.</p>`);
+  }
   const counts = {
     standards: data.standards.length,
     flashcards: data.flashcards.length,
@@ -1311,6 +1314,7 @@ function filteredStandards() {
 }
 function renderLibrary() {
   const rows = filteredStandards();
+  const lessonByStd = new Map(TRACK_MAP.map((tk) => [tk.stdId, (data.lessons.lessons || []).find((l) => l.id === tk.lessonId)]));
   $("#library-count").textContent = `${rows.length} of ${data.standards.length} standards`;
   $("#library-list").innerHTML = rows.map((s) => `
     <article class="library-item">
@@ -1326,6 +1330,7 @@ function renderLibrary() {
       ${s.source_url ? `<p class="meta-line">Source: ${s.source_url.includes("tsp.esta.org/tsp/documents")
         ? `<a href="${esc(s.source_url)}" target="_blank" rel="noreferrer">Official PDF — free download from ESTA TSP (EULA applies)</a>`
         : `<a href="${esc(s.source_url)}" target="_blank" rel="noreferrer">${esc(s.source_url)}</a>`}</p>` : ""}
+      ${(lessonByStd.get(s.id) ? `<div class="outline-refs">${outlineChipsFor(lessonByStd.get(s.id))}</div>` : "")}
     </article>`).join("") || `<p>No standards match these filters.</p>`;
 }
 ["library-search", "library-tier", "library-module", "library-official-only", "library-unverified-only"]
@@ -1406,6 +1411,7 @@ function renderLessons() {
   const cardFor = (l) => {
     const read = Boolean(lessonProgress[l.id]);
     const mins = l.minutes ? l.minutes + " min" : "";
+    const chips = CORE.has(l.id) ? "" : `<div class="outline-refs">${outlineChipsFor(l)}</div>`;
     return `
       <article class="lesson-card${read ? " read" : ""}">
         <div class="lesson-card-head">
@@ -1414,6 +1420,7 @@ function renderLessons() {
           <span class="badge${read ? " badge-core" : " badge-draft"}">${read ? "Read" : "Unread"}</span>
         </div>
         <p>${esc(l.intro)}</p>
+        ${chips}
       </article>`;
   };
   const coreLessons = f.lessons.filter((l) => CORE.has(l.id));
@@ -1447,6 +1454,11 @@ const TRACK_MAP = [
   { lessonId: "lesson-e65", stdId: "ansi-e1-6-5", code: "E1.6-5" },
   { lessonId: "lesson-e67", stdId: "ansi-e1-67", code: "E1.67" },
 ];
+function outlineChipsFor(lesson) {
+  if (!lesson) return "";
+  if (lesson.beyond_outline) return `<span class="outline-chip beyond">Beyond the published outline — enrichment</span>`;
+  return (lesson.outline_refs || []).map((r) => `<span class="outline-chip">${esc(r)}</span>`).join("");
+}
 function renderStandardsTrack() {
   const el = $("#strack-list");
   if (!el) return;
@@ -1459,15 +1471,12 @@ function renderStandardsTrack() {
     const lesson = data.lessons.lessons.find((l) => l.id === tk.lessonId) || { title: "Standard deep-dive", domain: "", minutes: "" };
     const nCards = cardCount(tk.stdId);
     const nMcq = mcqCount(tk.code);
-    const outlineChips = lesson.beyond_outline
-      ? `<span class="outline-chip beyond">Beyond the published outline — enrichment</span>`
-      : (lesson.outline_refs || []).map((r) => `<span class="outline-chip">${esc(r)}</span>`).join("");
     return `
       <article class="track-row">
         <div class="track-info">
           <h3>${esc(lesson.title)}</h3>
           <p class="module-meta">${esc(lesson.domain)}${lesson.minutes ? " · " + esc(lesson.minutes) + " min" : ""} · ${nCards} cards · ${nMcq} citing questions</p>
-          <div class="outline-refs">${outlineChips}</div>
+          <div class="outline-refs">${outlineChipsFor(lesson)}</div>
         </div>
         <div class="track-actions">
           <button type="button" class="button-primary" data-tl="${esc(tk.lessonId)}">Lesson</button>
@@ -1514,6 +1523,8 @@ function openLesson(id) {
   $("#lesson-intro").textContent = l.intro || "";
   $("#lesson-reader-meta").textContent =
     l.domain + (l.minutes ? " · " + l.minutes + " min" : "") + (lessonProgress[l.id] ? " · read" : " · unread");
+  const chipsEl = $("#lesson-outline");
+  if (chipsEl) chipsEl.innerHTML = outlineChipsFor(l) || "";
   $("#lesson-sections").innerHTML = l.sections.map((s) =>
     `<h3>${esc(s.heading)}</h3><p>${formatCard(s.body)}</p>`).join("");
   $("#lesson-keys").innerHTML = l.key_points.map((k) => `<li>${formatCard(k)}</li>`).join("");

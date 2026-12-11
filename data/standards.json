@@ -11,7 +11,8 @@
       "checked": "2026-12-07",
       "next_review": "2027-03-07",
       "note": "Re-verify at TSP public-review notices (tsp.esta.org/news) and publisher listings (ASTM, ASME, eCFR). Tracked in re-verification-checklist.md."
-    }
+    },
+    "handbook_verification": "Verified against the ETCP Candidate Handbook - Certified Rigger (Arena and Theatre), effective February 2016: exam 3 hours, 165 questions (150 scored + 15 pretest), pass point by the Angoff method. Arena outline weights (P 50 / I 60 / M&E 40 = 150 scored, 9 sub-domains) match this app's exam simulation exactly. Deep-dive lessons carry the outline items they serve; three lessons (E1.43 performer flying, E1.22 fire curtains, E1.50-1 display structures) are marked beyond the published outline as enrichment. Verified December 2026; handbook extract in research_notes."
   },
   "exam_outline": {
     "presented_items": 165,
