@@ -9,26 +9,32 @@ const studyDir = dirname(fileURLToPath(import.meta.url));
 const dataFolder = join(studyDir, "..", "..", "etcp-arena-app-data");
 const dPath = join(dataFolder, "detailed_flashcards.json");
 const detailed = JSON.parse(readFileSync(dPath, "utf8"));
+const bPath = join(dataFolder, "flashcards.json");
+const basic = JSON.parse(readFileSync(bPath, "utf8"));
 const TSP_DOCS = "https://tsp.esta.org/tsp/documents/published_docs.php";
 
 let changed = 0;
-for (const c of detailed) {
-  if (!/^(ansi-e1|icoper)/i.test(c.standard_id || "")) continue; // ESTA family only
-  const cur = c.source_url || "";
-  const bad =
-    !cur ||
-    cur.includes("webstore.ansi.org") ||
-    cur.includes("etcp.esta.org") ||
-    cur.includes("osha.gov") ||
-    cur.includes("working_groups") ||
-    cur.includes("StandardsWatch") ||
-    (cur.includes("tsp.esta.org/tsp/documents/docs/") && cur.includes("E1.56")); // typo'd E1.56 direct link
-  if (bad) {
-    c.source_url = TSP_DOCS;
-    changed++;
-    console.log("fixed:", c.id, "<-", cur || "NONE");
+const fixDeck = (deck, name) => {
+  for (const c of deck) {
+    if (!/^(ansi-e1|icoper)/i.test(c.standard_id || "")) continue; // ESTA family only
+    const cur = c.source_url || "";
+    const bad =
+      !cur ||
+      cur.includes("webstore.ansi.org") ||
+      cur.includes("etcp.esta.org") ||
+      cur.includes("osha.gov") ||
+      cur.includes("working_groups") ||
+      cur.includes("StandardsWatch") ||
+      (cur.includes("tsp.esta.org/tsp/documents/docs/") && cur.includes("E1.56")); // typo'd E1.56 direct link
+    if (bad) {
+      c.source_url = TSP_DOCS;
+      changed++;
+      console.log("fixed:", name, c.id, "<-", cur || "NONE");
+    }
   }
-}
+};
+fixDeck(detailed, "detailed");
+fixDeck(basic, "basic");
 
 // Standards entry for E1.56 typo sweep too (safety net).
 const sPath = join(dataFolder, "standards.json");
