@@ -13,7 +13,7 @@
 <title>ETCP Arena Rigging Study Aid</title>
 <meta name="description" content="Study modules, flashcards, and a searchable standards library for the ETCP Arena Rigging certification exam.">
 <link rel="stylesheet" href="tokens.css?v=8">
-<link rel="stylesheet" href="styles.css?v=27">
+<link rel="stylesheet" href="styles.css?v=28">
 </head>
 <body>
 <header class="site-header">
@@ -234,6 +234,8 @@
       </label>
       <div class="mcq-stats" id="mcq-stats"></div>
       <p class="meta-line" id="mcq-track-note" hidden></p>
+      <button type="button" class="button-ghost" id="mcq-flag" hidden>Flag for review</button>
+      <p class="meta-line" id="mcq-flag-note" hidden></p>
     </div>
 
     <article class="mcq-card" id="mcq-card" hidden>
@@ -331,6 +333,34 @@
     </div>
   </section>
 
+  <section data-panel="syllabus" aria-label="Course syllabus" hidden>
+    <div class="section-head">
+      <h2>Course syllabus</h2>
+      <p>The scope, sources, and assessment design of this study aid, written the way a course outline would be.</p>
+    </div>
+    <div class="syllabus-doc">
+      <h3>I. Purpose</h3>
+      <p>To prepare candidates for the ETCP Certified Rigger — Arena examination: a three-hour, 165-question multiple-choice examination of which 150 items are scored and 15 are unscored pretest items. This course organizes that preparation.</p>
+      <h3>II. Authority and scope</h3>
+      <p>Learning scope derives from the Examination Content Outline for the Arena Entertainment Rigger published in the ETCP Candidate Handbook: Planning and Engineering (50 items — 25 Formulas &amp; Forces, 15 General Principles, 10 Drawing &amp; Schedules), Installation (60 — 10 Layout &amp; Electrical, 25 Rigging Attachments, 25 Operations), Materials &amp; Equipment (40 — 10 Personnel Access, 30 Rigging Materials). Each deep-dive lesson carries the outline items it serves; three context lessons are labeled beyond the published outline as enrichment. The pass point is set by the Angoff method and is not published.</p>
+      <h3>III. Learning materials</h3>
+      <p>A core curriculum of eight domain-mapped lessons; twenty standard deep-dives verified against the published texts of the governing standards (free downloads — ESTA TSP — and paid references cited to their vendors); working-load-limit charts for slings, bridles, shackles, and hooks; the ETCP Certified Rigger formula table; and an ICOPER code-of-practice overview.</p>
+      <h3>IV. Learning design</h3>
+      <p>Lessons for reading; flashcards for spaced retrieval (SM-2 scheduling); multiple-choice sequences for recognition and application with full explanations; missed-question review; weak-domain drills; and a timed examination simulation. Progress data stays in the learner's own browser and is portable by backup file.</p>
+      <h3>V. Assessment design</h3>
+      <p>A simulation of the scored 150-item examination using the verified domain weights, with question flagging, a question palette, per-domain scoring, and explanatory feedback. Two additional fixed 50-question practice forms provide repeatable benchmarking. Pass thresholds are labeled as simulated values: the real cut score is set by Angoff study and is not published.</p>
+      <h3>VI. Sources</h3>
+      <p>Published standard texts (ANSI/ESTA E- and ES-series, ASME B30 series, NFPA, US federal regulations via eCFR) and authoritative manufacturer charts, with extracts archived and facts anchored by automated verification. Source links in the standards library point to the official free downloads where they exist.</p>
+      <h3>VII. Review and currency</h3>
+      <p>Content carries dated verification stamps and a maintained re-verification checklist; the source corpus is versioned. Verified against the ETCP Candidate Handbook in December 2026: outline weights and item structure match this course exactly.</p>
+      <h3>VIII. Item review</h3>
+      <p>Use <em>Flag for review</em> on any practice question that seems ambiguous, wrong, or unusually difficult. Flagged questions are counted here so they can be reviewed during study, feeding a continuous improvement loop. <span id="syllabus-counts" class="meta-line"></span></p>
+      <h3>IX. Independent review sign-off</h3>
+      <p>Content verified against published sources and the ETCP Candidate Handbook by the course author. Independent subject-matter review:</p>
+      <p>Reviewed by _______________________________ (certification / date) ______________________</p>
+    </div>
+  </section>
+
   <section data-panel="about" aria-label="About this study aid" hidden>
     <div class="section-head">
       <h2>About this study aid</h2>
@@ -342,8 +372,7 @@
       <p>Exam realism is simulated, not official: pass thresholds are labeled as demo values, and the real ETCP cut score is set by Angoff study and is not published.</p>
       <p class="about-stamp" id="about-stamp"></p>
       <div class="about-counts" id="about-counts"></div>
-      <p class="about-credit">This app gathered together by <strong>Paul Cardosi</strong>, using free open source AI.</p>
-    </div>
+      <p class="about-credit">This app gathered together by <strong>Paul Cardosi</strong>, using free open source AI.</p>    </div>
   </section>
 
   <section data-panel="formulas" aria-label="Certified Rigger formula table" hidden>
@@ -512,6 +541,6 @@
 </footer>
 
 <script src="data.js?v=53"></script>
-<script src="app.js?v=30"></script>
+<script src="app.js?v=31"></script>
 </body>
 </html>

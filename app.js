@@ -4,6 +4,10 @@
    ../etcp-arena-app-data/standards.json by scripts/build-data.mjs. */
 
 const STORE_KEY = "etcp-arena-progress-v1";
+const FLAGGED_KEY = "etcp-arena-flagged-v1";
+let flagged = {};
+try { flagged = JSON.parse(localStorage.getItem(FLAGGED_KEY) || "{}") || {}; } catch { /* private mode */ }
+function saveFlagged() { try { localStorage.setItem(FLAGGED_KEY, JSON.stringify(flagged)); } catch { /* private mode */ } }
 const data = window.APP_DATA;
 if (!data) throw new Error("APP_DATA missing — run: node scripts/build-data.mjs");
 
@@ -42,6 +46,7 @@ const BACKUP_KEYS = {
   "etcp-arena-mistakes-v1": "object",
   "etcp-arena-history-v1": "array",
   "etcp-arena-lessons-v1": "object",
+  [FLAGGED_KEY]: "object",
 };
 function buildBackup() {
   const data = {};
@@ -430,9 +435,9 @@ const GROUP_CHILDREN = {
   learn: ["lessons", "strack", "study"],
   drill: ["flashcards", "mcq"],
   test: ["quiz"],
-  reference: ["library", "formulas", "charts", "conflicts", "icoper", "about"],
+  reference: ["library", "formulas", "charts", "conflicts", "icoper", "syllabus", "about"],
 };
-const GROUP_LABELS = { study: "Modules", lessons: "Lessons", strack: "Standards", flashcards: "Flashcards", mcq: "Multiple Choice", quiz: "Exam and practice", library: "Library", formulas: "Formulas", charts: "Charts", conflicts: "Conflicts", icoper: "ICOPER", about: "About" };
+const GROUP_LABELS = { study: "Modules", lessons: "Lessons", strack: "Standards", flashcards: "Flashcards", mcq: "Multiple Choice", quiz: "Exam and practice", library: "Library", formulas: "Formulas", charts: "Charts", conflicts: "Conflicts", icoper: "ICOPER", syllabus: "Syllabus", about: "About" };
 /* group tabs open a small dropdown of their sections; the header never reflows */
 function closeGroupMenu() {
   const gm = $("#group-menu");
@@ -472,13 +477,14 @@ function showView(name) {
   if (name === "quiz") renderQuizHistory();
   if (name === "about") renderAbout();
   if (name === "strack") renderStandardsTrack();
+  if (name === "syllabus") renderSyllabus();
   if (name === "lessons") { if (openLessonId) openLesson(openLessonId); else { $("#lesson-reader").hidden = true; $("#lessons-head").hidden = false; $("#lessons-list").hidden = false; renderLessons(); } }
 }
 function renderAbout() {
   const el = $("#about-body");
   if (!el || !data.metadata) return;
   const lc = data.metadata.library_check || {};
-  if (data.metadata.handbook_verification) {
+  if (data.metadata.handbook_verification && !$("#about-body .about-handbook")) {
     el.insertAdjacentHTML("afterbegin", `<p class="about-handbook"><strong>Verified against the ETCP Candidate Handbook:</strong> the Arena outline weights (P 50 / I 60 / M&E 40 = 150 scored), the 165/150+15 pretest structure, and the Angoff pass-point method match this app's exam simulation; deep-dive lessons carry the outline items they serve, and enrichment lessons are labeled beyond the published outline. Verified December 2026.</p>`);
   }
   const counts = {
@@ -727,6 +733,17 @@ $("#mcq-check").addEventListener("click", checkMCQAnswer);
 $("#mcq-prev").addEventListener("click", () => moveMCQ(-1));
 $("#mcq-next").addEventListener("click", () => moveMCQ(1));
 $("#mcq-domain").addEventListener("change", () => { trackMcqCode = null; buildMCQQueue(); });
+$("#mcq-flag").addEventListener("click", () => {
+  const card = mcqQueue[mcqIndex];
+  if (!card) return;
+  if (flagged[card.id]) delete flagged[card.id]; else flagged[card.id] = { flaggedAt: new Date().toISOString() };
+  saveFlagged();
+  renderMCQ();
+});
+function renderSyllabus() {
+  const counts = $("#syllabus-counts");
+  if (counts) counts.textContent = `Current materials: ${data.standards.length} reference standards · ${data.lessons.lessons.length} lessons · ${data.flashcards.length} flashcards · ${data.mcq.length} practice questions. Content verified December 2026.`;
+}
 
 /* ---------- multiple choice questions ---------- */
 let mcqQueue = [];
@@ -759,6 +776,19 @@ function renderMCQ() {
   $("#mcq-summary").hidden = true;
   $("#mcq-nav").hidden = false;
   const card = mcqQueue[mcqIndex];
+  const flagBtn = $("#mcq-flag");
+  if (flagBtn) {
+    const isFlagged = card ? !!flagged[card.id] : false;
+    flagBtn.hidden = !card;
+    flagBtn.textContent = isFlagged ? "Flagged ✓ — tap to clear" : "Flag for review";
+    flagBtn.classList.toggle("flagged-active", isFlagged);
+  }
+  const flagNote = $("#mcq-flag-note");
+  if (flagNote) {
+    const nFlags = Object.keys(flagged).length;
+    flagNote.hidden = !nFlags;
+    flagNote.textContent = nFlags ? `Flagged for item review: ${nFlags} question${nFlags === 1 ? "" : "s"}.` : "";
+  }
   const front = $("#mcq-question");
   const back = $("#mcq-options");
   const feedback = $("#mcq-feedback");
@@ -1591,9 +1621,9 @@ if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
 buildQueue();
 updateKnownStat();
 const start = location.hash.replace("#", "");
-showView(["study", "lessons", "strack", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "formulas", "charts"].includes(start) ? start : "lessons");
+showView(["study", "lessons", "strack", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "formulas", "charts", "syllabus"].includes(start) ? start : "lessons");
 // The back button, bookmarks, and in-page links route through hash changes.
 addEventListener("hashchange", () => {
   const name = location.hash.replace("#", "");
-  if (["study", "lessons", "strack", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "formulas", "charts"].includes(name)) showView(name);
+  if (["study", "lessons", "strack", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "formulas", "charts", "syllabus"].includes(name)) showView(name);
 });

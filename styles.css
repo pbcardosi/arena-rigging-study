@@ -339,3 +339,10 @@ input[type="search"], select {
 .outline-chip { background: var(--accent-soft); border: 1px solid var(--accent); border-radius: 999px; padding: 0.05rem 0.5rem; font-size: 0.72rem; color: var(--ink); }
 .outline-chip.beyond { background: var(--flag-bg); border-color: var(--flag-line); font-size: 0.78rem; }
 .about-credit { margin-top: var(--space-2); padding-top: var(--space-2); border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; font-style: italic; }
+
+/* syllabus document + flag button */
+.syllabus-doc { max-width: 44rem; }
+.syllabus-doc h3 { margin: var(--space-3) 0 var(--space-1); font-size: 1rem; color: var(--ink); }
+.syllabus-doc p { line-height: 1.65; margin: 0.4em 0; }
+#mcq-flag.flagged-active { border-color: var(--flag-line); background: var(--flag-bg); color: var(--ink); }
+#mcq-flag, #mcq-track-note, #mcq-flag-note, #syllabus-counts { margin: 0.35rem 0; }
