@@ -1035,11 +1035,13 @@ function buildMCQQueue() {
     note.hidden = !trackMcqCode;
     note.textContent = trackMcqCode ? `Citation filter: ${trackMcqCode} (${mcqQueue.length} questions) — change Domain to clear.` : "";
   }
-  // Shuffle
-  for (let i = mcqQueue.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [mcqQueue[i], mcqQueue[j]] = [mcqQueue[j], mcqQueue[i]];
-  }
+  // Work through the whole deck across sessions: never-answered questions first (random
+  // order), then answered ones oldest-first, so a restart never repeats recent questions
+  // while others are still unseen. A-D option order is reshuffled every start too.
+  const unseen = shuffled(mcqQueue.filter((q) => !itemStats[q.id]));
+  const seen = shuffled(mcqQueue.filter((q) => itemStats[q.id]))
+    .sort((a, b) => (itemStats[a.id].last || 0) - (itemStats[b.id].last || 0));
+  mcqQueue = [...unseen, ...seen].map((q) => shuffleOptions(q, Math.random));
   drillResults = [];
   mcqIndex = 0;
   renderMCQ();
@@ -1078,7 +1080,8 @@ function renderMCQ() {
 
   $("#mcq-controls").hidden = false;
   $("#mcq-card").hidden = false;
-  $("#mcq-stats").textContent = `Question ${mcqIndex + 1} of ${mcqQueue.length} — ${card.topic}`;
+  const left = mcqQueue.filter((q) => !itemStats[q.id]).length;
+  $("#mcq-stats").textContent = `Question ${mcqIndex + 1} of ${mcqQueue.length} — ${card.topic}` + (left ? ` · ${left} not yet answered` : ` · all answered, oldest first`);
 
   front.textContent = card.question;
   back.innerHTML = card.options.map((opt, i) => `
