@@ -14664,6 +14664,301 @@
       ],
       "answerIndex": 2,
       "explanation": "Check that end stops are on before the curtain is loaded. Source: general trade practice."
+    },
+    {
+      "id": "mcf-001",
+      "domain": "P-C",
+      "topic": "Reading a plot",
+      "question": "What size motor is on CB-2?",
+      "options": [
+        "1/2-ton",
+        "1/4-ton",
+        "1-ton",
+        "2-ton"
+      ],
+      "answerIndex": 0,
+      "explanation": "CB-2 has a triangle, which is a 1/2-ton motor. Its 900 lb load is under the 1,000 lb rating. Source: the practice plot in the Drawing and Schedules lesson.",
+      "figure": "lesson-pc|The rigging plot carries the facts"
+    },
+    {
+      "id": "mcf-002",
+      "domain": "P-C",
+      "topic": "Reading a plot",
+      "question": "Where is the (0,0) origin on this plot?",
+      "options": [
+        "Downstage center, at LX3-3",
+        "The stage right corner",
+        "The tip of the thrust",
+        "Upstage center, at DRAPE-2"
+      ],
+      "answerIndex": 3,
+      "explanation": "The origin is called out at DRAPE-2. Every distance on the plot is measured from it. Source: the practice plot in the Drawing and Schedules lesson.",
+      "figure": "lesson-pc|The rigging plot carries the facts"
+    },
+    {
+      "id": "mcf-003",
+      "domain": "P-C",
+      "topic": "Reading a plot",
+      "question": "PA-1 is on the left side of the plot. Which side of the stage is that?",
+      "options": [
+        "Upstage",
+        "House right",
+        "Stage right",
+        "Stage left"
+      ],
+      "answerIndex": 2,
+      "explanation": "Stage right is the performer's right when facing the audience. With the audience at the bottom of the plot, that is the left side of the page. Source: the practice plot in the Drawing and Schedules lesson.",
+      "figure": "lesson-pc|The rigging plot carries the facts"
+    },
+    {
+      "id": "mcf-004",
+      "domain": "P-C",
+      "topic": "Reading a plot",
+      "question": "How far apart are LX 1 and LX 3, measured upstage to downstage?",
+      "options": [
+        "11 ft",
+        "19 ft",
+        "30 ft",
+        "41 ft"
+      ],
+      "answerIndex": 1,
+      "explanation": "LX 1 is 11 ft from the origin and LX 3 is 30 ft: 30 − 11 = 19 ft. Source: the practice plot in the Drawing and Schedules lesson.",
+      "figure": "lesson-pc|The rigging plot carries the facts"
+    },
+    {
+      "id": "mcf-005",
+      "domain": "P-C",
+      "topic": "Reading a plot",
+      "question": "Using the scale bar, about how far apart are LX2-2 and LX2-3?",
+      "options": [
+        "16 ft",
+        "8 ft",
+        "24 ft",
+        "10 ft"
+      ],
+      "answerIndex": 0,
+      "explanation": "Each is about 8 ft from the centerline, on opposite sides: 8 + 8 = 16 ft. Source: the practice plot in the Drawing and Schedules lesson.",
+      "figure": "lesson-pc|The rigging plot carries the facts"
+    },
+    {
+      "id": "mcf-006",
+      "domain": "P-C",
+      "topic": "Reading a plot",
+      "question": "You are marking LX3-2 on the floor. Where does it go?",
+      "options": [
+        "14 ft stage left of center, 30 ft downstage of the origin",
+        "30 ft stage right of center, 14 ft downstage of the origin",
+        "14 ft stage right of center, 19 ft downstage of the origin",
+        "14 ft stage right of center, 30 ft downstage of the origin"
+      ],
+      "answerIndex": 3,
+      "explanation": "LX3-2 is one point to the stage right side of center, and LX 3 is 30 ft downstage. Mixing up left and right is a common layout mistake. Source: the practice plot in the Drawing and Schedules lesson.",
+      "figure": "lesson-pc|The rigging plot carries the facts"
+    },
+    {
+      "id": "mcf-007",
+      "domain": "P-C",
+      "topic": "Plot loads",
+      "question": "What is the total weight on the LX 3 truss points?",
+      "options": [
+        "5,760 lb",
+        "5,140 lb",
+        "7,400 lb",
+        "6,100 lb"
+      ],
+      "answerIndex": 2,
+      "explanation": "1,300 + 1,580 + 1,640 + 1,580 + 1,300 = 7,400 lb. Source: the practice plot in the Drawing and Schedules lesson.",
+      "figure": "lesson-pc|The rigging plot carries the facts"
+    },
+    {
+      "id": "mcf-008",
+      "domain": "P-C",
+      "topic": "Plot loads",
+      "question": "Which two points carry the most weight?",
+      "options": [
+        "LX3-2 and LX3-4",
+        "PA-1 and PA-3",
+        "PA-2 and PA-4",
+        "WALL-3 and WALL-4"
+      ],
+      "answerIndex": 1,
+      "explanation": "PA-1 and PA-3 are 3,200 lb each. The wall points are 2,450 lb and PA-2 and PA-4 are 3,100 lb. Source: the practice plot in the Drawing and Schedules lesson.",
+      "figure": "lesson-pc|The rigging plot carries the facts"
+    },
+    {
+      "id": "mcf-009",
+      "domain": "P-C",
+      "topic": "Plot loads",
+      "question": "How much do the three stage left PA points weigh in all?",
+      "options": [
+        "8,000 lb",
+        "6,300 lb",
+        "9,600 lb",
+        "16,000 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "Stage left is PA-3, PA-4 and PA-6: 3,200 + 3,100 + 1,700 = 8,000 lb. Trap: 16,000 lb is both sides. Source: the practice plot in the Drawing and Schedules lesson.",
+      "figure": "lesson-pc|The rigging plot carries the facts"
+    },
+    {
+      "id": "mcf-010",
+      "domain": "P-C",
+      "topic": "Plot loads",
+      "question": "How many 2-ton motors does this show need?",
+      "options": [
+        "4",
+        "32",
+        "10",
+        "6"
+      ],
+      "answerIndex": 2,
+      "explanation": "Squares are 2-ton: six on the video wall and four on the PA. Source: the practice plot in the Drawing and Schedules lesson.",
+      "figure": "lesson-pc|The rigging plot carries the facts"
+    },
+    {
+      "id": "mcf-011",
+      "domain": "P-C",
+      "topic": "Plot loads",
+      "question": "You are out of 2-ton motors. Can a 1-ton go on WALL-3?",
+      "options": [
+        "Yes, if you add a safety",
+        "No, the load is over its rating",
+        "Yes, if it is only for one show",
+        "Yes, the wall shares the load"
+      ],
+      "answerIndex": 1,
+      "explanation": "WALL-3 is 2,450 lb and a 1-ton motor is rated for 2,000 lb. Source: the practice plot in the Drawing and Schedules lesson.",
+      "figure": "lesson-pc|The rigging plot carries the facts"
+    },
+    {
+      "id": "mcf-012",
+      "domain": "P-C",
+      "topic": "Plot loads",
+      "question": "Lighting wants to add 300 lb right at LX1-2. What do you find?",
+      "options": [
+        "The motor is fine at 1,720 lb, but recheck the truss and building",
+        "The motor is overloaded, so the answer is no",
+        "It is fine, and nothing else needs checking",
+        "It is fine if the 300 lb is spread over all four points on paper"
+      ],
+      "answerIndex": 0,
+      "explanation": "1,420 + 300 = 1,720 lb, under the 2,000 lb rating. The motor is only one part of it: the truss and the building point need checking too. Source: the practice plot in the Drawing and Schedules lesson.",
+      "figure": "lesson-pc|The rigging plot carries the facts"
+    },
+    {
+      "id": "mcf-013",
+      "domain": "P-C",
+      "topic": "Plot loads",
+      "question": "A 100 lb banner will be added at DRAPE-2. Is the motor still OK?",
+      "options": [
+        "Yes, it would be under 1,000 lb",
+        "Yes, drape points are never full",
+        "No, nothing can be added to the origin point",
+        "No, it would be over 500 lb"
+      ],
+      "answerIndex": 3,
+      "explanation": "DRAPE-2 is a 1/4-ton motor, rated for 500 lb: 450 + 100 = 550 lb. Source: the practice plot in the Drawing and Schedules lesson.",
+      "figure": "lesson-pc|The rigging plot carries the facts"
+    },
+    {
+      "id": "mcf-014",
+      "domain": "P-C",
+      "topic": "Trim heights",
+      "question": "LX 2 motors will hang with their bodies at 70 ft. About how much chain is out when LX 2 is at trim?",
+      "options": [
+        "70 ft",
+        "104 ft",
+        "36 ft",
+        "34 ft"
+      ],
+      "answerIndex": 2,
+      "explanation": "LX 2 trims at 34 ft: 70 − 34 = 36 ft, ignoring slings and hardware. Source: the practice plot in the Drawing and Schedules lesson.",
+      "figure": "lesson-pc|The rigging plot carries the facts"
+    },
+    {
+      "id": "mcf-015",
+      "domain": "P-C",
+      "topic": "Plot limits",
+      "question": "The venue asks if this plot proves the roof can hold the show. What do you tell them?",
+      "options": [
+        "Yes, as long as the plot is the latest revision",
+        "No, a qualified person has to check the loads against the building",
+        "Yes, every load is under its motor rating",
+        "Yes, the total weight is listed"
+      ],
+      "answerIndex": 1,
+      "explanation": "The plot's own notes say it shows position only and that the weights are estimates. The building's limits have to be checked separately. Source: the practice plot in the Drawing and Schedules lesson.",
+      "figure": "lesson-pc|The rigging plot carries the facts"
+    },
+    {
+      "id": "mcf-016",
+      "domain": "P-C",
+      "topic": "Load charts",
+      "question": "A truss chart allows 106 lb/ft on a 30 ft span. Your lights and cable total 2,700 lb, spread evenly over the span. Is that OK?",
+      "options": [
+        "Yes, it is 90 lb/ft",
+        "No, it is 270 lb/ft",
+        "No, the limit is 2,000 lb",
+        "Yes, but only with a third motor"
+      ],
+      "answerIndex": 0,
+      "explanation": "2,700 ÷ 30 = 90 lb/ft, under the 106 allowed. Check whether the chart already allows for the truss weight. Source: general trade practice."
+    },
+    {
+      "id": "mcf-017",
+      "domain": "P-C",
+      "topic": "Load charts",
+      "question": "A chart allows 60 lb/ft spread evenly or 1,200 lb at center on your span. You plan 1,100 lb at center plus 500 lb spread out. What do you do?",
+      "options": [
+        "Hang it, since each load is under its own limit",
+        "Hang it, since the total is under 2,400 lb",
+        "Move the 500 lb to the center too",
+        "Ask the manufacturer or an engineer"
+      ],
+      "answerIndex": 3,
+      "explanation": "The two limits are either/or. A mix of both needs the manufacturer or an engineer, even when each load looks fine by itself. Source: general trade practice."
+    },
+    {
+      "id": "mcf-018",
+      "domain": "P-C",
+      "topic": "Building limits",
+      "question": "A venue beam may carry 6,000 lb in total. Your plot puts points of 1,640, 1,580, 1,580 and 1,300 lb on it. What do you find?",
+      "options": [
+        "It is 900 lb under",
+        "It is fine, since the points are spread out",
+        "It is 100 lb over",
+        "It is fine, since each point is under 2,000 lb"
+      ],
+      "answerIndex": 2,
+      "explanation": "1,640 + 1,580 + 1,580 + 1,300 = 6,100 lb. Checking each point is not enough; check the total on the beam too. Source: general trade practice."
+    },
+    {
+      "id": "mcf-019",
+      "domain": "P-C",
+      "topic": "Show plans",
+      "question": "The rigging plot is revision C, but the lighting plot you were handed is revision A. What do you do before marking the floor?",
+      "options": [
+        "Mark both sets of points and choose later",
+        "Get matching current drawings",
+        "Use the rigging plot and ignore the other",
+        "Use the older one, since it was approved first"
+      ],
+      "answerIndex": 1,
+      "explanation": "Drawings from different revisions may not show the same rig. Confirm the current set with the production before you mark anything. Source: general trade practice."
+    },
+    {
+      "id": "mcf-020",
+      "domain": "P-C",
+      "topic": "Reading a plot",
+      "question": "A point is listed as X = -20, Y = 12. The origin is upstage center, and minus X is stage right. Where is it?",
+      "options": [
+        "20 ft stage left, 12 ft downstage",
+        "12 ft stage right, 20 ft downstage",
+        "20 ft stage right, 12 ft upstage",
+        "20 ft stage right, 12 ft downstage"
+      ],
+      "answerIndex": 3,
+      "explanation": "X is the distance from centerline and Y is the distance from the origin line. Check which way is minus on every plot, because it varies. Source: general trade practice."
     }
   ],
   "formulas": {

@@ -565,7 +565,7 @@ function captureMistake(mcq) {
     mistake: true,
     wrongCount,
     designation: "Quiz miss: " + mcq.domain + ", " + mcq.topic,
-    front: mcq.question,
+    front: mcq.question + (mcq.figure ? "\n(Uses the practice plot in the Drawing and Schedules lesson.)" : ""),
     back: "**Correct answer: " + letter + ". " + mcq.options[mcq.answerIndex] + "**\n"
       + "**Explanation:** " + mcq.explanation + "\n"
       + "Missed " + wrongCount + (wrongCount === 1 ? " time." : " times.")
@@ -1286,6 +1286,7 @@ function renderMCQ() {
   const left = mcqQueue.filter((q) => !itemStats[q.id]).length;
   $("#mcq-stats").textContent = `Question ${mcqIndex + 1} of ${mcqQueue.length} — ${card.topic}` + (left ? ` · ${left} not yet answered` : ` · all answered, oldest first`);
 
+  showFigure($("#mcq-figure"), card);
   front.textContent = card.question;
   back.innerHTML = card.options.map((opt, i) => `
     <label class="mcq-option" data-opt="${i}">
@@ -1595,6 +1596,7 @@ function renderQuizQuestion() {
   if (!q) return;
   $("#quiz-progress").textContent = "Question " + (quizState.index + 1) + " of " + quizState.questions.length;
   $("#quiz-progress-bar").value = ((quizState.index + 1) / quizState.questions.length) * 100;
+  showFigure($("#quiz-figure"), q);
   $("#quiz-question").textContent = q.question;
   const locked = quizState.cfg.immediateFeedback && quizState.answers[quizState.index] !== -1;
   const selIdx = quizState.answers[quizState.index];
@@ -2160,6 +2162,13 @@ function populateDeckSelect() {
 function diagramFor(lessonId, heading) {
   const d = (window.DIAGRAMS || {})[lessonId + "|" + heading];
   return d ? `<figure class="diagram${d.wide ? " wide" : ""}"><div class="diagram-scroll"${d.wide ? ' tabindex="0"' : ""}>${d.svg}</div><figcaption>${esc(d.caption)}</figcaption></figure>` : "";
+}
+// Some questions are answered from a drawing. Left alone when it is already showing, so it keeps its scroll position.
+function showFigure(el, q) {
+  const key = q.figure || "";
+  if (!el || el.dataset.figure === key) return;
+  el.dataset.figure = key;
+  el.innerHTML = key ? diagramFor(...key.split("|")) : "";
 }
 function openLesson(id) {
   const f = data.lessons;

@@ -8,6 +8,6 @@ window.SIGNOFF = {
   certificate_number: "",
   date: "",               // e.g. "2026-03-15"
   version_reviewed: "",   // e.g. the git commit or the date of the version reviewed
-  scope: "",              // e.g. "Lessons, flashcards, all 599 questions, charts and formula table"
+  scope: "",              // e.g. "Lessons, flashcards, all 619 questions, charts and formula table"
   notes: "",
 };
