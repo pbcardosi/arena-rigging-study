@@ -1,6 +1,6 @@
 {
   "lesson-pa": {
-    "add_minutes": 27,
+    "add_minutes": 30,
     "sections": [
       {
         "after": "Bridle geometry",
@@ -16,6 +16,10 @@
           {
             "heading": "3-way bridles",
             "body": "**Leg length** needs three dimensions: L = sqrt(X² + Y² + V²). A leg 6 ft over, 8 ft back and 24 ft up is **26 ft**.\n**Even legs:** each takes a third of the load vertically, then multiply by L/V. For 3,000 lb on 15 ft legs with a 12 ft drop: 1,000 × 15 / 12 = **1,250 lb**.\n**Uneven legs:** do not divide by three. With all three beams at one height, find the vertical shares that balance in plan view.\n**Example:** 2,400 lb with a 16 ft drop. Measured from the apex, A is 12 ft north. B and C are each 4 ft south, 9 ft to either side.\nNorth and south must balance: 12 × A = 4 × (B + C). That gives A = 600 lb, and B and C = 900 lb each.\nMultiply by L/V: leg A = 600 × 20 / 16 = **750 lb**. Legs B and C = 900 × 18.79 / 16 = **1,057 lb**."
+          },
+          {
+            "heading": "H-bridles",
+            "body": "An H-bridle hangs **two equal loads** between two beams using only **two beam attachments**. All of it sits in one plane:\n• An angled **leg** comes down and in from each beam.\n• A horizontal **crossbar** line joins the bottoms of the two legs.\n• A **stinger** hangs straight down from each junction and carries one load.\nTwo separate two-leg bridles would need four beam attachments.\n**For equal loads, with W as the load on ONE side:**\n• Leg tension = **W × L / V**\n• Crossbar tension = **W × H / V**, which is also the sideways pull on each beam\n• Vertical load on each beam = **W**\n**Example:** beams 32 ft apart, two 1,000 lb loads 20 ft apart, crossbar 8 ft below the beams. H = (32 − 20) / 2 = 6 ft and L = 10 ft. Each leg holds **1,250 lb**, the crossbar holds **750 lb**, and each beam carries **1,000 lb** down.\n**Hazard:** it only holds its shape while the loads stay equal. If one side lands or gets lighter, the other load can swing and drop or jump without warning. This is why it is rarely recommended."
           },
           {
             "heading": "Breastlines",
@@ -60,6 +64,7 @@
     "key_points": [
       "High/low bridle: T1 = W × L1 × H2 / (V1H2 + V2H1); swap the 1s and 2s for leg 2",
       "Divide by three only when a 3-way bridle is symmetric",
+      "H-bridle: leg = W × L / V, crossbar = W × H / V, with W as the load on one side",
       "Horizontal breastline force = W × H / V",
       "Count hoists, chain and cable drops in the total weight",
       "CG = sum of (weight × distance) ÷ total weight",

@@ -15508,6 +15508,76 @@
       ],
       "answerIndex": 0,
       "explanation": "For a simple span, M = w × L² ÷ 8. Twice the span means four times the bending, and sag grows even faster. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mch-001",
+      "domain": "P-A",
+      "topic": "H-bridle",
+      "question": "An H-bridle hangs two 600 lb loads 30 ft apart from beams 40 ft apart. The crossbar is 12 ft below the beams. What is the tension in each leg?",
+      "options": [
+        "600 lb",
+        "250 lb",
+        "650 lb",
+        "1,300 lb"
+      ],
+      "answerIndex": 2,
+      "explanation": "H = (40 − 30) ÷ 2 = 5 ft, V = 12 ft, so L = 13 ft.\nLeg tension = 600 × 13 ÷ 12 = 650 lb.\nTrap: 1,300 lb uses both loads. Each leg holds only its own side. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mch-002",
+      "domain": "P-A",
+      "topic": "H-bridle",
+      "question": "An H-bridle hangs two 600 lb loads 30 ft apart from beams 40 ft apart. The crossbar is 12 ft below the beams. What is the tension in the crossbar?",
+      "options": [
+        "0 lb",
+        "250 lb",
+        "500 lb",
+        "650 lb"
+      ],
+      "answerIndex": 1,
+      "explanation": "H = (40 − 30) ÷ 2 = 5 ft.\nCrossbar tension = W × H ÷ V = 600 × 5 ÷ 12 = 250 lb. Each beam feels the same sideways pull. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mch-003",
+      "domain": "P-A",
+      "topic": "H-bridle",
+      "question": "An H-bridle hangs two 600 lb loads 30 ft apart from beams 40 ft apart. The crossbar is 12 ft below the beams. What vertical load does each beam carry?",
+      "options": [
+        "600 lb",
+        "1,200 lb",
+        "300 lb",
+        "650 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "The two loads total 1,200 lb and the rig is symmetric, so each beam carries 600 lb.\nTrap: 650 lb is the leg tension, not the vertical load. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mch-004",
+      "domain": "P-A",
+      "topic": "H-bridle",
+      "question": "Why would a rigger use an H-bridle instead of two separate two-leg bridles?",
+      "options": [
+        "It removes the sideways pull on the beams",
+        "It handles unequal loads better than two bridles",
+        "It lowers the vertical load on each beam",
+        "It needs two beam attachments instead of four"
+      ],
+      "answerIndex": 3,
+      "explanation": "Two separate bridles need two attachments each. The trade-off is that the H-bridle depends on both loads staying equal. Source: app owner's notes, citing Donovan, Entertainment Rigging."
+    },
+    {
+      "id": "mch-005",
+      "domain": "P-A",
+      "topic": "H-bridle",
+      "question": "Two motors hang from an H-bridle. One lands its load while the other is still in the air. What is the hazard?",
+      "options": [
+        "Both legs carry half as much, so the rig is safer",
+        "There is none, because each leg holds its own load",
+        "The other load can swing and drop or jump suddenly",
+        "The crossbar goes slack, but the other load stays put"
+      ],
+      "answerIndex": 2,
+      "explanation": "The crossbar links the two sides, so losing one load shifts the geometry and moves the other. Source: app owner's notes, citing Donovan, Entertainment Rigging."
     }
   ],
   "formulas": {
@@ -15737,7 +15807,7 @@
         "domain": "P-A",
         "module_id": "module-1-formulas-and-forces",
         "title": "Formulas and Forces",
-        "minutes": 41,
+        "minutes": 44,
         "intro": "25 of the 150 scored exam questions land here: the heaviest single sub-domain. The official formula table is allowed material, so fluency matters more than memorising formulas.",
         "sections": [
           {
@@ -15763,6 +15833,10 @@
           {
             "heading": "3-way bridles",
             "body": "**Leg length** needs three dimensions: L = sqrt(X² + Y² + V²). A leg 6 ft over, 8 ft back and 24 ft up is **26 ft**.\n**Even legs:** each takes a third of the load vertically, then multiply by L/V. For 3,000 lb on 15 ft legs with a 12 ft drop: 1,000 × 15 / 12 = **1,250 lb**.\n**Uneven legs:** do not divide by three. With all three beams at one height, find the vertical shares that balance in plan view.\n**Example:** 2,400 lb with a 16 ft drop. Measured from the apex, A is 12 ft north. B and C are each 4 ft south, 9 ft to either side.\nNorth and south must balance: 12 × A = 4 × (B + C). That gives A = 600 lb, and B and C = 900 lb each.\nMultiply by L/V: leg A = 600 × 20 / 16 = **750 lb**. Legs B and C = 900 × 18.79 / 16 = **1,057 lb**."
+          },
+          {
+            "heading": "H-bridles",
+            "body": "An H-bridle hangs **two equal loads** between two beams using only **two beam attachments**. All of it sits in one plane:\n• An angled **leg** comes down and in from each beam.\n• A horizontal **crossbar** line joins the bottoms of the two legs.\n• A **stinger** hangs straight down from each junction and carries one load.\nTwo separate two-leg bridles would need four beam attachments.\n**For equal loads, with W as the load on ONE side:**\n• Leg tension = **W × L / V**\n• Crossbar tension = **W × H / V**, which is also the sideways pull on each beam\n• Vertical load on each beam = **W**\n**Example:** beams 32 ft apart, two 1,000 lb loads 20 ft apart, crossbar 8 ft below the beams. H = (32 − 20) / 2 = 6 ft and L = 10 ft. Each leg holds **1,250 lb**, the crossbar holds **750 lb**, and each beam carries **1,000 lb** down.\n**Hazard:** it only holds its shape while the loads stay equal. If one side lands or gets lighter, the other load can swing and drop or jump without warning. This is why it is rarely recommended."
           },
           {
             "heading": "Breastlines",
@@ -15822,6 +15896,7 @@
           "Design factor = breaking strength / WLL",
           "High/low bridle: T1 = W × L1 × H2 / (V1H2 + V2H1); swap the 1s and 2s for leg 2",
           "Divide by three only when a 3-way bridle is symmetric",
+          "H-bridle: leg = W × L / V, crossbar = W × H / V, with W as the load on one side",
           "Horizontal breastline force = W × H / V",
           "Count hoists, chain and cable drops in the total weight",
           "CG = sum of (weight × distance) ÷ total weight",

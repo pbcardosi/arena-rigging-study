@@ -4963,6 +4963,76 @@
       ],
       "answerIndex": 0,
       "explanation": "For a simple span, M = w × L² ÷ 8. Twice the span means four times the bending, and sag grows even faster. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mch-001",
+      "domain": "P-A",
+      "topic": "H-bridle",
+      "question": "An H-bridle hangs two 600 lb loads 30 ft apart from beams 40 ft apart. The crossbar is 12 ft below the beams. What is the tension in each leg?",
+      "options": [
+        "650 lb",
+        "1,300 lb",
+        "600 lb",
+        "250 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "H = (40 − 30) ÷ 2 = 5 ft, V = 12 ft, so L = 13 ft.\nLeg tension = 600 × 13 ÷ 12 = 650 lb.\nTrap: 1,300 lb uses both loads. Each leg holds only its own side. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mch-002",
+      "domain": "P-A",
+      "topic": "H-bridle",
+      "question": "An H-bridle hangs two 600 lb loads 30 ft apart from beams 40 ft apart. The crossbar is 12 ft below the beams. What is the tension in the crossbar?",
+      "options": [
+        "250 lb",
+        "500 lb",
+        "650 lb",
+        "0 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "H = (40 − 30) ÷ 2 = 5 ft.\nCrossbar tension = W × H ÷ V = 600 × 5 ÷ 12 = 250 lb. Each beam feels the same sideways pull. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mch-003",
+      "domain": "P-A",
+      "topic": "H-bridle",
+      "question": "An H-bridle hangs two 600 lb loads 30 ft apart from beams 40 ft apart. The crossbar is 12 ft below the beams. What vertical load does each beam carry?",
+      "options": [
+        "600 lb",
+        "1,200 lb",
+        "300 lb",
+        "650 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "The two loads total 1,200 lb and the rig is symmetric, so each beam carries 600 lb.\nTrap: 650 lb is the leg tension, not the vertical load. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mch-004",
+      "domain": "P-A",
+      "topic": "H-bridle",
+      "question": "Why would a rigger use an H-bridle instead of two separate two-leg bridles?",
+      "options": [
+        "It needs two beam attachments instead of four",
+        "It removes the sideways pull on the beams",
+        "It handles unequal loads better than two bridles",
+        "It lowers the vertical load on each beam"
+      ],
+      "answerIndex": 0,
+      "explanation": "Two separate bridles need two attachments each. The trade-off is that the H-bridle depends on both loads staying equal. Source: app owner's notes, citing Donovan, Entertainment Rigging."
+    },
+    {
+      "id": "mch-005",
+      "domain": "P-A",
+      "topic": "H-bridle",
+      "question": "Two motors hang from an H-bridle. One lands its load while the other is still in the air. What is the hazard?",
+      "options": [
+        "The other load can swing and drop or jump suddenly",
+        "The crossbar goes slack, but the other load stays put",
+        "Both legs carry half as much, so the rig is safer",
+        "There is none, because each leg holds its own load"
+      ],
+      "answerIndex": 0,
+      "explanation": "The crossbar links the two sides, so losing one load shifts the geometry and moves the other. Source: app owner's notes, citing Donovan, Entertainment Rigging."
     }
   ],
   "lengthen": {
