@@ -341,15 +341,15 @@
       "question": "Per OSHA 1910.147(c)(1), an energy control program consists of:"
     },
     "mcx-4311": {
-      "question": "Per OSHA 1926.251(c)(4)(iii), which is true of eyes in wire rope bridles, slings, or bull wires?",
+      "question": "You are one sling short. Someone offers to make one from cable, with eyes formed by wire rope clips. What do you say?",
       "options": [
-        "They shall not be formed by wire rope clips or knots",
-        "They may be formed by clips if the saddles are on the live end",
-        "They may be formed by a knot backed up with a clip",
-        "They may be formed by any clip arrangement rated at full rope capacity"
+        "No, sling eyes may not be made with clips",
+        "Yes, if they use three clips on each eye",
+        "Yes, if the load is light",
+        "Yes, if the clips are forged"
       ],
       "answerIndex": 0,
-      "explanation": "1926.251(c)(4)(iii): eyes in wire rope bridles, slings, or bull wires shall not be formed by wire rope clips or knots."
+      "explanation": "Eyes in wire rope slings and bridles may not be formed with clips or knots. Use a properly made and tagged sling. Source: OSHA 29 CFR 1926.251(c)(4)(iii)."
     },
     "mcx-4801": {
       "explanation": "OSHA CPL 03-00-025 (2023) is the National Emphasis Program - Falls, which targets fall hazards across industries. 1926.251 is rigging equipment, 1910.132 is PPE, and Z359 is an ANSI fall protection standard, not an OSHA directive."
@@ -1274,6 +1274,149 @@
       ],
       "answerIndex": 0,
       "explanation": "Run a hoist only in an orientation its manufacturer approves. The wrong one can affect the brake, the oil and the chain feed. Source: ANSI E1.6-3-2019 §10.1.1."
+    },
+    "mcq-064": {
+      "question": "A rope leads onto a grooved winch drum at a 3 degree fleet angle. Is that OK?",
+      "options": [
+        "No, the limit is 2 degrees",
+        "Yes, the limit is 5 degrees",
+        "Yes, grooves allow any angle",
+        "No, the limit is half a degree"
+      ],
+      "answerIndex": 0,
+      "explanation": "Too much fleet angle makes the rope climb the grooves, wear and spool badly. Move the sheave farther away or line it up better. Source: ANSI E1.4-3-2020 §6.2.4.4.1."
+    },
+    "mcq-179": {
+      "question": "A smooth winch drum is 20 ft from its sheave. Starting straight in line, how far to one side may the rope spool before it passes the fleet angle limit?",
+      "options": [
+        "About 6 in",
+        "About 12 in",
+        "About 2 ft",
+        "About 1.5 in"
+      ],
+      "answerIndex": 0,
+      "explanation": "The limit for a smooth drum is 1.5 degrees: 240 in × tan 1.5° = 6.3 in. Trap: 12 in is about 3 degrees. Source: ANSI E1.4-3-2020 §6.2.4.4.2."
+    },
+    "mcx-1007": {
+      "question": "A shackle has a minimum breaking strength of 32,500 lb. At a 5:1 design factor, what is its WLL?",
+      "options": [
+        "6,500 lb",
+        "8,125 lb",
+        "5,417 lb",
+        "3,250 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "32,500 ÷ 5 = 6,500 lb, which is 3-1/4 tons. Always go by the WLL stamped on the shackle. Source: ASME B30.26 minimum design factor."
+    },
+    "mcx-1008": {
+      "question": "A shackle's bow was 0.75 in thick when new. The worst spot now measures 0.66 in. What do you do?",
+      "options": [
+        "Take it out of service",
+        "Use it at 88% of its rating",
+        "Keep using it until it loses a quarter",
+        "Turn it around so the worn spot is unloaded"
+      ],
+      "answerIndex": 0,
+      "explanation": "0.09 ÷ 0.75 = 12% worn, over the 10% limit. Nicks, gouges and bent pins also take a shackle out of service. Source: ASME B30.26 removal criteria."
+    },
+    "mcx-1012": {
+      "question": "You find a turnbuckle with a bent body. The threads still turn. What do you do?",
+      "options": [
+        "Take it out of service",
+        "Use it, since the threads are good",
+        "Bend it back and use it",
+        "Use it only for light loads"
+      ],
+      "answerIndex": 0,
+      "explanation": "A turnbuckle is built for straight, in-line pull. A bent one has been overloaded or side loaded. Source: ASME B30.26 removal criteria."
+    },
+    "mcx-3000": {
+      "question": "A piece of speaker hanging hardware breaks at 5,000 lb. At the minimum design factor, how much may it carry?",
+      "options": [
+        "1,000 lb",
+        "500 lb",
+        "1,250 lb",
+        "2,500 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "Speaker suspension hardware needs at least 5:1: 5,000 ÷ 5 = 1,000 lb. Trap: 500 lb uses 10:1, which is for the speaker box itself. Source: ANSI E1.8-2018 (R2023) §5.3.4."
+    },
+    "mcx-3001": {
+      "question": "A speaker box failed at 4,000 lb when the maker tested it. At the minimum design factor for the box, what is its WLL?",
+      "options": [
+        "400 lb",
+        "800 lb",
+        "1,000 lb",
+        "500 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "The box itself needs at least 10:1: 4,000 ÷ 10 = 400 lb. Trap: 800 lb uses 5:1, which is for the hanging hardware. Source: ANSI E1.8-2018 (R2023) §5.1.3."
+    },
+    "mcx-3002": {
+      "question": "A speaker cabinet has one rigging point on top. Can you fly it over the audience from that point alone?",
+      "options": [
+        "No, it needs at least two points",
+        "Yes, if the point is rated for the weight",
+        "Yes, if you use a bigger shackle",
+        "Yes, if the show is under an hour"
+      ],
+      "answerIndex": 0,
+      "explanation": "Flown speakers need at least two suspension points, so one failure cannot drop the cabinet. Source: ANSI E1.8-2018 (R2023) §5.3.1.4."
+    },
+    "mcx-3005": {
+      "question": "The bolts on a flown speaker frame have plain nuts, and the speakers shake them all night. What should you do?",
+      "options": [
+        "Use a method that keeps the nuts from loosening",
+        "Tighten them by hand between songs",
+        "Use longer bolts",
+        "Paint the nuts so you can see them"
+      ],
+      "answerIndex": 0,
+      "explanation": "Vibration backs nuts off. Threaded parts in the load path need lock nuts, pins or another way to resist loosening. Source: ANSI E1.8-2018 (R2023) §5.3.2."
+    },
+    "mcx-4911": {
+      "question": "On a permanent dead-hung system, you find malleable cast iron clips on the cables. What do you do?",
+      "options": [
+        "Replace them with forged clips",
+        "Add one more clip to each cable",
+        "Tighten them and move on",
+        "Spray them to prevent rust"
+      ],
+      "answerIndex": 0,
+      "explanation": "Malleable clips are not allowed on these systems. Use forged steel clips, in the number and at the torque the maker specifies. Source: ANSI E1.4-2-2021 §4.3.1.5.2, §4.3.1.5.3."
+    },
+    "mcx-4912": {
+      "question": "On a permanent dead-hung system, a 1/4 in cable will wrap around a pipe. What is the smallest pipe diameter allowed?",
+      "options": [
+        "2 in",
+        "1 in",
+        "4 in",
+        "1/2 in"
+      ],
+      "answerIndex": 0,
+      "explanation": "Bends need a D/d ratio of at least 8:1: 8 × 1/4 in = 2 in. Source: ANSI E1.4-2-2021 §4.3.1.4."
+    },
+    "mcx-4913": {
+      "question": "A turnbuckle on a dead-hung system is missing its jaw bolt. A hardware store bolt fits. Can you use it?",
+      "options": [
+        "No, do not replace its parts with common hardware",
+        "Yes, if it is a Grade 8 bolt",
+        "Yes, if it is the same diameter",
+        "Yes, until the right one arrives"
+      ],
+      "answerIndex": 0,
+      "explanation": "The maker rates a turnbuckle as a unit. Swapping in common hardware is not allowed, whatever its grade. Source: ANSI E1.4-2-2021 §4.3.6."
+    },
+    "mcx-4914": {
+      "question": "A dead-hung pipe over a stage was last inspected six years ago. Nothing about it has changed. What does it need?",
+      "options": [
+        "An inspection now",
+        "An inspection in four more years",
+        "Nothing, since nothing changed",
+        "An inspection only if you add weight"
+      ],
+      "answerIndex": 0,
+      "explanation": "Dead-hung systems are inspected at least every five years, even if nothing has changed. Source: ANSI E1.4-2-2021 §7.3.1."
     }
   },
   "distractors": {
@@ -1451,11 +1594,6 @@
       "All clips with the saddle on the dead (tail) end",
       "Saddles alternated between live and dead ends",
       "Saddle on the live end for the first clip only"
-    ],
-    "mcx-1008": [
-      "Scratched finish, or the pin turns freely in the bow",
-      "Wear over 25% of diameter; small nicks are acceptable",
-      "After any single lift at its full rated load"
     ],
     "mcx-1009": [
       "Remove when body diameter reduction exceeds 25%",
@@ -1642,11 +1780,6 @@
       "The supply matches the venue's previous show, so no new check is needed",
       "The connector fits; voltage is checked by the hoist's own protection"
     ],
-    "mcx-3001": [
-      "5 versus ultimate strength",
-      "8 versus yield strength",
-      "2.5 versus ultimate strength"
-    ],
     "mcx-3004": [
       "Manufacturer and product number only; ratings are in the manual",
       "WLL and self-weight only, on a removable tag",
@@ -1717,11 +1850,6 @@
       "A magnetic particle inspection of fittings and eyes",
       "A destructive test of a sample sling to failure"
     ],
-    "mcx-4311": [
-      "By three or more clips with the saddles on the live end",
-      "By any clip arrangement rated at full rope capacity",
-      "By a knot, if backed up with two wire rope clips"
-    ],
     "mcx-4313": [
       "Any employee who works near or operates the machine or equipment being serviced",
       "The employer's safety officer, who issues the locks and tags for the site",
@@ -1791,21 +1919,6 @@
       "Any pin may be used, as long as it fits inside the eye easily",
       "Pin diameter must be at least twice the nominal sling diameter",
       "Pin diameter must equal the nominal rope diameter exactly"
-    ],
-    "mcx-4911": [
-      "Malleable clips, if used for lighter loads",
-      "Any clips, if they have a 5:1 design factor",
-      "Cast clips, if they are double-nutted"
-    ],
-    "mcx-4913": [
-      "Common hardware substitutes are fine if grade-matched",
-      "Side loading up to 10% of rated load is allowed",
-      "Any orientation, with the manufacturer's de-rating"
-    ],
-    "mcx-4914": [
-      "Every 6 months for all installed systems",
-      "Annually by the venue's maintenance staff",
-      "Only after the system has been modified"
     ],
     "mcx-4924": [
       "Annually, regardless of any events or changes",
@@ -5740,10 +5853,6 @@
       "All clips with the saddle on the dead (tail) end",
       "All clips placed with saddle on the dead (tail) side of the rope, nuts on the live side"
     ],
-    "mcx-1008": [
-      "Wear over 25% of diameter; small nicks are acceptable",
-      "Wear exceeding 25% of original diameter; small nicks and a bent pin are acceptable"
-    ],
     "mcx-1009": [
       "Remove when body diameter reduction exceeds 25%",
       "Remove when shackle body diameter reduction exceeds 25%"
@@ -5904,10 +6013,6 @@
       "A magnetic particle inspection of fittings and eyes",
       "A destructive tension test of a sample sling performed by an independent lab"
     ],
-    "mcx-4311": [
-      "By three or more clips with the saddles on the live end",
-      "By wire rope clips with the saddles on the live end, or by a knot backed up with a clip"
-    ],
     "mcx-4313": [
       "Any employee who works near or operates the machine or equipment being serviced",
       "A person who operates machines or equipment that is being serviced, but does not apply locks or tags"
@@ -5943,18 +6048,6 @@
     "mcx-4904": [
       "Torque, track diameter, drum diameter",
       "Torque, travel distance, drum diameter, line speed"
-    ],
-    "mcx-4911": [
-      "Any clips, if they have a 5:1 design factor",
-      "Malleable iron clips installed per the manufacturer's instructions, for lighter loads only"
-    ],
-    "mcx-4913": [
-      "Common hardware substitutes are fine if grade-matched",
-      "Side loads up to 10% allowed, and parts may be replaced with grade-matched hardware"
-    ],
-    "mcx-4914": [
-      "Annually by the venue's maintenance staff",
-      "No less frequently than every 10 years, or after any modification"
     ],
     "mcx-4931": [
       "Engagement requires the operator to hold a button until the load stops",
@@ -6153,7 +6246,6 @@
     "mcq-032": "Source: ANSI E1.39-2021 §6.5.1.",
     "mcq-044": "Source: ANSI E1.39-2021 §4.1.6.",
     "mcq-099": "Source: ANSI E1.39-2021 §4.2.",
-    "mcq-064": "Source: ANSI E1.4-3-2020 §6.2.4.4.1.",
     "mcq-082": "Source: ANSI E1.39-2021 §6.5.1, §6.9.3.",
     "mcq-089": "Source: ANSI E1.6-2-2020 §4.2.3.",
     "mcq-100": "Source: ANSI E1.39-2021 §4.1.6.",
@@ -6169,7 +6261,6 @@
     "mcq-164": "Source: ANSI E1.39-2021 §6.3.3.",
     "mcq-173": "Source: ANSI E1.1-2024 §7, §10.",
     "mcq-178": "Source: ANSI E1.4-3-2020 §6.2.4.4.1.",
-    "mcq-179": "Source: ANSI E1.4-3-2020 §6.2.4.4.2.",
     "mcq-185": "Source: ANSI E1.1-2024 title.",
     "mcq-189": "Source: ANSI E1.6-1-2021 §6.2.3.1-6.2.3.3.",
     "mcq-191": "Source: ANSI E1.6-2-2020 §4.3.2.",
@@ -6196,11 +6287,7 @@
     "mcx-2037": "Source: ANSI E1.67-2021 §4.4.",
     "mcx-2039": "Source: ANSI E1.6-4-2022 §7.3.2.",
     "mcx-2040": "Source: ANSI E1.6-5-2022 §9.2.",
-    "mcx-3000": "Source: ANSI E1.8-2018 (R2023) §5.3.4.",
-    "mcx-3001": "Source: ANSI E1.8-2018 (R2023) §5.1.3.",
-    "mcx-3002": "Source: ANSI E1.8-2018 (R2023) §5.3.1.4.",
     "mcx-3004": "Source: ANSI E1.8-2018 (R2023) §6.1.",
-    "mcx-3005": "Source: ANSI E1.8-2018 (R2023) §5.3.2.",
     "mcx-3006": "Source: ANSI E1.8-2018 (R2023) §6.3.",
     "mcx-3007": "Source: ANSI E1.8-2018 (R2023) §5.3.1.4.",
     "mcx-3008": "Source: ANSI E1.8-2018 (R2023) §5.3.3.",
@@ -6213,10 +6300,6 @@
     "mcx-3020": "Source: ANSI E1.2-2021 §6.3.",
     "mcx-3022": "Source: ANSI E1.2-2021 §6.4.",
     "mcx-3024": "Source: ANSI E1.15-2006 (R2021) §6.5.5.",
-    "mcx-4911": "Source: ANSI E1.4-2-2021 §4.3.1.5.2, §4.3.1.5.3.",
-    "mcx-4912": "Source: ANSI E1.4-2-2021 §4.3.1.4.",
-    "mcx-4913": "Source: ANSI E1.4-2-2021 §4.3.6.",
-    "mcx-4914": "Source: ANSI E1.4-2-2021 §7.3.1; ANSI E1.47-2020 §7.2 chart.",
     "mcx-4922": "Source: ANSI E1.4-3-2020 §6.2.2.3.",
     "mcx-4924": "Source: ANSI E1.4-3-2020 §11.1.7.",
     "mcx-4925": "Source: ANSI E1.4-3-2020 §3.20.",
@@ -6294,7 +6377,6 @@
     "mcx-4302": "Source: OSHA 29 CFR 1926.501(b)(1).",
     "mcx-1004": "Source: OSHA 29 CFR 1910.184(f)(5)(i).",
     "mcx-4308": "Source: OSHA 29 CFR 1910.184(b).",
-    "mcx-4311": "Source: OSHA 29 CFR 1926.251(c)(4)(iii).",
     "mcx-4313": "Source: OSHA 29 CFR 1910.147(b).",
     "mcx-4314": "Source: OSHA 29 CFR 1910.147(c)(1).",
     "mcx-4315": "Source: OSHA 29 CFR 1910.132(d)(1).",

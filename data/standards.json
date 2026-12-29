@@ -6843,15 +6843,15 @@
       "id": "mcq-064",
       "domain": "I-B",
       "topic": "Fleet angle",
-      "question": "What is the maximum allowable fleet angle for grooved drums per ANSI E1.4-3?",
+      "question": "A rope leads onto a grooved winch drum at a 3 degree fleet angle. Is that OK?",
       "options": [
-        "2 degrees",
-        "1 degree",
-        "1.5 degrees",
-        "3 degrees"
+        "No, the limit is 2 degrees",
+        "Yes, the limit is 5 degrees",
+        "Yes, grooves allow any angle",
+        "No, the limit is half a degree"
       ],
       "answerIndex": 0,
-      "explanation": "ANSI E1.4-3 specifies a maximum fleet angle of 2 degrees for grooved drums. Source: ANSI E1.4-3-2020 §6.2.4.4.1."
+      "explanation": "Too much fleet angle makes the rope climb the grooves, wear and spool badly. Move the sheave farther away or line it up better. Source: ANSI E1.4-3-2020 §6.2.4.4.1."
     },
     {
       "id": "mcq-067",
@@ -7613,15 +7613,15 @@
       "id": "mcq-179",
       "domain": "I-B",
       "topic": "Rigging hardware",
-      "question": "What is the fleet angle limit for smooth drums per E1.4-3?",
+      "question": "A smooth winch drum is 20 ft from its sheave. Starting straight in line, how far to one side may the rope spool before it passes the fleet angle limit?",
       "options": [
-        "2 degrees",
-        "1 degree",
-        "3 degrees",
-        "1.5 degrees"
+        "About 12 in",
+        "About 2 ft",
+        "About 1.5 in",
+        "About 6 in"
       ],
       "answerIndex": 3,
-      "explanation": "E1.4-3 specifies a maximum fleet angle of 1.5 degrees for smooth drums. Source: ANSI E1.4-3-2020 §6.2.4.4.2."
+      "explanation": "The limit for a smooth drum is 1.5 degrees: 240 in × tan 1.5° = 6.3 in. Trap: 12 in is about 3 degrees. Source: ANSI E1.4-3-2020 §6.2.4.4.2."
     },
     {
       "id": "mcq-180",
@@ -7851,29 +7851,29 @@
       "id": "mcx-1007",
       "domain": "I-B",
       "topic": "Hardware",
-      "question": "Per ASME B30.26, what is the minimum design factor for shackles in rigging service?",
+      "question": "A shackle has a minimum breaking strength of 32,500 lb. At a 5:1 design factor, what is its WLL?",
       "options": [
-        "3:1",
-        "4:1",
-        "6:1",
-        "5:1"
+        "8,125 lb",
+        "5,417 lb",
+        "3,250 lb",
+        "6,500 lb"
       ],
       "answerIndex": 3,
-      "explanation": "ASME B30.26 requires a minimum design factor of 5:1 for shackles."
+      "explanation": "32,500 ÷ 5 = 6,500 lb, which is 3-1/4 tons. Always go by the WLL stamped on the shackle. Source: ASME B30.26 minimum design factor."
     },
     {
       "id": "mcx-1008",
       "domain": "I-B",
       "topic": "Hardware",
-      "question": "Per ASME B30.26, when is a shackle removed from service?",
+      "question": "A shackle's bow was 0.75 in thick when new. The worst spot now measures 0.66 in. What do you do?",
       "options": [
-        "Wear exceeding 25% of original diameter; small nicks and a bent pin are acceptable",
-        "After any single lift at its full rated load",
-        "Wear exceeding 10% of original diameter, or nicks/gouges, or damaged pin",
-        "Scratched finish, or the pin turns freely in the bow"
+        "Use it at 88% of its rating",
+        "Keep using it until it loses a quarter",
+        "Take it out of service",
+        "Turn it around so the worn spot is unloaded"
       ],
       "answerIndex": 2,
-      "explanation": "B30.26 requires removal for wear >10% of diameter, nicks/gouges, bent/damaged pins, and other conditions reducing safe strength."
+      "explanation": "0.09 ÷ 0.75 = 12% worn, over the 10% limit. Nicks, gouges and bent pins also take a shackle out of service. Source: ASME B30.26 removal criteria."
     },
     {
       "id": "mcx-1009",
@@ -7921,15 +7921,15 @@
       "id": "mcx-1012",
       "domain": "I-B",
       "topic": "Hardware",
-      "question": "Per ASME B30.26, what must happen to a turnbuckle with worn threads or bent frame?",
+      "question": "You find a turnbuckle with a bent body. The threads still turn. What do you do?",
       "options": [
-        "Used if lubricated",
-        "Removed from service",
-        "Used at reduced capacity",
-        "Used if it still turns"
+        "Use it, since the threads are good",
+        "Take it out of service",
+        "Bend it back and use it",
+        "Use it only for light loads"
       ],
       "answerIndex": 1,
-      "explanation": "ASME B30.26 requires turnbuckle removal for excessive wear, bending, cracked/deformed parts, or other conditions affecting safety."
+      "explanation": "A turnbuckle is built for straight, in-line pull. A bent one has been overloaded or side loaded. Source: ASME B30.26 removal criteria."
     },
     {
       "id": "mcx-1013",
@@ -9069,43 +9069,43 @@
       "id": "mcx-3000",
       "domain": "I-B",
       "topic": "Hardware",
-      "question": "Per E1.8, what is the minimum design factor for loudspeaker suspension hardware versus ultimate strength?",
+      "question": "A piece of speaker hanging hardware breaks at 5,000 lb. At the minimum design factor, how much may it carry?",
       "options": [
-        "5:1",
-        "4:1",
-        "10:1",
-        "2.5:1"
+        "1,000 lb",
+        "500 lb",
+        "1,250 lb",
+        "2,500 lb"
       ],
       "answerIndex": 0,
-      "explanation": "E1.8 Section 5 requires suspension hardware to have a minimum design factor of 5 against ultimate strength, with the enclosure itself at a minimum of 10. Source: ANSI E1.8-2018 (R2023) §5.3.4."
+      "explanation": "Speaker suspension hardware needs at least 5:1: 5,000 ÷ 5 = 1,000 lb. Trap: 500 lb uses 10:1, which is for the speaker box itself. Source: ANSI E1.8-2018 (R2023) §5.3.4."
     },
     {
       "id": "mcx-3001",
       "domain": "I-B",
       "topic": "Hardware",
-      "question": "Per E1.8, what is the minimum design factor for a flown loudspeaker enclosure itself as tested?",
+      "question": "A speaker box failed at 4,000 lb when the maker tested it. At the minimum design factor for the box, what is its WLL?",
       "options": [
-        "5 versus ultimate strength",
-        "8 versus yield strength",
-        "2.5 versus ultimate strength",
-        "10 versus ultimate strength"
+        "800 lb",
+        "1,000 lb",
+        "500 lb",
+        "400 lb"
       ],
       "answerIndex": 3,
-      "explanation": "E1.8 requires the enclosure structure to hold a minimum design factor of 10 versus ultimate strength as tested; attached hardware uses 5. Source: ANSI E1.8-2018 (R2023) §5.1.3."
+      "explanation": "The box itself needs at least 10:1: 4,000 ÷ 10 = 400 lb. Trap: 800 lb uses 5:1, which is for the hanging hardware. Source: ANSI E1.8-2018 (R2023) §5.1.3."
     },
     {
       "id": "mcx-3002",
       "domain": "I-B",
       "topic": "Hardware",
-      "question": "Per E1.8, how many suspension points are required for an overhead loudspeaker application?",
+      "question": "A speaker cabinet has one rigging point on top. Can you fly it over the audience from that point alone?",
       "options": [
-        "Three minimum in all cases",
-        "Four minimum",
-        "No fewer than two",
-        "Exactly one is acceptable"
+        "Yes, if the point is rated for the weight",
+        "Yes, if you use a bigger shackle",
+        "No, it needs at least two points",
+        "Yes, if the show is under an hour"
       ],
       "answerIndex": 2,
-      "explanation": "E1.8 Section 5 requires no fewer than two suspension points per overhead application, so a single failure cannot drop the unit. Source: ANSI E1.8-2018 (R2023) §5.3.1.4."
+      "explanation": "Flown speakers need at least two suspension points, so one failure cannot drop the cabinet. Source: ANSI E1.8-2018 (R2023) §5.3.1.4."
     },
     {
       "id": "mcx-3004",
@@ -9125,15 +9125,15 @@
       "id": "mcx-3005",
       "domain": "I-B",
       "topic": "Hardware",
-      "question": "Per E1.8, how must threaded fasteners behave in flown systems?",
+      "question": "The bolts on a flown speaker frame have plain nuts, and the speakers shake them all night. What should you do?",
       "options": [
-        "They may be hand-tight",
-        "Loctite is the only accepted method",
-        "They must be removed between shows",
-        "They must resist loosening"
+        "Tighten them by hand between songs",
+        "Use longer bolts",
+        "Paint the nuts so you can see them",
+        "Use a method that keeps the nuts from loosening"
       ],
       "answerIndex": 3,
-      "explanation": "E1.8 Section 5 requires threaded fasteners to resist loosening, and materials to be corrosion resistant where moisture exposure occurs. Source: ANSI E1.8-2018 (R2023) §5.3.2."
+      "explanation": "Vibration backs nuts off. Threaded parts in the load path need lock nuts, pins or another way to resist loosening. Source: ANSI E1.8-2018 (R2023) §5.3.2."
     },
     {
       "id": "mcx-3006",
@@ -9615,15 +9615,15 @@
       "id": "mcx-4311",
       "domain": "I-B",
       "topic": "Rigging hardware",
-      "question": "Per OSHA 1926.251(c)(4)(iii), which is true of eyes in wire rope bridles, slings, or bull wires?",
+      "question": "You are one sling short. Someone offers to make one from cable, with eyes formed by wire rope clips. What do you say?",
       "options": [
-        "By any clip arrangement rated at full rope capacity",
-        "By a knot, if backed up with two wire rope clips",
-        "They shall not be formed by wire rope clips or knots",
-        "By wire rope clips with the saddles on the live end, or by a knot backed up with a clip"
+        "Yes, if they use three clips on each eye",
+        "Yes, if the load is light",
+        "No, sling eyes may not be made with clips",
+        "Yes, if the clips are forged"
       ],
       "answerIndex": 2,
-      "explanation": "1926.251(c)(4)(iii): eyes in wire rope bridles, slings, or bull wires shall not be formed by wire rope clips or knots. Source: OSHA 29 CFR 1926.251(c)(4)(iii)."
+      "explanation": "Eyes in wire rope slings and bridles may not be formed with clips or knots. Use a properly made and tagged sling. Source: OSHA 29 CFR 1926.251(c)(4)(iii)."
     },
     {
       "id": "mcx-4312",
@@ -10063,57 +10063,57 @@
       "id": "mcx-4911",
       "domain": "I-B",
       "topic": "Static rigging hardware",
-      "question": "Per E1.4-2-2021, which wire rope clips are permitted on permanently installed suspended systems?",
+      "question": "On a permanent dead-hung system, you find malleable cast iron clips on the cables. What do you do?",
       "options": [
-        "Forged steel clips installed per the manufacturer's instructions with the specified quantity",
-        "Malleable clips, if used for lighter loads",
-        "Malleable iron clips installed per the manufacturer's instructions, for lighter loads only",
-        "Cast clips, if they are double-nutted"
+        "Replace them with forged clips",
+        "Add one more clip to each cable",
+        "Tighten them and move on",
+        "Spray them to prevent rust"
       ],
       "answerIndex": 0,
-      "explanation": "Wire rope clips must be forged steel and installed per the manufacturer's instructions using the specified quantity for the cable size. Malleable clips are expressly not permitted. Source: ANSI E1.4-2-2021 §4.3.1.5.2, §4.3.1.5.3."
+      "explanation": "Malleable clips are not allowed on these systems. Use forged steel clips, in the number and at the torque the maker specifies. Source: ANSI E1.4-2-2021 §4.3.1.5.2, §4.3.1.5.3."
     },
     {
       "id": "mcx-4912",
       "domain": "I-B",
       "topic": "Static rigging hardware",
-      "question": "What minimum D:d ratio does E1.4-2-2021 require when static-system wire rope bends or wraps around objects?",
+      "question": "On a permanent dead-hung system, a 1/4 in cable will wrap around a pipe. What is the smallest pipe diameter allowed?",
       "options": [
-        "5:1",
-        "25:1",
-        "3:1",
-        "8:1"
+        "1 in",
+        "4 in",
+        "1/2 in",
+        "2 in"
       ],
       "answerIndex": 3,
-      "explanation": "Excluding terminations, wire rope must conform to a minimum D:d ratio of 8:1 on all bends or wraps around other objects — and it is loaded in tension only. Source: ANSI E1.4-2-2021 §4.3.1.4."
+      "explanation": "Bends need a D/d ratio of at least 8:1: 8 × 1/4 in = 2 in. Source: ANSI E1.4-2-2021 §4.3.1.4."
     },
     {
       "id": "mcx-4913",
       "domain": "I-B",
       "topic": "Static rigging hardware",
-      "question": "Which E1.4-2-2021 rule applies to turnbuckles in a suspended static system?",
+      "question": "A turnbuckle on a dead-hung system is missing its jaw bolt. A hardware store bolt fits. Can you use it?",
       "options": [
-        "Side loading up to 10% of rated load is allowed",
-        "Any orientation, with the manufacturer's de-rating",
-        "In-line loads only, and no part may be replaced with common hardware",
-        "Side loads up to 10% allowed, and parts may be replaced with grade-matched hardware"
+        "Yes, if it is a Grade 8 bolt",
+        "Yes, if it is the same diameter",
+        "No, do not replace its parts with common hardware",
+        "Yes, until the right one arrives"
       ],
       "answerIndex": 2,
-      "explanation": "Turnbuckles must be forged carbon or alloy steel, permanently marked with maker and size, used for in-line loads only, and no part of them may be replaced with common hardware regardless of grade. Source: ANSI E1.4-2-2021 §4.3.6."
+      "explanation": "The maker rates a turnbuckle as a unit. Swapping in common hardware is not allowed, whatever its grade. Source: ANSI E1.4-2-2021 §4.3.6."
     },
     {
       "id": "mcx-4914",
       "domain": "I-B",
       "topic": "Static system inspection",
-      "question": "Per E1.4-2-2021, when must regular inspections of installed static systems occur at the very least?",
+      "question": "A dead-hung pipe over a stage was last inspected six years ago. Nothing about it has changed. What does it need?",
       "options": [
-        "Only after the system has been modified",
-        "No less frequently than every 5 years, per ANSI E1.47 or a qualified person",
-        "Every 6 months for all installed systems",
-        "No less frequently than every 10 years, or after any modification"
+        "An inspection in four more years",
+        "An inspection now",
+        "Nothing, since nothing changed",
+        "An inspection only if you add weight"
       ],
       "answerIndex": 1,
-      "explanation": "Regular inspections follow ANSI E1.47's Frequency of Inspections Chart or a qualified person's determination — never less than every 5 years. Initial inspections happen at installation, before first use, and one year after. Source: ANSI E1.4-2-2021 §7.3.1; ANSI E1.47-2020 §7.2 chart."
+      "explanation": "Dead-hung systems are inspected at least every five years, even if nothing has changed. Source: ANSI E1.4-2-2021 §7.3.1."
     },
     {
       "id": "mcx-4922",
