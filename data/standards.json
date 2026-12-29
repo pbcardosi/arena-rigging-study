@@ -2952,7 +2952,7 @@
         "rigging",
         "construction"
       ],
-      "back": "Covers rigging slings of **alloy steel chain, wire rope, metal mesh, natural or synthetic fiber rope (conventional three strand construction), and synthetic web**.\n**Eyes**: an eye shall **not be formed by wire rope clips or knots** (1926.251(a)(3)(iv)) - eyes must come from the manufacturer or a proper splice.\n**Wire rope discard**: rope shall not be used if, in any length of **eight diameters, the total visible broken wires exceed 10 percent of the total number of wires** (a different standard from sling and crane-rope counts).\nHardware pairs to know: shackles and hooks follow B30.26 / 1926.251(m)-(n); the app's Crosby 10% wear rule is manufacturer guidance, sharper than OSHA's generic 'reduce strength' language.",
+      "back": "Covers rigging slings of **alloy steel chain, wire rope, metal mesh, natural or synthetic fiber rope (conventional three strand construction), and synthetic web**.\n**Eyes**: an eye shall **not be formed by wire rope clips or knots** (1926.251(c)(4)(iii)) - eyes must come from the manufacturer or a proper splice.\n**Wire rope discard**: rope shall not be used if, in any length of **eight diameters, the total visible broken wires exceed 10 percent of the total number of wires** (a different standard from sling and crane-rope counts).\nHardware pairs to know: shackles and hooks follow B30.26 / 1926.251(m)-(n); the app's Crosby 10% wear rule is manufacturer guidance, sharper than OSHA's generic 'reduce strength' language.",
       "module_ids": [
         "module-5-hardware-inspection"
       ]
@@ -5207,7 +5207,7 @@
         "rigging",
         "construction"
       ],
-      "back": "Covers rigging slings of **alloy steel chain, wire rope, metal mesh, natural or synthetic fiber rope (conventional three strand construction), and synthetic web**.\n**Eyes**: an eye shall **not be formed by wire rope clips or knots** (1926.251(a)(3)(iv)) - eyes must come from the manufacturer or a proper splice.\n**Wire rope discard**: rope shall not be used if, in any length of **eight diameters, the total visible broken wires exceed 10 percent of the total number of wires** (a different standard from sling and crane-rope counts).\nHardware pairs to know: shackles and hooks follow B30.26 / 1926.251(m)-(n); the app's Crosby 10% wear rule is manufacturer guidance, sharper than OSHA's generic 'reduce strength' language.",
+      "back": "Covers rigging slings of **alloy steel chain, wire rope, metal mesh, natural or synthetic fiber rope (conventional three strand construction), and synthetic web**.\n**Eyes**: an eye shall **not be formed by wire rope clips or knots** (1926.251(c)(4)(iii)) - eyes must come from the manufacturer or a proper splice.\n**Wire rope discard**: rope shall not be used if, in any length of **eight diameters, the total visible broken wires exceed 10 percent of the total number of wires** (a different standard from sling and crane-rope counts).\nHardware pairs to know: shackles and hooks follow B30.26 / 1926.251(m)-(n); the app's Crosby 10% wear rule is manufacturer guidance, sharper than OSHA's generic 'reduce strength' language.",
       "module_ids": [
         "module-5-hardware-inspection"
       ]
@@ -8261,7 +8261,7 @@
       "id": "mcx-1010",
       "domain": "I-B",
       "topic": "Hardware",
-      "question": "How should a standard eyebolt be loaded?",
+      "question": "How should an eyebolt without a shoulder be loaded?",
       "options": [
         "At any angle, as long as the bolt is fully seated",
         "Perpendicular to the plane of the eye",
@@ -14798,7 +14798,7 @@
           },
           {
             "heading": "Bridle geometry",
-            "body": "A two-point bridle splits a load vertically and pulls the points together horizontally. Leg tension is T = W / (2 x cos(theta)), where theta is measured from vertical: at 45 degrees each leg carries about 71% of the load, at 60 degrees each leg carries the full load weight. Leg length comes off the same triangle: L = sqrt(V squared + H squared). The resultant on a pulley with two equal tensions at included angle a is 2P x cos(a/2), stated on the official table as P sin(a) / sin(a/2)."
+            "body": "A two-point bridle splits a load vertically and pulls the points together horizontally. When both legs match (same length and angle, load centered), leg tension is T = W / (2 x cos(theta)), where theta is measured from vertical: at 45 degrees each leg carries about 71% of the load, at 60 degrees each leg carries the full load weight. Leg length comes off the same triangle: L = sqrt(V squared + H squared). If the legs differ, do not use that shortcut; use the T1 and T2 formulas on the official table. The resultant on a pulley with two equal tensions at included angle a is 2P x cos(a/2), stated on the official table as P sin(a) / sin(a/2)."
           },
           {
             "heading": "Load types",
@@ -14951,7 +14951,7 @@
           },
           {
             "heading": "Hardware rules",
-            "body": "Shackles carry a 5:1 design factor (B30.26) and are removed when body wear exceeds 10%, when nicks or gouges bite, or when the pin is bent. Standard eyebolts load **in the plane of the eye only**. Wire rope clip eyes are for temporary use with the saddle on the live end - and OSHA 1926.251(a)(3)(iv) says an eye **shall not be formed by wire rope clips or knots** as a permanent termination. Spreader bars keep sling legs separated so tension stays inside the WLL."
+            "body": "Shackles carry a 5:1 design factor (B30.26) and are removed when body wear exceeds 10%, when nicks or gouges bite, or when the pin is bent. Eyebolts **without a shoulder** take **in-line loads only**, straight along the shank. For angled loads use shoulder eyebolts, loaded in the plane of the eye and de-rated per the manufacturer, or swivel lifting rings. Wire rope clip eyes are for temporary use with the saddle on the live end - and OSHA 1926.251(c)(4)(iii) says an eye **shall not be formed by wire rope clips or knots** as a permanent termination. Spreader bars keep sling legs separated so tension stays inside the WLL."
           },
           {
             "heading": "Turnbuckles, sheaves, and fleet",
@@ -14970,7 +14970,7 @@
           "A906 slings: chain per A391 (G80) / A973 (G100), components A952; excluded above 400 F (200 C)",
           "Basket 200%, choker ~75%, knots reduce everything; clip eyes are not rated terminations (1926.251)",
           "Shackles 5:1; remove at >10% body wear, gouges, bent pin",
-          "Eyebolts: load in the plane of the eye",
+          "Eyebolts without a shoulder: in-line loads only; angled loads need shoulder eyebolts or swivel lifting rings, de-rated",
           "E1.8: two suspension points minimum; enclosure DF 10, hardware DF 5",
           "Fleet angle: 1.5 degrees smooth, 2 degrees grooved (E1.4-3)"
         ]
@@ -15832,7 +15832,7 @@
           "Outdoor use adds wind loading and ground stability to the evaluation"
         ],
         "outline_refs": [
-          "3.A.1.a (personnel lifts)",
+          "3.B.1.b (support structures)",
           "1.A.4.c (safety issues)"
         ]
       },
