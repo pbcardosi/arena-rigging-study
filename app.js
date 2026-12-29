@@ -1417,11 +1417,17 @@ function redrillMisses() {
   renderMCQ();
 }
 
+// After moving to another question, bring its top back into view if it is off screen.
+function showQuestionTop(el) {
+  const top = el.getBoundingClientRect().top;
+  if (top < 0 || top > window.innerHeight / 2) el.scrollIntoView({ block: "start" });
+}
 function moveMCQ(delta) {
   const next = Math.min(mcqQueue.length - 1, Math.max(0, mcqIndex + delta));
   if (next !== mcqIndex) {
     mcqIndex = next;
     renderMCQ();
+  showQuestionTop($("#mcq-card"));
   } else if (delta > 0 && mcqIndex === mcqQueue.length - 1) {
     showDrillSummary(); // Next at the end also shows the summary
   }
@@ -1892,8 +1898,8 @@ $("#quiz-resume-btn").addEventListener("click", () => { const s = loadQuizProgre
 $("#quiz-discard-btn").addEventListener("click", () => {
   if (window.confirm("Discard the test in progress?")) { clearQuizProgress(); renderQuizResume(); }
 });
-$("#quiz-prev").addEventListener("click", () => { if (quizState && quizState.index > 0) { quizState.index--; renderQuizQuestion(); } });
-$("#quiz-next").addEventListener("click", () => { if (quizState && quizState.index < quizState.questions.length - 1) { quizState.index++; renderQuizQuestion(); } });
+$("#quiz-prev").addEventListener("click", () => { if (quizState && quizState.index > 0) { quizState.index--; renderQuizQuestion(); showQuestionTop($("#quiz-running")); } });
+$("#quiz-next").addEventListener("click", () => { if (quizState && quizState.index < quizState.questions.length - 1) { quizState.index++; renderQuizQuestion(); showQuestionTop($("#quiz-running")); } });
 $("#quiz-check").addEventListener("click", quizCheck);
 $("#quiz-finish").addEventListener("click", () => {
   if (!quizState) return;
