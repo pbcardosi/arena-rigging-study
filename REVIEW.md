@@ -65,12 +65,12 @@ Each issue lists where it is and a suggested fix.
     - Links to `#about` do not open the About page, because "about" is missing from the view list in the startup and `hashchange` code.
     - The back button leaves the app instead of going to the previous view, because `showView` uses `history.replaceState`. Use `pushState` (or set `location.hash`) for user navigation.
     - The 50-question practice tests over-weight Rigging Materials: 12 questions instead of about 10 for its share of the exam. Allocate the questions by sub-domain weight and round using largest remainders.
-11. *(Open)* **README problems.**
+11. *(Fixed)* **README problems.**
     - `build-data.mjs` needs `../etcp-arena-app-data/`, which is not in the repo, so nobody else can rebuild the data.
     - The README exposes an internal automation ID.
     - The PWA section tells readers to "create a repository", but this repository already exists.
     *Fix:* explain that the upstream folder is private, remove the ID, and say that this repo is already published on GitHub Pages.
-12. *(Open)* **Verification dates read December 2026.** Please confirm these dates are intended. If they should be 2025, correct them, because a future date undermines trust in the verification record.
+12. *(Resolved: the dates are correct; every commit and check was made in December 2026)* **Verification dates read December 2026.** Please confirm these dates are intended. If they should be 2025, correct them, because a future date undermines trust in the verification record.
 13. *(Open: the sign-off page and a printable `reviewer-checklist.html` now exist; the review itself still needs a rigger)* **The independent review sign-off is blank.** The "Independent review sign-off" is still empty. A review by an ETCP Certified Rigger (Arena) is the biggest single step toward trust for candidates.
 
 ## Prioritised to-do list

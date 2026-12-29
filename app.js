@@ -903,7 +903,7 @@ function exportStudentStatus() {
   const readLessons = (data.lessons.lessons || []).filter((l) => lessonProgress[l.id]);
   const known = Object.keys(progress).filter((k) => progress[k] === "known").length;
   const done = Object.keys(assignDone).filter((k) => assignDone[k]);
-  const hist = (typeof history !== "undefined" ? history : []).slice(-10);
+  const hist = quizHistory.slice(-10);
   const lines = ["ETCP Arena Study — student status report", "Student: " + (name || "(name not set — set it on the Syllabus page)"), "Date: " + stamp, ""];
   lines.push("MODULES READ (" + readLessons.length + " of " + (data.lessons.lessons.length) + "):");
   readLessons.forEach((l) => lines.push("- " + l.title));

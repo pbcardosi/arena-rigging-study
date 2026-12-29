@@ -420,3 +420,4 @@ input[type="search"], select {
 .signoff-row dd { margin: 0; }
 .signoff-body p { line-height: 1.6; }
 @media (max-width: 560px) { .signoff-row { grid-template-columns: 1fr; gap: 0; } }
+a.button-ghost { display: inline-block; text-decoration: none; transition: filter 0.15s ease; }

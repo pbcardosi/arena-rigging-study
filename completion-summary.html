@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practice summary — Arena Rigging Study Aid</title>
+<meta name="description" content="Printable summary of a candidate's practice in the Arena Rigging Study Aid, to bring to class.">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-sans); line-height: 1.45; }
+  .sheet { max-width: 48rem; margin: 0 auto; padding: var(--space-3) var(--space-2) var(--space-4); }
+  .toolbar { display: flex; gap: var(--space-1); flex-wrap: wrap; align-items: end; margin-bottom: var(--space-3); }
+  .toolbar label { display: flex; flex-direction: column; font-size: 0.85rem; color: var(--muted); }
+  .toolbar input { font: inherit; padding: 0.45rem 0.6rem; border: 1px solid var(--line); border-radius: var(--radius-small); background: var(--surface); min-width: 15rem; }
+  .toolbar button, .toolbar a { background: var(--accent); color: var(--accent-ink); border: 0; border-radius: var(--radius-small); padding: 0.55rem 0.9rem; font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; transition: background-color 0.15s ease; }
+  .toolbar a { background: var(--steel); }
+  .toolbar button:hover { background: #9c3e06; }
+  .doc { background: var(--surface); border: 1px solid var(--line); border-top: 6px solid var(--accent); border-radius: var(--radius); padding: var(--space-3); }
+  .kicker { text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.75rem; color: var(--steel); font-weight: 700; margin: 0; }
+  h1 { font-size: 1.6rem; margin: 0.2rem 0 0.1rem; }
+  .who { font-size: 1.25rem; font-weight: 600; margin: var(--space-2) 0 0; }
+  .meta { color: var(--muted); margin: 0.1rem 0 var(--space-2); }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-1); margin: var(--space-2) 0; }
+  .stat { border: 1px solid var(--line); border-radius: var(--radius-small); padding: 0.6rem; background: var(--bg); }
+  .stat strong { display: block; font-size: 1.35rem; }
+  .stat span { font-size: 0.8rem; color: var(--muted); }
+  h2 { font-size: 1rem; margin: var(--space-3) 0 var(--space-1); padding-bottom: 0.25rem; border-bottom: 2px solid var(--accent); }
+  table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+  th, td { border: 1px solid var(--line); padding: 0.35rem 0.5rem; text-align: left; }
+  th { background: var(--surface-soft); }
+  td.num, th.num { text-align: right; white-space: nowrap; }
+  .low { color: var(--incorrect-ink); font-weight: 700; }
+  .empty { color: var(--muted); font-style: italic; }
+  .sign { display: grid; grid-template-columns: 2fr 1fr; gap: var(--space-2); margin-top: var(--space-3); }
+  .sign div { border-bottom: 1px solid var(--ink); padding-top: 1.8rem; font-size: 0.8rem; color: var(--muted); }
+  .note { font-size: 0.8rem; color: var(--muted); margin-top: var(--space-2); }
+  @media (max-width: 560px) { .stats { grid-template-columns: repeat(2, 1fr); } .sign { grid-template-columns: 1fr; } }
+  @media print {
+    .toolbar { display: none !important; }
+    body { background: #fff; }
+    .sheet { max-width: none; padding: 0; }
+    .doc { border-radius: 0; }
+    tr, .stat { break-inside: avoid; }
+    @page { margin: 14mm; }
+  }
+</style>
+</head>
+<body>
+<main class="sheet">
+  <div class="toolbar">
+    <label>Your name on the summary
+      <input type="text" id="name-input" maxlength="60" placeholder="Your name" data-testid="summary-name-input">
+    </label>
+    <button type="button" data-testid="summary-print-button" onclick="window.print()">Print summary</button>
+    <a href="index.html#analytics" data-testid="summary-back-link">Back to the app</a>
+  </div>
+  <article class="doc" id="doc" data-testid="summary-document"></article>
+</main>
+<script src="data.js?v=69"></script>
+<script>
+(function () {
+  var d = window.APP_DATA || { mcq: [], lessons: { lessons: [] }, flashcards: [] };
+  var read = function (k, f) { try { var v = JSON.parse(localStorage.getItem(k) || "null"); return v == null ? f : v; } catch (e) { return f; } };
+  var esc = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var STUDENT_KEY = "etcp-arena-student-v1";
+  var lessonsDone = read("etcp-arena-lessons-v1", {});
+  var progress = read("etcp-arena-progress-v1", {});
+  var srs = read("etcp-arena-srs-v1", {});
+  var stats = read("etcp-arena-itemstats-v1", {});
+  var history = read("etcp-arena-history-v1", []);
+  var lessons = (d.lessons && d.lessons.lessons) || [];
+  var subs = [];
+  ((d.exam_outline && d.exam_outline.domains) || []).forEach(function (dom) { (dom.subdomains || []).forEach(function (s) { subs.push(s); }); });
+  var modeName = function (m) { return m === "exam" ? "Full exam (165)" : m === "weak" ? "Weak-spot test" : m === "practice1" ? "Practice form 1" : m === "practice2" ? "Practice form 2" : "Practice test"; };
+  var fmtDate = function (t) { return new Date(t).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }); };
+  var pct = function (c, a) { return a ? Math.round((c / a) * 100) : null; };
+
+  function render() {
+    var nameObj = read(STUDENT_KEY, null);
+    var name = (nameObj && nameObj.name) || "";
+    var lessonsRead = lessons.filter(function (l) { return lessonsDone[l.id]; }).length;
+    var cardsKnown = Object.keys(progress).filter(function (k) { return progress[k] === "known"; }).length;
+    var cardsStudied = Object.keys(srs).length;
+    var seen = d.mcq.filter(function (q) { return stats[q.id] && stats[q.id].a; });
+    var att = seen.reduce(function (n, q) { return n + (stats[q.id].a || 0); }, 0);
+    var cor = seen.reduce(function (n, q) { return n + (stats[q.id].c || 0); }, 0);
+    var overall = pct(cor, att);
+    var subRows = subs.map(function (s) {
+      var qs = seen.filter(function (q) { return q.domain === s.code; });
+      var a = qs.reduce(function (n, q) { return n + stats[q.id].a; }, 0), c = qs.reduce(function (n, q) { return n + stats[q.id].c; }, 0);
+      var p = pct(c, a);
+      return '<tr data-testid="summary-domain-' + esc(s.code) + '"><td>' + esc(s.code + " " + s.name) + '</td><td class="num">' + qs.length + '</td><td class="num' + (p !== null && p < 69 ? ' low' : '') + '">' + (p === null ? "—" : p + "%") + '</td></tr>';
+    }).join("");
+    var tests = history.slice().sort(function (a, b) { return b.at - a.at; });
+    var exams = tests.filter(function (t) { return t.mode === "exam"; });
+    var bestExam = exams.reduce(function (b, t) { return !b || t.pct > b.pct ? t : b; }, null);
+    var testRows = tests.slice(0, 8).map(function (t, i) {
+      return '<tr data-testid="summary-test-row-' + i + '"><td>' + esc(fmtDate(t.at)) + '</td><td>' + esc(modeName(t.mode)) + (t.timedOut ? " (time ran out)" : "") + '</td><td class="num">' + t.correct + " / " + t.total + '</td><td class="num">' + t.pct + '%</td></tr>';
+    }).join("");
+    document.getElementById("doc").innerHTML =
+      '<p class="kicker">Arena Rigging Study Aid</p>' +
+      '<h1>Practice summary</h1>' +
+      '<p class="who" data-testid="summary-student-name">' + (name ? esc(name) : '<span class="empty">Name not set</span>') + '</p>' +
+      '<p class="meta" data-testid="summary-date">Printed ' + esc(fmtDate(Date.now())) + ' · ETCP Certified Rigger (Arena) exam preparation</p>' +
+      '<div class="stats">' +
+        '<div class="stat" data-testid="summary-lessons"><strong>' + lessonsRead + ' / ' + lessons.length + '</strong><span>lessons read</span></div>' +
+        '<div class="stat" data-testid="summary-questions"><strong>' + seen.length + ' / ' + d.mcq.length + '</strong><span>questions practised</span></div>' +
+        '<div class="stat" data-testid="summary-accuracy"><strong>' + (overall === null ? "—" : overall + "%") + '</strong><span>accuracy (' + att + ' answers)</span></div>' +
+        '<div class="stat" data-testid="summary-cards"><strong>' + cardsStudied + '</strong><span>flashcards studied' + (cardsKnown ? ", " + cardsKnown + " marked known" : "") + '</span></div>' +
+      '</div>' +
+      '<p data-testid="summary-best-exam">' + (bestExam ? 'Best full exam: <strong>' + bestExam.pct + '%</strong> on ' + esc(fmtDate(bestExam.at)) + ' (' + exams.length + ' taken).' : 'No full 165-question exam taken yet.') + '</p>' +
+      '<h2>Accuracy by exam sub-domain</h2>' +
+      '<table><thead><tr><th>Sub-domain</th><th class="num">Questions seen</th><th class="num">Accuracy</th></tr></thead><tbody>' + subRows + '</tbody></table>' +
+      '<h2>Recent tests</h2>' +
+      (testRows ? '<table><thead><tr><th>Date</th><th>Test</th><th class="num">Score</th><th class="num">%</th></tr></thead><tbody>' + testRows + '</tbody></table>' : '<p class="empty" data-testid="summary-no-tests">No practice tests or exams finished yet.</p>') +
+      '<div class="sign"><div>Instructor signature</div><div>Date</div></div>' +
+      '<p class="note">Below 69% is marked in red. 69% is this app\'s practice estimate, not ETCP\'s pass point. This summary comes from the study data saved in this browser. It records study activity only and is not an ETCP certificate or a score from the real exam.</p>';
+  }
+  var input = document.getElementById("name-input");
+  var saved = read(STUDENT_KEY, null);
+  input.value = (saved && saved.name) || "";
+  input.addEventListener("input", function () {
+    try { localStorage.setItem(STUDENT_KEY, JSON.stringify({ name: input.value.trim(), setAt: new Date().toISOString() })); } catch (e) { /* private mode */ }
+    render();
+  });
+  render();
+})();
+</script>
+</body>
+</html>

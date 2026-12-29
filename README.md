@@ -1,83 +1,69 @@
 # ETCP Arena Rigging Study Aid
 
-A zero-dependency, vanilla-JS study app for the **ETCP Arena Rigging certification** exam. All study content is grounded in verified source material: ANSI standards texts supplied by the owner, US federal regulation text (eCFR), and the official ETCP Certified Rigger Formula Table. Copyright-restricted standards are paraphrased with the source cited; public-domain US regulation text is quoted with paragraph numbers.
+A free, offline study app for the **ETCP Certified Rigger (Arena)** exam. It has lessons for every scored sub-domain, spaced-repetition flashcards, a 621-question bank, a timed 165-question exam simulation, working load limit (WLL) charts and the ETCP formula table.
 
-## Run it
+**Use it now:** https://pbcardosi.github.io/arena-rigging-study/
 
-Double-click `index.html`. No build step, no install, no network needed. Progress (marks, spaced-repetition schedule, missed-question cards, quiz history, lesson progress) is saved in the browser's localStorage; use **Export backup / Import backup** in the header to move it between devices or protect it.
+It is plain HTML, CSS and JavaScript. There is no build step, nothing to install and no account. It is not affiliated with ETCP or ESTA. Standards are paraphrased, with the source cited.
 
-## Commands
+## For candidates
 
-```
-node scripts/build-data.mjs   # regenerate data.js + data/standards.json from ../etcp-arena-app-data/
-node scripts/smoke.mjs        # data integrity + wiring assertions
-npm test                      # smoke test only (works without the upstream data folder)
-node scripts/apply-mcq-fixes.mjs  # apply data/mcq-fixes.json to the built data.js without a full rebuild
-python -m http.server 8000    # optional: serve locally (needed later for PWA/service worker)
-```
+- **Open the link** above in any modern browser.
+- **Install it on a phone or tablet.** Open the link once, then use "Add to Home screen" or "Install app" from the browser menu. After the first visit it works fully offline.
+- **Your progress stays in your browser** on this device. Nothing is sent anywhere. Use the app menu (the shackle icon) and choose **Save backup** to keep a copy or move it to another device, then **Open backup** on the other device.
+- **Bring proof of study to class.** Go to *Test → Item analytics → Print practice summary for class*.
+- **The 69% pass mark is an estimate.** ETCP sets the real pass point by an Angoff study and does not publish it.
 
-## What's inside
-
-| View (grouped under 4 top tabs: Learn, Drill, Test, Reference) | Purpose |
-|------|---------|
-| *Learn: Lessons* | One lesson per scored sub-domain (P-A..M-B), grounded in verified sources |
-| *Learn: Modules* | Module dashboard linking to flashcard decks |
-| *Drill: Flashcards* | SM-2 spaced repetition with due queue, "Review due cards", grading keys 1-4 |
-| *Drill: Multiple Choice* | 621-question drill with per-domain summary at the end; misses auto-enter SRS |
-| *Test: Exam and practice* | Full 165-question/3-hour exam simulation (150 scored + 15 unscored pretest, new draw each time, resumable, pass-readiness trend), a random 50-question practice test, and a weak-spot test that starts with your most-missed questions; fixed practice forms 1 and 2 remain as study-plan benchmarks; flagging + question palette |
-| *Reference: Library* | All 68 standards with tier, edition status, and verification claims |
-| *Reference: Formulas* | The official ETCP Certified Rigger Formula Table, printable |
-| *Reference: Conflicts* | Teaching rules where sources disagree or data is held |
-| *Reference: ICOPER* | ICOPER rigging standard sections mapped to exam domains |
-
-## Data pipeline
+## Run it on your own computer
 
 ```
-etcp-arena-app-data/            # hand-maintained upstream data
-  standards.json                # 83 standards upstream; 68 after data/scope-removals.json (master library + conflicts + icoper + modules)
-  flashcards.json, detailed_flashcards.json
-  mcq.json (200 base)  +  mcq-extra.json (appended)
-
-mcq-fixes.json (in this repo, data/)  # duplicates removed, giveaway wrong answers rewritten,
-                                      # bridle-angle answer corrected, 39 computed rigging-math items added,
-                                      # "what does standard X cover" recall removed; 33 "which standard covers ...?" added
-  lessons.json, formulas.json
-        |
-        v
-scripts/build-data.mjs          # merges + validates + applies data/mcq-fixes.json + derives data.js, data/standards.json
-        |
-        v
-app.js + index.html + styles.css   # the app; data.js is generated, never hand-edit
+git clone https://github.com/pbcardosi/arena-rigging-study.git
+cd arena-rigging-study
 ```
 
-The build applies a deterministic per-question option rotation (seeded by question id) so the correct answer is not parked in the same letter across the deck; the quiz layer reshuffles option order per attempt. MCQ records that fail the 4-option schema are dropped with a console note.
+- **Quickest:** double-click `index.html`. Everything works except installing it as an app.
+- **Like the live site, offline install included:** run `npm start` (or `python -m http.server 8000`), then open http://localhost:8000.
 
-Regeneration for the appended MCQ pool lives in `scripts/gen-mcq-extra*.mjs` (they write `etcp-arena-app-data/mcq-extra.json`).
+## Share it
 
-## Verification trail
+- **Send people the live link.** That's all they need.
+- **Host your own copy:**
+  - On GitHub, *Fork* this repository, then go to *Settings → Pages* and set *Deploy from a branch*, `main`, `/ (root)`.
+  - Or drag the folder onto Netlify or Cloudflare Pages.
+  - Any static HTTPS host works.
+- **Instructors:**
+  - `instructor.html` collects the students' *Export student status* files into one cohort view.
+  - `reviewer-checklist.html` is a printable checklist for a certified rigger reviewing the content.
 
-- A monthly automation ("ESTA standards watch: E1.70 + E1.81", id `aut_25450635c001BqOmmPbTrA88dX`) checks the TSP published-standards pages and news feed on the 7th; it flags here when E1.70 or E1.81 are officially published and deactivates once both are found.
-- Licensed standard texts (ANSI E1.x, ES1.7) and ETCP Candidate Handbook extracts are the owner's private copies. They are used locally for verification and are **not** included in this repository; the app paraphrases them and cites the clause.
-- `research_notes/OSHA/` (local, not committed) - public-domain eCFR federal regulation text fetched via `scripts/fetch-osha-ecfr.ps1` (1910.28/.132/.140/.147/.184, 1926.501/.502/.251/.1413).
-- Every data update ran a one-shot script in `scripts/archive/` that **asserted anchor claims against the source text before writing anything**. These scripts are the auditable record of how each data change was made; re-running them is safe (idempotent) but unnecessary.
-- `etcp-arena-app-data/re-verification-checklist.md` - the verification ledger: 10 of 11 items closed; open items are blocked on external sources (BSR E1.70/E1.81 drafts awaiting publication; NFPA 101 code text).
-- 2026-12-11: the question bank was checked against the owner's copies of 20 ANSI E1 standards and the ETCP Candidate Handbook. Verified questions carry a "Source:" section reference in their explanation; corrections and citations live in `data/mcq-fixes.json`.
-- The footer shows the library check date and the next scheduled review.
+## Change it
 
-## Install as an app (PWA)
+| File | What it is |
+|---|---|
+| `index.html`, `app.js`, `styles.css`, `tokens.css` | The app itself |
+| `data.js`, `data/standards.json` | Generated study data. Don't hand-edit (see below). |
+| `signoff.js` | The independent rigger sign-off shown on *Reference → Rigger sign-off* |
+| `reviewer-checklist.html`, `completion-summary.html` | Printable reviewer checklist and candidate practice summary |
+| `sw.js`, `manifest.webmanifest`, icons | Offline install (PWA) |
+| `data/mcq-fixes.json` | Question corrections and citations, applied on top of the bank |
+| `scripts/` | Build, checks and the one-shot data-update scripts (the audit trail) |
 
-Service workers do not run from `file://`. The PWA pieces are already in place (`manifest.webmanifest`, `sw.js` precaching the app shell, `theme-color`, and SVG icons; registration auto-guards so `file://` browsing stays clean). To install on a phone or tablet:
+**Check your changes:** run `npm test` (the smoke test). It checks data integrity and how the app is wired together, and it works on a fresh clone.
 
-1. Publish this folder to any static HTTPS host - zero build needed. Options:
-   - **GitHub Pages**: create a repository, copy the folder contents, enable Pages.
-   - **Netlify / Cloudflare Pages**: drag-and-drop the folder.
-   - **Local server**: `npm start` (python http.server on port 8000), installable on your LAN while running.
-2. Open the site once in a browser; the service worker caches the shell (index/app/data/styles + the data payload), so every view and all 621 questions work offline afterward.
-3. Use the browser's "Install app" (Chrome/Edge/Safari share sheet) to add it to the home screen.
-4. Data note: offline install still uses per-browser localStorage - export your backup before moving devices.
+**Publish a change:** push to `main`. GitHub Pages updates within a couple of minutes. Each time you change a file the app loads, also increase the `CACHE` version at the top of `sw.js`, so installed copies download the new files.
 
-## Content rules
+**Record the rigger's review:** fill in the fields in `signoff.js` and push.
 
-1. Copyright-restricted standards (ANSI): paraphrase only, cite the instrument and paragraph.
-2. US federal regulation (OSHA): public domain; short verbatim quotes with paragraph numbers are allowed.
-3. Every numeric claim in scored content must trace to a verified source extract or anchor-claim check; anything unverified stays flagged (`needs_reverification: true`) and out of scored content.
+### Rebuilding the study data
+
+`data.js` is generated by `node scripts/build-data.mjs` from the author's upstream data folder, `../etcp-arena-app-data/`. That folder is **private** and not in this repository, because it sits next to licensed source material. So:
+
+- **Small fixes** to questions go in `data/mcq-fixes.json`. Run `npm run apply-fixes` to apply them to the built `data.js` without a full rebuild.
+- **A full rebuild** needs the upstream folder, so only the author can do it. Any wording change made directly in `data.js` must also be made upstream, or the next rebuild will undo it.
+
+## Sources and content rules
+
+1. Copyright-restricted standards (ANSI E1.x and ES1.7) are **paraphrased only**, with the standard and clause cited. The licensed texts and the ETCP Candidate Handbook are the author's private copies. They are used to check content and are **not** included in this repository.
+2. US federal regulations (OSHA, via eCFR) are public domain. Short verbatim quotes with paragraph numbers are allowed.
+3. Every number in a scored question must trace to a checked source. Anything not yet checked is flagged in the app and kept out of scored content.
+4. Every data update ran a script that checked its key claims against the source before writing. Those scripts are kept in `scripts/` as the record.
+5. The question bank was checked against 20 ANSI E1 standards and the ETCP Candidate Handbook in December 2026. The *Library* shows each standard's edition and check status. See `REVIEW.md` for the independent review.
