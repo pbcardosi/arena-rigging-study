@@ -8229,15 +8229,15 @@
       "id": "mcx-1039",
       "domain": "M-A",
       "topic": "Fall protection",
-      "question": "What is the E1.39 anchorage requirement for PFAS on portable structures?",
+      "question": "An anchorage on a portable structure is good for 3,600 lb. No qualified person has certified it. Can one rigger tie off to it?",
       "options": [
-        "Minimum anchorage ultimate strength of 22.2 kN (5,000 lb) per person",
-        "Minimum anchorage ultimate strength of 13.3 kN (3,000 lb) per person",
-        "Minimum anchorage strength of 4.4 kN (1,000 lb) per person",
-        "Minimum anchorage strength of 8.9 kN (2,000 lb) per person"
+        "No, it needs 5,000 lb",
+        "Yes, that is far more than a person weighs",
+        "Yes, anything over 1,800 lb is enough",
+        "No, it needs 10,000 lb"
       ],
       "answerIndex": 0,
-      "explanation": "E1.39 requires minimum anchorage ultimate strength of 22.2 kN (5,000 lb) per user unless certified by a qualified person. Source: ANSI E1.39-2021 §4.2."
+      "explanation": "Without a qualified person's certification, the anchorage must hold 5,000 lb for each person attached. Source: ANSI E1.39-2021 §4.2."
     },
     {
       "id": "mcx-1040",
@@ -8257,71 +8257,71 @@
       "id": "mcx-1041",
       "domain": "M-A",
       "topic": "Fall protection",
-      "question": "Per OSHA 1910.28, at what height is fall protection required for general industry?",
+      "question": "An open platform is 5 ft up. One crew is doing house maintenance, and another is building a show. By the OSHA trigger heights, who needs fall protection?",
       "options": [
-        "20 feet (6.1 m) above a lower level",
-        "4 feet (1.2 m) above a lower level",
-        "6 feet (1.8 m) above a lower level",
-        "10 feet (3.0 m) above a lower level"
+        "The show build crew",
+        "The house maintenance crew",
+        "Both crews",
+        "Neither crew"
       ],
       "answerIndex": 1,
-      "explanation": "OSHA 1910.28(b)(1) requires fall protection for general industry at 4 feet or more above a lower level. Source: OSHA 29 CFR 1910.28(b)(1)."
+      "explanation": "Maintenance is general industry, which starts at 4 ft. Construction starts at 6 ft. Many venues use the stricter rule for everyone. Source: OSHA 29 CFR 1910.28(b)(1); 1926.501(b)(1)."
     },
     {
       "id": "mcx-1042",
       "domain": "M-A",
       "topic": "Fall protection",
-      "question": "Per OSHA 1926.501, at what height is fall protection required for construction?",
+      "question": "You are building a truss structure for a one-week show, working from an open platform 7 ft up. Is fall protection required?",
       "options": [
-        "6 feet (1.8 m) above a lower level",
-        "4 feet (1.2 m) above a lower level",
-        "10 feet (3.0 m) above a lower level",
-        "15 feet (4.6 m) above a lower level"
+        "Yes, building work starts at 6 ft",
+        "No, it starts at 10 ft",
+        "No, the show is only temporary",
+        "Only if the platform is wet"
       ],
       "answerIndex": 0,
-      "explanation": "OSHA 1926.501 requires fall protection for construction at 6 feet or more above a lower level. Source: OSHA 29 CFR 1926.501(b)(1)."
+      "explanation": "Building the structure is construction work, where the trigger is 6 ft. Source: OSHA 29 CFR 1926.501(b)(1)."
     },
     {
       "id": "mcx-1043",
       "domain": "M-A",
       "topic": "Fall protection",
-      "question": "Per E1.39, when must PFAS equipment be inspected?",
+      "question": "A rigger checks their own harness before every use. Nobody else has inspected it in two years. What is missing?",
       "options": [
-        "Only when visibly damaged, by the user",
-        "Before each use by a competent person other than the user, and by the manufacturer every 5 years",
-        "At purchase and every five years by the maker",
-        "Before each use by the user and by a competent person other than the user at least annually"
+        "Nothing, since the user checks it every time",
+        "A new harness every two years",
+        "A drop test before each show",
+        "A yearly inspection by another competent person"
       ],
       "answerIndex": 3,
-      "explanation": "E1.39 Section 8: PFAS inspected by user before each use and by a competent person (other than user) at least annually. Source: ANSI E1.39-2021 §8.5, §8.6."
+      "explanation": "The user checks it before each use, and a competent person other than the user inspects it at least once a year. Source: ANSI E1.39-2021 §8.5, §8.6."
     },
     {
       "id": "mcx-1044",
       "domain": "M-A",
       "topic": "Fall protection",
-      "question": "Per E1.39, what happens to PFAS after arresting a fall?",
+      "question": "A lanyard stops a rigger's fall. Afterward it looks fine. What do you do with it?",
       "options": [
-        "Discarded right away with no inspection",
-        "Returned to service if the user's visual check finds no damage, then noted at the next annual inspection",
-        "Immediately removed from service and inspected by a competent person before any further use",
-        "Reused if a quick visual check looks okay"
+        "Finish the shift, then inspect it",
+        "Keep using it if the stitching looks good",
+        "Take it out of service right away",
+        "Save it for a lighter worker"
       ],
       "answerIndex": 2,
-      "explanation": "E1.39 Section 6.1.3: PFAS components subjected to an arresting force shall be removed from service immediately and inspected. Source: ANSI E1.39-2021 §6.1.3."
+      "explanation": "Gear that has stopped a fall comes out of service immediately and is not used again unless a competent person inspects and clears it. Source: ANSI E1.39-2021 §6.1.3."
     },
     {
       "id": "mcx-1045",
       "domain": "M-A",
       "topic": "Fall protection",
-      "question": "When PFAS anchorage is used on a portable structure suspended by hoists, what does E1.39 require?",
+      "question": "A truss hangs from chain hoists rated 1,000 lb each and barely loaded. Can you use it to anchor fall protection?",
       "options": [
-        "Any rated hoist is acceptable if it has two independent brakes",
-        "Each hoist rated capacity >= 8.90 kN (2,000 lb), loaded <= 50% of rated capacity for PFAS anchorage",
-        "Each hoist rated >= 1.33 kN (300 lb); any load up to rated capacity",
-        "Each hoist rated capacity >= 4.45 kN (1,000 lb), loaded <= 75% of rated capacity for PFAS anchorage"
+        "Yes, since the hoists are barely loaded",
+        "No, each hoist must be rated at least 2,000 lb",
+        "Yes, if only one person ties off",
+        "No, a truss on hoists can never be used"
       ],
       "answerIndex": 1,
-      "explanation": "E1.39 Section 6.1.2: hoists used as PFAS anchorages rated >= 8.90 kN and loaded to no more than 50% rated capacity. Source: ANSI E1.39-2021 §6.1.2, §6.1.2.1."
+      "explanation": "Hoists in a fall arrest anchorage must be rated at least 2,000 lb and loaded to no more than half their rating. Source: ANSI E1.39-2021 §6.1.2, §6.1.2.1."
     },
     {
       "id": "mcx-1046",
@@ -8355,43 +8355,43 @@
       "id": "mcx-1048",
       "domain": "M-A",
       "topic": "Personnel access",
-      "question": "Per E1.1, what must a wire rope ladder identification tag state?",
+      "question": "A 250 lb rigger wants to climb a wire rope ladder with 75 lb of gear. What do you say?",
       "options": [
-        "Manufacturer name and serial number only",
-        "Two climbers maximum, 250 lbs each, plus manufacturer and date",
-        "One person only, 310 lbs (140 kg) max, plus manufacturer and date",
-        "Maximum climb height and the date of the last load test"
+        "Yes, the ladder holds one person of any weight",
+        "Yes, if someone holds the bottom",
+        "No, haul the gear up separately",
+        "Yes, if the climb is under 20 ft"
       ],
       "answerIndex": 2,
-      "explanation": "ANSI E1.1: ID tag with manufacturer name, date, serial, and 'one person only - 310 lbs (140 kg) max'. Source: ANSI E1.1-2024 §6.1.5."
+      "explanation": "250 + 75 = 325 lb, over the 310 lb limit on the ladder's tag. Source: ANSI E1.1-2024 §6.1.5."
     },
     {
       "id": "mcx-1049",
       "domain": "M-A",
       "topic": "Personnel access",
-      "question": "Per E1.1, what is the maximum climb for a wire rope ladder?",
+      "question": "The grid is a 60 ft climb by wire rope ladder. What do you do?",
       "options": [
-        "No limit with a rest platform",
-        "50 feet (15.2 m)",
-        "100 feet (30.5 m)",
-        "25 feet (7.6 m)"
+        "Climb it, resting halfway",
+        "Use another way up, since 50 ft is the limit",
+        "Join two ladders together",
+        "Climb it with a second person below"
       ],
       "answerIndex": 1,
-      "explanation": "ANSI E1.1: maximum single climb of 50 feet (15.2 m). Longer access requires other means. Source: ANSI E1.1-2024 §7."
+      "explanation": "The longest single climb allowed on a wire rope ladder is 50 ft. Source: ANSI E1.1-2024 §7."
     },
     {
       "id": "mcx-1050",
       "domain": "M-A",
       "topic": "PPE",
-      "question": "Per OSHA 1910.132, what must the employer do before selecting PPE?",
+      "question": "You are the employer sending a crew to a new venue. What comes before choosing their PPE?",
       "options": [
-        "Buy the PPE that the crew has used before",
-        "Ask each employee what PPE they prefer",
-        "Buy standard PPE for every worker, then adjust it after the first incident",
-        "Perform a hazard assessment of the workplace to identify hazards requiring PPE"
+        "Ordering one kit for everyone",
+        "Asking what the last crew wore",
+        "Having each worker pick their own",
+        "Checking the job for hazards"
       ],
       "answerIndex": 3,
-      "explanation": "OSHA 1910.132(d): employer performs a workplace hazard assessment to determine if PPE is required. Source: OSHA 29 CFR 1910.132(d)."
+      "explanation": "The hazards decide the gear, so the employer assesses the workplace first. Source: OSHA 29 CFR 1910.132(d)."
     },
     {
       "id": "mcx-1051",
@@ -9265,15 +9265,15 @@
       "id": "mcx-3016",
       "domain": "M-A",
       "topic": "Personnel access",
-      "question": "Per E1.1, how many people may be on a wire rope ladder at one time?",
+      "question": "A rigger is halfway up a wire rope ladder. When can the next one start?",
       "options": [
-        "Two",
-        "Three",
-        "As many as fit",
-        "One"
+        "When the first passes 20 ft",
+        "Right away, if both wear harnesses",
+        "When the first is one rung from the top",
+        "When the first is off the ladder"
       ],
       "answerIndex": 3,
-      "explanation": "E1.1 Section 8 limits wire rope ladders to a single climber at a time. Source: ANSI E1.1-2024 §8."
+      "explanation": "Only one person may be on a wire rope ladder at a time. Source: ANSI E1.1-2024 §8."
     },
     {
       "id": "mcx-3017",
@@ -9293,29 +9293,29 @@
       "id": "mcx-3018",
       "domain": "M-A",
       "topic": "Personnel access",
-      "question": "Per E1.1, who trains people to use wire rope ladders?",
+      "question": "A new crew member has never climbed a wire rope ladder. What has to happen first?",
       "options": [
-        "No training is required",
-        "A competent person",
-        "A stagehand who has climbed one",
-        "The show promoter"
+        "They watch someone else do it",
+        "A competent person trains them",
+        "They practice on an extension ladder",
+        "They sign the call sheet"
       ],
       "answerIndex": 1,
-      "explanation": "E1.1 Section 9 requires users to be trained by a competent person. Source: ANSI E1.1-2024 §9."
+      "explanation": "Wire rope ladders move and twist, so users are trained by a competent person first. Source: ANSI E1.1-2024 §9."
     },
     {
       "id": "mcx-3019",
       "domain": "M-A",
       "topic": "Personnel access",
-      "question": "Per E1.1, which condition requires a wire rope ladder to be removed from service?",
+      "question": "While hanging a wire rope ladder you find a cracked rung. The rest looks good. What do you do?",
       "options": [
-        "Broken wires, kinking, swage slippage, cracked rungs, or a missing ID tag",
-        "Dirt on the rungs that wipes off",
-        "Paint wear on the rungs from normal climbing",
-        "Surface dust, light corrosion on the rails, or paint wear on the rungs from climbing"
+        "Take the ladder out of service",
+        "Skip that rung when climbing",
+        "Tape the rung and use the ladder",
+        "Use it for lightweight climbers only"
       ],
       "answerIndex": 0,
-      "explanation": "E1.1 Section 10 requires inspection prior to each installation, with removal for broken wires, kinking, swage slippage, cracked rungs, or missing ID tags. Source: ANSI E1.1-2024 §10."
+      "explanation": "Cracked rungs, broken wires, kinks, slipped fittings or a missing tag all take the ladder out of service. Source: ANSI E1.1-2024 §10."
     },
     {
       "id": "mcx-3020",
@@ -9531,43 +9531,43 @@
       "id": "mcx-4303",
       "domain": "M-A",
       "topic": "Fall protection",
-      "question": "Per OSHA 1926.502(d)(16), the maximum arresting force for a body-harness PFAS is:",
+      "question": "A fall arrest system would put 2,000 lb on a worker in a full-body harness. Is that acceptable?",
       "options": [
-        "5,000 pounds (22.2 kN)",
-        "900 pounds (4 kN)",
-        "310 pounds (140 kg)",
-        "1,800 pounds (8 kN)"
+        "Yes, the limit is 5,000 lb",
+        "Yes, for a single fall",
+        "No, the limit is 310 lb",
+        "No, the limit is 1,800 lb"
       ],
       "answerIndex": 3,
-      "explanation": "1926.502(d)(16)(ii) (and 1910.140(c)): limit maximum arresting force to 1,800 pounds (8 kN) with a body harness. 5,000 lb is the anchorage rating; 900 lb (4 kN) is the stricter ANSI E1.39 limit for portable entertainment structures - a classic contrast. Source: OSHA 29 CFR 1926.502(d)(16)(ii); 1910.140."
+      "explanation": "The most force a system may put on a worker in a body harness is 1,800 lb. The 5,000 lb figure is for anchorages and connectors. Source: OSHA 29 CFR 1926.502(d)(16)(ii)."
     },
     {
       "id": "mcx-4304",
       "domain": "M-A",
       "topic": "Fall protection",
-      "question": "OSHA requires anchorage, D-ring, and snaphook components to have a minimum breaking strength of:",
+      "question": "A snaphook in your fall arrest kit is marked 3,000 lb. Can you use it?",
       "options": [
-        "10,000 pounds (44.5 kN) total for any number of employees",
-        "1,800 pounds (8 kN) per employee attached",
-        "5,000 pounds (22.2 kN) per employee attached",
-        "2,000 pounds (8.9 kN) per component"
+        "Yes, the most force allowed on a person is 1,800 lb",
+        "Yes, if you weigh under 300 lb",
+        "No, it must be rated 5,000 lb",
+        "Yes, if you double up the lanyard"
       ],
       "answerIndex": 2,
-      "explanation": "1910.140(c)(15) and 1926.502(d)(16)(i): D-rings, snaphooks, and anchorage points are rated for 5,000 pounds (22.2 kN) per employee attached; engineered anchorages by a qualified person require a safety factor of at least two. Source: OSHA 29 CFR 1926.502(d)(15); 1910.140."
+      "explanation": "Snaphooks and D-rings must have a minimum breaking strength of 5,000 lb. Source: OSHA 29 CFR 1926.502(d); 1910.140(c)."
     },
     {
       "id": "mcx-4305",
       "domain": "M-A",
       "topic": "Fall protection",
-      "question": "Per OSHA 1926.502(d)(16)(iii), a personal fall arrest system must be rigged such that an employee:",
+      "question": "You tie a 6 ft lanyard to an anchor at your feet. The D-ring on your back is 5 ft above it. How far could you free fall, and is that allowed?",
       "options": [
-        "Cannot free fall more than 12 feet (3.7 m) with lanyard stretch",
-        "Cannot free fall more than 6 feet (1.8 m) or contact any lower level",
-        "Cannot free fall more than 10 feet (3 m) if the lanyard has an absorber",
-        "Never leaves the platform, as a restraint system would do"
+        "6 ft, allowed",
+        "11 ft, not allowed",
+        "5 ft, allowed",
+        "1 ft, allowed"
       ],
       "answerIndex": 1,
-      "explanation": "1926.502(d)(16)(iii): free fall more than 6 feet (1.8 m) or contact with a lower level is prohibited. Source: OSHA 29 CFR 1926.502(d)(16)(iii)."
+      "explanation": "You fall 5 ft to anchor level, then 6 ft more before the lanyard goes tight: 11 ft. The limit is 6 ft, so tie off higher or use a shorter connection. Source: OSHA 29 CFR 1926.502(d)(16)(iii)."
     },
     {
       "id": "mcx-4306",
@@ -10035,15 +10035,15 @@
       "id": "mcx-4802",
       "domain": "M-A",
       "topic": "Personnel access",
-      "question": "Per ANSI E1.1, what fall protection equipment must an installed wire rope ladder include?",
+      "question": "A wire rope ladder is hung and inspected. What else must be in place before anyone climbs?",
       "options": [
-        "A fixed guardrail at the top landing of the ladder",
-        "A second climber at the base to spot the climber",
-        "A fixed guardrail at the top landing and a spotter at the base",
-        "A retractable lifeline per ANSI/ASSE Z359 adjacent to the ladder"
+        "A second ladder beside it",
+        "A safety net below it",
+        "A spotter holding each side rail",
+        "A retractable lifeline next to it"
       ],
       "answerIndex": 3,
-      "explanation": "E1.1 requires a retractable lifeline per ANSI/ASSE Z359 adjacent to the ladder, so a fall below triggers arrest without needing a separate system rigged to the ladder. Source: ANSI E1.1-2024 §7."
+      "explanation": "The climber connects to a retractable lifeline hung next to the ladder, so a slip is caught right away. Source: ANSI E1.1-2024 §7."
     },
     {
       "id": "mcx-4904",
@@ -10497,29 +10497,29 @@
       "id": "mcx-4986",
       "domain": "M-A",
       "topic": "PFAS rescue",
-      "question": "Under E1.39-2021, when PFAS is provided on a portable structure, what must the employer supply?",
+      "question": "Riggers will work in harnesses on a flown truss. The anchors, lanyards and harnesses all check out. What else must be ready first?",
       "options": [
-        "Rescue equipment on site, with procedures decided at the time of a fall",
-        "A call to local emergency services as the only rescue method",
-        "A written rescue plan covering erection, dismantling, retrieval, and summoning rescue",
-        "A verbal rescue policy, given at the daily safety meeting, plus a call to emergency services"
+        "A second harness for each rigger",
+        "A crash mat under the truss",
+        "A written rescue plan",
+        "A doctor on site"
       ],
       "answerIndex": 2,
-      "explanation": "The employer provides a written rescue plan that includes provisions for rescue during erection or dismantling, access to and retrieval of the fallen user, rescue methods, designated personnel, equipment locations, and effective means to summon rescue. Source: ANSI E1.39-2021 §4.4."
+      "explanation": "A rigger hanging in a harness must be reached quickly, so the rescue plan comes before the work. Source: ANSI E1.39-2021 §4.4."
     },
     {
       "id": "mcx-4987",
       "domain": "M-A",
       "topic": "PFAS lifelines",
-      "question": "How many users are permitted per HLL span on a portable structure under E1.39-2021?",
+      "question": "Two riggers want to clip to the same span of a horizontal lifeline on a truss. The system is not certified for more than one user. What do you tell them?",
       "options": [
-        "As many users as there are anchorage points on the line",
-        "One, unless the PFAS is certified by a qualified person for multiple users",
-        "No limit, as long as each user has an energy absorber",
-        "Two, unless the PFAS is certified by a qualified person for more users"
+        "Both may clip in if they stay apart",
+        "One at a time on that span",
+        "Both may clip in if they use shock absorbers",
+        "Both may clip in if they weigh under 310 lb together"
       ],
       "answerIndex": 1,
-      "explanation": "On portable structures the number of users per horizontal lifeline span is limited to one unless the PFAS is certified by a qualified person for multiple users. Source: ANSI E1.39-2021 §4.3."
+      "explanation": "On portable structures it is one user per span, unless a qualified person has certified the system for more. Source: ANSI E1.39-2021 §4.3."
     },
     {
       "id": "mcx-4988",
@@ -10539,29 +10539,29 @@
       "id": "mcx-4989",
       "domain": "M-A",
       "topic": "PFAS equipment",
-      "question": "What does E1.39-2021 say about personally owned harnesses, lanyards, and connectors?",
+      "question": "A rigger shows up with their own harness. When may they use it?",
       "options": [
-        "Banned outright on portable structures; only employer-issued gear that the controlling employer has tagged may be used",
-        "Banned outright on all portable structures under the standard",
-        "Allowed only if the gear has new tags from the last 12 months",
-        "Permitted if approved by an employer-designated competent person; the controlling employer may refuse their use"
+        "Right away, since it is their own gear",
+        "Never, personal gear is not allowed",
+        "After signing a waiver",
+        "After the employer's competent person approves it"
       ],
       "answerIndex": 3,
-      "explanation": "Personally owned equipment is permitted when approved by an employer-designated competent person — compatibility with the attached PFAS is evaluated, and the controlling employer retains the right to refuse it. Source: ANSI E1.39-2021 §6.8.1."
+      "explanation": "A competent person checks that it works with the system in use. The employer may still refuse it. Source: ANSI E1.39-2021 §6.8.1."
     },
     {
       "id": "mcx-4990",
       "domain": "M-A",
       "topic": "PFAS equipment",
-      "question": "Which lines may be used as vertical lifelines with a fall-arrest device, per E1.39-2021?",
+      "question": "Your rope grab's approved line is missing, but you have another rope of the same diameter. What do you do?",
       "options": [
-        "Any rated static line with a 5,000 lb rating",
-        "Only the specific lines approved by the fall-arrester manufacturer",
-        "Any rope of the diameter marked on the device",
-        "Any rated static kernmantle line"
+        "Use it, since the diameter matches",
+        "Wait for a line the maker approves",
+        "Use it with a knot below the grab",
+        "Use it for one climb only"
       ],
       "answerIndex": 1,
-      "explanation": "Only lines approved by the fall-arrester manufacturer may serve as vertical lifelines; a competent person ensures an approved line is used with the device prior to use. Source: ANSI E1.39-2021 §6.9.1, §6.9.2."
+      "explanation": "A rope grab may slip or cut a rope it was not made for. Use only lines its manufacturer approves. Source: ANSI E1.39-2021 §6.9.1, §6.9.2."
     },
     {
       "id": "mcx-4996",

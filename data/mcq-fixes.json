@@ -291,8 +291,15 @@
       "explanation": "Routine maintenance in a finished building falls under general industry rules: 4 ft. The 6 ft trigger is for construction work. Source: OSHA 29 CFR 1910.28(b)(1); 1926.501(b)(1)."
     },
     "mcx-1041": {
-      "question": "Per OSHA 1910.28, at what height is fall protection required for general industry?",
-      "explanation": "OSHA 1910.28(b)(1) requires fall protection for general industry at 4 feet or more above a lower level."
+      "question": "An open platform is 5 ft up. One crew is doing house maintenance, and another is building a show. By the OSHA trigger heights, who needs fall protection?",
+      "options": [
+        "The house maintenance crew",
+        "The show build crew",
+        "Both crews",
+        "Neither crew"
+      ],
+      "answerIndex": 0,
+      "explanation": "Maintenance is general industry, which starts at 4 ft. Construction starts at 6 ft. Many venues use the stricter rule for everyone. Source: OSHA 29 CFR 1910.28(b)(1); 1926.501(b)(1)."
     },
     "mcx-4306": {
       "explanation": "1910.184(f)(5)(i). The 6/3 counts belong to crane running ropes under 1926.1413(a)(2)(ii)(A), and 2-in-6-diameters belongs to rotation-resistant crane rope - don't mix them."
@@ -627,6 +634,215 @@
       ],
       "answerIndex": 0,
       "explanation": "Linked controllers take GO from a single station, and a single power removal device must kill every controller in the group. Source: ANSI E1.6-5-2022 §6.2."
+    },
+    "mcx-1042": {
+      "question": "You are building a truss structure for a one-week show, working from an open platform 7 ft up. Is fall protection required?",
+      "options": [
+        "Yes, building work starts at 6 ft",
+        "No, it starts at 10 ft",
+        "No, the show is only temporary",
+        "Only if the platform is wet"
+      ],
+      "answerIndex": 0,
+      "explanation": "Building the structure is construction work, where the trigger is 6 ft. Source: OSHA 29 CFR 1926.501(b)(1)."
+    },
+    "mcx-1043": {
+      "question": "A rigger checks their own harness before every use. Nobody else has inspected it in two years. What is missing?",
+      "options": [
+        "A yearly inspection by another competent person",
+        "Nothing, since the user checks it every time",
+        "A new harness every two years",
+        "A drop test before each show"
+      ],
+      "answerIndex": 0,
+      "explanation": "The user checks it before each use, and a competent person other than the user inspects it at least once a year. Source: ANSI E1.39-2021 §8.5, §8.6."
+    },
+    "mcx-1044": {
+      "question": "A lanyard stops a rigger's fall. Afterward it looks fine. What do you do with it?",
+      "options": [
+        "Take it out of service right away",
+        "Finish the shift, then inspect it",
+        "Keep using it if the stitching looks good",
+        "Save it for a lighter worker"
+      ],
+      "answerIndex": 0,
+      "explanation": "Gear that has stopped a fall comes out of service immediately and is not used again unless a competent person inspects and clears it. Source: ANSI E1.39-2021 §6.1.3."
+    },
+    "mcx-1045": {
+      "question": "A truss hangs from chain hoists rated 1,000 lb each and barely loaded. Can you use it to anchor fall protection?",
+      "options": [
+        "No, each hoist must be rated at least 2,000 lb",
+        "Yes, since the hoists are barely loaded",
+        "Yes, if only one person ties off",
+        "No, a truss on hoists can never be used"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hoists in a fall arrest anchorage must be rated at least 2,000 lb and loaded to no more than half their rating. Source: ANSI E1.39-2021 §6.1.2, §6.1.2.1."
+    },
+    "mcx-1039": {
+      "question": "An anchorage on a portable structure is good for 3,600 lb. No qualified person has certified it. Can one rigger tie off to it?",
+      "options": [
+        "No, it needs 5,000 lb",
+        "Yes, that is far more than a person weighs",
+        "Yes, anything over 1,800 lb is enough",
+        "No, it needs 10,000 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "Without a qualified person's certification, the anchorage must hold 5,000 lb for each person attached. Source: ANSI E1.39-2021 §4.2."
+    },
+    "mcx-4304": {
+      "question": "A snaphook in your fall arrest kit is marked 3,000 lb. Can you use it?",
+      "options": [
+        "No, it must be rated 5,000 lb",
+        "Yes, the most force allowed on a person is 1,800 lb",
+        "Yes, if you weigh under 300 lb",
+        "Yes, if you double up the lanyard"
+      ],
+      "answerIndex": 0,
+      "explanation": "Snaphooks and D-rings must have a minimum breaking strength of 5,000 lb. Source: OSHA 29 CFR 1926.502(d); 1910.140(c)."
+    },
+    "mcx-4303": {
+      "question": "A fall arrest system would put 2,000 lb on a worker in a full-body harness. Is that acceptable?",
+      "options": [
+        "No, the limit is 1,800 lb",
+        "Yes, the limit is 5,000 lb",
+        "Yes, for a single fall",
+        "No, the limit is 310 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "The most force a system may put on a worker in a body harness is 1,800 lb. The 5,000 lb figure is for anchorages and connectors. Source: OSHA 29 CFR 1926.502(d)(16)(ii)."
+    },
+    "mcx-4305": {
+      "question": "You tie a 6 ft lanyard to an anchor at your feet. The D-ring on your back is 5 ft above it. How far could you free fall, and is that allowed?",
+      "options": [
+        "11 ft, not allowed",
+        "6 ft, allowed",
+        "5 ft, allowed",
+        "1 ft, allowed"
+      ],
+      "answerIndex": 0,
+      "explanation": "You fall 5 ft to anchor level, then 6 ft more before the lanyard goes tight: 11 ft. The limit is 6 ft, so tie off higher or use a shorter connection. Source: OSHA 29 CFR 1926.502(d)(16)(iii)."
+    },
+    "mcx-4986": {
+      "question": "Riggers will work in harnesses on a flown truss. The anchors, lanyards and harnesses all check out. What else must be ready first?",
+      "options": [
+        "A written rescue plan",
+        "A second harness for each rigger",
+        "A crash mat under the truss",
+        "A doctor on site"
+      ],
+      "answerIndex": 0,
+      "explanation": "A rigger hanging in a harness must be reached quickly, so the rescue plan comes before the work. Source: ANSI E1.39-2021 §4.4."
+    },
+    "mcx-4987": {
+      "question": "Two riggers want to clip to the same span of a horizontal lifeline on a truss. The system is not certified for more than one user. What do you tell them?",
+      "options": [
+        "One at a time on that span",
+        "Both may clip in if they stay apart",
+        "Both may clip in if they use shock absorbers",
+        "Both may clip in if they weigh under 310 lb together"
+      ],
+      "answerIndex": 0,
+      "explanation": "On portable structures it is one user per span, unless a qualified person has certified the system for more. Source: ANSI E1.39-2021 §4.3."
+    },
+    "mcx-4989": {
+      "question": "A rigger shows up with their own harness. When may they use it?",
+      "options": [
+        "After the employer's competent person approves it",
+        "Right away, since it is their own gear",
+        "Never, personal gear is not allowed",
+        "After signing a waiver"
+      ],
+      "answerIndex": 0,
+      "explanation": "A competent person checks that it works with the system in use. The employer may still refuse it. Source: ANSI E1.39-2021 §6.8.1."
+    },
+    "mcx-4990": {
+      "question": "Your rope grab's approved line is missing, but you have another rope of the same diameter. What do you do?",
+      "options": [
+        "Wait for a line the maker approves",
+        "Use it, since the diameter matches",
+        "Use it with a knot below the grab",
+        "Use it for one climb only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A rope grab may slip or cut a rope it was not made for. Use only lines its manufacturer approves. Source: ANSI E1.39-2021 §6.9.1, §6.9.2."
+    },
+    "mcx-1048": {
+      "question": "A 250 lb rigger wants to climb a wire rope ladder with 75 lb of gear. What do you say?",
+      "options": [
+        "No, haul the gear up separately",
+        "Yes, the ladder holds one person of any weight",
+        "Yes, if someone holds the bottom",
+        "Yes, if the climb is under 20 ft"
+      ],
+      "answerIndex": 0,
+      "explanation": "250 + 75 = 325 lb, over the 310 lb limit on the ladder's tag. Source: ANSI E1.1-2024 §6.1.5."
+    },
+    "mcx-1049": {
+      "question": "The grid is a 60 ft climb by wire rope ladder. What do you do?",
+      "options": [
+        "Use another way up, since 50 ft is the limit",
+        "Climb it, resting halfway",
+        "Join two ladders together",
+        "Climb it with a second person below"
+      ],
+      "answerIndex": 0,
+      "explanation": "The longest single climb allowed on a wire rope ladder is 50 ft. Source: ANSI E1.1-2024 §7."
+    },
+    "mcx-3016": {
+      "question": "A rigger is halfway up a wire rope ladder. When can the next one start?",
+      "options": [
+        "When the first is off the ladder",
+        "When the first passes 20 ft",
+        "Right away, if both wear harnesses",
+        "When the first is one rung from the top"
+      ],
+      "answerIndex": 0,
+      "explanation": "Only one person may be on a wire rope ladder at a time. Source: ANSI E1.1-2024 §8."
+    },
+    "mcx-3018": {
+      "question": "A new crew member has never climbed a wire rope ladder. What has to happen first?",
+      "options": [
+        "A competent person trains them",
+        "They watch someone else do it",
+        "They practice on an extension ladder",
+        "They sign the call sheet"
+      ],
+      "answerIndex": 0,
+      "explanation": "Wire rope ladders move and twist, so users are trained by a competent person first. Source: ANSI E1.1-2024 §9."
+    },
+    "mcx-3019": {
+      "question": "While hanging a wire rope ladder you find a cracked rung. The rest looks good. What do you do?",
+      "options": [
+        "Take the ladder out of service",
+        "Skip that rung when climbing",
+        "Tape the rung and use the ladder",
+        "Use it for lightweight climbers only"
+      ],
+      "answerIndex": 0,
+      "explanation": "Cracked rungs, broken wires, kinks, slipped fittings or a missing tag all take the ladder out of service. Source: ANSI E1.1-2024 §10."
+    },
+    "mcx-4802": {
+      "question": "A wire rope ladder is hung and inspected. What else must be in place before anyone climbs?",
+      "options": [
+        "A retractable lifeline next to it",
+        "A second ladder beside it",
+        "A safety net below it",
+        "A spotter holding each side rail"
+      ],
+      "answerIndex": 0,
+      "explanation": "The climber connects to a retractable lifeline hung next to the ladder, so a slip is caught right away. Source: ANSI E1.1-2024 §7."
+    },
+    "mcx-1050": {
+      "question": "You are the employer sending a crew to a new venue. What comes before choosing their PPE?",
+      "options": [
+        "Checking the job for hazards",
+        "Ordering one kit for everyone",
+        "Asking what the last crew wore",
+        "Having each worker pick their own"
+      ],
+      "answerIndex": 0,
+      "explanation": "The hazards decide the gear, so the employer assesses the workplace first. Source: OSHA 29 CFR 1910.132(d)."
     }
   },
   "distractors": {
@@ -895,40 +1111,10 @@
       "To size the E-stop circuit breaker",
       "To reduce the crew needed for the lift"
     ],
-    "mcx-1039": [
-      "Minimum anchorage strength of 44.5 kN (10,000 lb) per person",
-      "Minimum anchorage strength of 4.4 kN (1,000 lb) per person",
-      "Minimum anchorage strength of 13.3 kN (3,000 lb) per person"
-    ],
     "mcx-1040": [
       "A harness and a rescue rope, without an anchorage",
       "A body belt, an anchorage, and a positioning lanyard",
       "A guardrail, a toe board, and a safety net"
-    ],
-    "mcx-1041": [
-      "6 feet (1.8 m) above a lower level",
-      "10 feet (3.0 m) above a lower level",
-      "20 feet (6.1 m) above a lower level"
-    ],
-    "mcx-1042": [
-      "4 feet (1.2 m) above a lower level",
-      "10 feet (3.0 m) above a lower level",
-      "15 feet (4.6 m) above a lower level"
-    ],
-    "mcx-1043": [
-      "Only when visibly damaged, by the user",
-      "Annually by the user; no pre-use check needed",
-      "At purchase and every five years by the maker"
-    ],
-    "mcx-1044": [
-      "Reused if a quick visual check looks okay",
-      "Discarded right away with no inspection",
-      "Returned to service after the next annual check"
-    ],
-    "mcx-1045": [
-      "Each hoist rated >= 1.33 kN (300 lb); any load up to rated capacity",
-      "Each hoist rated >= 4.45 kN (1,000 lb), loaded <= 75% of rated capacity",
-      "Any rated hoist is acceptable if it has two independent brakes"
     ],
     "mcx-1046": [
       "ANSI E1.21 Temporary Structures",
@@ -939,21 +1125,6 @@
       "A fixed-length lanyard with a built-in shock absorber",
       "A manual winch used to raise a worker after a fall",
       "A rope grab that slides freely on a vertical lifeline"
-    ],
-    "mcx-1048": [
-      "Two climbers maximum, 250 lbs each",
-      "Manufacturer name and serial number only",
-      "Maximum climb height and date of last load test"
-    ],
-    "mcx-1049": [
-      "100 feet (30.5 m)",
-      "25 feet (7.6 m)",
-      "No limit with a rest platform"
-    ],
-    "mcx-1050": [
-      "Buy the PPE that the crew has used before",
-      "Ask each employee what PPE they prefer",
-      "Wait for an incident report before choosing"
     ],
     "mcx-1051": [
       "Hard hat and gloves only; fall arrest is optional",
@@ -1145,11 +1316,6 @@
       "1,000 lb per rail, or 4,000 lb combined",
       "5,000 lb per rail, or 20,000 lb combined"
     ],
-    "mcx-3019": [
-      "Surface dust or light corrosion on the rails",
-      "Paint wear on the rungs from normal climbing",
-      "An ID tag that has faded but is still legible"
-    ],
     "mcx-3021": [
       "Cosmetic scratches or discoloration of the tubes",
       "Only broken welds; dents are acceptable if small",
@@ -1189,16 +1355,6 @@
       "4 feet (1.2 m) or more above a lower level",
       "15 feet (4.6 m) or more above a lower level",
       "Any height above the ground or floor"
-    ],
-    "mcx-4304": [
-      "2,000 pounds (8.9 kN) per component",
-      "10,000 pounds (44.5 kN) total for any number of employees",
-      "1,800 pounds (8 kN) per employee attached"
-    ],
-    "mcx-4305": [
-      "Cannot free fall more than 10 feet (3 m) if the lanyard has an absorber",
-      "Never leaves the platform, as a restraint system would do",
-      "Cannot free fall more than 12 feet (3.7 m) with lanyard stretch"
     ],
     "mcx-4306": [
       "Six randomly distributed broken wires in one rope lay, or three in one strand",
@@ -1295,11 +1451,6 @@
       "Pin diameter must be at least twice the nominal sling diameter",
       "Pin diameter must equal the nominal rope diameter exactly"
     ],
-    "mcx-4802": [
-      "A fixed guardrail at the top landing of the ladder",
-      "A second climber at the base to spot the climber",
-      "A safety net rigged beneath the full height of the ladder"
-    ],
     "mcx-4911": [
       "Malleable clips, if used for lighter loads",
       "Any clips, if they have a 5:1 design factor",
@@ -1390,30 +1541,10 @@
       "Monitored only if the AHJ requires it in the permit conditions",
       "Recorded after the event so the data is available for reporting"
     ],
-    "mcx-4986": [
-      "Rescue equipment on site, with procedures decided at the time of a fall",
-      "A verbal rescue policy given at the daily safety meeting",
-      "A call to local emergency services as the only rescue method"
-    ],
-    "mcx-4987": [
-      "No limit, as long as each user has an energy absorber",
-      "Two users per span as the default for portable structures",
-      "As many users as there are anchorage points on the line"
-    ],
     "mcx-4988": [
       "Only the manufacturer's brochure, kept in the office",
       "The written rescue plan alone, posted at the access point",
       "A load test certificate for the lifeline cable only"
-    ],
-    "mcx-4989": [
-      "Always permitted without review, since workers know their own gear",
-      "Banned outright on all portable structures under the standard",
-      "Allowed only if the gear has new tags from the last 12 months"
-    ],
-    "mcx-4990": [
-      "Any line with a 5,000 lb rating",
-      "Any rated static kernmantle line",
-      "Any rope of the diameter on the device"
     ],
     "mcx-4996": [
       "Every 5 years only, with no post-installation inspection",
@@ -5381,37 +5512,13 @@
       "To reduce the crew needed for the lift",
       "To meet fire code limits on the length of temporary cable runs"
     ],
-    "mcx-1039": [
-      "Minimum anchorage strength of 44.5 kN (10,000 lb) per person",
-      "Minimum anchorage ultimate strength of 13.3 kN (3,000 lb) per person"
-    ],
     "mcx-1040": [
       "A body belt, an anchorage, and a positioning lanyard",
       "A body belt, an anchorage, and a positioning lanyard designed to hold a worker in place"
     ],
-    "mcx-1043": [
-      "Annually by the user; no pre-use check needed",
-      "Before each use by a competent person other than the user, and by the manufacturer every 5 years"
-    ],
-    "mcx-1044": [
-      "Returned to service after the next annual check",
-      "Returned to service if the user's visual check finds no damage, then noted at the next annual inspection"
-    ],
-    "mcx-1045": [
-      "Each hoist rated >= 4.45 kN (1,000 lb), loaded <= 75% of rated capacity",
-      "Each hoist rated capacity >= 4.45 kN (1,000 lb), loaded <= 75% of rated capacity for PFAS anchorage"
-    ],
     "mcx-1047": [
       "A fixed-length lanyard with a built-in shock absorber",
       "A lanyard that extends and retracts with the worker and tears a stitched pack to slow a fall over 6 ft"
-    ],
-    "mcx-1048": [
-      "Maximum climb height and date of last load test",
-      "Two climbers maximum, 250 lbs each, plus manufacturer and date"
-    ],
-    "mcx-1050": [
-      "Wait for an incident report before choosing",
-      "Buy standard PPE for every worker, then adjust it after the first incident"
     ],
     "mcx-1051": [
       "Hard hat and gloves only; fall arrest is optional",
@@ -5529,10 +5636,6 @@
       "The venue rental agreement and house rules",
       "The audio engineer's system design and prediction notes"
     ],
-    "mcx-3019": [
-      "An ID tag that has faded but is still legible",
-      "Surface dust, light corrosion on the rails, or paint wear on the rungs from climbing"
-    ],
     "mcx-3021": [
       "Only missing ID tags; physical damage is a judgment call",
       "Cosmetic scratches, discoloration, or anodizing wear on the tubes; welds are checked only after an incident"
@@ -5597,10 +5700,6 @@
       "Pin diameter must be at least twice the nominal sling diameter",
       "Pin diameter at least equal to the natural eye length, and never smaller than twice the sling diameter"
     ],
-    "mcx-4802": [
-      "A safety net rigged beneath the full height of the ladder",
-      "A fixed guardrail at the top landing and a spotter at the base"
-    ],
     "mcx-4904": [
       "Torque, track diameter, drum diameter",
       "Torque, travel distance, drum diameter, line speed"
@@ -5657,25 +5756,9 @@
       "Checked once before doors open, then recorded at the end of the day",
       "Checked once before doors open, and continuously monitored only if the AHJ requires it"
     ],
-    "mcx-4986": [
-      "Rescue equipment on site, with procedures decided at the time of a fall",
-      "A verbal rescue policy, given at the daily safety meeting, plus a call to emergency services"
-    ],
-    "mcx-4987": [
-      "Two users per span as the default for portable structures",
-      "Two, unless the PFAS is certified by a qualified person for more users"
-    ],
     "mcx-4988": [
       "The written rescue plan alone, posted at the access point",
       "The manufacturer's brochure, the rescue plan, and a load test certificate for the line"
-    ],
-    "mcx-4989": [
-      "Always permitted without review, since workers know their own gear",
-      "Banned outright on portable structures; only employer-issued gear that the controlling employer has tagged may be used"
-    ],
-    "mcx-4990": [
-      "Any rope of the diameter on the device",
-      "Any rated static line with a 5,000 lb rating"
     ],
     "mcx-4996": [
       "Annually, with no requirement after installation or repair",
@@ -5889,14 +5972,8 @@
     "mcx-1023": "Source: ANSI E1.6-5-2022 §9.8.",
     "mcx-1027": "Source: ANSI E1.6-3-2019 §2.21.",
     "mcx-1028": "Source: ANSI E1.6-3-2019 §9.1.1.",
-    "mcx-1039": "Source: ANSI E1.39-2021 §4.2.",
     "mcx-1040": "Source: ANSI E1.39-2021 §2.17.",
-    "mcx-1043": "Source: ANSI E1.39-2021 §8.5, §8.6.",
-    "mcx-1044": "Source: ANSI E1.39-2021 §6.1.3.",
-    "mcx-1045": "Source: ANSI E1.39-2021 §6.1.2, §6.1.2.1.",
     "mcx-1046": "Source: ANSI E1.39-2021 §6.1.1.",
-    "mcx-1048": "Source: ANSI E1.1-2024 §6.1.5.",
-    "mcx-1049": "Source: ANSI E1.1-2024 §7.",
     "mcx-2000": "Source: ANSI E1.6-3-2019 §5.1, §5.2.",
     "mcx-2001": "Source: ANSI E1.6-3-2019 §3.4.8.",
     "mcx-2002": "Source: ANSI E1.6-3-2019 §3.4.4, §3.4.5.",
@@ -5944,17 +6021,13 @@
     "mcx-3013": "Source: ANSI E1.1-2024 §6.1.1.",
     "mcx-3014": "Source: ANSI E1.1-2024 §6.1.2.",
     "mcx-3015": "Source: ANSI E1.1-2024 §6.1.4.",
-    "mcx-3016": "Source: ANSI E1.1-2024 §8.",
     "mcx-3017": "Source: ANSI E1.1-2024 §7.",
-    "mcx-3018": "Source: ANSI E1.1-2024 §9.",
-    "mcx-3019": "Source: ANSI E1.1-2024 §10.",
     "mcx-3020": "Source: ANSI E1.2-2021 §6.3.",
     "mcx-3021": "Source: ANSI E1.2-2021 §6.3.1.",
     "mcx-3022": "Source: ANSI E1.2-2021 §6.4.",
     "mcx-3023": "Source: ANSI E1.15-2006 (R2021) §4.1.",
     "mcx-3024": "Source: ANSI E1.15-2006 (R2021) §6.5.5.",
     "mcx-3025": "Source: ANSI E1.21-2024 §3.5.3.4, §3.9.4.1.",
-    "mcx-4802": "Source: ANSI E1.1-2024 §7.",
     "mcx-4911": "Source: ANSI E1.4-2-2021 §4.3.1.5.2, §4.3.1.5.3.",
     "mcx-4912": "Source: ANSI E1.4-2-2021 §4.3.1.4.",
     "mcx-4913": "Source: ANSI E1.4-2-2021 §4.3.6.",
@@ -5977,11 +6050,7 @@
     "mcx-4983": "Source: ANSI E1.21-2024 §3.5.1.",
     "mcx-4984": "Source: ANSI E1.21-2024 §3.6.2.",
     "mcx-4985": "Source: ANSI E1.21-2024 §5.4.1.",
-    "mcx-4986": "Source: ANSI E1.39-2021 §4.4.",
-    "mcx-4987": "Source: ANSI E1.39-2021 §4.3.",
     "mcx-4988": "Source: ANSI E1.39-2021 §5.4.",
-    "mcx-4989": "Source: ANSI E1.39-2021 §6.8.1.",
-    "mcx-4990": "Source: ANSI E1.39-2021 §6.9.1, §6.9.2.",
     "mcx-4996": "Source: ANSI E1.47-2020 §7.2 Frequency of Inspections Chart.",
     "mcx-4997": "Source: ANSI E1.47-2020 §7.3.1, §8.2.",
     "mcx-4998": "Source: ANSI E1.47-2020 §7.3.2.2.2.",
@@ -6049,13 +6118,8 @@
     "mcx-4602": "Source: the app's Charts page, Quenched & Tempered Hook Ratings.",
     "mcx-4603": "Source: the app's Charts page, Quenched & Tempered Hook Ratings.",
     "mcx-4606": "Source: the app's Charts page, Quenched & Tempered Hook Ratings.",
-    "mcx-1041": "Source: OSHA 29 CFR 1910.28(b)(1).",
     "mcx-4301": "Source: OSHA 29 CFR 1910.28(b)(1)(i).",
-    "mcx-1042": "Source: OSHA 29 CFR 1926.501(b)(1).",
     "mcx-4302": "Source: OSHA 29 CFR 1926.501(b)(1).",
-    "mcx-4303": "Source: OSHA 29 CFR 1926.502(d)(16)(ii); 1910.140.",
-    "mcx-4304": "Source: OSHA 29 CFR 1926.502(d)(15); 1910.140.",
-    "mcx-4305": "Source: OSHA 29 CFR 1926.502(d)(16)(iii).",
     "mcx-4306": "Source: OSHA 29 CFR 1910.184(f)(5)(i).",
     "mcx-1004": "Source: OSHA 29 CFR 1910.184(f)(5)(i).",
     "mcx-4307": "Source: OSHA 29 CFR 1910.184(f)(5)(ii).",
@@ -6065,7 +6129,6 @@
     "mcx-4313": "Source: OSHA 29 CFR 1910.147(b).",
     "mcx-4314": "Source: OSHA 29 CFR 1910.147(c)(1).",
     "mcx-4315": "Source: OSHA 29 CFR 1910.132(d)(1).",
-    "mcx-1050": "Source: OSHA 29 CFR 1910.132(d).",
     "mcq-186": "Source: OSHA 29 CFR 1910.132.",
     "mcq-153": "Source: OSHA 29 CFR 1910.147.",
     "mcx-1022": "Source: OSHA 29 CFR 1910.147.",
@@ -6115,16 +6178,6 @@
       "mcx-1032",
       "A small reduction in hoist speed",
       "Only a nuisance trip of the controller's breaker"
-    ],
-    [
-      "mcx-1039",
-      "Minimum anchorage strength of 13.3 kN (3,000 lb) per person",
-      "Minimum anchorage strength of 8.9 kN (2,000 lb) per person"
-    ],
-    [
-      "mcx-1048",
-      "Two climbers maximum, 250 lbs each",
-      "Maximum climb height and the date of the last load test"
     ],
     [
       "mcx-1056",
@@ -6182,11 +6235,6 @@
       "The venue rental agreement and house rules"
     ],
     [
-      "mcx-3019",
-      "Surface dust or light corrosion on the rails",
-      "Dirt on the rungs that wipes off"
-    ],
-    [
       "mcx-4102",
       "Slings made with Grade 100 chain",
       "Slings used at normal indoor temperatures"
@@ -6225,16 +6273,6 @@
       "mcx-4984",
       "The lifting devices shall stay engaged during the event",
       "Guy wires shall be removed once the structure is erected"
-    ],
-    [
-      "mcx-4986",
-      "A verbal rescue policy given at the daily safety meeting",
-      "Rescue equipment on site, with procedures decided at the time of a fall"
-    ],
-    [
-      "mcx-4990",
-      "Any line with a 5,000 lb rating",
-      "Any rope of the diameter marked on the device"
     ],
     [
       "mcx-5013",
