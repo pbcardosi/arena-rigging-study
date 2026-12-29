@@ -6577,29 +6577,29 @@
       "id": "mcq-022",
       "domain": "P-B",
       "topic": "Design factor",
-      "question": "What is the minimum design factor for wire rope slings per ASME B30.9?",
+      "question": "A wire rope sling has a minimum breaking strength of 13,000 lb in a vertical hitch. At the usual sling design factor, what WLL should the tag show?",
       "options": [
-        "5:1",
-        "6:1",
-        "3:1",
-        "4:1"
+        "2,600 lb",
+        "3,250 lb",
+        "2,167 lb",
+        "4,333 lb"
       ],
       "answerIndex": 0,
-      "explanation": "ASME B30.9 specifies a minimum design factor of 5:1 for wire rope slings."
+      "explanation": "Wire rope slings use a 5:1 design factor: 13,000 ÷ 5 = 2,600 lb. Trap: 3,250 lb uses 4:1, which is the chain sling factor. Source: ASME B30.9."
     },
     {
       "id": "mcq-023",
       "domain": "P-B",
       "topic": "Design factor",
-      "question": "What is the minimum design factor for alloy chain slings per ASME B30.9?",
+      "question": "An alloy chain sling breaks at a minimum of 28,000 lb. What WLL does that give at the usual chain sling design factor?",
       "options": [
-        "5:1",
-        "3:1",
-        "6:1",
-        "4:1"
+        "5,600 lb",
+        "9,333 lb",
+        "4,667 lb",
+        "7,000 lb"
       ],
       "answerIndex": 3,
-      "explanation": "ASME B30.9 uses a 4:1 design factor for alloy steel chain slings. Wire rope and synthetic slings use 5:1. Source: ASME B30.9 Chapter 9-1 (design factor), as stated in Crosby's Grade 100 alloy chain catalog."
+      "explanation": "Alloy chain slings use 4:1: 28,000 ÷ 4 = 7,000 lb. Trap: 5,600 lb uses 5:1, the wire rope and synthetic factor. Source: ASME B30.9."
     },
     {
       "id": "mcq-024",
@@ -6633,15 +6633,15 @@
       "id": "mcq-026",
       "domain": "P-B",
       "topic": "Inspection frequency",
-      "question": "How often should chain hoists be inspected by a qualified person per ANSI E1.6-2?",
+      "question": "A touring chain hoist passes the crew's check before every show. Its last inspection by a qualified person was 14 months ago. What should happen?",
       "options": [
-        "Annually",
-        "Every 5 years",
-        "Monthly",
-        "Quarterly"
+        "Have a qualified person inspect it before it is used again",
+        "Keep using it, since it passes the check before every show",
+        "Keep using it until the 5-year inspection",
+        "Lower its rated load by half until the tour ends"
       ],
       "answerIndex": 0,
-      "explanation": "ASME E1.6-2 requires periodic inspection by a qualified person at least annually. Source: ANSI E1.6-2-2020 §4.2.3, Table 4.2.3."
+      "explanation": "The check before use does not replace the periodic inspection, which is due at least once a year. Source: ANSI E1.6-2-2020 §4.2.3, Table 4.2.3."
     },
     {
       "id": "mcq-027",
@@ -6675,29 +6675,29 @@
       "id": "mcq-029",
       "domain": "P-B",
       "topic": "Fall protection",
-      "question": "At what height does OSHA 1910.28 require fall protection for general industry?",
+      "question": "You are doing routine maintenance in a finished arena, on a platform 5 ft above the floor with an open edge. Is fall protection required?",
       "options": [
-        "6 feet",
-        "8 feet",
-        "10 feet",
-        "4 feet"
+        "No, it starts at 6 ft",
+        "No, it starts at 10 ft",
+        "Only if you are working alone",
+        "Yes, general industry work starts at 4 ft"
       ],
       "answerIndex": 3,
-      "explanation": "OSHA 1910.28(b)(1) requires fall protection at 4 feet (1.2 m) or more above a lower level in general industry. Construction uses 6 feet (1926.501(b)(1)). Source: OSHA 29 CFR 1910.28(b)(1); 1926.501(b)(1)."
+      "explanation": "Routine maintenance in a finished building falls under general industry rules: 4 ft. The 6 ft trigger is for construction work. Source: OSHA 29 CFR 1910.28(b)(1); 1926.501(b)(1)."
     },
     {
       "id": "mcq-031",
       "domain": "P-B",
       "topic": "Fall protection",
-      "question": "What is the maximum arrest force (MAF) limit per ANSI E1.39 for PFAS on portable structures?",
+      "question": "A fall arrest system limits the force on the worker to 1,800 lb. Can you use it as is on a portable truss structure?",
       "options": [
-        "4.0 kN (900 lb)",
-        "6.0 kN (1,350 lb)",
-        "8.0 kN (1,800 lb)",
-        "2.0 kN (450 lb)"
+        "No, the limit there is 900 lb",
+        "Yes, 1,800 lb is the limit everywhere",
+        "Yes, if the truss is ground supported",
+        "No, the limit there is 450 lb"
       ],
       "answerIndex": 0,
-      "explanation": "ANSI E1.39 limits MAF to 4.0 kN (900 lb) for PFAS on portable structures. Source: ANSI E1.39-2021 §4.1.5."
+      "explanation": "OSHA allows 1,800 lb with a body harness, but the limit on portable entertainment structures is lower, 900 lb (4.0 kN), to protect the structure too. Source: ANSI E1.39-2021 §4.1.5."
     },
     {
       "id": "mcq-032",
@@ -6731,15 +6731,15 @@
       "id": "mcq-034",
       "domain": "P-B",
       "topic": "Hook inspection",
-      "question": "A hook should be removed from service if the throat opening has increased by what percentage per ASME B30.10?",
+      "question": "A hook's throat opening was 2.00 in when new. It now measures 2.15 in. What do you do?",
       "options": [
-        "20%",
-        "5%",
-        "10%",
-        "15%"
+        "Keep using it, since the change is under 10%",
+        "Take it out of service",
+        "Keep using it, since the change is under 15%",
+        "Bend it back to 2.00 in and retest it"
       ],
       "answerIndex": 1,
-      "explanation": "ASME B30.10 specifies hook removal if throat opening increase exceeds 5%. OSHA uses 15%. Source: ASME B30.10 hook removal criteria (5%, not to exceed 1/4 in, or per manufacturer)."
+      "explanation": "0.15 ÷ 2.00 = 7.5%, which is over the 5% limit. An opened hook has been overloaded or damaged. Source: ASME B30.10 hook removal criteria."
     },
     {
       "id": "mcq-035",
@@ -6787,15 +6787,15 @@
       "id": "mcq-045",
       "domain": "P-B",
       "topic": "Fall protection",
-      "question": "What is the minimum anchorage strength per person for PFAS on portable structures per E1.39?",
+      "question": "Two riggers will tie off to the same anchorage on a portable structure. No qualified person has certified it for less. How strong must it be?",
       "options": [
-        "88.8 kN (20,000 lb)",
-        "22.2 kN (5,000 lb)",
-        "44.4 kN (10,000 lb)",
-        "11.1 kN (2,500 lb)"
+        "5,000 lb",
+        "10,000 lb",
+        "2,500 lb",
+        "20,000 lb"
       ],
       "answerIndex": 1,
-      "explanation": "ANSI E1.39 requires minimum anchorage strength of 22.2 kN (5,000 lb) per person unless certified by a qualified person. Source: ANSI E1.39-2021 §4.2."
+      "explanation": "The anchorage needs 5,000 lb for each person attached: 5,000 × 2 = 10,000 lb. Source: ANSI E1.39-2021 §4.2."
     },
     {
       "id": "mcq-060",
@@ -7403,29 +7403,29 @@
       "id": "mcq-159",
       "domain": "P-B",
       "topic": "Temporary structures",
-      "question": "What is the minimum design factor against overturning and sliding per E1.21?",
+      "question": "Design wind puts an 8,000 ft-lb overturning moment on an outdoor ground-supported structure. At minimum, how much must its weight and ballast resist?",
       "options": [
-        "3.0",
-        "1.5",
-        "2.5",
-        "1.0"
+        "8,000 ft-lb",
+        "12,000 ft-lb",
+        "10,000 ft-lb",
+        "24,000 ft-lb"
       ],
       "answerIndex": 1,
-      "explanation": "E1.21 specifies a minimum design factor of 1.5 against overturning and sliding. Source: ANSI E1.21-2024 §3.5.3.4."
+      "explanation": "The minimum design factor against overturning is 1.5: 8,000 × 1.5 = 12,000 ft-lb. Source: ANSI E1.21-2024 §3.5.3.4."
     },
     {
       "id": "mcq-160",
       "domain": "P-B",
       "topic": "Temporary structures",
-      "question": "What impact factor does E1.21 apply for active hoisting operations?",
+      "question": "A 4,000 lb roof section is being raised by hoists on an outdoor stage. What load should the lifting calculation use, at minimum?",
       "options": [
-        "2.0",
-        "1.5",
-        "1.0",
-        "1.25"
+        "4,000 lb",
+        "6,000 lb",
+        "8,000 lb",
+        "5,000 lb"
       ],
       "answerIndex": 3,
-      "explanation": "E1.21 specifies a minimum impact factor of 1.25 applied to loads during active hoisting operations. Source: ANSI E1.21-2024 §3.5.3.6."
+      "explanation": "Active hoisting adds a 1.25 impact factor: 4,000 × 1.25 = 5,000 lb. Source: ANSI E1.21-2024 §3.5.3.6."
     },
     {
       "id": "mcq-161",
@@ -7445,15 +7445,15 @@
       "id": "mcq-163",
       "domain": "P-B",
       "topic": "Fall protection",
-      "question": "What is the purpose of E1.39 regarding hoist anchorage?",
+      "question": "Workers' fall protection is anchored to a truss hanging from 2,000 lb chain hoists. How much load may each hoist carry while it is part of the anchorage?",
       "options": [
-        "Each hoist rated capacity >= 8.90 kN (2,000 lb), loaded <= 50% rated capacity for PFAS anchorage",
-        "Each hoist rated >= 4.45 kN (1,000 lb), loaded <= 75% of rated capacity",
-        "Each hoist rated capacity >= 22.2 kN (5,000 lb), loaded <= 100% of rated capacity for PFAS anchorage",
-        "Any rated hoist may be used if it has two brakes"
+        "1,000 lb",
+        "2,000 lb",
+        "1,500 lb",
+        "500 lb"
       ],
       "answerIndex": 0,
-      "explanation": "E1.39 requires each hoist used as PFAS anchorage to have rated capacity >= 8.90 kN (2,000 lb) and loaded to <= 50% rated capacity. Source: ANSI E1.39-2021 §6.1.2, §6.1.2.1."
+      "explanation": "A hoist in a fall arrest anchorage must be rated at least 2,000 lb and loaded to no more than 50% of its rating: 2,000 × 0.50 = 1,000 lb. Source: ANSI E1.39-2021 §6.1.2, §6.1.2.1."
     },
     {
       "id": "mcq-164",
@@ -8159,15 +8159,15 @@
       "id": "mcx-1031",
       "domain": "I-A",
       "topic": "Electrical verification",
-      "question": "Per E1.6-5, what must be verified before applying source power to portable hoist controls?",
+      "question": "Your hoists and controller are set up for 208 V. The house panel is 480 V, and the connector fits. What do you do?",
       "options": [
-        "Supply voltage matches the controller and hoist requirement",
-        "The control cable length is under 100 ft from the hoist",
-        "The crew size matches the number of hoists",
-        "The hoists have been bump-checked under load"
+        "Do not connect; get a supply that matches the equipment",
+        "Connect it, since the plug fits",
+        "Connect it, but run only half the hoists",
+        "Connect it and bump one hoist to test it"
       ],
       "answerIndex": 0,
-      "explanation": "E1.6-5 requires the installer to verify supply voltage matches requirements before applying power. Source: ANSI E1.6-5-2022 §9.2."
+      "explanation": "A connector that fits does not prove the voltage is right. Supply voltage must match the controller and hoists before power goes on. Source: ANSI E1.6-5-2022 §9.2."
     },
     {
       "id": "mcx-1032",
@@ -8187,29 +8187,29 @@
       "id": "mcx-1036",
       "domain": "I-A",
       "topic": "Electrical verification",
-      "question": "Per E1.6-5, what should be done when phase reversal is discovered on a three-phase hoist system?",
+      "question": "At the bump check you press UP and every hoist goes down. What do you fix?",
       "options": [
-        "Run the hoists in reverse and relabel the UP/DOWN buttons",
-        "Swap two wires in the control circuit (not the power circuit) before continuing",
-        "Replace the hoist motor before continuing",
-        "Correct the phase on the power circuit (not the control circuit) before continuing"
+        "Swap the UP and DOWN wires in the control cable",
+        "Relabel the UP and DOWN buttons",
+        "Turn each hoist around on its hook",
+        "Swap two phases on the power feed"
       ],
       "answerIndex": 3,
-      "explanation": "E1.6-5 requires motor direction corrected on the power circuit (swap supply phases), not the control circuit. Source: ANSI E1.6-5-2022 §9.8."
+      "explanation": "When every hoist runs backward, the supply phasing is reversed. Correct it on the power circuit, never on the control circuit. Source: ANSI E1.6-5-2022 §9.8."
     },
     {
       "id": "mcx-1037",
       "domain": "I-A",
       "topic": "Electrical verification",
-      "question": "What grounding/bonding requirement does E1.6-5 specify for portable hoist controls?",
+      "question": "You are setting up a controller and eight chain hoists. How should the system be grounded?",
       "options": [
-        "Bonding is optional except in wet locations",
-        "Only the controller is grounded; hoists and truss need no bonding",
-        "All equipment shall be bonded to a grounding lug at the power source",
-        "Each hoist shall be grounded to the steel or truss it hangs from"
+        "Ground each hoist to the steel it hangs from",
+        "Ground only the controller",
+        "Bond all the equipment back to ground at the power source",
+        "Skip it, since the hoists hang from metal truss"
       ],
       "answerIndex": 2,
-      "explanation": "E1.6-5 Section 9.7: all system equipment shall be bonded to ground at the power source. Lifting structures bonded per local AHJ. Source: ANSI E1.6-5-2022 §9.7."
+      "explanation": "All system equipment is bonded to ground at the power source. Lifting structures are bonded as the local authority requires. Source: ANSI E1.6-5-2022 §9.7."
     },
     {
       "id": "mcx-1038",
@@ -10189,29 +10189,29 @@
       "id": "mcx-4933",
       "domain": "I-A",
       "topic": "Powered hoist controls",
-      "question": "How does an enable device behave on a powered hoist per E1.6-1-2021?",
+      "question": "The operator lets go of the enable button while a powered hoist is moving. What should the hoist do?",
       "options": [
-        "Momentary contact — the hoist only moves while every applicable enable device is held actuated",
-        "Key switch — the hoist stays enabled for the whole shift once a supervisor turns the key",
-        "Key switch — the hoist stays armed for the whole shift once turned on",
-        "Timed enable — the hoist stays armed for a set period after a press"
+        "Stop",
+        "Finish the move, then stop",
+        "Keep moving until GO is pressed again",
+        "Slow to half speed"
       ],
       "answerIndex": 0,
-      "explanation": "The enable device contains a momentary contact; the hoist shall only move while every applicable enable device is actuated — a dead-man control so motion stops the instant it is released. Source: ANSI E1.6-1-2021 §7.3."
+      "explanation": "An enable is a hold-to-run control. The hoist may move only while every enable device is held. Source: ANSI E1.6-1-2021 §7.3."
     },
     {
       "id": "mcx-4934",
       "domain": "I-A",
       "topic": "Powered hoist limits",
-      "question": "In E1.6-1-2021's three-limit scheme, which limit senses over-travel when the normal limit fails?",
+      "question": "A powered hoist runs past its normal end-of-travel limit because that switch failed. What should stop it?",
       "options": [
-        "The normal (hard) limit",
-        "The software (soft) limit",
-        "The tension block",
+        "The soft limit",
+        "The overload sensor",
+        "The operator, by releasing GO",
         "The ultimate limit"
       ],
       "answerIndex": 3,
-      "explanation": "The ultimate limit is the backup: a switch that senses over-travel in the event of failure of the normal position limit. The normal (hard) limit stops at end of travel, and the software (soft) limit is a programmed stop position. Source: ANSI E1.6-1-2021 §3.13."
+      "explanation": "The ultimate limit is the backup switch that senses over-travel when the normal limit fails. A soft limit is only a programmed stop. Source: ANSI E1.6-1-2021 §3.13."
     },
     {
       "id": "mcx-4935",
@@ -10329,71 +10329,71 @@
       "id": "mcx-4954",
       "domain": "I-A",
       "topic": "Hoist controls",
-      "question": "Which connector rule does E1.6-4-2022 set for hoist control cables?",
+      "question": "On a rented hoist package, the control cables and the power cables use the same connector and can be swapped. What do you do?",
       "options": [
-        "Control connectors may adapt to any pinout with a certified adapter, and ground may carry COMMON",
-        "Control connectors shall not be interchangeable with the hoist power connector, with UP/COMMON/DOWN pins and ground reserved for GND/PE",
-        "Control and power may share one connector if the pins are labeled, with ground on any free pin",
-        "Control and power may share one connector if the pins are labeled, with UP/DOWN pins and ground used for COMMON where needed"
+        "Use it, but color code the cables",
+        "Do not use it; control and power connectors must not be interchangeable",
+        "Use it, if one person does all the patching",
+        "Use it, but plug in the power cables first"
       ],
       "answerIndex": 1,
-      "explanation": "Control connectors get their own rating and pinout (UP, COMMON, DOWN, with ground reserved for GND/PE) and must never be interchangeable with the hoist power connector — physically preventing mis-patching. Source: ANSI E1.6-4-2022 §10.4."
+      "explanation": "Plugging power into a control circuit can injure someone or move a hoist. The connectors must make that mistake impossible. Source: ANSI E1.6-4-2022 §10.4."
     },
     {
       "id": "mcx-4955",
       "domain": "I-A",
       "topic": "Hoist controls",
-      "question": "When a control system includes overload or slack-chain detection, what does E1.6-4-2022 also require?",
+      "question": "The control system stops a lift because one hoist is overloaded. How can the operator relieve it?",
       "options": [
-        "A method of bypass letting the operator correct the condition without adding hazard",
-        "An immediate lockout of all hoists on the system that only the manufacturer can reset",
-        "Automatic replacement of the chain by the manufacturer",
-        "A monthly fault report sent to the hoist manufacturer"
+        "Use the system's bypass to carefully correct the load",
+        "Unplug the load cell and carry on",
+        "Press GO repeatedly until it clears",
+        "Wait for the manufacturer to reset it"
       ],
       "answerIndex": 0,
-      "explanation": "Feedback inputs that fault on overload or slack chain must include a bypass method, so the hoist operator can correct the condition safely without compounding the risk. Source: ANSI E1.6-4-2022 §7.5.1."
+      "explanation": "A system that faults on overload or slack chain must have a bypass, so the operator can correct the problem without adding a hazard. Source: ANSI E1.6-4-2022 §7.5.1."
     },
     {
       "id": "mcx-4961",
       "domain": "I-A",
       "topic": "Hoist controls",
-      "question": "Per E1.6-5-2022, what must be checked about a controller's labeled HP and full load current rating?",
+      "question": "A controller is rated for 20 A in total. Eight hoists that draw 3.2 A each will run together. Is that OK?",
       "options": [
-        "The rating does not apply to low-voltage pickle control systems at all",
-        "Neither the controller nor any output channel may be exceeded by the total sum of connected hoists running simultaneously",
-        "The rating applies only to the heaviest single hoist connected to the controller",
-        "Only the largest single hoist must stay within the rating; channels and totals are not checked"
+        "Yes, each hoist is under 20 A",
+        "No, they draw 25.6 A",
+        "Yes, if they all go the same direction",
+        "No, a controller may run only four hoists"
       ],
       "answerIndex": 1,
-      "explanation": "Operators verify that the labeled HP and full load current rating of a controller — and of each output channel — is not exceeded by the total sum of all connected chain hoists intended to operate simultaneously. Source: ANSI E1.6-5-2022 §9.6."
+      "explanation": "8 × 3.2 = 25.6 A, which is over 20 A. Check the total of all hoists running together, and each output channel too. Source: ANSI E1.6-5-2022 §9.6."
     },
     {
       "id": "mcx-4962",
       "domain": "I-A",
       "topic": "Hoist controls",
-      "question": "How must the power supply for a portable hoist control system be sized, per E1.6-5-2022?",
+      "question": "Eight hoists each draw 4 A running and 20 A at startup, and they all start together. What demand must the supply handle?",
       "options": [
-        "For the highest current demand during operation, including the inrush demand on motor startup",
-        "For the total steady running current of all hoists, since motor inrush lasts under a second",
-        "For half the connected load, since hoists rarely run at full load",
-        "By the fuse rating of the outlets available at the venue"
+        "160 A",
+        "32 A",
+        "20 A",
+        "48 A"
       ],
       "answerIndex": 0,
-      "explanation": "The supply must support the highest current demand during operation — explicitly including the inrush demand when hoist motors start, not just steady-state running current. Source: ANSI E1.6-5-2022 §9.5."
+      "explanation": "The supply must cover the highest demand, including startup: 8 × 20 = 160 A. Trap: 32 A is only the running current. Source: ANSI E1.6-5-2022 §9.5."
     },
     {
       "id": "mcx-4963",
       "domain": "I-A",
       "topic": "Hoist controls",
-      "question": "When several hoist controllers are linked into one group, what does E1.6-5-2022 require?",
+      "question": "Two hoist controllers are linked for one big lift. How should it be run?",
       "options": [
-        "Each controller keeps its own GO/RUN and its own power removal device",
-        "GO/RUN from each controller's own station, and one power removal device per controller in the group",
-        "GO/RUN from one station; power removal stays per-hoist, never group-wide",
-        "GO/RUN from a single operating station, and one power removal device removing power from all controllers in the group"
+        "Two operators press GO together, each with their own stop",
+        "GO from one station, but each controller stops only its own hoists",
+        "Either operator may press GO, as long as they have radios",
+        "GO from one station, with one stop device that cuts power to both controllers"
       ],
       "answerIndex": 3,
-      "explanation": "Linked multichannel controllers source their GO/RUN command from a single operating station, and a single power removal device safely removes power from all controllers in the group. Source: ANSI E1.6-5-2022 §6.2."
+      "explanation": "Linked controllers take GO from a single station, and a single power removal device must kill every controller in the group. Source: ANSI E1.6-5-2022 §6.2."
     },
     {
       "id": "mcx-4964",

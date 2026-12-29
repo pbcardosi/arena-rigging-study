@@ -280,8 +280,15 @@
       "explanation": "Rigging drawings show the required hook height (trim height) for each suspension point."
     },
     "mcq-029": {
-      "question": "At what height does OSHA 1910.28 require fall protection for general industry?",
-      "explanation": "OSHA 1910.28(b)(1) requires fall protection at 4 feet (1.2 m) or more above a lower level in general industry. Construction uses 6 feet (1926.501(b)(1))."
+      "question": "You are doing routine maintenance in a finished arena, on a platform 5 ft above the floor with an open edge. Is fall protection required?",
+      "options": [
+        "Yes, general industry work starts at 4 ft",
+        "No, it starts at 6 ft",
+        "No, it starts at 10 ft",
+        "Only if you are working alone"
+      ],
+      "answerIndex": 0,
+      "explanation": "Routine maintenance in a finished building falls under general industry rules: 4 ft. The 6 ft trigger is for construction work. Source: OSHA 29 CFR 1910.28(b)(1); 1926.501(b)(1)."
     },
     "mcx-1041": {
       "question": "Per OSHA 1910.28, at what height is fall protection required for general industry?",
@@ -413,14 +420,213 @@
       "explanation": "Eyebolts without shoulders shall only be used for in-line loads. Off-axis (angled) loads need shoulder eyebolts or swivel lifting rings, de-rated per the manufacturer. Source: ANSI E1.4-2-2021 §4.2.3.1, §4.2.3.4."
     },
     "mcq-023": {
+      "question": "An alloy chain sling breaks at a minimum of 28,000 lb. What WLL does that give at the usual chain sling design factor?",
       "options": [
-        "4:1",
-        "3:1",
-        "6:1",
-        "5:1"
+        "7,000 lb",
+        "5,600 lb",
+        "9,333 lb",
+        "4,667 lb"
       ],
       "answerIndex": 0,
-      "explanation": "ASME B30.9 uses a 4:1 design factor for alloy steel chain slings. Wire rope and synthetic slings use 5:1. Source: ASME B30.9 Chapter 9-1 (design factor), as stated in Crosby's Grade 100 alloy chain catalog."
+      "explanation": "Alloy chain slings use 4:1: 28,000 ÷ 4 = 7,000 lb. Trap: 5,600 lb uses 5:1, the wire rope and synthetic factor. Source: ASME B30.9."
+    },
+    "mcq-022": {
+      "question": "A wire rope sling has a minimum breaking strength of 13,000 lb in a vertical hitch. At the usual sling design factor, what WLL should the tag show?",
+      "options": [
+        "2,600 lb",
+        "3,250 lb",
+        "2,167 lb",
+        "4,333 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "Wire rope slings use a 5:1 design factor: 13,000 ÷ 5 = 2,600 lb. Trap: 3,250 lb uses 4:1, which is the chain sling factor. Source: ASME B30.9."
+    },
+    "mcq-026": {
+      "question": "A touring chain hoist passes the crew's check before every show. Its last inspection by a qualified person was 14 months ago. What should happen?",
+      "options": [
+        "Have a qualified person inspect it before it is used again",
+        "Keep using it, since it passes the check before every show",
+        "Keep using it until the 5-year inspection",
+        "Lower its rated load by half until the tour ends"
+      ],
+      "answerIndex": 0,
+      "explanation": "The check before use does not replace the periodic inspection, which is due at least once a year. Source: ANSI E1.6-2-2020 §4.2.3, Table 4.2.3."
+    },
+    "mcq-031": {
+      "question": "A fall arrest system limits the force on the worker to 1,800 lb. Can you use it as is on a portable truss structure?",
+      "options": [
+        "No, the limit there is 900 lb",
+        "Yes, 1,800 lb is the limit everywhere",
+        "Yes, if the truss is ground supported",
+        "No, the limit there is 450 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "OSHA allows 1,800 lb with a body harness, but the limit on portable entertainment structures is lower, 900 lb (4.0 kN), to protect the structure too. Source: ANSI E1.39-2021 §4.1.5."
+    },
+    "mcq-034": {
+      "question": "A hook's throat opening was 2.00 in when new. It now measures 2.15 in. What do you do?",
+      "options": [
+        "Take it out of service",
+        "Keep using it, since the change is under 10%",
+        "Keep using it, since the change is under 15%",
+        "Bend it back to 2.00 in and retest it"
+      ],
+      "answerIndex": 0,
+      "explanation": "0.15 ÷ 2.00 = 7.5%, which is over the 5% limit. An opened hook has been overloaded or damaged. Source: ASME B30.10 hook removal criteria."
+    },
+    "mcq-045": {
+      "question": "Two riggers will tie off to the same anchorage on a portable structure. No qualified person has certified it for less. How strong must it be?",
+      "options": [
+        "10,000 lb",
+        "5,000 lb",
+        "2,500 lb",
+        "20,000 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "The anchorage needs 5,000 lb for each person attached: 5,000 × 2 = 10,000 lb. Source: ANSI E1.39-2021 §4.2."
+    },
+    "mcq-159": {
+      "question": "Design wind puts an 8,000 ft-lb overturning moment on an outdoor ground-supported structure. At minimum, how much must its weight and ballast resist?",
+      "options": [
+        "12,000 ft-lb",
+        "8,000 ft-lb",
+        "10,000 ft-lb",
+        "24,000 ft-lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "The minimum design factor against overturning is 1.5: 8,000 × 1.5 = 12,000 ft-lb. Source: ANSI E1.21-2024 §3.5.3.4."
+    },
+    "mcq-160": {
+      "question": "A 4,000 lb roof section is being raised by hoists on an outdoor stage. What load should the lifting calculation use, at minimum?",
+      "options": [
+        "5,000 lb",
+        "4,000 lb",
+        "6,000 lb",
+        "8,000 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "Active hoisting adds a 1.25 impact factor: 4,000 × 1.25 = 5,000 lb. Source: ANSI E1.21-2024 §3.5.3.6."
+    },
+    "mcq-163": {
+      "question": "Workers' fall protection is anchored to a truss hanging from 2,000 lb chain hoists. How much load may each hoist carry while it is part of the anchorage?",
+      "options": [
+        "1,000 lb",
+        "2,000 lb",
+        "1,500 lb",
+        "500 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "A hoist in a fall arrest anchorage must be rated at least 2,000 lb and loaded to no more than 50% of its rating: 2,000 × 0.50 = 1,000 lb. Source: ANSI E1.39-2021 §6.1.2, §6.1.2.1."
+    },
+    "mcx-1031": {
+      "question": "Your hoists and controller are set up for 208 V. The house panel is 480 V, and the connector fits. What do you do?",
+      "options": [
+        "Do not connect; get a supply that matches the equipment",
+        "Connect it, since the plug fits",
+        "Connect it, but run only half the hoists",
+        "Connect it and bump one hoist to test it"
+      ],
+      "answerIndex": 0,
+      "explanation": "A connector that fits does not prove the voltage is right. Supply voltage must match the controller and hoists before power goes on. Source: ANSI E1.6-5-2022 §9.2."
+    },
+    "mcx-1036": {
+      "question": "At the bump check you press UP and every hoist goes down. What do you fix?",
+      "options": [
+        "Swap two phases on the power feed",
+        "Swap the UP and DOWN wires in the control cable",
+        "Relabel the UP and DOWN buttons",
+        "Turn each hoist around on its hook"
+      ],
+      "answerIndex": 0,
+      "explanation": "When every hoist runs backward, the supply phasing is reversed. Correct it on the power circuit, never on the control circuit. Source: ANSI E1.6-5-2022 §9.8."
+    },
+    "mcx-1037": {
+      "question": "You are setting up a controller and eight chain hoists. How should the system be grounded?",
+      "options": [
+        "Bond all the equipment back to ground at the power source",
+        "Ground each hoist to the steel it hangs from",
+        "Ground only the controller",
+        "Skip it, since the hoists hang from metal truss"
+      ],
+      "answerIndex": 0,
+      "explanation": "All system equipment is bonded to ground at the power source. Lifting structures are bonded as the local authority requires. Source: ANSI E1.6-5-2022 §9.7."
+    },
+    "mcx-4933": {
+      "question": "The operator lets go of the enable button while a powered hoist is moving. What should the hoist do?",
+      "options": [
+        "Stop",
+        "Finish the move, then stop",
+        "Keep moving until GO is pressed again",
+        "Slow to half speed"
+      ],
+      "answerIndex": 0,
+      "explanation": "An enable is a hold-to-run control. The hoist may move only while every enable device is held. Source: ANSI E1.6-1-2021 §7.3."
+    },
+    "mcx-4934": {
+      "question": "A powered hoist runs past its normal end-of-travel limit because that switch failed. What should stop it?",
+      "options": [
+        "The ultimate limit",
+        "The soft limit",
+        "The overload sensor",
+        "The operator, by releasing GO"
+      ],
+      "answerIndex": 0,
+      "explanation": "The ultimate limit is the backup switch that senses over-travel when the normal limit fails. A soft limit is only a programmed stop. Source: ANSI E1.6-1-2021 §3.13."
+    },
+    "mcx-4954": {
+      "question": "On a rented hoist package, the control cables and the power cables use the same connector and can be swapped. What do you do?",
+      "options": [
+        "Do not use it; control and power connectors must not be interchangeable",
+        "Use it, but color code the cables",
+        "Use it, if one person does all the patching",
+        "Use it, but plug in the power cables first"
+      ],
+      "answerIndex": 0,
+      "explanation": "Plugging power into a control circuit can injure someone or move a hoist. The connectors must make that mistake impossible. Source: ANSI E1.6-4-2022 §10.4."
+    },
+    "mcx-4955": {
+      "question": "The control system stops a lift because one hoist is overloaded. How can the operator relieve it?",
+      "options": [
+        "Use the system's bypass to carefully correct the load",
+        "Unplug the load cell and carry on",
+        "Press GO repeatedly until it clears",
+        "Wait for the manufacturer to reset it"
+      ],
+      "answerIndex": 0,
+      "explanation": "A system that faults on overload or slack chain must have a bypass, so the operator can correct the problem without adding a hazard. Source: ANSI E1.6-4-2022 §7.5.1."
+    },
+    "mcx-4961": {
+      "question": "A controller is rated for 20 A in total. Eight hoists that draw 3.2 A each will run together. Is that OK?",
+      "options": [
+        "No, they draw 25.6 A",
+        "Yes, each hoist is under 20 A",
+        "Yes, if they all go the same direction",
+        "No, a controller may run only four hoists"
+      ],
+      "answerIndex": 0,
+      "explanation": "8 × 3.2 = 25.6 A, which is over 20 A. Check the total of all hoists running together, and each output channel too. Source: ANSI E1.6-5-2022 §9.6."
+    },
+    "mcx-4962": {
+      "question": "Eight hoists each draw 4 A running and 20 A at startup, and they all start together. What demand must the supply handle?",
+      "options": [
+        "160 A",
+        "32 A",
+        "20 A",
+        "48 A"
+      ],
+      "answerIndex": 0,
+      "explanation": "The supply must cover the highest demand, including startup: 8 × 20 = 160 A. Trap: 32 A is only the running current. Source: ANSI E1.6-5-2022 §9.5."
+    },
+    "mcx-4963": {
+      "question": "Two hoist controllers are linked for one big lift. How should it be run?",
+      "options": [
+        "GO from one station, with one stop device that cuts power to both controllers",
+        "Two operators press GO together, each with their own stop",
+        "GO from one station, but each controller stops only its own hoists",
+        "Either operator may press GO, as long as they have radios"
+      ],
+      "answerIndex": 0,
+      "explanation": "Linked controllers take GO from a single station, and a single power removal device must kill every controller in the group. Source: ANSI E1.6-5-2022 §6.2."
     }
   },
   "distractors": {
@@ -428,11 +634,6 @@
       "Weekly, logged by the operator",
       "Monthly, by a qualified person",
       "Only at the annual periodic inspection"
-    ],
-    "mcq-031": [
-      "6.0 kN (1,350 lb)",
-      "8.0 kN (1,800 lb)",
-      "2.0 kN (450 lb)"
     ],
     "mcq-044": [
       "1.5 m (59 in)",
@@ -538,11 +739,6 @@
       "20 psf (97.6 kg/m2)",
       "2 psf (9.8 kg/m2)",
       "10 psf (48.8 kg/m2)"
-    ],
-    "mcq-163": [
-      "Each hoist rated >= 4.45 kN (1,000 lb), loaded <= 75% of rated capacity",
-      "Each hoist rated >= 22.2 kN (5,000 lb), loaded <= 100% of rated capacity",
-      "Any rated hoist may be used if it has two brakes"
     ],
     "mcq-169": [
       "Tension decreases",
@@ -689,25 +885,10 @@
       "Detach the safety backup and re-try",
       "Reset the controller and resume if no alarm"
     ],
-    "mcx-1031": [
-      "The controller has been tested by the venue",
-      "The crew size matches the number of hoists",
-      "The control cable length is under 100 ft"
-    ],
     "mcx-1032": [
       "No risk; hoist pinouts are standardized",
       "Cosmetic connector damage only",
       "A small reduction in hoist speed"
-    ],
-    "mcx-1036": [
-      "Swap two wires in the control circuit",
-      "Run in reverse and relabel the controller",
-      "Replace the hoist motor before continuing"
-    ],
-    "mcx-1037": [
-      "No bonding is needed if the controller has rubber feet",
-      "Bonding is optional except in wet locations",
-      "Each hoist is grounded to the steel it hangs from"
     ],
     "mcx-1038": [
       "To meet the fire code for cable runs",
@@ -1149,11 +1330,6 @@
       "Stopping and holding 1.0X the rated WLL",
       "Stopping and holding 1.33X the peak load"
     ],
-    "mcx-4933": [
-      "Latching toggle — the hoist stays enabled until the switch is turned off",
-      "Key switch — the hoist stays armed for the whole shift once turned on",
-      "Timed enable — the hoist stays armed for a set period after a press"
-    ],
     "mcx-4935": [
       "At half the WLL, at any one rated speed and acceleration",
       "At 1X the WLL, at maximum rated speed and acceleration only",
@@ -1183,31 +1359,6 @@
       "Only a status light shows the fault; the system keeps running",
       "The contactor latches closed until the controller is serviced",
       "The hoist continues to run under low-voltage control only"
-    ],
-    "mcx-4954": [
-      "Control and power may share one connector if the pins are labeled, with ground on any free pin",
-      "Polarity is irrelevant on control circuits, so any pinout may be used if it is labeled on the cable",
-      "Control connectors may adapt to any pinout with a certified adapter, and ground may carry COMMON"
-    ],
-    "mcx-4955": [
-      "An immediate total power lockout with no override possible",
-      "Automatic replacement of the chain by the manufacturer",
-      "A monthly fault report sent to the hoist manufacturer"
-    ],
-    "mcx-4961": [
-      "The rating applies only to the heaviest single hoist connected to the controller",
-      "Only the total controller rating matters; output channels are not rated separately",
-      "The rating does not apply to low-voltage pickle control systems at all"
-    ],
-    "mcx-4962": [
-      "For the steady running current only, since inrush lasts under a second",
-      "For half the connected load, since hoists rarely run at full load",
-      "By the fuse rating of the outlets available at the venue"
-    ],
-    "mcx-4963": [
-      "Each controller keeps its own GO/RUN and its own power removal device",
-      "GO/RUN may come from any station; each controller has its own power removal",
-      "GO/RUN from one station; power removal stays per-hoist, never group-wide"
     ],
     "mcx-4964": [
       "Allow the pickle and the console to operate the hoist together",
@@ -5138,10 +5289,6 @@
       "Inspection and documentation of support points",
       "Load ratings of support points, labeling of points, proof testing of new points, and inspection records"
     ],
-    "mcq-163": [
-      "Each hoist rated >= 22.2 kN (5,000 lb), loaded <= 100% of rated capacity",
-      "Each hoist rated capacity >= 22.2 kN (5,000 lb), loaded <= 100% of rated capacity for PFAS anchorage"
-    ],
     "mcq-169": [
       "Tension stays the same",
       "Tension decreases gradually"
@@ -5226,21 +5373,9 @@
       "Reset the controller and resume if no alarm",
       "Reset the controller and resume the lift if no alarm is showing"
     ],
-    "mcx-1031": [
-      "The controller has been tested by the venue",
-      "The control cable length is under 100 ft from the hoist"
-    ],
     "mcx-1032": [
       "No risk; hoist pinouts are standardized",
       "A small reduction in hoist speed and some extra heat in the motor"
-    ],
-    "mcx-1036": [
-      "Run in reverse and relabel the controller",
-      "Swap two wires in the control circuit (not the power circuit) before continuing"
-    ],
-    "mcx-1037": [
-      "No bonding is needed if the controller has rubber feet",
-      "Each hoist shall be grounded to the steel or truss it hangs from"
     ],
     "mcx-1038": [
       "To reduce the crew needed for the lift",
@@ -5486,10 +5621,6 @@
       "Engagement requires the operator to hold a button until the load stops",
       "Both devices engage only when the E-stop is pressed; releasing the controls leaves them disengaged"
     ],
-    "mcx-4933": [
-      "Latching toggle — the hoist stays enabled until the switch is turned off",
-      "Key switch — the hoist stays enabled for the whole shift once a supervisor turns the key"
-    ],
     "mcx-4935": [
       "At 1X the WLL, at maximum rated speed and acceleration only",
       "At minimum 1.25X the WLL, at maximum rated speed and acceleration only"
@@ -5509,26 +5640,6 @@
     "mcx-4952": [
       "Momentary buttons that spring back as soon as they are released, colored any color",
       "Momentary buttons that spring back on release, so power returns automatically once the hazard is cleared"
-    ],
-    "mcx-4954": [
-      "Polarity is irrelevant on control circuits, so any pinout may be used if it is labeled on the cable",
-      "Control and power may share one connector if the pins are labeled, with UP/DOWN pins and ground used for COMMON where needed"
-    ],
-    "mcx-4955": [
-      "An immediate total power lockout with no override possible",
-      "An immediate lockout of all hoists on the system that only the manufacturer can reset"
-    ],
-    "mcx-4961": [
-      "Only the total controller rating matters; output channels are not rated separately",
-      "Only the largest single hoist must stay within the rating; channels and totals are not checked"
-    ],
-    "mcx-4962": [
-      "For the steady running current only, since inrush lasts under a second",
-      "For the total steady running current of all hoists, since motor inrush lasts under a second"
-    ],
-    "mcx-4963": [
-      "GO/RUN may come from any station; each controller has its own power removal",
-      "GO/RUN from each controller's own station, and one power removal device per controller in the group"
     ],
     "mcx-4965": [
       "Only when the operator changes — channel assignments are checked by the new operator",
@@ -5745,14 +5856,11 @@
     ]
   },
   "cite": {
-    "mcq-026": "Source: ANSI E1.6-2-2020 §4.2.3, Table 4.2.3.",
     "mcq-027": "Source: ANSI E1.2-2021 §6.4.",
     "mcq-088": "Source: ANSI E1.2-2021 §6.4.",
     "mcq-028": "Source: ANSI E1.67-2021 §4.3.",
-    "mcq-031": "Source: ANSI E1.39-2021 §4.1.5.",
     "mcq-032": "Source: ANSI E1.39-2021 §6.5.1.",
     "mcq-044": "Source: ANSI E1.39-2021 §4.1.6.",
-    "mcq-045": "Source: ANSI E1.39-2021 §4.2.",
     "mcq-099": "Source: ANSI E1.39-2021 §4.2.",
     "mcq-064": "Source: ANSI E1.4-3-2020 §6.2.4.4.1.",
     "mcq-082": "Source: ANSI E1.39-2021 §6.5.1, §6.9.3.",
@@ -5766,10 +5874,7 @@
     "mcq-140": "Source: ANSI E1.6-1-2021 §6.2.3.4.",
     "mcq-155": "Source: ANSI E1.47-2020 §2.2.",
     "mcq-157": "Source: ANSI E1.56-2026 §1.1 and its annex note.",
-    "mcq-159": "Source: ANSI E1.21-2024 §3.5.3.4.",
-    "mcq-160": "Source: ANSI E1.21-2024 §3.5.3.6.",
     "mcq-161": "Source: ANSI E1.21-2024 §3.5.4.1.",
-    "mcq-163": "Source: ANSI E1.39-2021 §6.1.2, §6.1.2.1.",
     "mcq-164": "Source: ANSI E1.39-2021 §6.3.3.",
     "mcq-173": "Source: ANSI E1.1-2024 §7, §10.",
     "mcq-178": "Source: ANSI E1.4-3-2020 §6.2.4.4.1.",
@@ -5784,9 +5889,6 @@
     "mcx-1023": "Source: ANSI E1.6-5-2022 §9.8.",
     "mcx-1027": "Source: ANSI E1.6-3-2019 §2.21.",
     "mcx-1028": "Source: ANSI E1.6-3-2019 §9.1.1.",
-    "mcx-1031": "Source: ANSI E1.6-5-2022 §9.2.",
-    "mcx-1036": "Source: ANSI E1.6-5-2022 §9.8.",
-    "mcx-1037": "Source: ANSI E1.6-5-2022 §9.7.",
     "mcx-1039": "Source: ANSI E1.39-2021 §4.2.",
     "mcx-1040": "Source: ANSI E1.39-2021 §2.17.",
     "mcx-1043": "Source: ANSI E1.39-2021 §8.5, §8.6.",
@@ -5862,8 +5964,6 @@
     "mcx-4925": "Source: ANSI E1.4-3-2020 §3.20.",
     "mcx-4931": "Source: ANSI E1.6-1-2021 §6.2.3.2, §6.2.3.3.",
     "mcx-4932": "Source: ANSI E1.6-1-2021 §6.2.3.4.",
-    "mcx-4933": "Source: ANSI E1.6-1-2021 §7.3.",
-    "mcx-4934": "Source: ANSI E1.6-1-2021 §3.13.",
     "mcx-4935": "Source: ANSI E1.6-1-2021 §11.3.4.",
     "mcx-4941": "Source: ANSI E1.6-2-2020 §4.1.3.",
     "mcx-4943": "Source: ANSI E1.6-2-2020 §4.2.3.",
@@ -5871,11 +5971,6 @@
     "mcx-4945": "Source: ANSI E1.6-2-2020 §4.1.5.",
     "mcx-4952": "Source: ANSI E1.6-4-2022 §7.2.2.",
     "mcx-4953": "Source: ANSI E1.6-4-2022 §7.3.1.",
-    "mcx-4954": "Source: ANSI E1.6-4-2022 §10.4.",
-    "mcx-4955": "Source: ANSI E1.6-4-2022 §7.5.1.",
-    "mcx-4961": "Source: ANSI E1.6-5-2022 §9.6.",
-    "mcx-4962": "Source: ANSI E1.6-5-2022 §9.5.",
-    "mcx-4963": "Source: ANSI E1.6-5-2022 §6.2.",
     "mcx-4964": "Source: ANSI E1.6-5-2022 §9.10.",
     "mcx-4981": "Source: ANSI E1.21-2024 Annex A.3.5.2.5.",
     "mcx-4982": "Source: ANSI E1.21-2024 §3.5.2.4.",
@@ -5954,7 +6049,6 @@
     "mcx-4602": "Source: the app's Charts page, Quenched & Tempered Hook Ratings.",
     "mcx-4603": "Source: the app's Charts page, Quenched & Tempered Hook Ratings.",
     "mcx-4606": "Source: the app's Charts page, Quenched & Tempered Hook Ratings.",
-    "mcq-029": "Source: OSHA 29 CFR 1910.28(b)(1); 1926.501(b)(1).",
     "mcx-1041": "Source: OSHA 29 CFR 1910.28(b)(1).",
     "mcx-4301": "Source: OSHA 29 CFR 1910.28(b)(1)(i).",
     "mcx-1042": "Source: OSHA 29 CFR 1926.501(b)(1).",
@@ -5976,7 +6070,6 @@
     "mcq-153": "Source: OSHA 29 CFR 1910.147.",
     "mcx-1022": "Source: OSHA 29 CFR 1910.147.",
     "mcx-4801": "Source: OSHA directive CPL 03-00-025, National Emphasis Program - Falls (2023).",
-    "mcq-034": "Source: ASME B30.10 hook removal criteria (5%, not to exceed 1/4 in, or per manufacturer).",
     "mcq-062": "Source: ASME B30.10 hook removal criteria (5%, not to exceed 1/4 in, or per manufacturer).",
     "mcq-184": "Source: ANSI E1.46-2018 (R2023) title, ESTA published documents list.",
     "mcx-4103": "Source: NEC 525.1 and 525.3; Article 590 points carnival, circus, and fair installations to Article 525."
@@ -6019,24 +6112,9 @@
       "Stop each hoist one at a time in sequence"
     ],
     [
-      "mcx-1031",
-      "The control cable length is under 100 ft",
-      "The hoists have been bump-checked under load"
-    ],
-    [
       "mcx-1032",
       "A small reduction in hoist speed",
       "Only a nuisance trip of the controller's breaker"
-    ],
-    [
-      "mcx-1036",
-      "Swap two wires in the control circuit",
-      "Run the hoists in reverse and relabel the UP/DOWN buttons"
-    ],
-    [
-      "mcx-1037",
-      "Each hoist is grounded to the steel it hangs from",
-      "Only the controller is grounded; hoists and truss need no bonding"
     ],
     [
       "mcx-1039",
