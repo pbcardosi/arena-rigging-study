@@ -1,6 +1,6 @@
 # Publish to GitHub Pages (and install on your Android phone)
 
-The ready-to-upload package is **`etcp-arena-site.zip`** (one level up, next to the app folder). It contains exactly the runtime files: index.html, app.js, data.js (all 621 questions), styles, icons, the service worker, and the manifest.
+The ready-to-upload package is **`etcp-arena-site.zip`** (one level up, next to the app folder). It contains exactly the runtime files: index.html, app.js, data.js (all 599 questions), styles, icons, the service worker, and the manifest.
 
 ## Step by step
 
@@ -15,7 +15,7 @@ The ready-to-upload package is **`etcp-arena-site.zip`** (one level up, next to 
 ## That's it
 
 - The shackle icon lands on your home screen, full-screen, no browser bars.
-- After the first online load, the service worker serves everything offline: lessons, library, all 621 MCQs, the exam simulator, spaced repetition. Airplane mode is fine.
+- After the first online load, the service worker serves everything offline: lessons, library, all 599 MCQs, the exam simulator, spaced repetition. Airplane mode is fine.
 - Desktop browser usage keeps working exactly as it does today (open index.html — the app doesn't need the hosted copy).
 
 ## Progress on two devices

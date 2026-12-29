@@ -38,10 +38,13 @@ export function applyScopeRemovals(payload, cfg) {
   }
   payload.metadata.standard_count = payload.standards.length;
   payload.metadata.needs_reverification_count = payload.standards.filter((s) => s.needs_reverification).length;
-  const all = [payload.metadata, ...payload.lessons.lessons, ...payload.flashcards, ...payload.detailed_flashcards, ...payload.mcq];
+  const all = [payload.metadata, ...payload.lessons.lessons, ...payload.flashcards, ...payload.detailed_flashcards, ...payload.mcq, ...payload.standards];
   for (const [id, oldText, newText] of cfg.text) {
     all.filter((x) => (x.id || "metadata") === id).forEach((x) => swapText(x, oldText, newText));
   }
-  for (const l of payload.lessons.lessons) l.key_points = l.key_points.filter((k) => k);
+  for (const l of payload.lessons.lessons) {
+    l.key_points = l.key_points.filter((k) => k);
+    l.sections = l.sections.filter((s) => !(cfg.sections || []).some(([id, h]) => id === l.id && h === s.heading));
+  }
   return payload;
 }

@@ -1,6 +1,6 @@
 # ETCP Arena Rigging Study Aid
 
-A free, offline study app for the **ETCP Certified Rigger (Arena)** exam. It has lessons for every scored sub-domain, spaced-repetition flashcards, a 621-question bank, a timed 165-question exam simulation, working load limit (WLL) charts and the ETCP formula table.
+A free, offline study app for the **ETCP Certified Rigger (Arena)** exam. It has lessons for every scored sub-domain, spaced-repetition flashcards, a 599-question bank, a timed 165-question exam simulation, working load limit (WLL) charts and the ETCP formula table.
 
 **Use it now:** https://pbcardosi.github.io/arena-rigging-study/
 

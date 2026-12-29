@@ -374,7 +374,7 @@
         "module-4-installation-sequence",
         "module-5-hardware-inspection"
       ],
-      "app_use": "Flown PA rated-point and labelling recognition cards; §5: enclosure min DF 10 vs ultimate as tested, suspension hardware min DF 5 vs ultimate, no fewer than two suspension points per overhead application, threaded fasteners resist loosening, corrosion resistant for moisture exposure; §7: destructive test to determine WLL, tested in each suspension orientation, four repeats per configuration/orientation, variation ≤10% from mean; §6: permanent product ID marking (manufacturer, location, product number, serial/batch, WLL, self-weight, suspension instructions, classification); all structural load path components traceable by serialization/batch/lot",
+      "app_use": "Flown PA rated-point and labelling recognition cards; §5: enclosure min DF 10 vs ultimate as tested, suspension hardware min DF 5 vs ultimate, no fewer than two suspension points per overhead application, threaded fasteners resist loosening, corrosion resistant for moisture exposure; §6: permanent product ID marking (manufacturer, location, product number, serial/batch, WLL, self-weight, suspension instructions, classification); all structural load path components traceable by serialization/batch/lot",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false
     },
@@ -416,7 +416,7 @@
         "module-3-plots-structures-and-power",
         "module-5-hardware-inspection"
       ],
-      "app_use": "Outdoor roof/tower wind, payload, and lock-off scenario cards; scope: ground-supported temporary structures for outdoor technical production (excludes public-access tents/food vendor tents, modular floor staging independent of structures); reference standards: IBC 2024, ASCE 7-22, E1.2, ES1.7, ES1.19, ADM2020, AISC 360; design: min DF 1.5 against overturning/sliding, impact factor 1.25 for active hoisting, superimposed live load 5 psf (300 lbs min) on roof/overhead, snow/ice per ASCE 7/IBC; wind: 0.65 velocity pressure reduction for ≤180 day duration, min 40 mph 3-second gust for wind-effect mitigation; stability: ballast min DF 1.5 against uplift/slippage, guy-wire/cross-bracing WLL ≥ design loads; ground: presumptive soil bearing per IBC 3103.6.2/Table 1806.2; manufacturing: welders per AWS B2.1, components traceable by serialization/batch/lot; inspection: detailed hands-on by qualified person at purchase and at least annually (records kept until removal from service), visual by competent person before each use, qualified person after incident; repair/removal: failed/suspected damaged → removed from service and marked, qualified person assesses return-to-service, damaged beyond repair → permanently removed; §7 OMP required: weather hazard mitigation per ES1.7, on-site anemometer monitoring, designated person with overall on-site responsibility",
+      "app_use": "Outdoor roof/tower wind, payload, and lock-off scenario cards; scope: ground-supported temporary structures for outdoor technical production (excludes public-access tents/food vendor tents, modular floor staging independent of structures); reference standards: IBC 2024, ASCE 7-22, E1.2, ES1.7, ES1.19, ADM2020, AISC 360; design: min DF 1.5 against overturning/sliding, impact factor 1.25 for active hoisting, superimposed live load 5 psf (300 lbs min) on roof/overhead, snow/ice per ASCE 7/IBC; wind: 0.65 velocity pressure reduction for ≤180 day duration, min 40 mph 3-second gust for wind-effect mitigation; stability: ballast min DF 1.5 against uplift/slippage, guy-wire/cross-bracing WLL ≥ design loads; ground: presumptive soil bearing per IBC 3103.6.2/Table 1806.2; inspection: detailed hands-on by qualified person at purchase and at least annually (records kept until removal from service), visual by competent person before each use, qualified person after incident; repair/removal: failed/suspected damaged → removed from service and marked, qualified person assesses return-to-service, damaged beyond repair → permanently removed; §7 OMP required: weather hazard mitigation per ES1.7, on-site anemometer monitoring, designated person with overall on-site responsibility",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false
     },
@@ -437,7 +437,7 @@
         "module-3-plots-structures-and-power",
         "module-4-installation-sequence"
       ],
-      "app_use": "System-level hoist exclusion-trap flashcards (flying, manual, welded-link); §1 scope: excludes structure, load attachment, flying people; excludes welded-link chain hoists and manually powered hoists (incl. drill drive); §6 design factors: power transmission yield min 3X shear / 1.58X bearing, ultimate min 4X static; motors: fixed speed starting torque min 1.5X static, variable speed 1.1X characteristic; §6.2.3 load securing devices: at least two independent, one auto-engages on control release/power removal, neither needs external power, each stops/holds 1.1X static load; §11 inspections: annual by qualified person, static load test min 1X WLL, dynamic load test min 1X WLL at min/max speed+acceleration, E-stop test at 1X WLL both directions, non-destructive testing, reports signed and logged",
+      "app_use": "System-level hoist exclusion-trap flashcards (flying, manual, welded-link); §1 scope: excludes structure, load attachment, flying people; excludes welded-link chain hoists and manually powered hoists (incl. drill drive); §6.2.3 load securing devices: at least two independent, one auto-engages on control release/power removal, neither needs external power, each stops/holds 1.1X static load; §11 inspections: annual by qualified person, static load test min 1X WLL, dynamic load test min 1X WLL at min/max speed+acceleration, E-stop test at 1X WLL both directions, non-destructive testing, reports signed and logged",
       "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.6-1%20-%202021.pdf",
       "needs_reverification": false
     },
@@ -458,7 +458,7 @@
         "module-4-installation-sequence",
         "module-5-hardware-inspection"
       ],
-      "app_use": "Chain-motor frequent-vs-periodic inspection checklist; §3 design: no component >20% min ultimate strength (empirical) / 15% (calculated); load suspension parts ≤20% average ultimate material strength; chain proof test ≥1.5× rated load ÷ chain parts; brake stops/holds load on power loss; overload protection device; hook yields visibly before failure; §4 service classifications (Severe/Normal/Standby/Rental/Out of Service); frequent inspections by competent person (braking, hooks/throat opening/latch, load chain wear/corrosion/reeving, limit switches, electrical, impact damage); periodic inspections by qualified person (all frequent + loose bolts, worn/cracked hook block/gears/bearings/chain pin, lift wheel sheave pockets, link-by-link chain wear, brake parts, contactors, suspension components); records retained 36 months; rental: frequent inspection prior to next use/rental, periodic annually; out of service >1 year: tagged, all 4.2.3 items before reintroduction; §4.3 testing: operational before load test, dynamic load test 125% WLL (or manufacturer-specified), overload protection device test per manufacturer, dynamic load test after repair/alteration of load-bearing component, load tested ≥1× per year, records kept; §6 labeling: rated capacity, serial number, electrical specs, connector, lifting speed, E1.6-2 compliance, contact info; §7 documentation: maintenance/operation manual, date of last periodic service affixed to hoist",
+      "app_use": "Chain-motor frequent-vs-periodic inspection checklist; brake stops/holds load on power loss; overload protection device; hook yields visibly before failure; §4 service classifications (Severe/Normal/Standby/Rental/Out of Service); frequent inspections by competent person (braking, hooks/throat opening/latch, load chain wear/corrosion/reeving, limit switches, electrical, impact damage); periodic inspections by qualified person (all frequent + loose bolts, worn/cracked hook block/gears/bearings/chain pin, lift wheel sheave pockets, link-by-link chain wear, brake parts, contactors, suspension components); records retained 36 months; rental: frequent inspection prior to next use/rental, periodic annually; out of service >1 year: tagged, all 4.2.3 items before reintroduction; §4.3 testing: operational before load test, dynamic load test 125% WLL (or manufacturer-specified), overload protection device test per manufacturer, dynamic load test after repair/alteration of load-bearing component, load tested ≥1× per year, records kept; §6 labeling: rated capacity, serial number, electrical specs, connector, lifting speed, E1.6-2 compliance, contact info; §7 documentation: maintenance/operation manual, date of last periodic service affixed to hoist",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false
     },
@@ -500,7 +500,7 @@
         "module-3-plots-structures-and-power",
         "module-4-installation-sequence"
       ],
-      "app_use": "Portable controller design and maintenance cards; scope: portable fixed-speed electric chain hoist control systems without PES; NFPA79 voltage limits ≤120V AC / ≤250V DC control circuits; red reserved for Stop/E-stop only; GO/RUN actively held; E-stop Category 0 stop, failsafe force-guided contactors, red actuator on yellow background; §10 inspection: before and after each period of use + return to storage; pickle inspection (external condition/labels/cracked parts, cable jacket, connector, directional interlock, up/down function, power removal); multichannel station inspection (labels/cracked parts/grounding, lights, up/down, power removal, phase reversal); controller inspection (external condition/labels/cracked parts, connectors, grounding, lights, overload protection, up/down via onboard/remote, phase reversal, flow-through output voltage); corrective actions by competent persons; NRTL listing required",
+      "app_use": "Portable controller design and maintenance cards; scope: portable fixed-speed electric chain hoist control systems without PES; NFPA79 voltage limits ≤120V AC / ≤250V DC control circuits; red reserved for Stop/E-stop only; GO/RUN actively held; E-stop Category 0 stop, failsafe force-guided contactors, red actuator on yellow background; §10 inspection: before and after each period of use + return to storage; pickle inspection (external condition/labels/cracked parts, cable jacket, connector, directional interlock, up/down function, power removal); multichannel station inspection (labels/cracked parts/grounding, lights, up/down, power removal, phase reversal); controller inspection (external condition/labels/cracked parts, connectors, grounding, lights, overload protection, up/down via onboard/remote, phase reversal, flow-through output voltage); corrective actions by competent persons",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false
     },
@@ -521,7 +521,7 @@
         "module-3-plots-structures-and-power",
         "module-4-installation-sequence"
       ],
-      "app_use": "Controller-to-motor matching and cable-discipline errors deck; scope: selection and use of portable fixed-speed control systems without PES; RA/RR risk management required before use; NRTL-listed components; control types: Local Pickle (single hoist), Multi-Channel (single/multiple hoists, single GO/RUN + single power removal); §7 lifting operation assessment (drawings, weight calculations, building drawings, procedures, RA/RR review); §8 component selection (intended use, mains power, operator positions, hoist HP/capacity, connectors, environment, wear, maintenance, training); §8.1 power removal within reach, links all controllers, E-stop when required by risk assessment; §8.4 connectors inspected before use (wear/arching/bent pins, damaged removed), strain relief, pinout compatibility, grounding pins prohibited for signals; §8.5 cables: extra hard usage portable cable, inspected before use, damaged removed from service; §9 use: hoist operator must be competent person trained per manufacturer, hazard zone clear before moving, installation verification (supply voltage matches, power capacity, wire gauge, voltage drop, direction of movement, full test bump, phase reversal corrected on power circuit, power removal removes power to all hoists), commissioning after each installation; §10 documentation (manuals, SOPs, RA report, lifting operation details, service records); §11 warning signs/labels; §12 inspection/maintenance: all user-accessible components inspected before use (cables, connectors/pins, chassis, cases, controls, switches, labels); damaged/worn removed from service, locked out, labeled with date/reason/technician; annual minimum inspection or manufacturer frequency; frequently moved/rental equipment: inspect before storage and before distribution/use; maintenance by authorized competent persons; records retained and available to AHJ",
+      "app_use": "Controller-to-motor matching and cable-discipline errors deck; scope: selection and use of portable fixed-speed control systems without PES; RA/RR risk management required before use; control types: Local Pickle (single hoist), Multi-Channel (single/multiple hoists, single GO/RUN + single power removal); §7 lifting operation assessment (drawings, weight calculations, building drawings, procedures, RA/RR review); §8 component selection (intended use, mains power, operator positions, hoist HP/capacity, connectors, environment, wear, maintenance, training); §8.1 power removal within reach, links all controllers, E-stop when required by risk assessment; §8.4 connectors inspected before use (wear/arching/bent pins, damaged removed), strain relief, pinout compatibility, grounding pins prohibited for signals; §8.5 cables: extra hard usage portable cable, inspected before use, damaged removed from service; §9 use: hoist operator must be competent person trained per manufacturer, hazard zone clear before moving, installation verification (supply voltage matches, power capacity, wire gauge, voltage drop, direction of movement, full test bump, phase reversal corrected on power circuit, power removal removes power to all hoists), commissioning after each installation; §10 documentation (manuals, SOPs, RA report, lifting operation details, service records); §11 warning signs/labels; §12 inspection/maintenance: all user-accessible components inspected before use (cables, connectors/pins, chassis, cases, controls, switches, labels); damaged/worn removed from service, locked out, labeled with date/reason/technician; annual minimum inspection or manufacturer frequency; frequently moved/rental equipment: inspect before storage and before distribution/use; maintenance by authorized competent persons; records retained and available to AHJ",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false
     },
@@ -2089,24 +2089,6 @@
       ]
     },
     {
-      "id": "card-e1-6-2-01",
-      "standard_id": "ansi-e1-6-2",
-      "designation": "ANSI E1.6-2-2020",
-      "front": "What are the stress limits in E1.6-2-2020 Section 3.2?",
-      "back": "Under full rated load, no component stressed more than:\n\n**20%** of minimum ultimate strength (empirical testing)\n**15%** of minimum ultimate strength (calculated)\n\nLoad suspension parts: not exceed 20% of average ultimate material strength for calculated static stress of rated load.",
-      "tags": [
-        "core",
-        "m-b",
-        "chain-hoist",
-        "design-factor"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
       "id": "card-e1-6-2-02",
       "standard_id": "ansi-e1-6-2",
       "designation": "ANSI E1.6-2-2020",
@@ -2495,7 +2477,7 @@
       "standard_id": "ansi-e1-67",
       "designation": "ANSI E1.67-2021",
       "front": "What are the design requirements in E1.67-2021 Section 3?",
-      "back": "**Factor of safety ≥4:1** vs rated load on any component\n\n**Hand chain and operating lever:** withstand 3× the force required to lift rated load\n\n**Hook:** yields visibly before ultimate failure, latches required\n\n**Brake:** stops and holds load when actuating force removed\n\n**Direction selector:** prevents unintended lowering under tension\n\n**Chain overtravel restraint:** installed",
+      "back": "**Factor of safety ≥4:1** vs rated load on any component\n\n**Hook:** yields visibly before ultimate failure, latches required\n\n**Brake:** stops and holds load when actuating force removed\n\n**Direction selector:** prevents unintended lowering under tension\n\n**Chain overtravel restraint:** installed",
       "tags": [
         "core",
         "m-b",
@@ -2821,29 +2803,10 @@
       ]
     },
     {
-      "id": "card-e1-4-3-04",
-      "standard_id": "ansi-e1-4-3",
-      "designation": "ANSI E1.4-3-2020",
-      "front": "What are the minimum tensile-strength factors for hoist lifting media in E1.4-3-2020?",
-      "tags": [
-        "core",
-        "etcp-official",
-        "m-b",
-        "hoist",
-        "strength-factor"
-      ],
-      "back": "Lifting media must be rated — **including termination efficiency and other strength-reduction factors** — to at least:\n• **5× the characteristic load**\n• **5× the static load if hand operated**\n• **8× the static load if using drive augmentation**\n• **1.33× the peak load**\nMultiple-line hoist systems also need a **method of length adjustment** on the lifting media.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
       "id": "card-e1-4-3-05",
       "standard_id": "ansi-e1-4-3",
       "designation": "ANSI E1.4-3-2020",
-      "front": "Characteristic load vs static load vs peak load — and what design numbers ride on them?",
+      "front": "Characteristic load vs static load vs peak load: what is each one?",
       "tags": [
         "core",
         "etcp-official",
@@ -2851,7 +2814,7 @@
         "hoist",
         "definitions"
       ],
-      "back": "**Characteristic load**: max force from normal intended operation, at rest **or in motion** (WLL share + self-weight + inertia).\n**Static load**: same while **at rest**.\n**Peak load**: max force from **abnormal conditions or irregular operation** (snagged line, stalled drive).\nRiding on them: load-securing devices hold **125% of static load**; **drum media attachment ≥ 1.33× peak load**; media strength factors 5×/5×/8×/1.33×.",
+      "back": "**Characteristic load**: max force from normal intended operation, at rest **or in motion** (WLL share + self-weight + inertia).\n**Static load**: same while **at rest**.\n**Peak load**: max force from **abnormal conditions or irregular operation** (snagged line, stalled drive).\nLoad-securing devices hold **125% of static load**.",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
@@ -2927,24 +2890,6 @@
         "brakes"
       ],
       "back": "**At least two independently functioning** load securing devices.\nAt least one **automatically engages** when controls are released or drive power is removed.\n**Neither requires external power to engage**.\nEach must **stop and hold 1.1× the static load**.\nA **low back-driving efficiency gear reducer** may substitute for one only when the risk assessment mitigates descent hazards.",
-      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.6-1%20-%202021.pdf",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-3-plots-structures-and-power"
-      ]
-    },
-    {
-      "id": "card-e1-6-1-05",
-      "standard_id": "ansi-e1-6-1",
-      "designation": "ANSI E1.6-1-2021",
-      "front": "What are the lifting-media strength and drum-attachment rules in E1.6-1-2021?",
-      "tags": [
-        "core",
-        "i-a",
-        "powered-hoist",
-        "strength-factor"
-      ],
-      "back": "Minimum tensile strength (inclusive of termination efficiency):\n• **5× the characteristic load**\n• **8× the static load**\n• **1.33× the peak load**\nMultiline hoists: the peak load shall **not exceed 6× the characteristic load**.\n**Drum attachment ≥ 1.33× the peak load** — end termination alone, or plus drum friction from the minimum turns.",
       "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.6-1%20-%202021.pdf",
       "needs_reverification": false,
       "module_ids": [
@@ -3070,7 +3015,7 @@
         "chain-hoist",
         "chain"
       ],
-      "back": "**Chain**: designed from the highest stress on the load path; **proof-tested at 1.5× the rated load** divided by the number of chain parts supporting the load; multi-part reeves carry **equal tension**; chain is **permanently labeled**.\n**End fittings**: swivel to prevent twist; load blocks are **enclosed** against chain jams.\n**Hook**: designed to **deform or yield visibly before ultimate failure**; swivel hooks rotate freely; latches unless one poses a hazard.",
+      "back": "**Chain**: multi-part reeves carry **equal tension**; chain is **permanently labeled**.\n**End fittings**: swivel to prevent twist; load blocks are **enclosed** against chain jams.\n**Hook**: designed to **deform or yield visibly before ultimate failure**; swivel hooks rotate freely; latches unless one poses a hazard.",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
@@ -3099,14 +3044,14 @@
       "id": "card-e1-6-4-04",
       "standard_id": "ansi-e1-6-4",
       "designation": "ANSI E1.6-4-2022",
-      "front": "What does E1.6-4-2022 require for listing portable hoist control components, and what is a pickle?",
+      "front": "What is a \"pickle\", and what can it run?",
       "tags": [
         "core",
         "i-a",
         "controls",
         "nrtl"
       ],
-      "back": "**NRTL listing**: all designs/components are **tested or listed by a Nationally Recognized Testing Laboratory before sale or delivery**; listings, inspections, certifications, and the lab's name are **clearly labeled**.\nA **\"pickle\"** is a **single-channel low-voltage control station** that runs an individual hoist; multichannel low-voltage controllers run single hoists independently or multiple hoists simultaneously.",
+      "back": "A **\"pickle\"** is a **single-channel low-voltage control station** that runs an individual hoist; multichannel low-voltage controllers run single hoists independently or multiple hoists simultaneously.",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
@@ -3178,7 +3123,7 @@
         "controls",
         "maintenance"
       ],
-      "back": "**Controllers** are portable — protected in a **carrying case** or other protective mounting, attachable to truss/structure/wall; labeled by the AHJ or **NRTL-listed**; frames **metal, finished against corrosion**.\n**Preventative maintenance** training covers: tightening fasteners, cleaning contacts/parts/fans/dust grills, **removing corrosion**, paint touch-ups, **label replacement**, and environmental restrictions.\nRepairs run through the **authorized process** — unauthorized work voids the warranty.",
+      "back": "**Controllers** are portable — protected in a **carrying case** or other protective mounting, attachable to truss/structure/wall; labeled by the AHJ; frames **metal, finished against corrosion**.\n**Preventative maintenance** training covers: tightening fasteners, cleaning contacts/parts/fans/dust grills, **removing corrosion**, paint touch-ups, **label replacement**, and environmental restrictions.\nRepairs run through the **authorized process** — unauthorized work voids the warranty.",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
@@ -3531,14 +3476,14 @@
       "id": "card-e1-67-04",
       "standard_id": "ansi-e1-67",
       "designation": "ANSI E1.67-2021",
-      "front": "What does E1.67-2021 require of a lever hoist's lever, brake, and direction selector?",
+      "front": "What does E1.67-2021 require of a lever hoist's brake and direction selector?",
       "tags": [
         "core",
         "m-b",
         "manual-hoist",
         "lever"
       ],
-      "back": "**Operating lever**: withstands **3× the force required to lift the rated load**.\n**Brake**: capacity to **stop and hold the load when the actuating force is removed**.\n**Direction selector**: designed to **prevent unintended lowering of the load while under tension**.",
+      "back": "**Brake**: capacity to **stop and hold the load when the actuating force is removed**.\n**Direction selector**: designed to **prevent unintended lowering of the load while under tension**.",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
@@ -3655,29 +3600,10 @@
       ]
     },
     {
-      "id": "card-e1-2-03",
-      "standard_id": "ansi-e1-2",
-      "designation": "ANSI E1.2-2021",
-      "front": "What welding and weld-testing rules does E1.2-2021 set for aluminum truss manufacture?",
-      "tags": [
-        "core",
-        "etcp-official",
-        "m-b",
-        "truss",
-        "welding"
-      ],
-      "back": "**Every welder producing modules is certified** per **AWS D1.1/D1.1M (steel)** and **D1.2/D1.2M (aluminum)**; welding follows the same code suite (procedures qualified per **B2.1**).\nAfter fabrication, **weld soundness** is checked — suspect sound leads to **NDT dye-penetrant testing**, with **repairs as required**.\nFabrication inspection verifies the product **matches the design drawings**.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
       "id": "card-e1-2-04",
       "standard_id": "ansi-e1-2",
       "designation": "ANSI E1.2-2021",
-      "front": "What does E1.2-2021's User Information carry, and what happens if a design factor is declared?",
+      "front": "What does E1.2-2021's User Information carry?",
       "tags": [
         "core",
         "etcp-official",
@@ -3685,7 +3611,7 @@
         "truss",
         "documentation"
       ],
-      "back": "The **User Information** carries: permitted loads (single vs repetitive use), **theoretical maximum deflection at each load-span combination**, extent of **dynamic loading** consideration, and **storage/handling/transport** plus recommended connection hardware.\nThe user **obtains, reads, and keeps it on file** — and operates within its limitations.\nIf a **design factor** is stated, the manufacturer **clearly declares which condition it applies to**, backed by engineering documentation.",
+      "back": "The **User Information** carries: permitted loads (single vs repetitive use), **theoretical maximum deflection at each load-span combination**, extent of **dynamic loading** consideration, and **storage/handling/transport** plus recommended connection hardware.\nThe user **obtains, reads, and keeps it on file** — and operates within its limitations.",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
@@ -3705,7 +3631,7 @@
         "truss",
         "definitions"
       ],
-      "back": "**Chord** — the element carrying axial forces (flexural, axial, or combined)\n**Camber / sweep** — **intended** radiused deviations (vs a **bent member**: unintended)\n**Flare (drift) test** — checks tube-wall integrity on drawn seamless aluminum tubes (**ASTM B210**)\n**Incident** — damage sustained **or possibly sustained** — the trigger for post-event inspection.\nTruss deflections are **calculated for the stated load conditions**, covering eccentricities in connections.",
+      "back": "**Chord** — the element carrying axial forces (flexural, axial, or combined)\n**Camber / sweep** — **intended** radiused deviations (vs a **bent member**: unintended)\n**Incident** — damage sustained **or possibly sustained** — the trigger for post-event inspection.\nTruss deflections are **calculated for the stated load conditions**, covering eccentricities in connections.",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
@@ -4811,24 +4737,6 @@
       ]
     },
     {
-      "id": "card-e1-6-2-01",
-      "standard_id": "ansi-e1-6-2",
-      "designation": "ANSI E1.6-2-2020",
-      "front": "What are the stress limits in E1.6-2-2020 Section 3.2?",
-      "back": "Under full rated load, no component stressed more than:\n\n**20%** of minimum ultimate strength (empirical testing)\n**15%** of minimum ultimate strength (calculated)\n\nLoad suspension parts: not exceed 20% of average ultimate material strength for calculated static stress of rated load.",
-      "tags": [
-        "core",
-        "m-b",
-        "chain-hoist",
-        "design-factor"
-      ],
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
       "id": "card-e1-6-2-02",
       "standard_id": "ansi-e1-6-2",
       "designation": "ANSI E1.6-2-2020",
@@ -5214,7 +5122,7 @@
       "standard_id": "ansi-e1-67",
       "designation": "ANSI E1.67-2021",
       "front": "What are the design requirements in E1.67-2021 Section 3?",
-      "back": "**Factor of safety ≥4:1** vs rated load on any component\n\n**Hand chain and operating lever:** withstand 3× the force required to lift rated load\n\n**Hook:** yields visibly before ultimate failure, latches required\n\n**Brake:** stops and holds load when actuating force removed\n\n**Direction selector:** prevents unintended lowering under tension\n\n**Chain overtravel restraint:** installed",
+      "back": "**Factor of safety ≥4:1** vs rated load on any component\n\n**Hook:** yields visibly before ultimate failure, latches required\n\n**Brake:** stops and holds load when actuating force removed\n\n**Direction selector:** prevents unintended lowering under tension\n\n**Chain overtravel restraint:** installed",
       "tags": [
         "core",
         "m-b",
@@ -5536,29 +5444,10 @@
       ]
     },
     {
-      "id": "card-e1-4-3-04",
-      "standard_id": "ansi-e1-4-3",
-      "designation": "ANSI E1.4-3-2020",
-      "front": "What are the minimum tensile-strength factors for hoist lifting media in E1.4-3-2020?",
-      "tags": [
-        "core",
-        "etcp-official",
-        "m-b",
-        "hoist",
-        "strength-factor"
-      ],
-      "back": "Lifting media must be rated — **including termination efficiency and other strength-reduction factors** — to at least:\n• **5× the characteristic load**\n• **5× the static load if hand operated**\n• **8× the static load if using drive augmentation**\n• **1.33× the peak load**\nMultiple-line hoist systems also need a **method of length adjustment** on the lifting media.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
       "id": "card-e1-4-3-05",
       "standard_id": "ansi-e1-4-3",
       "designation": "ANSI E1.4-3-2020",
-      "front": "Characteristic load vs static load vs peak load — and what design numbers ride on them?",
+      "front": "Characteristic load vs static load vs peak load: what is each one?",
       "tags": [
         "core",
         "etcp-official",
@@ -5566,7 +5455,7 @@
         "hoist",
         "definitions"
       ],
-      "back": "**Characteristic load**: max force from normal intended operation, at rest **or in motion** (WLL share + self-weight + inertia).\n**Static load**: same while **at rest**.\n**Peak load**: max force from **abnormal conditions or irregular operation** (snagged line, stalled drive).\nRiding on them: load-securing devices hold **125% of static load**; **drum media attachment ≥ 1.33× peak load**; media strength factors 5×/5×/8×/1.33×.",
+      "back": "**Characteristic load**: max force from normal intended operation, at rest **or in motion** (WLL share + self-weight + inertia).\n**Static load**: same while **at rest**.\n**Peak load**: max force from **abnormal conditions or irregular operation** (snagged line, stalled drive).\nLoad-securing devices hold **125% of static load**.",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
@@ -5642,24 +5531,6 @@
         "brakes"
       ],
       "back": "**At least two independently functioning** load securing devices.\nAt least one **automatically engages** when controls are released or drive power is removed.\n**Neither requires external power to engage**.\nEach must **stop and hold 1.1× the static load**.\nA **low back-driving efficiency gear reducer** may substitute for one only when the risk assessment mitigates descent hazards.",
-      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.6-1%20-%202021.pdf",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-3-plots-structures-and-power"
-      ]
-    },
-    {
-      "id": "card-e1-6-1-05",
-      "standard_id": "ansi-e1-6-1",
-      "designation": "ANSI E1.6-1-2021",
-      "front": "What are the lifting-media strength and drum-attachment rules in E1.6-1-2021?",
-      "tags": [
-        "core",
-        "i-a",
-        "powered-hoist",
-        "strength-factor"
-      ],
-      "back": "Minimum tensile strength (inclusive of termination efficiency):\n• **5× the characteristic load**\n• **8× the static load**\n• **1.33× the peak load**\nMultiline hoists: the peak load shall **not exceed 6× the characteristic load**.\n**Drum attachment ≥ 1.33× the peak load** — end termination alone, or plus drum friction from the minimum turns.",
       "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.6-1%20-%202021.pdf",
       "needs_reverification": false,
       "module_ids": [
@@ -5785,7 +5656,7 @@
         "chain-hoist",
         "chain"
       ],
-      "back": "**Chain**: designed from the highest stress on the load path; **proof-tested at 1.5× the rated load** divided by the number of chain parts supporting the load; multi-part reeves carry **equal tension**; chain is **permanently labeled**.\n**End fittings**: swivel to prevent twist; load blocks are **enclosed** against chain jams.\n**Hook**: designed to **deform or yield visibly before ultimate failure**; swivel hooks rotate freely; latches unless one poses a hazard.",
+      "back": "**Chain**: multi-part reeves carry **equal tension**; chain is **permanently labeled**.\n**End fittings**: swivel to prevent twist; load blocks are **enclosed** against chain jams.\n**Hook**: designed to **deform or yield visibly before ultimate failure**; swivel hooks rotate freely; latches unless one poses a hazard.",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
@@ -5814,14 +5685,14 @@
       "id": "card-e1-6-4-04",
       "standard_id": "ansi-e1-6-4",
       "designation": "ANSI E1.6-4-2022",
-      "front": "What does E1.6-4-2022 require for listing portable hoist control components, and what is a pickle?",
+      "front": "What is a \"pickle\", and what can it run?",
       "tags": [
         "core",
         "i-a",
         "controls",
         "nrtl"
       ],
-      "back": "**NRTL listing**: all designs/components are **tested or listed by a Nationally Recognized Testing Laboratory before sale or delivery**; listings, inspections, certifications, and the lab's name are **clearly labeled**.\nA **\"pickle\"** is a **single-channel low-voltage control station** that runs an individual hoist; multichannel low-voltage controllers run single hoists independently or multiple hoists simultaneously.",
+      "back": "A **\"pickle\"** is a **single-channel low-voltage control station** that runs an individual hoist; multichannel low-voltage controllers run single hoists independently or multiple hoists simultaneously.",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
@@ -5893,7 +5764,7 @@
         "controls",
         "maintenance"
       ],
-      "back": "**Controllers** are portable — protected in a **carrying case** or other protective mounting, attachable to truss/structure/wall; labeled by the AHJ or **NRTL-listed**; frames **metal, finished against corrosion**.\n**Preventative maintenance** training covers: tightening fasteners, cleaning contacts/parts/fans/dust grills, **removing corrosion**, paint touch-ups, **label replacement**, and environmental restrictions.\nRepairs run through the **authorized process** — unauthorized work voids the warranty.",
+      "back": "**Controllers** are portable — protected in a **carrying case** or other protective mounting, attachable to truss/structure/wall; labeled by the AHJ; frames **metal, finished against corrosion**.\n**Preventative maintenance** training covers: tightening fasteners, cleaning contacts/parts/fans/dust grills, **removing corrosion**, paint touch-ups, **label replacement**, and environmental restrictions.\nRepairs run through the **authorized process** — unauthorized work voids the warranty.",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
@@ -6246,14 +6117,14 @@
       "id": "card-e1-67-04",
       "standard_id": "ansi-e1-67",
       "designation": "ANSI E1.67-2021",
-      "front": "What does E1.67-2021 require of a lever hoist's lever, brake, and direction selector?",
+      "front": "What does E1.67-2021 require of a lever hoist's brake and direction selector?",
       "tags": [
         "core",
         "m-b",
         "manual-hoist",
         "lever"
       ],
-      "back": "**Operating lever**: withstands **3× the force required to lift the rated load**.\n**Brake**: capacity to **stop and hold the load when the actuating force is removed**.\n**Direction selector**: designed to **prevent unintended lowering of the load while under tension**.",
+      "back": "**Brake**: capacity to **stop and hold the load when the actuating force is removed**.\n**Direction selector**: designed to **prevent unintended lowering of the load while under tension**.",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
@@ -6369,29 +6240,10 @@
       ]
     },
     {
-      "id": "card-e1-2-03",
-      "standard_id": "ansi-e1-2",
-      "designation": "ANSI E1.2-2021",
-      "front": "What welding and weld-testing rules does E1.2-2021 set for aluminum truss manufacture?",
-      "tags": [
-        "core",
-        "etcp-official",
-        "m-b",
-        "truss",
-        "welding"
-      ],
-      "back": "**Every welder producing modules is certified** per **AWS D1.1/D1.1M (steel)** and **D1.2/D1.2M (aluminum)**; welding follows the same code suite (procedures qualified per **B2.1**).\nAfter fabrication, **weld soundness** is checked — suspect sound leads to **NDT dye-penetrant testing**, with **repairs as required**.\nFabrication inspection verifies the product **matches the design drawings**.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
       "id": "card-e1-2-04",
       "standard_id": "ansi-e1-2",
       "designation": "ANSI E1.2-2021",
-      "front": "What does E1.2-2021's User Information carry, and what happens if a design factor is declared?",
+      "front": "What does E1.2-2021's User Information carry?",
       "tags": [
         "core",
         "etcp-official",
@@ -6399,7 +6251,7 @@
         "truss",
         "documentation"
       ],
-      "back": "The **User Information** carries: permitted loads (single vs repetitive use), **theoretical maximum deflection at each load-span combination**, extent of **dynamic loading** consideration, and **storage/handling/transport** plus recommended connection hardware.\nThe user **obtains, reads, and keeps it on file** — and operates within its limitations.\nIf a **design factor** is stated, the manufacturer **clearly declares which condition it applies to**, backed by engineering documentation.",
+      "back": "The **User Information** carries: permitted loads (single vs repetitive use), **theoretical maximum deflection at each load-span combination**, extent of **dynamic loading** consideration, and **storage/handling/transport** plus recommended connection hardware.\nThe user **obtains, reads, and keeps it on file** — and operates within its limitations.",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
@@ -6418,7 +6270,7 @@
         "truss",
         "definitions"
       ],
-      "back": "**Chord** — the element carrying axial forces (flexural, axial, or combined)\n**Camber / sweep** — **intended** radiused deviations (vs a **bent member**: unintended)\n**Flare (drift) test** — checks tube-wall integrity on drawn seamless aluminum tubes (**ASTM B210**)\n**Incident** — damage sustained **or possibly sustained** — the trigger for post-event inspection.\nTruss deflections are **calculated for the stated load conditions**, covering eccentricities in connections.",
+      "back": "**Chord** — the element carrying axial forces (flexural, axial, or combined)\n**Camber / sweep** — **intended** radiused deviations (vs a **bent member**: unintended)\n**Incident** — damage sustained **or possibly sustained** — the trigger for post-event inspection.\nTruss deflections are **calculated for the stated load conditions**, covering eccentricities in connections.",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
@@ -7870,34 +7722,6 @@
       "explanation": "OSHA 1910.132 covers general PPE requirements including hazard assessment. Source: OSHA 29 CFR 1910.132."
     },
     {
-      "id": "mcq-187",
-      "domain": "M-B",
-      "topic": "Chain hoists",
-      "question": "What does E1.6-1 specify as the minimum starting torque for fixed speed motors?",
-      "options": [
-        "2.5X",
-        "No minimum specified",
-        "1.5X of the static load",
-        "1.0X"
-      ],
-      "answerIndex": 2,
-      "explanation": "E1.6-1 Section 6.2.2.2 specifies fixed speed motors shall have minimum starting torque of 1.5X of static load. Source: ANSI E1.6-1-2021 §6.2.2.2."
-    },
-    {
-      "id": "mcq-188",
-      "domain": "M-B",
-      "topic": "Chain hoists",
-      "question": "What does E1.6-1 specify as the minimum starting torque for variable speed motors?",
-      "options": [
-        "2.0X of the rated load",
-        "1.1X of the characteristic load",
-        "0.5X of the characteristic load",
-        "1.5X of the static load"
-      ],
-      "answerIndex": 1,
-      "explanation": "E1.6-1 specifies variable speed motors shall have minimum starting torque of 1.1X the characteristic load. Source: ANSI E1.6-1-2021 §6.2.2.2."
-    },
-    {
       "id": "mcq-189",
       "domain": "M-B",
       "topic": "Chain hoists",
@@ -7912,20 +7736,6 @@
       "explanation": "E1.6-1 requires at least two independently functioning load securing devices, one auto-engages on control release. Source: ANSI E1.6-1-2021 §6.2.3.1-6.2.3.3."
     },
     {
-      "id": "mcq-190",
-      "domain": "M-B",
-      "topic": "Chain hoists",
-      "question": "Per E1.6-2, what is the stress limit for components under full rated load?",
-      "options": [
-        "25% of minimum ultimate strength (empirical) or 20% (calculated)",
-        "33% of ultimate strength, regardless of method",
-        "20% of minimum ultimate strength (empirical) or 15% (calculated)",
-        "50% of minimum yield strength (either method)"
-      ],
-      "answerIndex": 2,
-      "explanation": "E1.6-2 specifies no component stressed more than 20% of minimum ultimate strength (empirical testing) or 15% (calculated). Source: ANSI E1.6-2-2020 §3.2.2."
-    },
-    {
       "id": "mcq-191",
       "domain": "M-B",
       "topic": "Chain hoists",
@@ -7938,20 +7748,6 @@
       ],
       "answerIndex": 1,
       "explanation": "E1.6-2 requires dynamic load testing at 125% of rated capacity (if manufacturer approves), load tested no less than once per year. Source: ANSI E1.6-2-2020 §4.3.2."
-    },
-    {
-      "id": "mcq-192",
-      "domain": "M-B",
-      "topic": "Chain hoists",
-      "question": "Per E1.6-1-2021, what strength must power transmission components WITHOUT a manufacturer load rating have?",
-      "options": [
-        "Yield strength at least 3X the shear stresses and 1.58X the bearing stresses from the characteristic load",
-        "Yield at least 3X shear and 1.58X bearing, plus ultimate strength at least 4X the static load",
-        "Ultimate strength at least 5X the static load for all components",
-        "Yield at least 2X shear and 2X bearing, plus ultimate strength at least 3X"
-      ],
-      "answerIndex": 0,
-      "explanation": "For power transmission components without manufacturer load ratings, the material yield strength must be at least 3X the shear stresses and at least 1.58X the bearing (contact) stresses due to the characteristic load. The 2021 edition has no separate 4X ultimate requirement for these parts. Source: ANSI E1.6-1-2021 §6.2.1.1."
     },
     {
       "id": "mcq-193",
@@ -9046,34 +8842,6 @@
       "explanation": "E1.6-5 Section 7 requires assessing drawings, weight calculations, building drawings, procedures, and a risk assessment/risk reduction review before use. Source: ANSI E1.6-5-2022 §6.2."
     },
     {
-      "id": "mcx-2020",
-      "domain": "M-B",
-      "topic": "Chain hoists",
-      "question": "Per E1.6-2, what is the limit on stress for any hoist component under rated load?",
-      "options": [
-        "No component may be stressed beyond 50% of yield (empirical)",
-        "No component may be stressed beyond 20% of minimum ultimate strength (empirical) or 15% (calculated)",
-        "No component may be stressed beyond 40% of minimum ultimate strength (empirical) or 33% (calculated)",
-        "No component may be stressed beyond 60% of yield strength"
-      ],
-      "answerIndex": 1,
-      "explanation": "E1.6-2 Section 3 caps component stress at 20% of minimum ultimate strength for empirically derived values and 15% for calculated values; load-suspension parts are held to 20% of average ultimate material strength. Source: ANSI E1.6-2-2020 §3.2.2."
-    },
-    {
-      "id": "mcx-2021",
-      "domain": "M-B",
-      "topic": "Chain hoists",
-      "question": "Per E1.6-2, chain proof testing applies what load?",
-      "options": [
-        "At least 1.5 times the rated load to the chain parts",
-        "At least 1.0 times the rated load",
-        "At least 1.25 times the rated load to the chain parts",
-        "At least 3 times the rated load"
-      ],
-      "answerIndex": 0,
-      "explanation": "E1.6-2 requires chain proof testing at a minimum of 1.5 times rated load applied to the chain parts. Source: ANSI E1.6-2-2020 §3.4.3."
-    },
-    {
       "id": "mcx-2022",
       "domain": "M-B",
       "topic": "Chain hoists",
@@ -9184,20 +8952,6 @@
       ],
       "answerIndex": 2,
       "explanation": "E1.6-2 Section 6 requires full labeling: rated capacity, serial number, electrical specifications, connector information, lifting speed, standard compliance, and manufacturer contact information. Source: ANSI E1.6-2-2020 §6."
-    },
-    {
-      "id": "mcx-2032",
-      "domain": "M-B",
-      "topic": "Chain hoists",
-      "question": "Per E1.6-1, what minimum starting torque must a fixed-speed hoist motor have?",
-      "options": [
-        "1.5 times static load torque",
-        "1.0 times static torque",
-        "0.8 times static torque",
-        "3.0 times static torque"
-      ],
-      "answerIndex": 0,
-      "explanation": "E1.6-1 requires fixed-speed hoist motors to develop at least 1.5 times the static-load starting torque; variable speed motors follow a 1.1X characteristic. Source: ANSI E1.6-1-2021 §6.2.2.2."
     },
     {
       "id": "mcx-2033",
@@ -9354,20 +9108,6 @@
       "explanation": "E1.8 Section 5 requires no fewer than two suspension points per overhead application, so a single failure cannot drop the unit. Source: ANSI E1.8-2018 (R2023) §5.3.1.4."
     },
     {
-      "id": "mcx-3003",
-      "domain": "I-B",
-      "topic": "Hardware",
-      "question": "Per E1.8, how is the WLL of a loudspeaker ENCLOSURE established?",
-      "options": [
-        "By averaging the ratings of similar enclosures from other manufacturers",
-        "By destructive testing in each suspension orientation, with four repeats per configuration and variation within 10% of the mean",
-        "By a single proof test at twice the WLL in the hanging orientation, plus a calculation check by the manufacturer's engineer",
-        "By calculation alone, using a 5:1 design factor on yield strength"
-      ],
-      "answerIndex": 1,
-      "explanation": "E1.8 Section 7 requires destructive testing per orientation (four repeats per configuration/orientation, variation not exceeding 10% of the mean) to determine WLL. Source: ANSI E1.8-2018 (R2023) §7, §7.1.4."
-    },
-    {
       "id": "mcx-3004",
       "domain": "I-B",
       "topic": "Hardware",
@@ -9436,20 +9176,6 @@
       ],
       "answerIndex": 0,
       "explanation": "E1.8 Section 5 requires materials to be corrosion resistant for moisture exposure, protecting long-term capacity. Source: ANSI E1.8-2018 (R2023) §5.3.3."
-    },
-    {
-      "id": "mcx-3009",
-      "domain": "I-B",
-      "topic": "Hardware",
-      "question": "Per E1.8 testing, what variance is allowed between destructive test repeats?",
-      "options": [
-        "Any variance",
-        "Exactly equal",
-        "No more than 50% from the mean",
-        "No more than 10% from the mean"
-      ],
-      "answerIndex": 3,
-      "explanation": "E1.8 Section 7 requires four repeats per configuration/orientation with variation not to exceed 10% from the mean, giving confidence in the rating. Source: ANSI E1.8-2018 (R2023) §7.1.4.1."
     },
     {
       "id": "mcx-3010",
@@ -10390,20 +10116,6 @@
       "explanation": "Regular inspections follow ANSI E1.47's Frequency of Inspections Chart or a qualified person's determination — never less than every 5 years. Initial inspections happen at installation, before first use, and one year after. Source: ANSI E1.4-2-2021 §7.3.1; ANSI E1.47-2020 §7.2 chart."
     },
     {
-      "id": "mcx-4921",
-      "domain": "M-B",
-      "topic": "Hoist lifting media",
-      "question": "Per E1.4-3-2020, what minimum tensile strength must hoist lifting media have when the system uses drive augmentation?",
-      "options": [
-        "1.33X the peak load",
-        "8X the static load",
-        "5X the static load",
-        "5X the characteristic load"
-      ],
-      "answerIndex": 1,
-      "explanation": "With drive augmentation the lifting-media minimum tensile strength jumps to 8X the static load. Hand operation needs 5X the static load, 5X the characteristic load always applies, and 1.33X covers the peak load — all inclusive of termination efficiency. Source: ANSI E1.4-3-2020 §7.2.1.1."
-    },
-    {
       "id": "mcx-4922",
       "domain": "M-B",
       "topic": "Hoist mechanical design",
@@ -10416,20 +10128,6 @@
       ],
       "answerIndex": 0,
       "explanation": "E1.4-3-2020 Section 6.2.2.3: every load-securing device must be capable of holding 125% of the static load — that is the mechanical margin against unintentional movement. Source: ANSI E1.4-3-2020 §6.2.2.3."
-    },
-    {
-      "id": "mcx-4923",
-      "domain": "M-B",
-      "topic": "Hoist drums",
-      "question": "What strength does E1.4-3-2020 require for the drum attachment of the lifting media?",
-      "options": [
-        "Equal to or greater than 1.0X the static load",
-        "Equal to or greater than 5X the characteristic load",
-        "Equal to or greater than 1.25X the WLL",
-        "Equal to or greater than 1.33X the peak load"
-      ],
-      "answerIndex": 3,
-      "explanation": "The lifting media's attachment to the drum must be at least 1.33X the peak load, achieved by end termination alone or together with the friction from the minimum turns of media on the drum. Source: ANSI E1.4-3-2020 §6.2.4.6."
     },
     {
       "id": "mcx-4924",
@@ -10600,20 +10298,6 @@
       "explanation": "Out of Service means no operation for a year or longer: the hoist is tagged with its serial number and the date removed from service, and all Table 4.2.3 periodic items are inspected before reintroduction. Source: ANSI E1.6-2-2020 §4.1.5."
     },
     {
-      "id": "mcx-4951",
-      "domain": "I-A",
-      "topic": "Hoist controls",
-      "question": "Per E1.6-4-2022, when must portable hoist control components be listed by a Nationally Recognized Testing Laboratory?",
-      "options": [
-        "Before sale or delivery to the purchaser",
-        "Only after a fault or an incident event",
-        "Annually, as arranged by the venue",
-        "Never, for portable touring systems"
-      ],
-      "answerIndex": 0,
-      "explanation": "Manufacturers shall have all designs and/or components tested or listed by an NRTL prior to sale or delivery, and clearly label the listings, certifications, and the laboratory's name on the components. Source: ANSI E1.6-4-2022 §5."
-    },
-    {
       "id": "mcx-4952",
       "domain": "I-A",
       "topic": "Hoist controls",
@@ -10738,76 +10422,6 @@
       ],
       "answerIndex": 1,
       "explanation": "Systems are commissioned after each installation. At minimum the verifications confirm channel assignments are consistent throughout and the power removal device is functional, placing all connected controllers in a safe state. Source: ANSI E1.6-5-2022 §9.9."
-    },
-    {
-      "id": "mcx-4971",
-      "domain": "I-B",
-      "topic": "Loudspeaker enclosures",
-      "question": "Per E1.8-2018 (R2023), what fraction of component and barrier fasteners must extend through a structural section of the enclosure?",
-      "options": [
-        "All of them",
-        "None - surface threads suffice",
-        "At least 50%",
-        "At least 25%"
-      ],
-      "answerIndex": 2,
-      "explanation": "At least 50% of the component part and barrier fasteners shall be of sufficient length to extend through a structural section of the enclosure — and they must actually be installed that way. Source: ANSI E1.8-2018 (R2023) §5.2.3."
-    },
-    {
-      "id": "mcx-4972",
-      "domain": "I-B",
-      "topic": "Loudspeaker enclosures",
-      "question": "When E1.8 rates \"the enclosure,\" which component is EXCLUDED from that enclosure definition?",
-      "options": [
-        "The reinforce plates behind suspension points",
-        "Electrical components and acoustical radiating elements",
-        "The plywood or composite panels",
-        "Integrated rigging hardware supplied by the manufacturer"
-      ],
-      "answerIndex": 1,
-      "explanation": "The enclosure is the housing exclusive of suspension hardware, electrical wiring and components, acoustical radiating elements, and user-removable covers — the WLL speaks to the structure itself. Source: ANSI E1.8-2018 (R2023) §2.4."
-    },
-    {
-      "id": "mcx-4973",
-      "domain": "I-B",
-      "topic": "Loudspeaker enclosures",
-      "question": "How is the destructive test load applied when determining an E1.8 enclosure WLL?",
-      "options": [
-        "Gradually increasing load tension until material or component failure",
-        "A static hold at exactly the WLL for 24 hours",
-        "A single shock load equal to 10 times the enclosure's WLL",
-        "Cycling at exactly the WLL for 10,000 cycles"
-      ],
-      "answerIndex": 0,
-      "explanation": "The enclosure is tested with gradually increasing load tension until material and/or component failure, establishing the ultimate strength of the weakest structural suspension point. Source: ANSI E1.8-2018 (R2023) §7.1.2."
-    },
-    {
-      "id": "mcx-4974",
-      "domain": "I-B",
-      "topic": "Loudspeaker enclosures",
-      "question": "What triggers a new enclosure test on an already-tested E1.8 loudspeaker design?",
-      "options": [
-        "A price change or new model number for the same design",
-        "Any change to the cabinet finish, grille, or paint color of the enclosure",
-        "Renewal of the product's mark on an annual basis",
-        "Any modification or revision to the structural design that effects a change in WLL"
-      ],
-      "answerIndex": 3,
-      "explanation": "Any modification or revision to the enclosure structural design effecting a change in WLL shall require a new enclosure test — the rating belongs to the tested configuration, not the product family. Source: ANSI E1.8-2018 (R2023) §7.1."
-    },
-    {
-      "id": "mcx-4975",
-      "domain": "I-B",
-      "topic": "Loudspeaker enclosures",
-      "question": "What is the product identification marking cycle for E1.8 enclosures?",
-      "options": [
-        "Minimum five-year cycle, matching the typical life of a rental fleet",
-        "One-year cycle, renewed with each production batch",
-        "Minimum ten-year cycle, never less than the anticipated design lifecycle",
-        "No minimum cycle; markings are replaced as they wear"
-      ],
-      "answerIndex": 2,
-      "explanation": "Product identification markings are permanently affixed and visible under normal working conditions, designed for a minimum ten-year cycle — and never shorter than the anticipated design lifecycle of the enclosure. Source: ANSI E1.8-2018 (R2023) §6.1."
     },
     {
       "id": "mcx-4981",
@@ -11132,20 +10746,6 @@
       "explanation": "The hoist is designed so the minimum factor of safety is no less than 4:1 on any component under full rated load, including self-weight in the stress picture. Source: ANSI E1.67-2021 §3.2.2."
     },
     {
-      "id": "mcx-5012",
-      "domain": "M-B",
-      "topic": "Hand and lever hoists",
-      "question": "What lever-strength rule does E1.67-2021 set for lever-operated hoists?",
-      "options": [
-        "There is no lever strength requirement in the standard",
-        "The lever withstands 3 times the force required to lift the rated load",
-        "The lever withstands 10 times the force a typical operator can apply",
-        "The lever withstands 10 times the operator's maximum force"
-      ],
-      "answerIndex": 1,
-      "explanation": "The operating lever shall withstand a force of three times the amount of force required to lift the rated load - the strength to survive hard ratcheting under a max-effort pull. Source: ANSI E1.67-2021 §3.11.1."
-    },
-    {
       "id": "mcx-5013",
       "domain": "M-B",
       "topic": "Hand and lever hoists",
@@ -11326,62 +10926,6 @@
       ],
       "answerIndex": 1,
       "explanation": "Outdoor environments add concerns - wind loading, ground stability, and more - that any application safety evaluation must consider, on top of the indoor rules. Source: ANSI E1.15-2006 (R2021) Annex A.1.4."
-    },
-    {
-      "id": "mcx-5031",
-      "domain": "M-B",
-      "topic": "Aluminum truss",
-      "question": "Which AWS welding codes certify truss manufacture welders under E1.2-2021?",
-      "options": [
-        "D1.1 for steel and D1.2 for aluminum",
-        "D1.6 for stainless steel only",
-        "D1.6 for stainless and D17.1 for aluminum",
-        "D17.1 for aerospace aluminum"
-      ],
-      "answerIndex": 0,
-      "explanation": "All welders producing aluminum truss modules are certified in accordance with AWS D1.1/D1.1M (Structural Welding Code - Steel) and D1.2/D1.2M (Structural Welding Code - Aluminum), with qualified procedures under B2.1. Source: ANSI E1.2-2021 §4.3.1."
-    },
-    {
-      "id": "mcx-5032",
-      "domain": "M-B",
-      "topic": "Aluminum truss",
-      "question": "After welding, a weld on an aluminum truss module does not appear sound in the visual inspection. What does E1.2-2021 require next?",
-      "options": [
-        "Grind the weld smooth and inspect it visually again",
-        "Weld over the suspect area, then inspect it visually again",
-        "Nothing; the visual inspection is advisory only",
-        "Further testing by the NDT dye-penetrant method, then repair as required"
-      ],
-      "answerIndex": 3,
-      "explanation": "All welds are visually inspected after welding is complete, and any weld that does not appear sound must be tested further by the NDT dye-penetrant method and repaired as required. Source: ANSI E1.2-2021 §4.4.1-4.4.2."
-    },
-    {
-      "id": "mcx-5033",
-      "domain": "M-B",
-      "topic": "Aluminum truss",
-      "question": "If the E1.2-2021 User Information states a design factor, what must the manufacturer do?",
-      "options": [
-        "State the factor only when the purchasing engineer requests it",
-        "Remove the factor, since design factors may not be published",
-        "Clearly state which condition the design factor refers to, backed by engineering documentation",
-        "State the factor only on request, since design factors are kept confidential by the engineer"
-      ],
-      "answerIndex": 2,
-      "explanation": "If the User Information includes a design factor statement, the manufacturer shall clearly state what condition it refers to and provide engineering documentation supporting the claim. Source: ANSI E1.2-2021 §3.4.4."
-    },
-    {
-      "id": "mcx-5034",
-      "domain": "M-B",
-      "topic": "Aluminum truss",
-      "question": "What does the flare test (drift test) check on aluminum truss tubes?",
-      "options": [
-        "Thickness of the anodized coating",
-        "Structural integrity of the tube wall on drawn seamless aluminum tubes",
-        "Weld quality along the main chords at each panel point",
-        "Straightness of the diagonals between panel points"
-      ],
-      "answerIndex": 1,
-      "explanation": "The flare test / drift test on drawn seamless aluminum round tubes verifies the structural integrity of the tube wall, per ASTM B210."
     },
     {
       "id": "mcx-5035",
@@ -15469,7 +15013,7 @@
           },
           {
             "heading": "The design factor ladder",
-            "body": "Know the ratings by instrument: wire rope **8:1**, shackles **5:1** (B30.26), loudspeaker enclosures **10:1** with hardware **5:1** (E1.8), manual hoists **4:1** (E1.67), and hoist drive components at ultimate **4x static** with motor starting torque **1.5x static** (E1.6-1). Termination efficiency matters too: knots degrade everything, and a field-clip eye is never a rated termination."
+            "body": "Know the ratings by instrument: wire rope **8:1**, shackles **5:1** (B30.26), loudspeaker enclosures **10:1** with hardware **5:1** (E1.8), and manual hoists **4:1** (E1.67). Termination efficiency matters too: knots degrade everything, and a field-clip eye is never a rated termination."
           },
           {
             "heading": "Termination efficiency",
@@ -15806,15 +15350,15 @@
         "sections": [
           {
             "heading": "Chain hoist design and labels",
-            "body": "E1.6-2 caps component stress at **20% of minimum ultimate strength (empirical) or 15% (calculated)**; load-suspension parts hold the 20% line of average ultimate material strength. Brakes **stop and hold** the load when power is lost. Hooks are designed to **yield visibly before failure**. The hoist is labelled with rated capacity, serial number, electrical specs, connector info, lifting speed, standard compliance, and contact info. The owner affixes the date of last periodic service."
+            "body": "Brakes **stop and hold** the load when power is lost. Hooks are designed to **yield visibly before failure**. The hoist is labelled with rated capacity, serial number, electrical specs, connector info, lifting speed, standard compliance, and contact info. The owner affixes the date of last periodic service."
           },
           {
             "heading": "Two load-securing devices",
-            "body": "E1.6-1 requires **at least two independent** load-securing devices, one of which auto-engages when control is released or power is removed, neither needing external power, each able to stop and hold **1.1x the static load**. Fixed-speed motors deliver at least **1.5x static starting torque**."
+            "body": "E1.6-1 requires **at least two independent** load-securing devices, one of which auto-engages when control is released or power is removed, neither needing external power, each able to stop and hold **1.1x the static load**."
           },
           {
             "heading": "Manual hoists (E1.67)",
-            "body": "Factor of safety at least **4:1 versus rated load**; the hand chain or lever withstands **three times** the lift force; the brake stops and holds when the actuating force is released; the direction selector prevents unintended lowering. Annual inspection: qualified person, every 12 months, hoist out of service during the inspection, load test at 125% of rated capacity if the manufacturer approves."
+            "body": "Factor of safety at least **4:1 versus rated load**; the brake stops and holds when the actuating force is released; the direction selector prevents unintended lowering. Annual inspection: qualified person, every 12 months, hoist out of service during the inspection, load test at 125% of rated capacity if the manufacturer approves."
           },
           {
             "heading": "Block and fall",
@@ -15846,9 +15390,9 @@
           }
         ],
         "key_points": [
-          "E1.6-2: stress at most 20% empirical / 15% calculated of ultimate; brake holds on power loss; hook yields visibly first",
-          "E1.6-1: two independent load-securing devices, one auto-engaging, each holds 1.1x static; motor starting torque 1.5x static",
-          "E1.67: FoS 4:1, hand chain 3x, annual qualified inspection out of service",
+          "E1.6-2: brake holds on power loss; hook yields visibly first",
+          "E1.6-1: two independent load-securing devices, one auto-engaging, each holds 1.1x static",
+          "E1.67: FoS 4:1, annual qualified inspection out of service",
           "Discard counts: slings 10/5 (1910.184); rigging rope >10% in 8 diameters (1926.251)",
           "Dynamic test 125% WLL after load-bearing repair; tests at least annually; records 36 months",
           "Block and fall: holding pull = load ÷ parts of line; the overhead point carries load plus pull",
@@ -15949,7 +15493,7 @@
         "module_id": "module-5-hardware-inspection",
         "title": "Manually operated hoist systems — ANSI E1.4-3-2020",
         "minutes": 12,
-        "intro": "The requirements behind hand-operated hoist systems per ANSI E1.4-3-2020: what the standard excludes, the three load definitions every calculation turns on, lifting-media strength factors, drum and fleet-angle rules, and the inspection and testing cadence.",
+        "intro": "The requirements behind hand-operated hoist systems per ANSI E1.4-3-2020: what the standard excludes, the three load definitions every calculation turns on, drum and fleet-angle rules, and the inspection and testing cadence.",
         "sections": [
           {
             "heading": "Scope and exclusions",
@@ -15961,11 +15505,11 @@
           },
           {
             "heading": "Mechanical design: drums, fleet angles, and securing",
-            "body": "**Load-securing devices**: each must hold **125% of the static load**.\n**Fleet angle**: maximum **2 degrees** from perpendicular for **grooved drums**; maximum **1-1/2 degrees** for **smooth drums**; drum grooves sized to support the media and prevent crushing.\n**Drum attachment**: attaching the lifting media to the drum must be **at least 1.33× the peak load** — by end termination alone, or with the friction of the minimum turns of media on the drum.\nComponents must **resist unintentional loosening**; welding follows American Welding Society standards; hoist systems are designed **by qualified persons** for **anticipated duty cycles and product life**, free from vibration, with deflections (uneven loading, lifted-object deflection, structure/support deflection) assessed."
+            "body": "**Load-securing devices**: each must hold **125% of the static load**.\n**Fleet angle**: maximum **2 degrees** from perpendicular for **grooved drums**; maximum **1-1/2 degrees** for **smooth drums**; drum grooves sized to support the media and prevent crushing.\nComponents must **resist unintentional loosening**; hoist systems are designed **by qualified persons** for **anticipated duty cycles and product life**, free from vibration, with deflections (uneven loading, lifted-object deflection, structure/support deflection) assessed."
           },
           {
-            "heading": "Lifting media strength",
-            "body": "Minimum tensile strength of the lifting media — whichever is the highest applicable, and **inclusive of termination efficiency and strength-reduction factors**:\n• **5× the characteristic load**\n• **5× the static load if hand operated**\n• **8× the static load if using drive augmentation**\n• **1.33× the peak load**\nIn multiple-line hoist systems the lifting media **must have a method of length adjustment**.\nTerminations: **screw-pin shackles secured to prevent pin rotation**; **thimbles sized to the wire rope diameter**."
+            "heading": "Lifting media",
+            "body": "In multiple-line hoist systems the lifting media **must have a method of length adjustment**.\nTerminations: **screw-pin shackles secured to prevent pin rotation**; **thimbles sized to the wire rope diameter**."
           },
           {
             "heading": "Clews, installation, inspection, testing",
@@ -15975,8 +15519,7 @@
         "key_points": [
           "Exclusions: no performer flying or raising/lowering people; no powered rigging (E1.6 territory)",
           "Loads: characteristic = normal operation rest or motion; static = at rest; peak = abnormal or irregular operation",
-          "Lifting media minimum tensile strength: 5× characteristic load, 5× static hand operated, 8× static with drive augmentation, 1.33× peak load — including termination efficiency",
-          "Each load-securing device holds 125% of the static load; drum media attachment stands 1.33× the peak load",
+          "Each load-securing device holds 125% of the static load",
           "Fleet angle: 2° grooved drum, 1-1/2° smooth drum",
           "Inspection annually (or more, per qualified person); tests after installation, mishap, repair, or modification; failure = fix and retest before return to service",
           "Manuals state limits of use; labeling per ANSI Z535; hardware permanently marked"
@@ -16003,10 +15546,6 @@
             "body": "Every hoist includes **at least two independently functioning load securing devices**.\nAt least one **automatically engages** when the operational controls are released or drive power is removed; **neither device may require external power to engage**.\nEach device must be capable of **stopping and holding 1.1× the static load**.\nA **low back-driving efficiency gear reducer** (or a device that slows without stopping the load) may stand in for a securing device only when the risk assessment mitigates the descent hazards."
           },
           {
-            "heading": "Lifting media",
-            "body": "Minimum tensile strength of the lifting media — **inclusive of termination efficiency and other reduction factors**:\n• **5× the characteristic load**\n• **8× the static load**\n• **1.33× the peak load**\nFor multiline hoists the peak load must **not exceed 6× the characteristic load**.\nThe lifting media's attachment to the drum must be **equal to or greater than 1.33× the peak load** — by end termination alone or with the friction of the minimum turns on the drum."
-          },
-          {
             "heading": "Controls: stops, enables, limits",
             "body": "**Enable devices**: where remote monitoring is not practical, an enable device with a **momentary contact** is provided — the hoist **only moves while every applicable enable device is actuated**.\n**Machine stops**: operators **colored yellow** reading **\"Machine Stop\"** (or **red with \"EMO\"** — Emergency Machine OFF); they **latch depressed and require a special operation to release**. Stop switches that do not stop all hoists use a different form factor and labeling than the emergency-stop scheme.\n**Power failure** triggers a **category 0 stop** — immediate power removal and the brakes setting (the sudden brake application is also a peak-load source the design must absorb).\n**The three limits**: a **normal (hard) limit** stops movement at end of travel; a **software (soft) limit** is a programmed stop position; an **ultimate limit** senses over-travel when the normal limit fails. Switches must be installed so **overtravel cannot damage them**; overload sensors/load cells may be added per risk analysis."
           },
@@ -16018,7 +15557,6 @@
         "key_points": [
           "Two independently functioning load securing devices; at least one auto-engages on control release or power loss; none needs external power",
           "Each load securing device stops and holds 1.1× the static load; a low back-driving gear reducer may substitute only with mitigated risk",
-          "Lifting media: 5× characteristic, 8× static, 1.33× peak load; multiline peak capped at 6× characteristic; drum attachment ≥ 1.33× peak",
           "Enable devices are momentary — the hoist moves only while every enable is actuated; machine stops are yellow \"Machine Stop\" or red \"EMO\", latch in, special release",
           "Three limits: normal (hard), software (soft), ultimate (over-travel backup); power failure drives a category 0 stop",
           "Tests: static ≥ 1× WLL; dynamic ≥ 1× WLL at min/max rated speed and acceleration; e-stop both directions at max speed; each securing device tested independently",
@@ -16036,15 +15574,15 @@
         "module_id": "module-5-hardware-inspection",
         "title": "Electric chain hoists — ANSI E1.6-2-2020",
         "minutes": 10,
-        "intro": "Design, inspection, and maintenance of serially manufactured electric link chain hoists per ANSI E1.6-2-2020: the stress ceilings, chain and hook rules, the protection package, and — the exam favorite — the service classes and their inspection grids.",
+        "intro": "Design, inspection, and maintenance of serially manufactured electric link chain hoists per ANSI E1.6-2-2020: chain and hook rules, the protection package, and — the exam favorite — the service classes and their inspection grids.",
         "sections": [
           {
-            "heading": "Design stresses, chain, and end fittings",
-            "body": "Under full rated load **no component is stressed beyond 20% of the minimum ultimate strength** (as determined by empirical testing) **or 15% when calculated**; load-suspension parts stay at or under 20% of average ultimate material strength for the static stress of the rated load.\n**Chain**: designed from the **highest stress anywhere on the load path**; pitch prevents binding over lift wheels and sheaves; the manufacturer **proof tests welded link load chain at 1.5× the rated load** divided by the number of chain parts supporting the load; when multiple parts share the load, **tension on all parts must be equal**; chain is **permanently labeled** as fit for use.\n**End fittings**: the load-chain end fitting **swivels to prevent twist**; load blocks are **enclosed** and designed to prevent chain jams."
+            "heading": "Chain and end fittings",
+            "body": "**Chain**: when multiple parts share the load, **tension on all parts must be equal**; chain is **permanently labeled** as fit for use.\n**End fittings**: the load-chain end fitting **swivels to prevent twist**; load blocks are **enclosed** and designed to prevent chain jams."
           },
           {
             "heading": "Hooks",
-            "body": "The hook is designed to **deform, elongate, or otherwise yield in a clearly visible manner before ultimate failure** — a progressive-warning design.\nThe hook shank and restraining components follow the same stress ceilings; **swivel-type hooks must rotate freely**; **latches are fitted unless a latch would pose a hazard in normal usage**."
+            "body": "The hook is designed to **deform, elongate, or otherwise yield in a clearly visible manner before ultimate failure** — a progressive-warning design.\n**Swivel-type hooks must rotate freely**; **latches are fitted unless a latch would pose a hazard in normal usage**."
           },
           {
             "heading": "Protection package",
@@ -16064,8 +15602,7 @@
           }
         ],
         "key_points": [
-          "Stress ceilings: 20% of minimum ultimate strength (empirical) or 15% (calculated); load-suspension parts capped at 20% for static stress",
-          "Chain: proof-tested at 1.5× rated load divided by supporting parts; equal tension on multi-part reeves; chain permanently labeled; end fitting swivels; blocks enclosed",
+          "Chain: equal tension on multi-part reeves; chain permanently labeled; end fitting swivels; blocks enclosed",
           "Hook: designed to deform or yield visibly before ultimate failure; swivel hooks rotate freely; latches unless hazardous",
           "Protection: overload device, overtravel protection, brake that stops/holds through control termination or power loss — a power interruption never loses the load",
           "Service classes: Severe (abnormal environments), Normal (>25 days/year), Standby (≤25 days/year), Rental (irregular), Out of Service (≥1 year, tagged with serial + date)",
@@ -16083,11 +15620,11 @@
         "module_id": "module-3-plots-structures-and-power",
         "title": "Hoist control systems — ANSI E1.6-4-2022",
         "minutes": 10,
-        "intro": "The rules behind portable fixed-speed electric chain hoist controls per ANSI E1.6-4-2022: NRTL listing, low-voltage vs direct control architectures, power removal and e-stop design, connector discipline, and the maintenance loop.",
+        "intro": "The rules behind portable fixed-speed electric chain hoist controls per ANSI E1.6-4-2022: low-voltage vs direct control architectures, power removal and e-stop design, connector discipline, and the maintenance loop.",
         "sections": [
           {
-            "heading": "Scope and listing",
-            "body": "E1.6-4 governs control systems for **portable fixed-speed electric chain hoists** built on discrete signals into relays, contactors, and indicators — not programmable electronic systems.\n**Listing**: manufacturers have designs and components **tested or listed by a Nationally Recognized Testing Laboratory (NRTL) prior to sale or delivery**; all relevant listings, inspections, certifications, and the lab's name are **clearly labeled** on the listed components."
+            "heading": "Scope",
+            "body": "E1.6-4 governs control systems for **portable fixed-speed electric chain hoists** built on discrete signals into relays, contactors, and indicators — not programmable electronic systems."
           },
           {
             "heading": "Control architectures",
@@ -16099,7 +15636,7 @@
           },
           {
             "heading": "Controllers and connectors",
-            "body": "**Controllers** are portable: protected in a **carrying case or other protective mounting**, temporarily attachable to truss, structure, or wall; labeled by the authority having jurisdiction or **NRTL-listed**; frames of metal finished to **prevent corrosion**.\n**Connectors**: hoist power connectors rated to **match or exceed supply voltage and the combined current demand** (motor plus control components); control connectors sized for **UP, COMMON, and DOWN** signals with the ground terminal reserved for **GND/PE**.\n**Control connectors shall not be interchangeable with the hoist power connector** — wrong-plug errors stay physically impossible."
+            "body": "**Controllers** are portable: protected in a **carrying case or other protective mounting**, temporarily attachable to truss, structure, or wall; labeled by the authority having jurisdiction; frames of metal finished to **prevent corrosion**.\n**Connectors**: hoist power connectors rated to **match or exceed supply voltage and the combined current demand** (motor plus control components); control connectors sized for **UP, COMMON, and DOWN** signals with the ground terminal reserved for **GND/PE**.\n**Control connectors shall not be interchangeable with the hoist power connector** — wrong-plug errors stay physically impossible."
           },
           {
             "heading": "Feedback, repair, and maintenance",
@@ -16107,7 +15644,6 @@
           }
         ],
         "key_points": [
-          "NRTL listing before sale; listings and lab name clearly labeled on components",
           "Pickle = single-channel low-voltage control; multichannel runs singles or simultaneous sets; direct control must not expose operators to hazardous voltages",
           "Power removal operators are self-latching with positive-action release; designed so the choice is obvious (size/shape/color/MTBF)",
           "E-stop per ISO 13850 with self-monitored contact block — disconnecting the actuator opens the contacts to a safe state; category 0 behavior",
@@ -16169,33 +15705,25 @@
         "module_id": "module-4-installation-sequence",
         "title": "Loudspeaker enclosures for overhead suspension — ANSI E1.8-2018 (R2023)",
         "minutes": 10,
-        "intro": "How loudspeaker boxes earn their overhead rating per ANSI E1.8-2018 (R2023): what counts as the enclosure, how designs are built and fastened, how destructive testing sets the WLL, and the marking and traceability trail.",
+        "intro": "How loudspeaker boxes earn their overhead rating per ANSI E1.8-2018 (R2023): the published WLL, suspension points and hardware, and the marking and traceability trail.",
         "sections": [
           {
-            "heading": "What counts as the enclosure",
-            "body": "The **enclosure** is the housing/assembly **exclusive of** the suspension hardware, electrical wiring, electrical components, **acoustical radiating elements**, and any user-removable cover material — the rating is about the structural box.\nStructural and mechanical strength aspects of the design are **documented by the manufacturer** (materials, components, processes, methods — no need to document aesthetics or electronics unless they carry load).\nThe manufacturer **publishes a WLL** — and defines what constitutes the working load: the enclosure alone, or the enclosure plus a suspended load if designed for it."
+            "heading": "The working load limit",
+            "body": "The manufacturer **publishes a WLL** — and defines what constitutes the working load: the enclosure alone, or the enclosure plus a suspended load if designed for it."
           },
           {
-            "heading": "Manufacture rules",
-            "body": "**At least 50% of component and barrier fasteners** must be long enough to **extend through a structural section** of the enclosure — and be installed that way.\nSuspension-point hardware is affixed **on the interior with a reinforcement device** to prevent failure of the enclosure material, and **no fewer than two suspension points** serve any overhead application.\n**Suspension hardware**: designed with a **minimum design factor of 5** based on ultimate strength of its load-bearing components; threaded fasteners must employ a **method of resisting loosening** (vibration); hardware is **corrosion resistant** when the foreseeable use includes moisture."
-          },
-          {
-            "heading": "Testing to destruction",
-            "body": "Enclosure designs are **destructively tested** to determine an appropriate WLL — designed by a qualified person, in **each design-load suspension orientation the manufacturer permits**.\nLoads apply as **gradually increasing tension until material or component failure**; the failure mode sets the **ultimate strength of the weakest structural suspension point** (multi-point tests get a material-specific reduction to a single-point value).\n**Tests repeat four (4) times per configuration**; variation from the mean **shall not exceed 10 percent** — beyond that, at least **three more repeats**; **the lowest ultimate strength in the series governs the design**.\nAny modification or revision affecting the WLL **requires a new enclosure test**; alternative methods are permitted only with the intent met."
+            "heading": "Suspension points and hardware",
+            "body": "Suspension-point hardware is affixed **on the interior with a reinforcement device** to prevent failure of the enclosure material, and **no fewer than two suspension points** serve any overhead application.\n**Suspension hardware**: designed with a **minimum design factor of 5** based on ultimate strength of its load-bearing components; threaded fasteners must employ a **method of resisting loosening** (vibration); hardware is **corrosion resistant** when the foreseeable use includes moisture."
           },
           {
             "heading": "Marking and traceability",
-            "body": "**Product identification** markings are permanently affixed to the exterior, visible under normal working conditions, with a marking system designed for a **minimum ten-year cycle** (never less than the design lifecycle) — carrying the manufacturer's legal name/trade name, location, product or catalog number, serial/batch traceability, WLL, self-weight, suspension instructions, and enclosure classification.\n**Hardware traceability**: all structural load-path components traceable by **unique serialization, batch, or lot numbers**."
+            "body": "**Product identification** markings are permanently affixed to the exterior, visible under normal working conditions, carrying the manufacturer's legal name/trade name, location, product or catalog number, serial/batch traceability, WLL, self-weight, suspension instructions, and enclosure classification.\n**Hardware traceability**: all structural load-path components traceable by **unique serialization, batch, or lot numbers**."
           }
         ],
         "key_points": [
-          "The rating covers the structural box — not the suspension hardware, wiring, electronics, acoustic elements, or removable covers",
-          "At least 50% of component/barrier fasteners must pass through a structural section; suspension hardware mounted inside with reinforcement; minimum two suspension points",
+          "Suspension hardware mounted inside with reinforcement; minimum two suspension points",
           "Suspension hardware design factor: 5 based on ultimate strength; threads must resist loosening; corrosion resistant for moisture exposure",
-          "WLL comes from destructive testing: every permitted orientation, gradually increasing load to failure, weakest-point ultimate governs",
-          "Four repeats per configuration, results within 10% of mean (else three more repeats), and the lowest value in the series is the design value",
-          "Any design change affecting WLL forces a new enclosure test",
-          "Markings last at least a ten-year cycle; every structural load-path component traceable by serial/batch/lot"
+          "Every structural load-path component traceable by serial/batch/lot"
         ],
         "outline_refs": [
           "3.B.1.a (trusses)",
@@ -16337,7 +15865,7 @@
         "sections": [
           {
             "heading": "Design and construction",
-            "body": "Analysis covers **all applicable load combinations** and includes the rigging point, its connections, and the supporting structure's strength; **nominal design factors apply absent material-specific criteria** (static load-bearing components at **5.0×** nominal). Sections of the standard also cover **wear and abrasion (3.7)** and **distortion and displacement (3.8)** as point-specific failure modes.\n**Welding complies with AWS standards**; **friction connections, embedded hardware, and chemical/expansion anchors** are all installed per a **qualified person's approved plan** plus manufacturer specs.\n**Stingers** are assembled with **permanent terminations** and carry a **permanent WLL label**.\nDesign-for-inspection: limiting hardware count and **marking hardware visible from below** keeps inspectors off ladders — less height risk by design."
+            "body": "Analysis covers **all applicable load combinations** and includes the rigging point, its connections, and the supporting structure's strength; **nominal design factors apply absent material-specific criteria** (static load-bearing components at **5.0×** nominal). Sections of the standard also cover **wear and abrasion (3.7)** and **distortion and displacement (3.8)** as point-specific failure modes.\n**friction connections, embedded hardware, and chemical/expansion anchors** are all installed per a **qualified person's approved plan** plus manufacturer specs.\n**Stingers** are assembled with **permanent terminations** and carry a **permanent WLL label**.\nDesign-for-inspection: limiting hardware count and **marking hardware visible from below** keeps inspectors off ladders — less height risk by design."
           },
           {
             "heading": "Proof testing and its exceptions",
@@ -16357,7 +15885,7 @@
           "New points are proof tested - EXCEPT qualified-person-designed fabricated assemblies and qualified-installed detachable hardware",
           "Doubt about an existing point = engineering assessment: structural analysis, in-situ load test, or both",
           "Existing points are approved by a registered design professional - unless purely detachable hardware (no drilling/welding), then a qualified person may approve",
-          "Installation is performed or supervised by a competent person; welding per AWS; anchors and embedded hardware per approved plans",
+          "Installation is performed or supervised by a competent person; anchors and embedded hardware per approved plans",
           "Each point: permanent label with WLL for all configurations and allowable load direction",
           "Removal triggers: missing/illegible ID, cracks, wear, stretched/deformed fittings, heat damage, corrosion, non-articulating links, weld splatter",
           "Mousing = securing against rotation or loosening of threaded devices"
@@ -16373,11 +15901,11 @@
         "module_id": "module-5-hardware-inspection",
         "title": "Hand and lever chain hoists — ANSI E1.67-2021",
         "minutes": 10,
-        "intro": "The rules behind come-alongs and lever hoists per ANSI E1.67-2021: the 4:1 safety factor, the 3× lever force, brake/latch/container requirements, the inspection cadence, and the LHZ access discipline.",
+        "intro": "The rules behind come-alongs and lever hoists per ANSI E1.67-2021: the 4:1 safety factor, brake/latch/container requirements, the inspection cadence, and the LHZ access discipline.",
         "sections": [
           {
             "heading": "Design: the 4:1 floor and the hardware package",
-            "body": "**Factor of safety 4:1 minimum** on any component under full rated load — including the hoist's self-weight in the stress picture.\n**Hooks**: designed to **deform or yield visibly before failure**; **latches provided**; swivel hooks rotate **under load** to prevent chain twisting.\n**Brake**: stops and holds the load **when the actuating force is removed**.\n**Operating lever**: withstands **3× the force needed to lift the rated load**.\n**Direction selector**: prevents **unintended lowering under tension**.\n**Chain containers**: designed by a qualified person or the manufacturer — support the chain's weight, **hold the entire chain length**, with attachments rated for the **total chain-plus-container weight**, positioned clear of interference."
+            "body": "**Factor of safety 4:1 minimum** on any component under full rated load — including the hoist's self-weight in the stress picture.\n**Hooks**: designed to **deform or yield visibly before failure**; **latches provided**; swivel hooks rotate **under load** to prevent chain twisting.\n**Brake**: stops and holds the load **when the actuating force is removed**.\n**Direction selector**: prevents **unintended lowering under tension**.\n**Chain containers**: designed by a qualified person or the manufacturer — support the chain's weight, **hold the entire chain length**, with attachments rated for the **total chain-plus-container weight**, positioned clear of interference."
           },
           {
             "heading": "Inspection and testing",
@@ -16395,7 +15923,7 @@
         "key_points": [
           "Factor of safety: 4:1 minimum on any component under full rated load",
           "Hooks yield visibly before failure, carry latches, and swivel hooks rotate under load; brake holds when the actuating force is removed",
-          "Operating lever withstands 3X the force needed to lift the rated load; the direction selector prevents unintended lowering",
+          "Direction selector prevents unintended lowering",
           "Chain containers: qualified-designed, hold the full chain length, attachments rated for chain + container weight",
           "Regular inspection before each use by a competent person; annual inspection by a qualified person with the hoist out of service",
           "Anchorage design load >= the sum of anticipated loads; straight hoist-to-load path required",
@@ -16491,19 +16019,15 @@
         "module_id": "module-5-hardware-inspection",
         "title": "Aluminum trusses and towers — ANSI E1.2-2021",
         "minutes": 10,
-        "intro": "The manufacture and care rules behind aluminum truss per ANSI E1.2-2021: AWS-certified welding, the ring-and-dye testing sequence, documentation that carries the deflections and design factors, and the inspection cadence that keeps modules honest.",
+        "intro": "The use and care rules behind aluminum truss per ANSI E1.2-2021: documentation that carries the deflections and handling rules, and the inspection cadence that keeps modules honest.",
         "sections": [
           {
             "heading": "Design and documentation",
-            "body": "Engineering analysis accounts for **eccentricities in element and module connections**, and **deflections are calculated for the load conditions in the User Information**.\nThat **User Information carries the theoretical maximum truss deflection at each given load-and-span combination**, whether the loads suit single or repetitive use, how dynamic loading was treated, and the proper **storage, handling, and transport** methods with recommended connection hardware.\n**Design factors**: if the User Information declares one, the manufacturer **clearly states what condition it refers to** and backs it with engineering documentation.\n**The user obtains, reads, and keeps the User Information on file** — and uses assembled systems **within its stated limitations**."
-          },
-          {
-            "heading": "Manufacture: welders and welding",
-            "body": "**Every welder producing modules is certified** in accordance with the **AWS standards**: **D1.1** (Structural Welding Code – Steel) and **D1.2 (Structural Welding Code – Aluminum)**, with welding procedures qualified under **B2.1**.\n**Weld soundness** is checked after fabrication — and where a sound test raises doubt, further testing uses the **NDT dye-penetrant method**, with repairs as required.\nFabrication inspection verifies the product **matches the design drawings**; coatings and finishes follow only the techniques the design accounted for."
+            "body": "Engineering analysis accounts for **eccentricities in element and module connections**, and **deflections are calculated for the load conditions in the User Information**.\nThat **User Information carries the theoretical maximum truss deflection at each given load-and-span combination**, whether the loads suit single or repetitive use, how dynamic loading was treated, and the proper **storage, handling, and transport** methods with recommended connection hardware.\n**The user obtains, reads, and keeps the User Information on file** — and uses assembled systems **within its stated limitations**."
           },
           {
             "heading": "Vocabulary worth its own card",
-            "body": "**Chord**: the module element carrying **axial forces** from flexural, axial, or combined loading\n**Camber / sweep**: **intended** vertical/lateral deviations (radiused) — versus a **bent member**, an unintended deviation\n**Flare (drift) test**: on drawn seamless aluminum round tubes, checks **structural integrity of the tube wall** per ASTM B210\n**Incident**: damage that has **or may have** been sustained — the trigger word for post-event inspection"
+            "body": "**Chord**: the module element carrying **axial forces** from flexural, axial, or combined loading\n**Camber / sweep**: **intended** vertical/lateral deviations (radiused) — versus a **bent member**, an unintended deviation\n**Incident**: damage that has **or may have** been sustained — the trigger word for post-event inspection"
           },
           {
             "heading": "Inspection cadence",
@@ -16511,10 +16035,7 @@
           }
         ],
         "key_points": [
-          "All welders certified per AWS D1.1 (steel) and D1.2 (aluminum); welding follows the same code suite",
-          "Suspect weld soundness escalates to dye-penetrant NDT, with required repairs",
           "User Information carries deflections per load-and-span, dynamic-loading treatment, and handling rules - keep it on file and operate within it",
-          "Any design-factor statement must say which condition it refers to, backed by engineering documentation",
           "Deflections calculated for the stated load conditions, including eccentricities",
           "Rejection criteria: twist/rack/bend, missing elements, dents/abrasion, connection and weld defects - unrepairable modules leave permanently",
           "Regular inspection before each use (competent person); annual inspection by a qualified person with the module out of service"

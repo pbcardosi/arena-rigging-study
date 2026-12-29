@@ -1,5 +1,5 @@
 {
-  "_note": "Material outside the ETCP Arena outline, removed at the owner's request. ICOPER stays as a reference page only: no questions are based on it.",
+  "_note": "Material outside the ETCP Arena outline or meant for equipment builders, removed at the owner's request. ICOPER stays as a reference page only: no questions are based on it.",
   "lessons": [
     "lesson-e143",
     "lesson-e22",
@@ -15,7 +15,11 @@
     "card-e1-4-1-05",
     "card-e1-4-1-06",
     "card-e1-4-1-07",
-    "card-e1-4-1-08"
+    "card-e1-4-1-08",
+    "card-e1-2-03",
+    "card-e1-6-2-01",
+    "card-e1-6-1-05",
+    "card-e1-4-3-04"
   ],
   "standards": [
     "ansi-es1-7",
@@ -165,6 +169,385 @@
       "card-hook-shackle-care-01",
       "* **Do not side load** a round pin shackle",
       "* **Avoid side loading** any shackle\n* **Never** side load a round pin\n* If you can't avoid a side load on a screw pin or bolt type, reduce its rating per the manufacturer's table"
+    ],
+    [
+      "lesson-pb",
+      ", manual hoists **4:1** (E1.67), and hoist drive components at ultimate **4x static** with motor starting torque **1.5x static** (E1.6-1)",
+      ", and manual hoists **4:1** (E1.67)"
+    ],
+    [
+      "lesson-mb",
+      "E1.6-2 caps component stress at **20% of minimum ultimate strength (empirical) or 15% (calculated)**; load-suspension parts hold the 20% line of average ultimate material strength. ",
+      ""
+    ],
+    [
+      "lesson-mb",
+      " Fixed-speed motors deliver at least **1.5x static starting torque**.",
+      ""
+    ],
+    [
+      "lesson-mb",
+      " the hand chain or lever withstands **three times** the lift force;",
+      ""
+    ],
+    [
+      "lesson-mb",
+      "stress at most 20% empirical / 15% calculated of ultimate; ",
+      ""
+    ],
+    [
+      "lesson-mb",
+      "; motor starting torque 1.5x static",
+      ""
+    ],
+    [
+      "lesson-mb",
+      " hand chain 3x,",
+      ""
+    ],
+    [
+      "lesson-e43",
+      "Minimum tensile strength of the lifting media — whichever is the highest applicable, and **inclusive of termination efficiency and strength-reduction factors**:\n• **5× the characteristic load**\n• **5× the static load if hand operated**\n• **8× the static load if using drive augmentation**\n• **1.33× the peak load**\n",
+      ""
+    ],
+    [
+      "lesson-e43",
+      "Lifting media strength",
+      "Lifting media"
+    ],
+    [
+      "lesson-e43",
+      "**Drum attachment**: attaching the lifting media to the drum must be **at least 1.33× the peak load** — by end termination alone, or with the friction of the minimum turns of media on the drum.\n",
+      ""
+    ],
+    [
+      "lesson-e43",
+      " welding follows American Welding Society standards;",
+      ""
+    ],
+    [
+      "lesson-e43",
+      "Lifting media minimum tensile strength: 5× characteristic load, 5× static hand operated, 8× static with drive augmentation, 1.33× peak load — including termination efficiency",
+      ""
+    ],
+    [
+      "lesson-e43",
+      "; drum media attachment stands 1.33× the peak load",
+      ""
+    ],
+    [
+      "lesson-e43",
+      " lifting-media strength factors,",
+      ""
+    ],
+    [
+      "lesson-e61",
+      "Lifting media: 5× characteristic, 8× static, 1.33× peak load; multiline peak capped at 6× characteristic; drum attachment ≥ 1.33× peak",
+      ""
+    ],
+    [
+      "lesson-e62",
+      "Under full rated load **no component is stressed beyond 20% of the minimum ultimate strength** (as determined by empirical testing) **or 15% when calculated**; load-suspension parts stay at or under 20% of average ultimate material strength for the static stress of the rated load.\n",
+      ""
+    ],
+    [
+      "lesson-e62",
+      "designed from the **highest stress anywhere on the load path**; pitch prevents binding over lift wheels and sheaves; the manufacturer **proof tests welded link load chain at 1.5× the rated load** divided by the number of chain parts supporting the load; ",
+      ""
+    ],
+    [
+      "lesson-e62",
+      "Design stresses, chain, and end fittings",
+      "Chain and end fittings"
+    ],
+    [
+      "lesson-e62",
+      "The hook shank and restraining components follow the same stress ceilings; **swivel-type",
+      "**Swivel-type"
+    ],
+    [
+      "lesson-e62",
+      "Stress ceilings: 20% of minimum ultimate strength (empirical) or 15% (calculated); load-suspension parts capped at 20% for static stress",
+      ""
+    ],
+    [
+      "lesson-e62",
+      "Chain: proof-tested at 1.5× rated load divided by supporting parts; equal",
+      "Chain: equal"
+    ],
+    [
+      "lesson-e62",
+      " the stress ceilings,",
+      ""
+    ],
+    [
+      "lesson-e64",
+      "\n**Listing**: manufacturers have designs and components **tested or listed by a Nationally Recognized Testing Laboratory (NRTL) prior to sale or delivery**; all relevant listings, inspections, certifications, and the lab's name are **clearly labeled** on the listed components.",
+      ""
+    ],
+    [
+      "lesson-e64",
+      "Scope and listing",
+      "Scope"
+    ],
+    [
+      "lesson-e64",
+      " or **NRTL-listed**",
+      ""
+    ],
+    [
+      "lesson-e64",
+      "NRTL listing before sale; listings and lab name clearly labeled on components",
+      ""
+    ],
+    [
+      "lesson-e64",
+      " NRTL listing,",
+      ""
+    ],
+    [
+      "lesson-e8",
+      "The **enclosure** is the housing/assembly **exclusive of** the suspension hardware, electrical wiring, electrical components, **acoustical radiating elements**, and any user-removable cover material — the rating is about the structural box.\n",
+      ""
+    ],
+    [
+      "lesson-e8",
+      "Structural and mechanical strength aspects of the design are **documented by the manufacturer** (materials, components, processes, methods — no need to document aesthetics or electronics unless they carry load).\n",
+      ""
+    ],
+    [
+      "lesson-e8",
+      "What counts as the enclosure",
+      "The working load limit"
+    ],
+    [
+      "lesson-e8",
+      "**At least 50% of component and barrier fasteners** must be long enough to **extend through a structural section** of the enclosure — and be installed that way.\n",
+      ""
+    ],
+    [
+      "lesson-e8",
+      "Manufacture rules",
+      "Suspension points and hardware"
+    ],
+    [
+      "lesson-e8",
+      " with a marking system designed for a **minimum ten-year cycle** (never less than the design lifecycle) —",
+      ""
+    ],
+    [
+      "lesson-e8",
+      "The rating covers the structural box — not the suspension hardware, wiring, electronics, acoustic elements, or removable covers",
+      ""
+    ],
+    [
+      "lesson-e8",
+      "At least 50% of component/barrier fasteners must pass through a structural section; suspension",
+      "Suspension"
+    ],
+    [
+      "lesson-e8",
+      "WLL comes from destructive testing: every permitted orientation, gradually increasing load to failure, weakest-point ultimate governs",
+      ""
+    ],
+    [
+      "lesson-e8",
+      "Four repeats per configuration, results within 10% of mean (else three more repeats), and the lowest value in the series is the design value",
+      ""
+    ],
+    [
+      "lesson-e8",
+      "Any design change affecting WLL forces a new enclosure test",
+      ""
+    ],
+    [
+      "lesson-e8",
+      "Markings last at least a ten-year cycle; every",
+      "Every"
+    ],
+    [
+      "lesson-e8",
+      "what counts as the enclosure, how designs are built and fastened, how destructive testing sets the WLL, and the marking",
+      "the published WLL, suspension points and hardware, and the marking"
+    ],
+    [
+      "lesson-e67",
+      "**Operating lever**: withstands **3× the force needed to lift the rated load**.\n",
+      ""
+    ],
+    [
+      "lesson-e67",
+      "Operating lever withstands 3X the force needed to lift the rated load; the direction",
+      "Direction"
+    ],
+    [
+      "lesson-e67",
+      " the 3× lever force,",
+      ""
+    ],
+    [
+      "lesson-e12",
+      "**Design factors**: if the User Information declares one, the manufacturer **clearly states what condition it refers to** and backs it with engineering documentation.\n",
+      ""
+    ],
+    [
+      "lesson-e12",
+      "**Flare (drift) test**: on drawn seamless aluminum round tubes, checks **structural integrity of the tube wall** per ASTM B210\n",
+      ""
+    ],
+    [
+      "lesson-e12",
+      "All welders certified per AWS D1.1 (steel) and D1.2 (aluminum); welding follows the same code suite",
+      ""
+    ],
+    [
+      "lesson-e12",
+      "Suspect weld soundness escalates to dye-penetrant NDT, with required repairs",
+      ""
+    ],
+    [
+      "lesson-e12",
+      "Any design-factor statement must say which condition it refers to, backed by engineering documentation",
+      ""
+    ],
+    [
+      "lesson-e12",
+      "AWS-certified welding, the ring-and-dye testing sequence, documentation that carries the deflections and design factors,",
+      "documentation that carries the deflections and handling rules,"
+    ],
+    [
+      "lesson-e12",
+      "The manufacture and care rules",
+      "The use and care rules"
+    ],
+    [
+      "card-e1-4-3-05",
+      "\nRiding on them: load-securing devices hold **125% of static load**; **drum media attachment ≥ 1.33× peak load**; media strength factors 5×/5×/8×/1.33×.",
+      "\nLoad-securing devices hold **125% of static load**."
+    ],
+    [
+      "card-e1-4-3-05",
+      " — and what design numbers ride on them?",
+      ": what is each one?"
+    ],
+    [
+      "card-e1-2-05",
+      "\n**Flare (drift) test** — checks tube-wall integrity on drawn seamless aluminum tubes (**ASTM B210**)",
+      ""
+    ],
+    [
+      "card-e1-2-04",
+      "\nIf a **design factor** is stated, the manufacturer **clearly declares which condition it applies to**, backed by engineering documentation.",
+      ""
+    ],
+    [
+      "card-e1-2-04",
+      ", and what happens if a design factor is declared?",
+      "?"
+    ],
+    [
+      "card-e1-67-01",
+      "**Hand chain and operating lever:** withstand 3× the force required to lift rated load\n\n",
+      ""
+    ],
+    [
+      "card-e1-67-04",
+      "**Operating lever**: withstands **3× the force required to lift the rated load**.\n",
+      ""
+    ],
+    [
+      "card-e1-67-04",
+      "lever, brake, and direction",
+      "brake and direction"
+    ],
+    [
+      "card-e1-6-2-07",
+      "designed from the highest stress on the load path; **proof-tested at 1.5× the rated load** divided by the number of chain parts supporting the load; ",
+      ""
+    ],
+    [
+      "card-e1-6-4-04",
+      "**NRTL listing**: all designs/components are **tested or listed by a Nationally Recognized Testing Laboratory before sale or delivery**; listings, inspections, certifications, and the lab's name are **clearly labeled**.\n",
+      ""
+    ],
+    [
+      "card-e1-6-4-04",
+      "What does E1.6-4-2022 require for listing portable hoist control components, and what is a pickle?",
+      "What is a \"pickle\", and what can it run?"
+    ],
+    [
+      "card-e1-6-4-08",
+      " or **NRTL-listed**",
+      ""
+    ],
+    [
+      "ansi-e1-8",
+      "; §7: destructive test to determine WLL, tested in each suspension orientation, four repeats per configuration/orientation, variation ≤10% from mean",
+      ""
+    ],
+    [
+      "ansi-e1-21",
+      "; manufacturing: welders per AWS B2.1, components traceable by serialization/batch/lot",
+      ""
+    ],
+    [
+      "ansi-e1-6-1",
+      "; §6 design factors: power transmission yield min 3X shear / 1.58X bearing, ultimate min 4X static",
+      ""
+    ],
+    [
+      "ansi-e1-6-1",
+      "; motors: fixed speed starting torque min 1.5X static, variable speed 1.1X characteristic",
+      ""
+    ],
+    [
+      "ansi-e1-6-2",
+      "; §3 design: no component >20% min ultimate strength (empirical) / 15% (calculated)",
+      ""
+    ],
+    [
+      "ansi-e1-6-2",
+      "; load suspension parts ≤20% average ultimate material strength",
+      ""
+    ],
+    [
+      "ansi-e1-6-2",
+      "; chain proof test ≥1.5× rated load ÷ chain parts",
+      ""
+    ],
+    [
+      "ansi-e1-6-4",
+      "; NRTL listing required",
+      ""
+    ],
+    [
+      "ansi-e1-6-5",
+      "; NRTL-listed components",
+      ""
+    ],
+    [
+      "lesson-e56",
+      "**Welding complies with AWS standards**; ",
+      ""
+    ],
+    [
+      "lesson-e56",
+      " welding per AWS;",
+      ""
+    ]
+  ],
+  "sections": [
+    [
+      "lesson-e61",
+      "Lifting media"
+    ],
+    [
+      "lesson-e8",
+      "Testing to destruction"
+    ],
+    [
+      "lesson-e12",
+      "Manufacture: welders and welding"
     ]
   ]
 }

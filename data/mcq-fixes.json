@@ -149,7 +149,29 @@
     "mcq-136",
     "mcq-137",
     "mcx-1030",
-    "mcq-097"
+    "mcq-097",
+    "mcq-187",
+    "mcq-188",
+    "mcq-190",
+    "mcq-192",
+    "mcx-2020",
+    "mcx-2021",
+    "mcx-2032",
+    "mcx-3003",
+    "mcx-3009",
+    "mcx-4921",
+    "mcx-4923",
+    "mcx-4951",
+    "mcx-4971",
+    "mcx-4972",
+    "mcx-4973",
+    "mcx-4974",
+    "mcx-4975",
+    "mcx-5012",
+    "mcx-5031",
+    "mcx-5032",
+    "mcx-5033",
+    "mcx-5034"
   ],
   "domain": {
     "mcq-081": "P-C"
@@ -187,17 +209,6 @@
       "answerIndex": 0,
       "explanation": "Before operation under load, a person designated by the hoist user checks the hoist, including the E1.6-2 frequent-inspection items (E1.6-3 §8, §8.1.7). Rental hoists get the frequent inspection before their next use or rental (E1.6-2 §4.1.4). A qualified person performs the periodic inspection yearly in normal, standby, and rental service, every 3 months in severe service (E1.6-2 §4.2.3, Table 4.2.3), and hoists are load tested at least once a year (E1.6-2 §4.3.5). Source: ANSI E1.6-3-2019 §8; ANSI E1.6-2-2020 §4.1.4, §4.2.3, §4.3.5."
     },
-    "mcq-192": {
-      "options": [
-        "Yield strength at least 3X the shear stresses and 1.58X the bearing stresses from the characteristic load",
-        "Yield at least 3X shear and 1.58X bearing, plus ultimate strength at least 4X the static load",
-        "Ultimate strength at least 5X the static load for all components",
-        "Yield at least 2X shear and 2X bearing, plus ultimate strength at least 3X"
-      ],
-      "answerIndex": 0,
-      "question": "Per E1.6-1-2021, what strength must power transmission components WITHOUT a manufacturer load rating have?",
-      "explanation": "For power transmission components without manufacturer load ratings, the material yield strength must be at least 3X the shear stresses and at least 1.58X the bearing (contact) stresses due to the characteristic load. The 2021 edition has no separate 4X ultimate requirement for these parts. Source: ANSI E1.6-1-2021 §6.2.1.1."
-    },
     "mcx-1026": {
       "question": "Under E1.6-3-2019, how is load verification (monitoring hoist loads during a lift) treated?",
       "options": [
@@ -215,17 +226,6 @@
     "mcx-2034": {
       "question": "Per E1.6-1-2021, what load tests must a powered hoist system pass when it is tested after installation, a mishap, repair, or modification?",
       "explanation": "Systems are tested after installation, mishap, repair, or modification (the yearly requirement is an inspection, not a load test). Testing includes a static load test at a minimum of 1X WLL, a dynamic load test at a minimum of 1X WLL at minimum and maximum rated speed and acceleration, and an emergency stop test at 1X WLL and maximum speed in both directions. Source: ANSI E1.6-1-2021 §11.1.3, §11.2.1, §11.3."
-    },
-    "mcx-5032": {
-      "question": "After welding, a weld on an aluminum truss module does not appear sound in the visual inspection. What does E1.2-2021 require next?",
-      "options": [
-        "Further testing by the NDT dye-penetrant method, then repair as required",
-        "Grind the weld smooth and inspect it visually again",
-        "Weld over the suspect area, then inspect it visually again",
-        "Nothing; the visual inspection is advisory only"
-      ],
-      "answerIndex": 0,
-      "explanation": "All welds are visually inspected after welding is complete, and any weld that does not appear sound must be tested further by the NDT dye-penetrant method and repaired as required. Source: ANSI E1.2-2021 §4.4.1-4.4.2."
     },
     "mcq-182": {
       "options": [
@@ -274,9 +274,6 @@
     "mcx-3011": {
       "question": "What is the purpose of a load-cell check when flying a loudspeaker array?",
       "explanation": "A verified load is a force confirmed by a calibrated load measurement system. Checking point loads confirms the actual forces match the calculations and stay within each component's capacity. This comes from E1.6-3, not the loudspeaker standard E1.8. Source: ANSI E1.6-3-2019 §2.21, §7.2."
-    },
-    "mcx-3003": {
-      "question": "Per E1.8, how is the WLL of a loudspeaker ENCLOSURE established?"
     },
     "mcx-1063": {
       "question": "What must be shown for trim height on rigging drawings?",
@@ -572,20 +569,10 @@
       "Lower the load and reset the chain",
       "Detach the safety and run to trim"
     ],
-    "mcq-188": [
-      "0.5X of the characteristic load",
-      "1.5X of the static load",
-      "2.0X of the rated load"
-    ],
     "mcq-189": [
       "One, with an independent overload clutch",
       "Three, all engaging on control release",
       "Two, both released by the same signal"
-    ],
-    "mcq-190": [
-      "50% of minimum yield strength (either method)",
-      "10% of ultimate (empirical) or 25% (calculated)",
-      "33% of ultimate strength, regardless of method"
     ],
     "mcq-191": [
       "200% of rated capacity",
@@ -882,16 +869,6 @@
       "The insurance certificate and venue contract",
       "Truck pack list and load-in timeline"
     ],
-    "mcx-2020": [
-      "No component may be stressed beyond 40% of ultimate strength",
-      "No component may be stressed beyond 60% of yield strength",
-      "No component may be stressed beyond 50% of yield (empirical)"
-    ],
-    "mcx-2021": [
-      "At least 1.0 times the rated load",
-      "At least 1.25 times the rated load",
-      "At least 3 times the rated load"
-    ],
     "mcx-2022": [
       "Light, Medium, and Heavy duty only",
       "Indoor, Outdoor, and Touring only",
@@ -951,11 +928,6 @@
       "5 versus ultimate strength",
       "8 versus yield strength",
       "2.5 versus ultimate strength"
-    ],
-    "mcx-3003": [
-      "By calculation alone, using a 5:1 design factor on the material's yield strength",
-      "By a single proof test at twice the WLL in the hanging orientation only",
-      "By averaging the ratings of similar enclosures from other manufacturers"
     ],
     "mcx-3004": [
       "Manufacturer and product number only; ratings are in the manual",
@@ -1162,11 +1134,6 @@
       "Annually by the venue's maintenance staff",
       "Only after the system has been modified"
     ],
-    "mcx-4923": [
-      "Equal to or greater than 1.0X the static load",
-      "Equal to or greater than 5X the characteristic load",
-      "Equal to or greater than 1.25X the WLL"
-    ],
     "mcx-4924": [
       "Annually, regardless of any events or changes",
       "Before initial use only, then never again",
@@ -1206,11 +1173,6 @@
       "Run the frequent-inspection list only, then return it to the rental pool",
       "Replace the load chain and brake pads before any use, then load test it",
       "Nothing beyond a visual check by the operator before the first lift"
-    ],
-    "mcx-4951": [
-      "Only after a fault or an incident event",
-      "Annually, as arranged by the venue",
-      "Never, for portable touring systems"
     ],
     "mcx-4952": [
       "Momentary buttons that spring back as soon as they are released, colored any color",
@@ -1256,21 +1218,6 @@
       "Only when the operator changes — channel assignments are checked by the new operator",
       "Once a year at the annual inspection — the power removal device is tested then",
       "Only after a mishap or repair — the system is otherwise assumed unchanged"
-    ],
-    "mcx-4973": [
-      "A single shock load equal to 10 times the WLL",
-      "Repeated drops of a test weight onto the rigging",
-      "Cycling at exactly the WLL for 10,000 cycles"
-    ],
-    "mcx-4974": [
-      "Any change to the cabinet finish or paint color",
-      "Moving the product line to a new factory location",
-      "Renewal of the product's mark on an annual basis"
-    ],
-    "mcx-4975": [
-      "Five-year cycle, matching typical rental fleet life",
-      "No minimum cycle; markings are replaced as they wear",
-      "One-year cycle, renewed with each production batch"
     ],
     "mcx-4982": [
       "Doubling the ballast on every tower leg of the structure",
@@ -1372,11 +1319,6 @@
       "8 to 1 on the load chain only; 4 to 1 elsewhere",
       "5 to 1 on the hook and load chain only"
     ],
-    "mcx-5012": [
-      "The lever withstands the force needed to lift the rated load",
-      "The lever withstands 10 times the operator's maximum force",
-      "There is no lever strength requirement in the standard"
-    ],
     "mcx-5013": [
       "Any container that fits, attached with wire to the hoist body, sized for the slack chain",
       "Designed by the user, holding at least half the chain length, rated for the chain only",
@@ -1426,21 +1368,6 @@
       "Sun exposure and finish fading only",
       "Nothing; indoor rules carry over",
       "Traffic control around the base only"
-    ],
-    "mcx-5031": [
-      "D1.6 for stainless steel only",
-      "D14.3 for earthmoving equipment",
-      "D17.1 for aerospace aluminum"
-    ],
-    "mcx-5033": [
-      "Round the stated factor to the nearest whole number for clarity",
-      "State the factor only when the purchasing engineer requests it",
-      "Remove the factor, since design factors may not be published"
-    ],
-    "mcx-5034": [
-      "Roundness of the bolt holes in the end plates",
-      "Weld quality along the main chords",
-      "Thickness of the anodized coating"
     ],
     "mcx-5035": [
       "A single deflection value that applies to all spans and loads",
@@ -5223,10 +5150,6 @@
       "Basket hitch is 75% of vertical due to the bend",
       "Basket hitch is 150% of vertical hitch at any angle, as long as D/d is at least 10:1"
     ],
-    "mcq-190": [
-      "10% of ultimate (empirical) or 25% (calculated)",
-      "25% of minimum ultimate strength (empirical) or 20% (calculated)"
-    ],
     "mcq-193": [
       "Every 5 years; rental units only before storage",
       "Every 5 years or manufacturer frequency; rental units inspected only before they go into storage"
@@ -5419,14 +5342,6 @@
       "The insurance certificate and venue contract",
       "Hoist model numbers, the crew schedule, and the truck pack list"
     ],
-    "mcx-2020": [
-      "No component may be stressed beyond 40% of ultimate strength",
-      "No component may be stressed beyond 40% of minimum ultimate strength (empirical) or 33% (calculated)"
-    ],
-    "mcx-2021": [
-      "At least 1.25 times the rated load",
-      "At least 1.25 times the rated load to the chain parts"
-    ],
     "mcx-2022": [
       "Light, Medium, and Heavy duty only",
       "Light, Normal, Heavy, Touring, and Out of Service"
@@ -5462,10 +5377,6 @@
     "mcx-2040": [
       "The supply is single phase, since portable hoists only run on single phase",
       "Voltage matches the venue's previous show, with the same breaker size used last time, so no new check is needed"
-    ],
-    "mcx-3003": [
-      "By calculation alone, using a 5:1 design factor on the material's yield strength",
-      "By a single proof test at twice the WLL in the hanging orientation, plus a calculation check by the manufacturer's engineer"
     ],
     "mcx-3004": [
       "Manufacturer and product number only; ratings are in the manual",
@@ -5623,22 +5534,6 @@
       "Only when the operator changes — channel assignments are checked by the new operator",
       "Once a year at the annual inspection — channel assignments and the power removal device are tested then"
     ],
-    "mcx-4972": [
-      "Integrated rigging bars the manufacturer rated",
-      "Integrated rigging hardware supplied by the manufacturer"
-    ],
-    "mcx-4973": [
-      "Repeated drops of a test weight onto the rigging",
-      "A single shock load equal to 10 times the enclosure's WLL"
-    ],
-    "mcx-4974": [
-      "Moving the product line to a new factory location",
-      "Any change to the cabinet finish, grille, or paint color of the enclosure"
-    ],
-    "mcx-4975": [
-      "No minimum cycle; markings are replaced as they wear",
-      "Minimum five-year cycle, matching the typical life of a rental fleet"
-    ],
     "mcx-4982": [
       "AHJ approval on the day of the event, based on the forecast",
       "Being able to add ballast or guy the structure within 24 hours of a hurricane watch"
@@ -5703,10 +5598,6 @@
       "Padding between a beam clamp and the flange",
       "A wire that ties a hook latch closed on the load sling"
     ],
-    "mcx-5012": [
-      "The lever withstands the force needed to lift the rated load",
-      "The lever withstands 10 times the force a typical operator can apply"
-    ],
     "mcx-5013": [
       "Any container that fits, attached with wire to the hoist body, sized for the slack chain",
       "Designed by the user, holding at least half the chain length, with attachments rated for the chain weight only"
@@ -5746,18 +5637,6 @@
     "mcx-5030": [
       "Traffic control around the base only",
       "Sun exposure and finish fading only"
-    ],
-    "mcx-5031": [
-      "D14.3 for earthmoving equipment",
-      "D1.6 for stainless and D17.1 for aluminum"
-    ],
-    "mcx-5033": [
-      "Round the stated factor to the nearest whole number for clarity",
-      "State the factor only on request, since design factors are kept confidential by the engineer"
-    ],
-    "mcx-5034": [
-      "Roundness of the bolt holes in the end plates",
-      "Weld quality along the main chords at each panel point"
     ],
     "mcx-5035": [
       "A single deflection value that applies to all spans and loads",
@@ -5896,10 +5775,7 @@
     "mcq-178": "Source: ANSI E1.4-3-2020 §6.2.4.4.1.",
     "mcq-179": "Source: ANSI E1.4-3-2020 §6.2.4.4.2.",
     "mcq-185": "Source: ANSI E1.1-2024 title.",
-    "mcq-187": "Source: ANSI E1.6-1-2021 §6.2.2.2.",
-    "mcq-188": "Source: ANSI E1.6-1-2021 §6.2.2.2.",
     "mcq-189": "Source: ANSI E1.6-1-2021 §6.2.3.1-6.2.3.3.",
-    "mcq-190": "Source: ANSI E1.6-2-2020 §3.2.2.",
     "mcq-191": "Source: ANSI E1.6-2-2020 §4.3.2.",
     "mcq-193": "Source: ANSI E1.6-5-2022 §12.4.",
     "mcq-200": "Source: ANSI E1.50-1-2025 §3.3.1.7.",
@@ -5939,8 +5815,6 @@
     "mcx-2017": "Source: ANSI E1.6-5-2022 §9.10.",
     "mcx-2018": "Source: ANSI E1.6-5-2022 §9.10.",
     "mcx-2019": "Source: ANSI E1.6-5-2022 §6.2.",
-    "mcx-2020": "Source: ANSI E1.6-2-2020 §3.2.2.",
-    "mcx-2021": "Source: ANSI E1.6-2-2020 §3.4.3.",
     "mcx-2022": "Source: ANSI E1.6-2-2020 §4.1.",
     "mcx-2024": "Source: ANSI E1.6-2-2020 §4.2.3.",
     "mcx-2025": "Source: ANSI E1.6-2-2020 §4.2.3.",
@@ -5948,7 +5822,6 @@
     "mcx-2028": "Source: ANSI E1.6-2-2020 §3.9.2.",
     "mcx-2029": "Source: ANSI E1.6-2-2020 §4.3.3.",
     "mcx-2030": "Source: ANSI E1.6-2-2020 §6.",
-    "mcx-2032": "Source: ANSI E1.6-1-2021 §6.2.2.2.",
     "mcx-2033": "Source: ANSI E1.6-1-2021 §6.2.3.",
     "mcx-2035": "Source: ANSI E1.67-2021 §3.2.2.",
     "mcx-2036": "Source: ANSI E1.67-2021 §3.10.1.",
@@ -5959,13 +5832,11 @@
     "mcx-3000": "Source: ANSI E1.8-2018 (R2023) §5.3.4.",
     "mcx-3001": "Source: ANSI E1.8-2018 (R2023) §5.1.3.",
     "mcx-3002": "Source: ANSI E1.8-2018 (R2023) §5.3.1.4.",
-    "mcx-3003": "Source: ANSI E1.8-2018 (R2023) §7, §7.1.4.",
     "mcx-3004": "Source: ANSI E1.8-2018 (R2023) §6.1.",
     "mcx-3005": "Source: ANSI E1.8-2018 (R2023) §5.3.2.",
     "mcx-3006": "Source: ANSI E1.8-2018 (R2023) §6.3.",
     "mcx-3007": "Source: ANSI E1.8-2018 (R2023) §5.3.1.4.",
     "mcx-3008": "Source: ANSI E1.8-2018 (R2023) §5.3.3.",
-    "mcx-3009": "Source: ANSI E1.8-2018 (R2023) §7.1.4.1.",
     "mcx-3010": "Source: ANSI E1.8-2018 (R2023) §5.3.4, §9.1.",
     "mcx-3012": "Source: ANSI E1.8-2018 (R2023) §6.1, §9.1.",
     "mcx-3013": "Source: ANSI E1.1-2024 §6.1.1.",
@@ -5986,9 +5857,7 @@
     "mcx-4912": "Source: ANSI E1.4-2-2021 §4.3.1.4.",
     "mcx-4913": "Source: ANSI E1.4-2-2021 §4.3.6.",
     "mcx-4914": "Source: ANSI E1.4-2-2021 §7.3.1; ANSI E1.47-2020 §7.2 chart.",
-    "mcx-4921": "Source: ANSI E1.4-3-2020 §7.2.1.1.",
     "mcx-4922": "Source: ANSI E1.4-3-2020 §6.2.2.3.",
-    "mcx-4923": "Source: ANSI E1.4-3-2020 §6.2.4.6.",
     "mcx-4924": "Source: ANSI E1.4-3-2020 §11.1.7.",
     "mcx-4925": "Source: ANSI E1.4-3-2020 §3.20.",
     "mcx-4931": "Source: ANSI E1.6-1-2021 §6.2.3.2, §6.2.3.3.",
@@ -6000,7 +5869,6 @@
     "mcx-4943": "Source: ANSI E1.6-2-2020 §4.2.3.",
     "mcx-4944": "Source: ANSI E1.6-2-2020 §3.6.1.",
     "mcx-4945": "Source: ANSI E1.6-2-2020 §4.1.5.",
-    "mcx-4951": "Source: ANSI E1.6-4-2022 §5.",
     "mcx-4952": "Source: ANSI E1.6-4-2022 §7.2.2.",
     "mcx-4953": "Source: ANSI E1.6-4-2022 §7.3.1.",
     "mcx-4954": "Source: ANSI E1.6-4-2022 §10.4.",
@@ -6009,11 +5877,6 @@
     "mcx-4962": "Source: ANSI E1.6-5-2022 §9.5.",
     "mcx-4963": "Source: ANSI E1.6-5-2022 §6.2.",
     "mcx-4964": "Source: ANSI E1.6-5-2022 §9.10.",
-    "mcx-4971": "Source: ANSI E1.8-2018 (R2023) §5.2.3.",
-    "mcx-4972": "Source: ANSI E1.8-2018 (R2023) §2.4.",
-    "mcx-4973": "Source: ANSI E1.8-2018 (R2023) §7.1.2.",
-    "mcx-4974": "Source: ANSI E1.8-2018 (R2023) §7.1.",
-    "mcx-4975": "Source: ANSI E1.8-2018 (R2023) §6.1.",
     "mcx-4981": "Source: ANSI E1.21-2024 Annex A.3.5.2.5.",
     "mcx-4982": "Source: ANSI E1.21-2024 §3.5.2.4.",
     "mcx-4983": "Source: ANSI E1.21-2024 §3.5.1.",
@@ -6037,7 +5900,6 @@
     "mcx-5009": "Source: ANSI E1.56-2026 §11.1.1.",
     "mcx-5010": "Source: ANSI E1.56-2026 §2.11.",
     "mcx-5011": "Source: ANSI E1.67-2021 §3.2.2.",
-    "mcx-5012": "Source: ANSI E1.67-2021 §3.11.1.",
     "mcx-5013": "Source: ANSI E1.67-2021 §3.13.",
     "mcx-5015": "Source: ANSI E1.67-2021 §10.4.",
     "mcx-5016": "Source: ANSI E1.6-3-2019 §10.1.3.",
@@ -6049,8 +5911,6 @@
     "mcx-5028": "Source: ANSI E1.15-2006 (R2021) §6.1.",
     "mcx-5029": "Source: ANSI E1.15-2006 (R2021) Annex A.6.2.",
     "mcx-5030": "Source: ANSI E1.15-2006 (R2021) Annex A.1.4.",
-    "mcx-5031": "Source: ANSI E1.2-2021 §4.3.1.",
-    "mcx-5033": "Source: ANSI E1.2-2021 §3.4.4.",
     "mcx-5035": "Source: ANSI E1.2-2021 §4.7.1.",
     "mcq-068": "Source: ETCP Candidate Handbook, Arena outline 2.C.1.a.",
     "mcq-071": "Source: ETCP Candidate Handbook, Arena outline 2.C.1.e-f.",
@@ -6229,11 +6089,6 @@
       "Slip slightly so the load can settle gently"
     ],
     [
-      "mcx-3003",
-      "By a single proof test at twice the WLL in the hanging orientation only",
-      "By calculation alone, using a 5:1 design factor on yield strength"
-    ],
-    [
       "mcx-3010",
       "Any hardware on site that is at least rated for the enclosure weight",
       "Hardware with a 2:1 design factor, since the enclosure carries the 10:1"
@@ -6289,21 +6144,6 @@
       "Once per tour, at the first load-in of the tour"
     ],
     [
-      "mcx-4973",
-      "A single shock load equal to 10 times the WLL",
-      "A static hold at exactly the WLL for 24 hours"
-    ],
-    [
-      "mcx-4974",
-      "Any change to the cabinet finish or paint color",
-      "A price change or new model number for the same design"
-    ],
-    [
-      "mcx-4975",
-      "Five-year cycle, matching typical rental fleet life",
-      "No minimum cycle; markings are replaced as they wear"
-    ],
-    [
       "mcx-4984",
       "The lifting devices shall stay engaged during the event",
       "Guy wires shall be removed once the structure is erected"
@@ -6327,11 +6167,6 @@
       "mcx-5017",
       "Bump only hoists rated over 1 ton, using quick repeated taps to confirm direction",
       "Run each hoist at full speed briefly, then move the load in one continuous run"
-    ],
-    [
-      "mcx-5034",
-      "Weld quality along the main chords",
-      "Straightness of the diagonals between panel points"
     ]
   ],
   "_note_drawings": "2026-12-11: owner decision — ICOPER is bonus material, not on the ETCP exam. ICOPER-derived drawing questions removed; mcx-1063 restored to the owner's original version.",
