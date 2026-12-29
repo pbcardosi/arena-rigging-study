@@ -328,7 +328,7 @@ function ensureSrs(card) {
   // Seed a schedule entry: unmarked or "learning" cards are due now; a card whose
   // standard was marked known gets a 7 day head start.
   if (srs[card.id]) return srs[card.id];
-  const known = progress[card.standard_id] === "known";
+  const known = progress[card.standard_id || card.id] === "known";
   srs[card.id] = known
     ? { e: 2.5, ivl: 7, reps: 1, due: Date.now() + 7 * DAY, last: Date.now() }
     : { e: 2.5, ivl: 0, reps: 0, due: Date.now(), last: Date.now() };
@@ -579,7 +579,7 @@ function buildQueue() {
       if (!applicableModules.includes(moduleId)) return false;
     }
     if (hideUnverified && c.needs_reverification) return false;
-    if (learningOnly && progress[c.standard_id] !== "learning") return false;
+    if (learningOnly && progress[c.standard_id || c.id] !== "learning") return false;
     if (reviewMode && (!srs[c.id] || srs[c.id].due > Date.now())) return false;
     return true;
   });
@@ -641,7 +641,7 @@ function progressLabel(card) {
   if (card.mistake) {
     return "quiz miss (missed " + card.wrongCount + (card.wrongCount === 1 ? " time" : " times") + "), " + srsLabel(card);
   }
-  const v = progress[card.standard_id];
+  const v = progress[card.standard_id || card.id];
   const legacy = v === "known" ? "marked known" : v === "learning" ? "still learning" : "not marked yet";
   return `${legacy}, ${srsLabel(card)}`;
 }
@@ -666,7 +666,7 @@ function move(delta) {
 function mark(state) {
   const card = queue[index];
   if (!card) return;
-  progress[card.standard_id] = state;
+  progress[card.standard_id || card.id] = state;
   saveProgress();
   // Seed or reset the schedule alongside the binary mark so both views agree.
   srs[card.id] = state === "known"

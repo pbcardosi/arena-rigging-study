@@ -142,6 +142,10 @@ if (dropped) {
 import { applyFlashcardFixes, applyMcqFixes, loadMcqFixes } from "./mcq-fixes.mjs";
 {
   payload.flashcards = applyFlashcardFixes(payload.flashcards, loadMcqFixes());
+  // Core-lesson flashcards kept in this repo; ids already present are skipped.
+  const extraCards = JSON.parse(readFileSync(join(appDir, "data", "flashcards-extra.json"), "utf8"));
+  const haveCards = new Set(payload.flashcards.map((c) => c.id));
+  payload.flashcards.push(...extraCards.filter((c) => !haveCards.has(c.id)));
   const { mcq, problems } = applyMcqFixes(payload.mcq, loadMcqFixes());
   if (problems.length) {
     console.error("FAIL: mcq fixes\n  " + problems.join("\n  "));

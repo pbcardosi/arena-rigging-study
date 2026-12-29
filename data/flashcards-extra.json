@@ -1,0 +1,649 @@
+[
+  {
+    "id": "card-core-001",
+    "designation": "Core lesson: Formulas and Forces",
+    "front": "When does T = W / (2 × cos θ) work for a two-leg bridle?",
+    "tags": [
+      "core",
+      "p-a",
+      "bridles"
+    ],
+    "back": "**Only when both legs match** and the load is centered.\nFor any bridle at rest, the **horizontal forces cancel** and the **vertical forces add up to the load**.\nThe **steeper leg** carries more tension.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-1-formulas-and-forces"
+    ]
+  },
+  {
+    "id": "card-core-002",
+    "designation": "Core lesson: Formulas and Forces",
+    "front": "What are the leg tension formulas for a high/low bridle?",
+    "tags": [
+      "core",
+      "p-a",
+      "bridles"
+    ],
+    "back": "**T1 = W × L1 × H2 / (V1H2 + V2H1)**\n**T2 = W × L2 × H1 / (V1H2 + V2H1)**\nEach leg uses its own vertical drop (V) and horizontal distance (H).",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-1-formulas-and-forces"
+    ]
+  },
+  {
+    "id": "card-core-003",
+    "designation": "Core lesson: Formulas and Forces",
+    "front": "On a high/low bridle, what horizontal force does each beam feel?",
+    "tags": [
+      "core",
+      "p-a",
+      "bridles"
+    ],
+    "back": "**FH = W × H1 × H2 / (V1H2 + V2H1)**\nIt is **the same at both beams**, in opposite directions.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-1-formulas-and-forces"
+    ]
+  },
+  {
+    "id": "card-core-004",
+    "designation": "Core lesson: Formulas and Forces",
+    "front": "How do you find leg length and tension on a 3-way bridle?",
+    "tags": [
+      "core",
+      "p-a",
+      "bridles"
+    ],
+    "back": "**Length: L = sqrt(X² + Y² + V²)**\n**Even legs:** tension = (W ÷ 3) × L / V.\n**Uneven legs:** never divide by three. Find the vertical shares that balance in plan view first.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-1-formulas-and-forces"
+    ]
+  },
+  {
+    "id": "card-core-005",
+    "designation": "Core lesson: Formulas and Forces",
+    "front": "What is an H-bridle, and what are its two tension formulas?",
+    "tags": [
+      "core",
+      "p-a",
+      "bridles"
+    ],
+    "back": "It hangs **two equal loads** from **two beam attachments**, with a horizontal crossbar joining the legs.\n**Leg = W × L / V**\n**Crossbar = W × H / V**\nW is the load on **one side**.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-1-formulas-and-forces"
+    ]
+  },
+  {
+    "id": "card-core-006",
+    "designation": "Core lesson: Formulas and Forces",
+    "front": "Why is an H-bridle rarely recommended?",
+    "tags": [
+      "core",
+      "p-a",
+      "bridles"
+    ],
+    "back": "It only holds its shape while **both loads stay equal**.\nIf one side lands or gets lighter, the other load can **swing and drop or jump without warning**.\nBasis: app owner's notes.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-1-formulas-and-forces"
+    ]
+  },
+  {
+    "id": "card-core-007",
+    "designation": "Core lesson: Formulas and Forces",
+    "front": "A horizontal breastline pulls a load sideways. What are the two forces?",
+    "tags": [
+      "core",
+      "p-a",
+      "breastlines"
+    ],
+    "back": "**Breastline = W × H / V**\n**Hanging line = W × L / V**, which is more than the weight of the load.\nV is the vertical drop **after** the pull.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-1-formulas-and-forces"
+    ]
+  },
+  {
+    "id": "card-core-008",
+    "designation": "Core lesson: Formulas and Forces",
+    "front": "In a single point (dead hang) connection, what is the tension in the line?",
+    "tags": [
+      "core",
+      "p-a",
+      "single-point"
+    ],
+    "back": "**The weight of everything below it.** The line hangs plumb, so there is no angle factor and **no horizontal force** on the beam.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-1-formulas-and-forces"
+    ]
+  },
+  {
+    "id": "card-core-009",
+    "designation": "Core lesson: Formulas and Forces",
+    "front": "How do you work out sling length for a single point dead hang?",
+    "tags": [
+      "core",
+      "p-a",
+      "single-point"
+    ],
+    "back": "**Steel height − hook height − hardware length.**\nExample: 70 ft − 62 ft − 1 ft = **7 ft**.\nAllow extra for the wrap around the beam.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-1-formulas-and-forces"
+    ]
+  },
+  {
+    "id": "card-core-010",
+    "designation": "Core lesson: Formulas and Forces",
+    "front": "What do you count in the load on a single hoist point?",
+    "tags": [
+      "core",
+      "p-a",
+      "single-point"
+    ],
+    "back": "Its share of the **truss, fixtures and cable**, plus the **hoist, chain and hardware** hanging from that point.\nCompare the total with both the **hoist rating** and the **building's limit** for that point.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-1-formulas-and-forces"
+    ]
+  },
+  {
+    "id": "card-core-011",
+    "designation": "Core lesson: Formulas and Forces",
+    "front": "What is easy to miss when adding up total weight on a truss?",
+    "tags": [
+      "core",
+      "p-a",
+      "loads"
+    ],
+    "back": "**Hoists, chain, rigging hardware and cable.**\nCable that **drops to the floor** still hangs on the truss.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-1-formulas-and-forces"
+    ]
+  },
+  {
+    "id": "card-core-012",
+    "designation": "Core lesson: Formulas and Forces",
+    "front": "How do you find the center of gravity of several loads?",
+    "tags": [
+      "core",
+      "p-a",
+      "loads"
+    ],
+    "back": "**CG = sum of (weight × distance) ÷ total weight**\nMeasure every distance from the **same end**.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-1-formulas-and-forces"
+    ]
+  },
+  {
+    "id": "card-core-013",
+    "designation": "Core lesson: Formulas and Forces",
+    "front": "A point load sits between two supports. What does each support carry?",
+    "tags": [
+      "core",
+      "p-a",
+      "loads"
+    ],
+    "back": "**W × distance to the OTHER support ÷ span.**\nThe nearer support carries more. Example: 900 lb, 10 ft from the left on a 30 ft span, puts **600 lb** left and **300 lb** right.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-1-formulas-and-forces"
+    ]
+  },
+  {
+    "id": "card-core-014",
+    "designation": "Core lesson: Formulas and Forces",
+    "front": "What does load on an overhang do to the two supports?",
+    "tags": [
+      "core",
+      "p-a",
+      "loads"
+    ],
+    "back": "The near support carries **more than the added weight**.\nThe far support **unloads**, and can go slack.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-1-formulas-and-forces"
+    ]
+  },
+  {
+    "id": "card-core-015",
+    "designation": "Core lesson: Formulas and Forces",
+    "front": "How does a uniform load split over three level, evenly spaced points?",
+    "tags": [
+      "core",
+      "p-a",
+      "loads"
+    ],
+    "back": "**Center 5/8, each end 3/16.**\nThis is theory. The load is **indeterminate**, so a small height difference changes it. Use load cells.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-1-formulas-and-forces"
+    ]
+  },
+  {
+    "id": "card-core-016",
+    "designation": "Core lesson: Formulas and Forces",
+    "front": "What are the vertical and horizontal parts of a line at angle θ from vertical?",
+    "tags": [
+      "core",
+      "p-a",
+      "loads"
+    ],
+    "back": "**Vertical = T × cos θ**\n**Horizontal = T × sin θ**\nTwo forces at right angles combine to **sqrt(A² + B²)**.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-1-formulas-and-forces"
+    ]
+  },
+  {
+    "id": "card-core-017",
+    "designation": "Core lesson: Formulas and Forces",
+    "front": "You tilt an object on two plumb hoists. Which hoist gains load?",
+    "tags": [
+      "core",
+      "p-a",
+      "loads"
+    ],
+    "back": "**CG below the picks:** the high hoist.\n**CG above the picks:** the low hoist.\n**CG in line with the picks:** neither.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-1-formulas-and-forces"
+    ]
+  },
+  {
+    "id": "card-core-018",
+    "designation": "Core lesson: General Principles of Rigging",
+    "front": "How does termination efficiency change the WLL?",
+    "tags": [
+      "core",
+      "p-b",
+      "efficiency"
+    ],
+    "back": "**WLL = breaking strength × efficiency ÷ design factor**\nExample: 14,400 lb × 0.80 ÷ 5 = **2,304 lb**.\nReductions at the same place **multiply**.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-2-principles-and-ratings"
+    ]
+  },
+  {
+    "id": "card-core-019",
+    "designation": "Core lesson: General Principles of Rigging",
+    "front": "What is stress, and what happens at yield and at ultimate?",
+    "tags": [
+      "core",
+      "p-b",
+      "materials"
+    ],
+    "back": "**Stress = force ÷ area.**\n**Yield:** the part stays bent, so take it out of service.\n**Ultimate:** the most it can take before it fails.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-2-principles-and-ratings"
+    ]
+  },
+  {
+    "id": "card-core-020",
+    "designation": "Core lesson: General Principles of Rigging",
+    "front": "What does a motor service factor of 1.15 mean, and what does it NOT mean?",
+    "tags": [
+      "core",
+      "p-b",
+      "service-factor"
+    ],
+    "back": "A 10 HP motor can carry **11.5 HP** under nameplate conditions.\nIt does **not** raise the hoist's rated capacity, and it is **not** a design factor.\nBasis: motor nameplate convention.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-2-principles-and-ratings"
+    ]
+  },
+  {
+    "id": "card-core-021",
+    "designation": "Core lesson: Drawing and Schedules",
+    "front": "Which show drawing answers which question?",
+    "tags": [
+      "core",
+      "p-c",
+      "show-plans"
+    ],
+    "back": "**Ground plan:** position, looking straight down.\n**Section:** trim heights and clearances.\n**Front elevation:** heights and widths, not depth.\n**Hanging plot:** the points and loads you rig from.\nBasis: general trade practice.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-3-plots-structures-and-power"
+    ]
+  },
+  {
+    "id": "card-core-022",
+    "designation": "Core lesson: Drawing and Schedules",
+    "front": "How do you turn a scaled measurement into real feet?",
+    "tags": [
+      "core",
+      "p-c",
+      "show-plans"
+    ],
+    "back": "**Measured inches ÷ scale fraction = feet.**\nAt 1/4\" = 1'-0\", 3-1/2\" is **14 ft**. At 1/8\" = 1'-0\", 5\" is **40 ft**.\n**Written dimensions govern** over scaled ones.\nBasis: general trade practice.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-3-plots-structures-and-power"
+    ]
+  },
+  {
+    "id": "card-core-023",
+    "designation": "Core lesson: Drawing and Schedules",
+    "front": "What do you compare on the plans before load-in?",
+    "tags": [
+      "core",
+      "p-c",
+      "show-plans"
+    ],
+    "back": "Same **datum** and centerline as the venue drawing.\nSame **revision date** on every sheet.\nNothing sharing the same space in plan and section.\nA point on the hanging plot for **every flown item**.\nBasis: general trade practice.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-3-plots-structures-and-power"
+    ]
+  },
+  {
+    "id": "card-core-024",
+    "designation": "Core lesson: Drawing and Schedules",
+    "front": "What do a one-line diagram and a panel schedule each show?",
+    "tags": [
+      "core",
+      "p-c",
+      "electrical-plans"
+    ],
+    "back": "**One-line diagram:** how power reaches each panel.\n**Panel schedule:** the circuits, breaker sizes and voltage at one panel.\nBasis: general trade practice.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-3-plots-structures-and-power"
+    ]
+  },
+  {
+    "id": "card-core-025",
+    "designation": "Core lesson: Drawing and Schedules",
+    "front": "How do you use electrical facility plans to check power for your hoists?",
+    "tags": [
+      "core",
+      "p-c",
+      "electrical-plans"
+    ],
+    "back": "Use the one-line diagram to find **which panel feeds the area**.\nUse the panel schedule to check **voltage, breaker size and spare capacity**.\nCompare that with the total hoist current, **including startup inrush**.\nPlans can be out of date, so confirm on site with the house electrician.\nBasis: general trade practice.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-3-plots-structures-and-power"
+    ]
+  },
+  {
+    "id": "card-core-026",
+    "designation": "Core lesson: Layout and Electrical",
+    "front": "What is the difference between dead haul and power assisted?",
+    "tags": [
+      "core",
+      "i-a",
+      "powered-systems"
+    ],
+    "back": "**Dead haul:** the hoist lifts the full load.\n**Power assisted:** counterweight carries most of it, and the motor moves only the **out-of-balance** part.\nExample: 1,000 lb load with 800 lb of counterweight leaves **200 lb**.\nBasis: general trade practice.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-3-plots-structures-and-power"
+    ]
+  },
+  {
+    "id": "card-core-027",
+    "designation": "Core lesson: Layout and Electrical",
+    "front": "How do you mark a floor accurately?",
+    "tags": [
+      "core",
+      "i-a",
+      "layout"
+    ],
+    "back": "Measure every point **from the datum**, not from the last mark.\nCheck for square with a **3-4-5 triangle**, such as 9-12-15 ft.\nWrite the point ID, load and hoist size at each mark.\nBasis: general trade practice.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-3-plots-structures-and-power"
+    ]
+  },
+  {
+    "id": "card-core-028",
+    "designation": "Core lesson: Rigging Attachments",
+    "front": "Name the use for each knot: bowline, clove hitch, figure 8, sheet bend.",
+    "tags": [
+      "core",
+      "i-b",
+      "knots"
+    ],
+    "back": "**Bowline:** a fixed loop.\n**Clove hitch:** around a pipe, backed up with half hitches.\n**Figure 8:** a stopper.\n**Sheet bend:** joins two ropes of different diameters.\nBasis: general trade practice.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-4-installation-sequence"
+    ]
+  },
+  {
+    "id": "card-core-029",
+    "designation": "Core lesson: Rigging Attachments",
+    "front": "What is a hand line for, and how do you attach hardware to it?",
+    "tags": [
+      "core",
+      "i-b",
+      "hand-lines"
+    ],
+    "back": "**Hauling and lowering equipment only.** It never holds a load up.\nUse a **locking carabiner**, gate closed and locked.\nBasis: general trade practice.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-4-installation-sequence"
+    ]
+  },
+  {
+    "id": "card-core-030",
+    "designation": "Core lesson: Rigging Attachments",
+    "front": "What are the main rules for using a cable puller (come-along)?",
+    "tags": [
+      "core",
+      "i-b",
+      "cable-puller"
+    ],
+    "back": "Pull in a **straight line**, hook to hook.\n**No cheater bars.**\n**Never wrap its line** around the load.\nNever lift people or leave a suspended load unattended.\nBasis: app owner's notes and general trade practice.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-4-installation-sequence"
+    ]
+  },
+  {
+    "id": "card-core-031",
+    "designation": "Core lesson: Rigging Attachments",
+    "front": "What does running a cable puller on a double line change?",
+    "tags": [
+      "core",
+      "i-b",
+      "cable-puller"
+    ],
+    "back": "**Capacity doubles** and **pull distance is cut in half.**\nCheck which setup the rating tag is for.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-4-installation-sequence"
+    ]
+  },
+  {
+    "id": "card-core-032",
+    "designation": "Core lesson: Rigging Attachments",
+    "front": "What are the two rules for a wire grip (Chicago or Haven's grip)?",
+    "tags": [
+      "core",
+      "i-b",
+      "cable-puller"
+    ],
+    "back": "Match it to the cable's **type and diameter**.\nUse it for **temporary tension only**. Terminate the line, then take the grip off.\nBasis: Klein Tools wire grip instructions.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-4-installation-sequence"
+    ]
+  },
+  {
+    "id": "card-core-033",
+    "designation": "Core lesson: Rigging Attachments",
+    "front": "When do you take a cable puller out of service?",
+    "tags": [
+      "core",
+      "i-b",
+      "cable-puller"
+    ],
+    "back": "**Bent lever**, or a **slipping brake or pawl**.\n**Kinked or crushed cable.**\nA hook that is **bent, twisted, opened or missing its latch**.\nA **missing rating tag**.\nBasis: app owner's notes and general trade practice.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-4-installation-sequence"
+    ]
+  },
+  {
+    "id": "card-core-034",
+    "designation": "Core lesson: Rigging Attachments",
+    "front": "What is a taildown, and what do you check before it flies?",
+    "tags": [
+      "core",
+      "i-b",
+      "taildowns"
+    ],
+    "back": "A **vertical pipe clamped below** a batten, grid pipe or truss.\nCheck **rotation** by trying to turn it, then **balance, clearance through full travel, rating** and the **safety cable**.\nBasis: app owner's notes and general trade practice.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-4-installation-sequence"
+    ]
+  },
+  {
+    "id": "card-core-035",
+    "designation": "Core lesson: Installation and Operations",
+    "front": "The rig is at trim and no moves are planned. What do you do, and what changes for servicing?",
+    "tags": [
+      "core",
+      "i-c",
+      "shutdown"
+    ],
+    "back": "**Remove power** and secure the controls.\nFor servicing, an E-stop is **not enough**. Use **lockout/tagout** to isolate the energy source (29 CFR 1910.147).",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-4-installation-sequence"
+    ]
+  },
+  {
+    "id": "card-core-036",
+    "designation": "Core lesson: Access, PPE, and Fall Protection",
+    "front": "What are the key rules for portable ladders?",
+    "tags": [
+      "core",
+      "m-a",
+      "ladders"
+    ],
+    "back": "Rails extend **at least 3 ft** above the landing.\nSet a straight ladder at about **1 to 4**.\nNever use the **top or top step** of a stepladder.\nNever **move it while someone is on it**.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-6-access-fall-protection-and-law"
+    ],
+    "source_url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1053"
+  },
+  {
+    "id": "card-core-037",
+    "designation": "Core lesson: Access, PPE, and Fall Protection",
+    "front": "Working from a boom lift, where do you tie off, and where do your feet stay?",
+    "tags": [
+      "core",
+      "m-a",
+      "personnel-lifts"
+    ],
+    "back": "Tie off to the **boom or basket**, never to an adjacent structure.\nKeep your feet **on the basket floor**.\nTest the controls **each day before use**.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-6-access-fall-protection-and-law"
+    ],
+    "source_url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.453"
+  },
+  {
+    "id": "card-core-038",
+    "designation": "Core lesson: Access, PPE, and Fall Protection",
+    "front": "What does rope access need before anyone leaves the ground?",
+    "tags": [
+      "core",
+      "m-a",
+      "rope-access"
+    ],
+    "back": "A **working line** and a **safety line on its own anchor**.\n**Trained rope technicians.**\nA **rescue plan**.\nBasis: general trade practice.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-6-access-fall-protection-and-law"
+    ]
+  },
+  {
+    "id": "card-core-039",
+    "designation": "Core lesson: Access, PPE, and Fall Protection",
+    "front": "What four questions help you choose between a ladder and a lift?",
+    "tags": [
+      "core",
+      "m-a",
+      "access"
+    ],
+    "back": "How **high** is the work?\nHow **long** will it take?\nDo you need **both hands**?\nWill the **floor** carry the equipment?\nBasis: general trade practice.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-6-access-fall-protection-and-law"
+    ]
+  },
+  {
+    "id": "card-core-040",
+    "designation": "Core lesson: Rigging Materials and Hoists",
+    "front": "A block and fall has four parts of line on the moving block. What does that do?",
+    "tags": [
+      "core",
+      "m-b",
+      "block-and-fall"
+    ],
+    "back": "**Holding pull = load ÷ 4**, ignoring friction.\nYou pull **4 ft of line for each 1 ft** of lift.\nThe overhead point carries the **load plus your downward pull**.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-5-hardware-inspection"
+    ]
+  },
+  {
+    "id": "card-core-041",
+    "designation": "Core lesson: Rigging Materials and Hoists",
+    "front": "When does a track hanger see its highest load, and what sets hanger spacing?",
+    "tags": [
+      "core",
+      "m-b",
+      "tracks"
+    ],
+    "back": "When the moving piece is **right under that hanger**.\nSpacing comes from the **track manufacturer's data** for that load.\nBasis: general trade practice.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-5-hardware-inspection"
+    ]
+  },
+  {
+    "id": "card-core-042",
+    "designation": "Core lesson: Rigging Materials and Hoists",
+    "front": "You double the span of a pipe with the same load per foot. What happens?",
+    "tags": [
+      "core",
+      "m-b",
+      "pipe"
+    ],
+    "back": "Bending becomes **four times** as high, because M = w × L² ÷ 8.\nSag grows even faster, by about **sixteen times**.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-5-hardware-inspection"
+    ]
+  },
+  {
+    "id": "card-core-043",
+    "designation": "Core lesson: Rigging Materials and Hoists",
+    "front": "How do you decide what a hanging pipe can carry?",
+    "tags": [
+      "core",
+      "m-b",
+      "pipe"
+    ],
+    "back": "Use **rated tables or an engineer** for that pipe size and span.\nPut heavy items **near the supports**.\nCheck the **hangers and clamps** too, not just the pipe.\nBasis: general trade practice.",
+    "needs_reverification": false,
+    "module_ids": [
+      "module-5-hardware-inspection"
+    ]
+  }
+]
