@@ -18,6 +18,7 @@ function recordItemResult(mcq, isCorrect) {
   if (isCorrect) st.c++;
   st.last = Date.now();
   saveItemStats();
+  markStudyDay();
 }
 let flagged = {};
 try { flagged = JSON.parse(localStorage.getItem(FLAGGED_KEY) || "{}") || {}; } catch { /* private mode */ }
@@ -53,6 +54,64 @@ function updateKnownStat() {
   if (el) el.textContent = String(Object.values(progress).filter((v) => v === "known").length);
 }
 
+/* ---------- study streak (local calendar days with any study activity) ---------- */
+const STUDY_DAYS_KEY = "etcp-arena-days-v1";
+let studyDays = {};
+try { studyDays = JSON.parse(localStorage.getItem(STUDY_DAYS_KEY) || "{}") || {}; } catch { studyDays = {}; }
+function dayKey(t) {
+  const d = new Date(t);
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+}
+function markStudyDay(t) {
+  const k = dayKey(t || Date.now());
+  if (studyDays[k]) return;
+  studyDays[k] = true;
+  try { localStorage.setItem(STUDY_DAYS_KEY, JSON.stringify(studyDays)); } catch { /* private mode */ }
+  renderStreak();
+}
+function streakInfo() {
+  const today = new Date(); today.setHours(12, 0, 0, 0);
+  const back = (n) => dayKey(today.getTime() - n * 86400000);
+  const studiedToday = !!studyDays[back(0)];
+  let current = 0;
+  for (let n = studiedToday ? 0 : 1; studyDays[back(n)]; n++) current++;
+  const sorted = Object.keys(studyDays).sort();
+  let best = 0, run = 0, prev = null;
+  for (const k of sorted) {
+    const t = new Date(k + "T12:00:00").getTime();
+    run = prev !== null && Math.round((t - prev) / 86400000) === 1 ? run + 1 : 1;
+    best = Math.max(best, run); prev = t;
+  }
+  const last14 = Array.from({ length: 14 }, (_, i) => ({ key: back(13 - i), on: !!studyDays[back(13 - i)] }));
+  return { current, best, studiedToday, total: sorted.length, last14 };
+}
+function streakHtml() {
+  const s = streakInfo();
+  const msg = s.current === 0
+    ? (s.total ? "Your streak has ended. Study today to start a new one." : "Answer a question, rate a flashcard or read a lesson to start a streak.")
+    : s.studiedToday ? "You've studied today. Come back tomorrow to keep it going." : "Study today to keep your streak going.";
+  return `<div class="streak-main"><strong data-testid="streak-current">${s.current}</strong><span>day${s.current === 1 ? "" : "s"} in a row</span></div>
+    <div class="streak-side">
+      <p class="streak-msg" data-testid="streak-message">${msg}</p>
+      <div class="streak-dots" aria-label="Last 14 days">${s.last14.map((d) => `<span class="streak-dot${d.on ? " on" : ""}" title="${d.key}${d.on ? ": studied" : ""}"></span>`).join("")}</div>
+      <p class="streak-meta" data-testid="streak-best">Best: ${s.best} day${s.best === 1 ? "" : "s"} · ${s.total} study day${s.total === 1 ? "" : "s"} in total</p>
+    </div>`;
+}
+function renderStreak() {
+  $$("[data-streak]").forEach((el) => { el.innerHTML = streakHtml(); });
+}
+function seedStudyDays() {
+  // Fill in days from activity recorded before streaks existed.
+  const stamps = [];
+  Object.values(itemStats).forEach((v) => v && v.last && stamps.push(v.last));
+  Object.values(srs).forEach((v) => v && v.last && stamps.push(v.last));
+  Object.values(lessonProgress).forEach((v) => typeof v === "number" && stamps.push(v));
+  quizHistory.forEach((h) => h && h.at && stamps.push(h.at));
+  let added = false;
+  stamps.forEach((t) => { const k = dayKey(t); if (!studyDays[k]) { studyDays[k] = true; added = true; } });
+  if (added) { try { localStorage.setItem(STUDY_DAYS_KEY, JSON.stringify(studyDays)); } catch { /* private mode */ } }
+}
+
 /* ---------- backup / restore ---------- */
 const BACKUP_KEYS = {
   [STORE_KEY]: "object",
@@ -64,6 +123,7 @@ const BACKUP_KEYS = {
   [ITEMSTATS_KEY]: "object",
   [ASTASK_KEY]: "object",
   [STUDENT_KEY]: "object",
+  "etcp-arena-days-v1": "object",
 };
 function buildBackup() {
   const data = {};
@@ -312,6 +372,7 @@ function ensureSrs(card) {
 }
 // Rate a card. g: 0 again, 1 hard, 2 good, 3 easy. Returns the new due timestamp.
 function srsRate(card, g) {
+  markStudyDay();
   const c = ensureSrs(card);
   if (g === 0) {
     c.e = Math.max(1.3, c.e - 0.2);
@@ -819,6 +880,7 @@ function renderAnalytics() {
 
   const weakDom = weaknessFirst();
   el.innerHTML = `
+    <div class="streak-card" data-streak data-testid="analytics-streak">${streakHtml()}</div>
     <p class="analytics-summary"><strong>${answered.length}</strong> questions attempted of ${data.mcq.length} ·
       <strong>${totalAttempts}</strong> total answers ·
       accuracy <strong>${acc === null ? "—" : acc + "%"}</strong>.</p>
@@ -1551,6 +1613,7 @@ function finishQuiz(timedOut) {
   }
   const domains = {};
   for (const d of Object.keys(counts)) domains[d] = { c: correctD[d], t: counts[d] };
+  markStudyDay();
   quizHistory.push({
     at: Date.now(),
     mode: quizState.mode,
@@ -2013,6 +2076,7 @@ $("#lesson-mark-read").addEventListener("click", () => {
   if (!openLessonId || !data.lessons) return;
   lessonProgress[openLessonId] = Date.now();
   saveLessonProgress();
+  markStudyDay();
   openLesson(openLessonId);
 });
 $("#lesson-drill").addEventListener("click", () => {
@@ -2058,6 +2122,8 @@ if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
 }
 buildQueue();
 updateKnownStat();
+seedStudyDays();
+renderStreak();
 const ROUTED_VIEWS = ["study", "lessons", "strack", "assignments", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "analytics", "formulas", "charts", "syllabus", "signoff", "about"];
 const start = location.hash.replace("#", "");
 const startView = ROUTED_VIEWS.includes(start) ? start : "lessons";

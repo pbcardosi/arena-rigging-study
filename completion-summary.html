@@ -68,6 +68,17 @@
   var srs = read("etcp-arena-srs-v1", {});
   var stats = read("etcp-arena-itemstats-v1", {});
   var history = read("etcp-arena-history-v1", []);
+  var days = read("etcp-arena-days-v1", {});
+  var dk = function (t) { var x = new Date(t); return x.getFullYear() + "-" + String(x.getMonth() + 1).padStart(2, "0") + "-" + String(x.getDate()).padStart(2, "0"); };
+  function streak() {
+    var noon = new Date(); noon.setHours(12, 0, 0, 0);
+    var back = function (n) { return dk(noon.getTime() - n * 86400000); };
+    var cur = 0, n = days[back(0)] ? 0 : 1;
+    while (days[back(n)]) { cur++; n++; }
+    var keys = Object.keys(days).sort(), best = 0, run = 0, prev = null;
+    keys.forEach(function (k) { var t = new Date(k + "T12:00:00").getTime(); run = prev !== null && Math.round((t - prev) / 86400000) === 1 ? run + 1 : 1; if (run > best) best = run; prev = t; });
+    return { cur: cur, best: best, total: keys.length };
+  }
   var lessons = (d.lessons && d.lessons.lessons) || [];
   var subs = [];
   ((d.exam_outline && d.exam_outline.domains) || []).forEach(function (dom) { (dom.subdomains || []).forEach(function (s) { subs.push(s); }); });
@@ -109,6 +120,7 @@
         '<div class="stat" data-testid="summary-cards"><strong>' + cardsStudied + '</strong><span>flashcards studied' + (cardsKnown ? ", " + cardsKnown + " marked known" : "") + '</span></div>' +
       '</div>' +
       '<p data-testid="summary-best-exam">' + (bestExam ? 'Best full exam: <strong>' + bestExam.pct + '%</strong> on ' + esc(fmtDate(bestExam.at)) + ' (' + exams.length + ' taken).' : 'No full 165-question exam taken yet.') + '</p>' +
+      (function () { var st = streak(); return '<p data-testid="summary-streak">Study streak: <strong>' + st.cur + ' day' + (st.cur === 1 ? '' : 's') + ' in a row</strong> (best ' + st.best + ', ' + st.total + ' study day' + (st.total === 1 ? '' : 's') + ' in total).</p>'; })() +
       '<h2>Accuracy by exam sub-domain</h2>' +
       '<table><thead><tr><th>Sub-domain</th><th class="num">Questions seen</th><th class="num">Accuracy</th></tr></thead><tbody>' + subRows + '</tbody></table>' +
       '<h2>Recent tests</h2>' +
