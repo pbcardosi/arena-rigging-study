@@ -181,11 +181,14 @@ input[type="search"], select {
 .formula-math sub { font-size: 0.7em; }
 .formula-desc { color: var(--muted); font-size: 0.9rem; margin: var(--space-1) 0 0; }
 @media print {
-  nav, .card-controls, #formulas-print, .section-head p { display: none !important; }
+  /* Print the view on screen: only the open panel, without the app chrome. */
+  nav, .app-menu, .header-spacer, .card-controls, #formulas-print, .site-footer { display: none !important; }
   body { background: none; }
-  [data-panel] { display: none !important; }
-  [data-panel='formulas'] { display: block !important; }
-  .formula-tile, .formula-group-title, .formula-legend { break-inside: avoid; }
+  [data-panel][hidden], .hero[hidden], [hidden] { display: none !important; }
+  [data-panel]:not([hidden]) { display: block !important; }
+  .chart-scroll { overflow: visible !important; }
+  .chart-scroll table { min-width: 0; }
+  .formula-tile, .formula-group-title, .formula-legend, .chart-block, .library-item, .conflict-card, tr { break-inside: avoid; }
 }
 
 /* spaced review */
