@@ -300,21 +300,6 @@ $("#search-results").addEventListener("click", (e) => {
   searchRuns = [];
   run();
 });
-$("#backup-import").addEventListener("change", (e) => {
-  const file = e.target.files && e.target.files[0];
-  e.target.value = "";
-  if (!file) return;
-  const reader = new FileReader();
-  reader.onload = () => {
-    if (!window.confirm("Importing replaces your saved progress (marks, review schedule, missed-question cards, quiz history) with the backup. Continue?")) return;
-    const result = importBackup(String(reader.result || ""));
-    if (result.ok) { window.alert("Backup imported. The page will reload."); location.reload(); }
-    else window.alert("Import failed: " + result.error);
-  };
-  reader.onerror = () => window.alert("Could not read that file.");
-  reader.readAsText(file);
-});
-
 /* ---------- spaced repetition (SM-2 style schedule, localStorage) ---------- */
 const SRS_KEY = "etcp-arena-srs-v1";
 const DAY = 86400000, MIN = 60000;
@@ -448,14 +433,15 @@ const VIEW_GROUPS = {
   flashcards: "drill", mcq: "drill",
   quiz: "test", analytics: "test",
   library: "reference", formulas: "reference", conflicts: "reference", icoper: "reference",
+  signoff: "reference",
 };
 const GROUP_CHILDREN = {
   learn: ["lessons", "strack", "assignments", "study"],
   drill: ["flashcards", "mcq"],
   test: ["quiz", "analytics"],
-  reference: ["library", "formulas", "charts", "conflicts", "icoper", "syllabus", "about"],
+  reference: ["library", "formulas", "charts", "conflicts", "icoper", "syllabus", "signoff", "about"],
 };
-const GROUP_LABELS = { study: "Modules", lessons: "Lessons", strack: "Standards", assignments: "Assignments", flashcards: "Flashcards", mcq: "Multiple Choice", quiz: "Exam and practice", analytics: "Item analytics", library: "Library", formulas: "Formulas", charts: "Charts", conflicts: "Conflicts", icoper: "ICOPER", syllabus: "Syllabus", about: "About" };
+const GROUP_LABELS = { study: "Modules", lessons: "Lessons", strack: "Standards", assignments: "Assignments", flashcards: "Flashcards", mcq: "Multiple Choice", quiz: "Exam and practice", analytics: "Item analytics", library: "Library", formulas: "Formulas", charts: "Charts", conflicts: "Conflicts", icoper: "ICOPER", syllabus: "Syllabus", signoff: "Rigger sign-off", about: "About" };
 /* group tabs open a small dropdown of their sections; the header never reflows */
 function closeGroupMenu() {
   const gm = $("#group-menu");
@@ -495,17 +481,39 @@ function showView(name) {
   // the content you came for below the fold on a phone.
   setHeroVisible(name === "lessons" && !openLessonId);
   closeGroupMenu();
-  if (location.hash !== `#${name}`) history.replaceState(null, "", `#${name}`);
+  if (location.hash !== `#${name}`) history.pushState(null, "", `#${name}`);
   window.scrollTo({ top: 0 });
   if (name === "mcq") buildMCQQueue();
   if (name === "flashcards") renderDueStrip();
   if (name === "quiz") renderQuizHistory();
   if (name === "about") renderAbout();
+  if (name === "signoff") renderSignoff();
   if (name === "strack") renderStandardsTrack();
   if (name === "syllabus") renderSyllabus();
   if (name === "assignments") renderAssignments();
   if (name === "analytics") renderAnalytics();
   if (name === "lessons") { if (openLessonId) openLesson(openLessonId); else { $("#lesson-reader").hidden = true; $("#lessons-head").hidden = false; $("#lessons-list").hidden = false; renderLessons(); } }
+}
+function renderSignoff() {
+  const el = $("#signoff-body");
+  if (!el) return;
+  const so = window.SIGNOFF || {};
+  const reviewed = !!(so.reviewer_name && so.date);
+  const row = (label, value, id) => `<div class="signoff-row"><dt>${esc(label)}</dt><dd data-testid="${id}">${esc(value || "—")}</dd></div>`;
+  el.innerHTML = `
+    <p class="signoff-status ${reviewed ? "is-reviewed" : "is-pending"}" data-testid="signoff-status">${reviewed
+      ? `Reviewed by an ETCP Certified Rigger on ${esc(so.date)}`
+      : "Not yet reviewed by an independent certified rigger"}</p>
+    ${reviewed ? `<dl class="signoff-details">
+      ${row("Reviewer", so.reviewer_name, "signoff-reviewer")}
+      ${row("Certification", so.certification, "signoff-certification")}
+      ${row("Certificate number", so.certificate_number, "signoff-certificate-number")}
+      ${row("Date signed", so.date, "signoff-date")}
+      ${row("App version reviewed", so.version_reviewed, "signoff-version")}
+      ${row("Scope of review", so.scope, "signoff-scope")}
+    </dl>
+    ${so.notes ? `<div class="signoff-notes" data-testid="signoff-notes"><h3>Reviewer notes</h3>${readableList(so.notes)}</div>` : ""}`
+      : `<p data-testid="signoff-pending-note">Content has been checked against published sources and the ETCP Candidate Handbook by the course author. An independent review by an ETCP Certified Rigger (Arena) has not been recorded yet. Until then, treat this app as a study aid, not as an authority.</p>`}`;
 }
 function renderAbout() {
   const el = $("#about-body");
@@ -799,7 +807,7 @@ function renderAnalytics() {
 
   const weakDom = weaknessFirst();
   el.innerHTML = `
-    <p class="analytics-summary"><strong>${answered.length}</strong> questions attempted of 500 ·
+    <p class="analytics-summary"><strong>${answered.length}</strong> questions attempted of ${data.mcq.length} ·
       <strong>${totalAttempts}</strong> total answers ·
       accuracy <strong>${acc === null ? "—" : acc + "%"}</strong>.</p>
     <div class="anx-domains">${Object.keys(domains).map((k) => {
@@ -1728,7 +1736,12 @@ $("#quiz-drill-weak").addEventListener("click", () => {
 // lists where the text is semicolon-delimited, paragraphs elsewhere.
 function readableList(text) {
   // Never split inside a **bold** phrase, or its markers show up as plain asterisks.
-  const held = (text || "").replace(/\*\*[^*]+\*\*/g, (b) => b.replace(/([.;])[^\S\n]+/g, "$1\u0001"));
+  // Same for (parenthetical asides) and abbreviations like "incl." or "e.g." that are not sentence ends.
+  const hold = (b) => b.replace(/([.;,])[^\S\n]+/g, "$1\u0001");
+  const held = (text || "")
+    .replace(/\*\*[^*]+\*\*/g, hold)
+    .replace(/\([^()]*\)/g, hold)
+    .replace(/\b(incl|e\.g|i\.e|etc|approx|vs|No|min|max|ft|in|lb|lbs|Fig|Sec|para)\.[^\S\n]+/g, "$1.\u0001");
   const free = (s) => formatCard(s.replace(/\u0001/g, " "));
   return held.split(/(?<=\.)\s+/).map((para) => {
     const segs = para.split(/;\s+/).filter((s) => s.trim());
@@ -1766,7 +1779,6 @@ function renderLibrary() {
       <p>${esc(s.title)}</p>
       <div class="meta-line">Edition/status: ${readableList(s.edition_status)}</div>
       <div class="meta-line">Domains: ${formatCard(s.domains_raw)}</div>
-      <p>${formatCard(s.title)}</p>
       ${readableList(s.app_use)}
       ${s.source_url ? `<p class="meta-line">Source: ${s.source_url.includes("tsp.esta.org/tsp/documents")
         ? `<a href="${esc(s.source_url)}" target="_blank" rel="noreferrer">Official PDF — free download from ESTA TSP (EULA applies)</a>`
@@ -2029,10 +2041,14 @@ if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
 }
 buildQueue();
 updateKnownStat();
+const ROUTED_VIEWS = ["study", "lessons", "strack", "assignments", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "analytics", "formulas", "charts", "syllabus", "signoff", "about"];
 const start = location.hash.replace("#", "");
-showView(["study", "lessons", "strack", "assignments", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "analytics", "formulas", "charts", "syllabus"].includes(start) ? start : "lessons");
+const startView = ROUTED_VIEWS.includes(start) ? start : "lessons";
+// First view replaces the entry so Back from here leaves the app only once.
+if (location.hash !== `#${startView}`) history.replaceState(null, "", `#${startView}`);
+showView(startView);
 // The back button, bookmarks, and in-page links route through hash changes.
 addEventListener("hashchange", () => {
   const name = location.hash.replace("#", "");
-  if (["study", "lessons", "strack", "assignments", "flashcards", "library", "conflicts", "icoper", "mcq", "quiz", "analytics", "formulas", "charts", "syllabus"].includes(name)) showView(name);
+  if (ROUTED_VIEWS.includes(name)) showView(name);
 });

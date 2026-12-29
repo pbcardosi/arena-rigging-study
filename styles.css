@@ -408,3 +408,15 @@ input[type="search"], select {
 .quiz-domain-low span:last-child { color: #c62828; font-weight: 600; }
 .quiz-review-exp { margin: .25rem 0 0; font-size: .92em; opacity: .85; white-space: pre-line; }
 .mcq-exp { display: block; margin-top: .4rem; white-space: pre-line; }
+
+/* rigger sign-off */
+.signoff-body { max-width: 46rem; }
+.signoff-status { display: inline-block; margin: var(--space-1) 0 var(--space-2); padding: var(--space-1) var(--space-2); border-radius: var(--radius-small); border: 1px solid var(--line); font-weight: 600; }
+.signoff-status.is-reviewed { background: var(--correct-bg); border-color: var(--correct-line); color: var(--correct-ink); }
+.signoff-status.is-pending { background: var(--flag-bg); border-color: var(--flag-line); color: var(--ink); }
+.signoff-details { display: grid; gap: var(--space-1); margin: 0 0 var(--space-2); }
+.signoff-row { display: grid; grid-template-columns: 12rem 1fr; gap: var(--space-2); padding-bottom: var(--space-1); border-bottom: 1px solid var(--line); }
+.signoff-row dt { color: var(--muted); }
+.signoff-row dd { margin: 0; }
+.signoff-body p { line-height: 1.6; }
+@media (max-width: 560px) { .signoff-row { grid-template-columns: 1fr; gap: 0; } }
