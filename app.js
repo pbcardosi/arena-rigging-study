@@ -313,6 +313,8 @@ function jumpToFlashcard(cardId) {
 }
 function jumpToMcq(mcqId) {
   $("#mcq-domain").value = "all";
+  trackMcqCode = null;
+  buildMCQQueue();
   showView("mcq");
   const i = mcqQueue.findIndex((x) => x.id === mcqId);
   if (i >= 0) { mcqIndex = i; renderMCQ(); }
@@ -561,7 +563,8 @@ function showView(name) {
   closeGroupMenu();
   if (location.hash !== `#${name}`) history.pushState(null, "", `#${name}`);
   window.scrollTo({ top: 0 });
-  if (name === "mcq") buildMCQQueue();
+  // Coming back to the drill (Back button, menu) keeps your place; it is only built fresh the first time.
+  if (name === "mcq" && !mcqQueue.length) buildMCQQueue();
   if (name === "flashcards") renderDueStrip();
   if (name === "quiz") renderQuizHistory();
   if (name === "about") renderAbout();
@@ -1031,8 +1034,8 @@ function exportStudentStatus() {
     lines.push(label);
   });
   const st = data.mcq.filter((q) => itemStats[q.id]);
-  const attempts = st.reduce((n, q) => n + itemStats[q.id].a || 0, 0);
-  const correct = st.reduce((n, q) => n + itemStats[q.id].c || 0, 0);
+  const attempts = st.reduce((n, q) => n + (itemStats[q.id].a || 0), 0);
+  const correct = st.reduce((n, q) => n + (itemStats[q.id].c || 0), 0);
   lines.push("", "QUESTION PRACTICE: " + attempts + " attempts, " + correct + " correct (" + (attempts ? Math.round((correct / attempts) * 100) : 0) + "%)", "");
   lines.push("ITEM STATS (hardest first):");
   st.map((q) => ({ q, s: itemStats[q.id], rate: itemStats[q.id].a ? Math.round((itemStats[q.id].c / itemStats[q.id].a) * 100) : 0 }))
@@ -1860,7 +1863,9 @@ function readableList(text) {
   const held = (text || "")
     .replace(/\*\*[^*]+\*\*/g, hold)
     .replace(/\([^()]*\)/g, hold)
-    .replace(/\b(incl|e\.g|i\.e|etc|approx|vs|No|min|max|ft|in|lb|lbs|Fig|Sec|para)\.[^\S\n]+/g, "$1.\u0001");
+    .replace(/\b(incl|e\.g|i\.e|etc|approx|vs|no|nos|min|max|ft|in|lb|lbs|fig|sec|para|rev|ch|vol|pp|cf|al|art|std|inc|co|ltd|st|U\.S)\.[^\S\n]+/gi, "$1.\u0001")
+    // A numbered list item ("1. Risk assessment") is not a sentence end.
+    .replace(/^(\s*\d{1,2})\.[^\S\n]+/gm, "$1.\u0001");
   const free = (s) => formatCard(s.replace(/\u0001/g, " "));
   return held.split(/(?<=\.)\s+/).map((para) => {
     const segs = para.split(/;\s+/).filter((s) => s.trim());
@@ -2111,6 +2116,14 @@ function closeLesson() {
   renderLessons();
 }
 $("#lesson-back").addEventListener("click", closeLesson);
+// The wordmark goes home: if a lesson is open the address is already #lessons, so close it here.
+document.querySelector(".wordmark").addEventListener("click", (e) => {
+  if (!openLessonId || location.hash !== "#lessons") return;
+  e.preventDefault();
+  closeLesson();
+  setHeroVisible(true);
+  window.scrollTo({ top: 0 });
+});
 $("#lesson-mark-read").addEventListener("click", () => {
   if (!openLessonId || !data.lessons) return;
   lessonProgress[openLessonId] = Date.now();
