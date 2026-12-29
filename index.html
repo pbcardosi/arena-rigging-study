@@ -40,7 +40,6 @@
     <button type="button" data-menu="open">Open backup</button>
     <button type="button" data-menu="print">Print this view</button>
     <button type="button" data-menu="reset">Reset all data</button>
-    <button type="button" data-menu="exit">Exit</button>
   </div>
   <div id="group-menu" class="app-menu" hidden></div>
   <input type="file" id="backup-import" accept="application/json,.json" hidden>
@@ -156,7 +155,7 @@
       <p class="flashcard-tags" id="card-tags"></p>
       <h3 class="flashcard-front" id="card-front"></h3>
       <div class="flashcard-back" id="card-back" hidden></div>
-      <p class="flashcard-flag" id="card-flag" hidden>Needs re-verification before use as a scored item.</p>
+      <p class="flashcard-flag" id="card-flag" hidden>Still being checked against its source. Study it with care.</p>
       <p class="flashcard-source" id="card-source"></p>
     </article>
 
@@ -394,6 +393,7 @@
       <p>Independent review of this study aid by an ETCP Certified Rigger (Arena).</p>
     </div>
     <div class="signoff-body" id="signoff-body" data-testid="signoff-body"></div>
+    <p class="signoff-checklist-link"><a href="reviewer-checklist.html" target="_blank" rel="noopener" data-testid="signoff-checklist-link">Open the printable reviewer checklist</a> for a certified rigger to work through and sign.</p>
   </section>
 
   <section data-panel="about" aria-label="About this study aid" hidden>
@@ -558,7 +558,7 @@
   <section data-panel="conflicts" aria-label="Conflicts and gaps" hidden>
     <div class="section-head">
       <h2>Conflicts and gaps</h2>
-      <p>Where sources disagree, the card shows both numbers and the rule the app teaches. Read these before writing scored questions.</p>
+      <p>Where sources disagree, the card shows both numbers and the rule the app teaches.</p>
     </div>
     <div class="conflict-list" id="conflict-list"></div>
   </section>
@@ -571,12 +571,12 @@
 <footer class="site-footer">
   <div class="container footer-row">
     <p>Arena Rigging Study Aid</p>
-    <p>Paraphrased scopes only. Verify editions and fixed numbers in current publisher listings before publishing scored items.</p>
+    <p>Standards are paraphrased. For the job, always follow the current edition and the manufacturer's ratings.</p>
   </div>
 </footer>
 
 <script src="data.js?v=69"></script>
 <script src="signoff.js?v=1"></script>
-<script src="app.js?v=44"></script>
+<script src="app.js?v=45"></script>
 </body>
 </html>

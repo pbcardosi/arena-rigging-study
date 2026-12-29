@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reviewer checklist — Arena Rigging Study Aid</title>
+<meta name="description" content="Printable checklist for an ETCP Certified Rigger (Arena) to review and sign off the Arena Rigging Study Aid.">
+<link rel="stylesheet" href="tokens.css">
+<style>
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-sans); line-height: 1.45; }
+  .sheet { max-width: 52rem; margin: 0 auto; padding: var(--space-3) var(--space-2) var(--space-4); }
+  h1 { font-size: 1.5rem; margin: 0 0 0.25rem; }
+  h2 { font-size: 1.05rem; margin: var(--space-3) 0 var(--space-1); padding-bottom: 0.25rem; border-bottom: 2px solid var(--accent); break-after: avoid; }
+  .lede { color: var(--muted); margin: 0 0 var(--space-2); }
+  .toolbar { display: flex; gap: var(--space-1); flex-wrap: wrap; align-items: center; margin-bottom: var(--space-2); }
+  .toolbar button, .toolbar a { background: var(--accent); color: var(--accent-ink); border: 0; border-radius: var(--radius-small); padding: 0.5rem 0.9rem; font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; transition: background-color 0.15s ease; }
+  .toolbar a { background: var(--steel); }
+  .toolbar button:hover { background: #9c3e06; }
+  .fields { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem var(--space-2); }
+  .field { display: flex; flex-direction: column; font-size: 0.85rem; color: var(--muted); }
+  .field span.line { border-bottom: 1px solid var(--ink); min-height: 1.6rem; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+  th, td { border: 1px solid var(--line); padding: 0.4rem 0.5rem; text-align: left; vertical-align: top; }
+  th { background: var(--surface-soft); font-weight: 600; }
+  td.box, th.box { width: 2.6rem; text-align: center; }
+  td.box span { display: inline-block; width: 0.95rem; height: 0.95rem; border: 1.5px solid var(--ink); border-radius: 2px; }
+  td.notes { width: 34%; }
+  tr { break-inside: avoid; }
+  .legend { font-size: 0.85rem; color: var(--muted); margin: 0 0 var(--space-1); }
+  .lines div { border-bottom: 1px solid var(--line); height: 1.8rem; }
+  .signature { display: grid; grid-template-columns: 2fr 1fr; gap: var(--space-2); margin-top: var(--space-2); }
+  .after { font-size: 0.85rem; color: var(--muted); margin-top: var(--space-3); }
+  @media (max-width: 560px) { .fields, .signature { grid-template-columns: 1fr; } }
+  @media print {
+    .toolbar { display: none !important; }
+    body { background: #fff; }
+    .sheet { max-width: none; padding: 0; }
+    @page { margin: 14mm; }
+  }
+</style>
+</head>
+<body>
+<main class="sheet">
+  <div class="toolbar">
+    <button type="button" id="print-btn" data-testid="checklist-print-button" onclick="window.print()">Print checklist</button>
+    <a href="index.html#signoff" data-testid="checklist-back-link">Back to the app</a>
+  </div>
+  <h1>Independent reviewer checklist</h1>
+  <p class="lede" id="lede" data-testid="checklist-lede">For an ETCP Certified Rigger (Arena) reviewing the Arena Rigging Study Aid. Work through each item in the app, tick a box, and note anything that is wrong or unclear.</p>
+
+  <h2>1. Reviewer</h2>
+  <div class="fields" data-testid="checklist-reviewer-fields">
+    <div class="field">Name<span class="line"></span></div>
+    <div class="field">ETCP certificate number<span class="line"></span></div>
+    <div class="field">Certification(s) held<span class="line"></span></div>
+    <div class="field">Review dates (from / to)<span class="line"></span></div>
+    <div class="field">App version reviewed (date or commit)<span class="line" id="version-line"></span></div>
+    <div class="field">Contact (optional)<span class="line"></span></div>
+  </div>
+
+  <p class="legend">Tick one box per item: <strong>OK</strong> correct as taught · <strong>Fix</strong> wrong or misleading (note it) · <strong>N/R</strong> not reviewed.</p>
+  <div id="sections" data-testid="checklist-sections"></div>
+
+  <h2>Findings and comments</h2>
+  <div class="lines" data-testid="checklist-findings-lines"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+
+  <h2>Sign-off</h2>
+  <p>I have reviewed the items ticked above. Apart from the findings listed, the content is technically sound for exam preparation. This is a review of study material only. It does not certify any rigging, equipment or installation.</p>
+  <table data-testid="checklist-outcome">
+    <tr><td class="box"><span></span></td><td>Approved as is</td></tr>
+    <tr><td class="box"><span></span></td><td>Approved once the listed findings are fixed</td></tr>
+    <tr><td class="box"><span></span></td><td>Not approved</td></tr>
+  </table>
+  <div class="signature" data-testid="checklist-signature">
+    <div class="field">Signature<span class="line"></span></div>
+    <div class="field">Date<span class="line"></span></div>
+  </div>
+  <p class="after">For the author: once the review is signed, copy the name, certificate number, date, version and summary notes into <code>signoff.js</code>, then push to main. The app's Rigger sign-off page then shows the review to candidates.</p>
+</main>
+<script src="data.js?v=69"></script>
+<script>
+(function () {
+  var d = window.APP_DATA || {};
+  var esc = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var mcq = d.mcq || [], cards = d.flashcards || [], lessons = (d.lessons && d.lessons.lessons) || [];
+  var outline = d.exam_outline || { domains: [] };
+  var section = function (n, title, rows) {
+    return '<h2>' + n + '. ' + esc(title) + '</h2><table><thead><tr><th>Item</th><th class="box">OK</th><th class="box">Fix</th><th class="box">N/R</th><th class="notes">Notes</th></tr></thead><tbody>' +
+      rows.map(function (r, i) {
+        return '<tr data-testid="checklist-item-' + n + '-' + (i + 1) + '"><td>' + r + '</td><td class="box"><span></span></td><td class="box"><span></span></td><td class="box"><span></span></td><td class="notes"></td></tr>';
+      }).join("") + '</tbody></table>';
+  };
+  var subRows = [];
+  outline.domains.forEach(function (dom) {
+    (dom.subdomains || []).forEach(function (sd) {
+      var n = mcq.filter(function (q) { return q.domain === sd.code || q.subdomain === sd.code || (q.domain_codes || []).indexOf(sd.code) >= 0; }).length;
+      subRows.push('<strong>' + esc(sd.code) + ' ' + esc(sd.name) + '</strong> (' + sd.questions + ' exam items): lesson content is correct and current' + (n ? '; sample at least 10 of its ' + n + ' questions' : '; sample at least 10 of its questions'));
+    });
+  });
+  var html = "";
+  html += section(2, "Exam format", [
+    "Full exam simulation: " + (outline.presented_items || 165) + " questions (" + (outline.scored_items || 150) + " scored + " + (outline.pretest_items || 15) + " unscored pretest), " + (outline.duration_hours || 3) + " hours",
+    "Domain weights: " + outline.domains.map(function (x) { return esc(x.name) + " " + x.questions; }).join(" / "),
+    "50-question practice tests draw questions in proportion to the exam weights",
+    "The 69% pass mark is clearly shown as a demo value (the real cut score is not published)"
+  ]);
+  html += section(3, "Lessons by exam sub-domain (" + lessons.length + " lessons)", subRows);
+  html += section(4, "Questions and flashcards", [
+    "Question bank (" + mcq.length + " questions): correct answers are right and the wrong answers are clearly wrong",
+    "Explanations and \"Source:\" references support the correct answer",
+    "Rigging math questions (forces, bridle angles, D/d, design factors) are calculated correctly",
+    "Flashcards (" + cards.length + " cards): facts and numbers match the cited standard",
+    "No question tests material outside the published Arena exam outline"
+  ]);
+  html += section(5, "Reference charts and formulas", [
+    "Wire rope sling single-leg WLL chart (vertical, choker, basket)",
+    "Multi-leg bridle capacities (2-, 3- and 4-leg at 60° / 45° / 30°)",
+    "Shackle WLL chart",
+    "Hook WLL chart",
+    "ETCP Certified Rigger Formula Table and its notes",
+    "Chart notes (choker and basket factors, pin size) are correct"
+  ]);
+  html += section(6, "Standards, conflicts and safety", [
+    "Library (" + (d.standards || []).length + " standards): editions and status are current",
+    "Conflicts page: the rule taught where sources disagree is the right one for the exam",
+    "OSHA and fall-protection content is correct and quoted accurately",
+    "Nothing in the app teaches an unsafe practice"
+  ]);
+  document.getElementById("sections").innerHTML = html;
+})();
+</script>
+</body>
+</html>

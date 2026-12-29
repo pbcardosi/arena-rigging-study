@@ -1,12 +1,13 @@
 /* Service worker for the ETCP Arena Rigging study app.
    Cache-first app shell with runtime caching for everything fetched later.
    Registration is guarded in app.js: this file only loads over http(s), never file://. */
-const CACHE = "etcp-arena-study-v50";
+const CACHE = "etcp-arena-study-v51";
 const ASSETS = [
   "index.html",
   "app.js",
   "data.js",
   "signoff.js",
+  "reviewer-checklist.html",
   "styles.css",
   "tokens.css",
   "manifest.webmanifest",

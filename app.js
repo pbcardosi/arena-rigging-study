@@ -147,16 +147,6 @@ document.addEventListener("click", (e) => {
     else if (action === "open") $("#backup-import").click();
     else if (action === "reset") resetAllData();
     else if (action === "print") window.print();
-    else if (action === "exit") {
-      // Browsers only let script-close tabs that were script-opened. On phones
-      // (especially installed PWAs) Exit is handled by the OS, so explain.
-      window.close();
-      setTimeout(() => {
-        if (!document.hidden) {
-          window.alert("Your browser manages closing this app: use the back button or the recent-apps switcher. All progress is already saved.");
-        }
-      }, 300);
-    }
   }
 }, true);
 document.addEventListener("keydown", (e) => {
@@ -1265,10 +1255,12 @@ const QUIZ_DOMAIN_NAMES = {
 };
 const QUIZ_WEIGHTS = {
   exam:     { "P-A": 25, "P-B": 15, "P-C": 10, "I-A": 10, "I-B": 25, "I-C": 25, "M-A": 10, "M-B": 30 },
-  practice1:{ "P-A": 8,  "P-B": 5,  "P-C": 3,  "I-A": 3,  "I-B": 8,  "I-C": 8,  "M-A": 3,  "M-B": 12 },
-  practice2:{ "P-A": 8,  "P-B": 5,  "P-C": 3,  "I-A": 3,  "I-B": 8,  "I-C": 8,  "M-A": 3,  "M-B": 12 },
-  practice: { "P-A": 8,  "P-B": 5,  "P-C": 3,  "I-A": 3,  "I-B": 8,  "I-C": 8,  "M-A": 3,  "M-B": 12 },
-  weak:     { "P-A": 8,  "P-B": 5,  "P-C": 3,  "I-A": 3,  "I-B": 8,  "I-C": 8,  "M-A": 3,  "M-B": 12 },
+  // 50-question forms: the exam weights scaled by 1/3 (largest remainder), keeping the
+  // domain totals in proportion (P 17 / I 20 / M&E 13 of 50 vs 50 / 60 / 40 of 150).
+  practice1:{ "P-A": 9,  "P-B": 5,  "P-C": 3,  "I-A": 3,  "I-B": 9,  "I-C": 8,  "M-A": 3,  "M-B": 10 },
+  practice2:{ "P-A": 9,  "P-B": 5,  "P-C": 3,  "I-A": 3,  "I-B": 9,  "I-C": 8,  "M-A": 3,  "M-B": 10 },
+  practice: { "P-A": 9,  "P-B": 5,  "P-C": 3,  "I-A": 3,  "I-B": 9,  "I-C": 8,  "M-A": 3,  "M-B": 10 },
+  weak:     { "P-A": 9,  "P-B": 5,  "P-C": 3,  "I-A": 3,  "I-B": 9,  "I-C": 8,  "M-A": 3,  "M-B": 10 },
 };
 const QUIZ_CONFIG = {
   exam:     { durationMs: 3 * 60 * 60 * 1000, immediateFeedback: false },

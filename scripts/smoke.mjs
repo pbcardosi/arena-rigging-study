@@ -83,11 +83,11 @@ for (const f of ["icon-192.png", "icon-512.png", "icon-maskable-192.png", "icon-
 if (!html.includes('rel="apple-touch-icon"')) fail("index.html missing apple-touch-icon link");
 if (!/href="favicon\.ico(\?v=\d+)?"/.test(html)) fail("index.html missing favicon link");
 console.log("ok pwa: manifest + service worker + guarded registration + icons");
-// Backup / restore lives in the app menu (brand icon). Items: save/open/print/reset/exit.
+// Backup / restore lives in the app menu (brand icon). Items: save/open/print/reset.
 for (const id of ["app-menu", "app-menu-btn", "backup-import"]) {
   if (!html.includes(`id="${id}"`)) fail(`index.html missing #${id}`);
 }
-for (const item of ["save", "open", "print", "reset", "exit"]) {
+for (const item of ["save", "open", "print", "reset"]) {
   if (!html.includes(`data-menu="${item}"`)) fail(`index.html missing app-menu item ${item}`);
 }
 if (!appJs.includes("etcp-arena-history-v1") || !appJs.includes("buildBackup") || !appJs.includes("importBackup")) fail("app.js missing backup/restore engine");

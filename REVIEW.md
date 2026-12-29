@@ -5,7 +5,7 @@ Audience: the author and the candidates or classes he shares the app with.
 
 ## Overall score: 9 / 10 (was 8 / 10 at first review)
 
-**Update after the fix round:** issues 1-6 and 8 are fixed, the Back button now stays inside the app, `#about` links work, and a Rigger sign-off page was added (Reference > Rigger sign-off, filled in from `signoff.js`). What stands between this and a 10 is mainly the independent certified-rigger sign-off itself, plus the remaining items marked *open* below.
+**Update after the fix rounds:** issues 1-10 are fixed (including removing the author-only notes and the Exit item, and correcting the practice-test weighting), a printable reviewer checklist was added, the Back button now stays inside the app, `#about` links work, and a Rigger sign-off page was added (Reference > Rigger sign-off, filled in from `signoff.js`). What stands between this and a 10 is mainly the independent certified-rigger sign-off itself, plus the remaining items marked *open* below.
 
 Original assessment:
 
@@ -55,13 +55,13 @@ Each issue lists where it is and a suggested fix.
    *Fix:* change the header row to `Rope | 2-leg 60° | 45° | 30° | 3-leg …`.
 6. *(Resolved: no card in the current data carries the flag)* **A flashcard is flagged but its standard is verified.** The wire rope ladder flashcard is still flagged "needs re-verification", but the Library says E1.1 was verified clause by clause.
    *Fix:* re-check the card against E1.1-2024 and clear the flag.
-7. *(Open)* **Learner screens show author-only notes.** "Read these before writing scored questions" (Conflicts page) and "before publishing scored items" (Library) are notes for the author.
+7. *(Fixed)* **Learner screens show author-only notes.** "Read these before writing scored questions" (Conflicts page) and "before publishing scored items" (Library) are notes for the author.
    *Fix:* move them to `instructor.html` or remove them.
 8. *(Fixed: banner now only shows with `?debug=1`)* **Learners can see a red JavaScript error banner.** `index.html` line 4 installs a debug error trap that shows a red monospace banner to every user.
    *Fix:* show it only with `?debug=1`, or log to the console instead.
-9. *(Open)* **The "Exit" menu item does nothing useful in a browser.** Browsers block `window.close()`, so users only get an alert.
+9. *(Fixed: removed)* **The "Exit" menu item does nothing useful in a browser.** Browsers block `window.close()`, so users only get an alert.
    *Fix:* remove the item, or hide it unless the app is running as an installed app.
-10. **Smaller items** (`#about` links and the Back button are fixed; the practice-test weighting is open):
+10. *(Fixed)* **Smaller items** (`#about` links, the Back button and the practice-test weighting, now P 17 / I 20 / M&E 13 with Rigging Materials at 10):
     - Links to `#about` do not open the About page, because "about" is missing from the view list in the startup and `hashchange` code.
     - The back button leaves the app instead of going to the previous view, because `showView` uses `history.replaceState`. Use `pushState` (or set `location.hash`) for user navigation.
     - The 50-question practice tests over-weight Rigging Materials: 12 questions instead of about 10 for its share of the exam. Allocate the questions by sub-domain weight and round using largest remainders.
@@ -71,7 +71,7 @@ Each issue lists where it is and a suggested fix.
     - The PWA section tells readers to "create a repository", but this repository already exists.
     *Fix:* explain that the upstream folder is private, remove the ID, and say that this repo is already published on GitHub Pages.
 12. *(Open)* **Verification dates read December 2026.** Please confirm these dates are intended. If they should be 2025, correct them, because a future date undermines trust in the verification record.
-13. *(Open: the page now exists, the review still needs a rigger)* **The independent review sign-off is blank.** The "Independent review sign-off" is still empty. A review by an ETCP Certified Rigger (Arena) is the biggest single step toward trust for candidates.
+13. *(Open: the sign-off page and a printable `reviewer-checklist.html` now exist; the review itself still needs a rigger)* **The independent review sign-off is blank.** The "Independent review sign-off" is still empty. A review by an ETCP Certified Rigger (Arena) is the biggest single step toward trust for candidates.
 
 ## Prioritised to-do list
 
