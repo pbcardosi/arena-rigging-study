@@ -4798,7 +4798,7 @@
     },
     {
       "id": "mce-017",
-      "domain": "I-B",
+      "domain": "I-A",
       "topic": "Layout",
       "question": "To check that your floor layout is square, you mark 9 ft along one line and 12 ft along the other. What should the diagonal measure?",
       "options": [
@@ -4812,7 +4812,7 @@
     },
     {
       "id": "mce-018",
-      "domain": "I-B",
+      "domain": "I-A",
       "topic": "Layout",
       "question": "Why measure every floor mark from the same datum instead of from the last mark?",
       "options": [

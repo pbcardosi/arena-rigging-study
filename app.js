@@ -839,6 +839,18 @@ function renderAnalytics() {
   if (stBtn) stBtn.addEventListener("click", exportStudentStatus);
 }
 function renderSyllabus() {
+  // Lesson lists come from the data, so the syllabus always matches the Lessons view.
+  const lessonsEl = $("#syllabus-lessons");
+  if (lessonsEl) {
+    const all = data.lessons.lessons;
+    const isDive = (l) => /^lesson-e\d/.test(l.id);
+    const groups = [
+      ["Core curriculum", all.filter((l) => !isDive(l))],
+      ["Standard deep-dives", all.filter(isDive)],
+    ];
+    lessonsEl.innerHTML = groups.filter(([, ls]) => ls.length).map(([name, ls]) =>
+      `<h4>${name} (${ls.length})</h4><ul>${ls.map((l) => `<li>${esc(l.title)} (${esc(l.domain)})</li>`).join("")}</ul>`).join("");
+  }
   const counts = $("#syllabus-counts");
   if (counts) counts.textContent = `Current materials: ${data.standards.length} reference standards · ${data.lessons.lessons.length} lessons · ${data.flashcards.length} flashcards · ${data.mcq.length} practice questions. Content verified December 2026.`;
   const nameInput = $("#student-name");
@@ -1851,11 +1863,9 @@ function renderLessons() {
       </article>`;
   };
   const coreLessons = f.lessons.filter((l) => CORE.has(l.id));
-  const topicLessons = f.lessons.filter((l) => l.topic_lesson);
-  const stdLessons = f.lessons.filter((l) => !CORE.has(l.id) && !l.topic_lesson);
+  const stdLessons = f.lessons.filter((l) => !CORE.has(l.id));
   list.innerHTML =
     `<h3 class="lesson-group-head">Core curriculum (${coreLessons.length})</h3>` + coreLessons.map(cardFor).join("") +
-    (topicLessons.length ? `<h3 class="lesson-group-head">Topic lessons (${topicLessons.length})</h3>` + topicLessons.map(cardFor).join("") : "") +
     (stdLessons.length ? `<h3 class="lesson-group-head">Standard deep-dives (${stdLessons.length})</h3>` + stdLessons.map(cardFor).join("") : "");
   list.querySelectorAll("[data-lesson]").forEach((b) =>
     b.addEventListener("click", () => openLesson(b.dataset.lesson)));

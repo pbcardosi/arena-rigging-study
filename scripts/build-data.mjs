@@ -87,11 +87,21 @@ try {
   if (err.code !== "ENOENT") throw err;
 }
 
-// Append topic lessons kept in this repo (data/lessons-extra.json), skipping duplicate ids.
+// Add the extra core-lesson sections kept in this repo (data/lesson-sections.json).
+// Each group goes after a named section; sections already present are left alone.
 if (payload.lessons) {
-  const extraLessons = JSON.parse(readFileSync(join(appDir, "data", "lessons-extra.json"), "utf8"));
-  const have = new Set(payload.lessons.lessons.map((l) => l.id));
-  payload.lessons.lessons.push(...extraLessons.filter((l) => !have.has(l.id)));
+  const extra = JSON.parse(readFileSync(join(appDir, "data", "lesson-sections.json"), "utf8"));
+  for (const l of payload.lessons.lessons) {
+    const p = extra[l.id];
+    if (!p || l.sections.some((s) => s.heading === p.sections[0].add[0].heading)) continue;
+    for (const g of p.sections) {
+      const at = l.sections.findIndex((s) => s.heading === g.after);
+      if (at < 0) throw new Error(`lesson-sections: ${l.id} has no section "${g.after}"`);
+      l.sections.splice(at + 1, 0, ...g.add);
+    }
+    l.key_points.push(...p.key_points);
+    l.minutes += p.add_minutes;
+  }
 }
 
 // Merge supplementary MCQ questions from mcq-extra.json (skipping duplicate ids).
