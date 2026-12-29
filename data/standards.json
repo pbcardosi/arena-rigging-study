@@ -15643,7 +15643,7 @@
           },
           {
             "heading": "Hardware rules",
-            "body": "Shackles carry a 5:1 design factor (B30.26) and are removed when body wear exceeds 10%, when nicks or gouges bite, or when the pin is bent. Eyebolts **without a shoulder** take **in-line loads only**, straight along the shank. For angled loads use shoulder eyebolts, loaded in the plane of the eye and de-rated per the manufacturer, or swivel lifting rings. Wire rope clip eyes are for temporary use with the saddle on the live end - and OSHA 1926.251(c)(4)(iii) says an eye **shall not be formed by wire rope clips or knots** as a permanent termination. Spreader bars keep sling legs separated so tension stays inside the WLL."
+            "body": "Shackles carry a 5:1 design factor (B30.26) and are removed when body wear exceeds 10%, when nicks or gouges bite, or when the pin is bent.\nKeep shackles in line and avoid side loading. **Never** side load a round pin. If you can't avoid a side load on a screw pin or bolt type, reduce its rating per the manufacturer's table.\nEyebolts **without a shoulder** take **in-line loads only**, straight along the shank. For angled loads use shoulder eyebolts, loaded in the plane of the eye and de-rated per the manufacturer, or swivel lifting rings. Wire rope clip eyes are for temporary use with the saddle on the live end - and OSHA 1926.251(c)(4)(iii) says an eye **shall not be formed by wire rope clips or knots** as a permanent termination. Spreader bars keep sling legs separated so tension stays inside the WLL."
           },
           {
             "heading": "Turnbuckles, sheaves, and fleet",
