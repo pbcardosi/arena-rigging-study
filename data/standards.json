@@ -11545,11 +11545,11 @@
       "options": [
         "1,125 lb",
         "360 lb",
-        "562 lb",
+        "563 lb",
         "450 lb"
       ],
       "answerIndex": 2,
-      "explanation": "Each leg carries half the load vertically (450 lb).\nTension = (W / 2) x L / V = 450 x 15 / 12 = 562 lb."
+      "explanation": "Each leg carries half the load vertically (450 lb).\nTension = (W / 2) x L / V = 450 x 15 / 12 = 562.5 lb, which rounds to 563 lb."
     },
     {
       "id": "mcm-012",
@@ -11866,12 +11866,12 @@
       "question": "A hoist is rated at 750 kg. What is that in pounds?",
       "options": [
         "7,358 lb",
-        "1,653 lb",
+        "1,654 lb",
         "340 lb",
         "1,500 lb"
       ],
       "answerIndex": 1,
-      "explanation": "Kilograms to pounds: multiply by 2.205.\nStep 1: 750 × 2.205 = 1,653 lb\nTrap: multiplying by 9.81 gives newtons, not pounds."
+      "explanation": "Kilograms to pounds: multiply by 2.205.\nStep 1: 750 × 2.205 = 1,653.75 lb, which rounds to 1,654 lb\nTrap: multiplying by 9.81 gives newtons, not pounds."
     },
     {
       "id": "mcm-035",
@@ -12487,7 +12487,7 @@
         "42 t"
       ],
       "answerIndex": 1,
-      "explanation": "1-1/2\" row, two-leg 60 degree column: 37 t. 30 t is the 45 degree column, 42 t is the basket column, and 21 t is the single vertical leg (also the 30 degree value). Source: the app's Charts page, Multi-Leg Bridle Capacities (Certified Slings load-limits page)."
+      "explanation": "Read the 1-1/2\" row, two-leg 60 degree column: 37 t. In the same row, 30 t is the two-leg 45 degree value and 42 t is the basket value. 21 t is the single vertical leg, and also the two-leg bridle at 30 degrees horizontal: sin(30) = 0.5, so two legs at that angle carry no more than one vertical leg. Source: the app's Charts page, Multi-Leg Bridle Capacities (Certified Slings load-limits page)."
     },
     {
       "id": "mcw-011",
@@ -13705,7 +13705,7 @@
         "1 and 2 only"
       ],
       "answerIndex": 2,
-      "explanation": "Round pin shackles must not be side loaded, and bolt-type shackles are used for permanent or long-term installations. Screw pins are fully tightened, and sling angles in a shackle are limited. Source: the app's Charts page, Shackle Working Load Limits."
+      "explanation": "Never side load a round pin shackle. To collect slings, use a screw pin or bolt-type shackle, stay within 120 degrees included angle, and follow the manufacturer's reduced rating for any side load. A screw pin is tightened fully before each lift, never backed off. For permanent or long-term installations use a bolt-type shackle, with its nut and cotter pin in place. Source: the app's Charts page, Shackle Working Load Limits."
     },
     {
       "id": "mcg-002",
