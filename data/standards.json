@@ -2688,7 +2688,7 @@
         "hooks",
         "care-rules"
       ],
-      "back": "**Shackle rules** (Crosby care chart):\n* Insure the screw pin is tight before each lift\n* Use a **bolt type** shackle for permanent installations\n* **Do not side load** a round pin shackle\n* Use screw pin or bolt type **to collect slings**\n* Shackle load limit: maximum included angle **120 degrees**\nExam pair-trap: hooks carry a stricter included angle (**90 degrees**) and a flat ban on side, tip, and back loading.",
+      "back": "**Shackle rules** (Crosby care chart):\n* Insure the screw pin is tight before each lift\n* Use a **bolt type** shackle for permanent installations\n* **Avoid side loading** any shackle\n* **Never** side load a round pin\n* If you can't avoid a side load on a screw pin or bolt type, reduce its rating per the manufacturer's table\n* Use screw pin or bolt type **to collect slings**\n* Shackle load limit: maximum included angle **120 degrees**\nExam pair-trap: hooks carry a stricter included angle (**90 degrees**) and a flat ban on side, tip, and back loading.",
       "module_ids": [
         "module-5-hardware-inspection"
       ]
@@ -5406,7 +5406,7 @@
         "hooks",
         "care-rules"
       ],
-      "back": "**Shackle rules** (Crosby care chart):\n* Insure the screw pin is tight before each lift\n* Use a **bolt type** shackle for permanent installations\n* **Do not side load** a round pin shackle\n* Use screw pin or bolt type **to collect slings**\n* Shackle load limit: maximum included angle **120 degrees**\nExam pair-trap: hooks carry a stricter included angle (**90 degrees**) and a flat ban on side, tip, and back loading.",
+      "back": "**Shackle rules** (Crosby care chart):\n* Insure the screw pin is tight before each lift\n* Use a **bolt type** shackle for permanent installations\n* **Avoid side loading** any shackle\n* **Never** side load a round pin\n* If you can't avoid a side load on a screw pin or bolt type, reduce its rating per the manufacturer's table\n* Use screw pin or bolt type **to collect slings**\n* Shackle load limit: maximum included angle **120 degrees**\nExam pair-trap: hooks carry a stricter included angle (**90 degrees**) and a flat ban on side, tip, and back loading.",
       "module_ids": [
         "module-5-hardware-inspection"
       ]
