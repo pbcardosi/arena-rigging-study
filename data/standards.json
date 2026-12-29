@@ -8061,15 +8061,15 @@
       "id": "mcx-1023",
       "domain": "I-C",
       "topic": "Operations",
-      "question": "Per E1.6-5, what should be confirmed about motor phasing?",
+      "question": "At the bump check, five hoists go up and one goes down. What do you do?",
       "options": [
-        "Motors alternate direction to balance the truss",
-        "All motors connected to the same controller turn in the same direction for the same command",
-        "Each motor connected to the controller is wired to its own separate circuit breaker",
-        "Phasing only matters for hoists over 1 ton"
+        "Lift with the other five and leave that one slack",
+        "Stop and correct that hoist's phasing on its power feed",
+        "Swap the UP and DOWN wires in its control cable",
+        "Run that hoist on its own with the button reversed"
       ],
       "answerIndex": 1,
-      "explanation": "E1.6-5 requires all motors to rotate in the same direction for the same command. Wrong phasing is a serious hazard. Source: ANSI E1.6-5-2022 §9.8."
+      "explanation": "Every hoist on a controller must move the same way for the same command. Fix direction on the power circuit, never the control circuit. Source: ANSI E1.6-5-2022 §9.8."
     },
     {
       "id": "mcx-1024",
@@ -8117,29 +8117,29 @@
       "id": "mcx-1027",
       "domain": "I-C",
       "topic": "Operations",
-      "question": "Per E1.6-3, what is a verified load?",
+      "question": "The paperwork says a point carries 900 lb. A calibrated load cell reads 1,050 lb. Which number do you go by?",
       "options": [
-        "A force calculated by rigging software only",
-        "A force confirmed by a calibrated load measurement system",
-        "A force calculated by rigging software from the weight list",
-        "A force estimated by the crew from the plot"
+        "900 lb",
+        "1,050 lb",
+        "975 lb, the average",
+        "Whichever is under the hoist rating"
       ],
       "answerIndex": 1,
-      "explanation": "E1.6-3 defines verified load as confirmed by a calibrated measurement system (e.g. load cells or dynamometers). Source: ANSI E1.6-3-2019 §2.21."
+      "explanation": "A load confirmed by a calibrated measuring system is a verified load. The paperwork is only an estimate, so find out where the extra weight came from. Source: ANSI E1.6-3-2019 §2.21."
     },
     {
       "id": "mcx-1028",
       "domain": "I-C",
       "topic": "Operations",
-      "question": "What must be done with hoist power when the operator leaves the controls per E1.6-3?",
+      "question": "A truss is safely parked and the hoist operator needs a break. What happens to the controls?",
       "options": [
-        "Power shall not be applied to the hoist while the operator is away",
-        "Power may stay applied while the operator is away if a spotter is watching",
-        "Power may stay on if the E-stop is reachable",
-        "Power may stay on if a spotter is watching"
+        "Remove hoist power before leaving them",
+        "Leave power on so the next move is quick",
+        "Leave the pickle hanging within reach",
+        "Ask the lighting crew to keep an eye on them"
       ],
       "answerIndex": 0,
-      "explanation": "E1.6-3 Section 9.1.1: no power applied to the hoist while the operator is away from operating controls. Source: ANSI E1.6-3-2019 §9.1.1."
+      "explanation": "No power may be applied to the hoists while the operator is away from the controls. Source: ANSI E1.6-3-2019 §9.1.1."
     },
     {
       "id": "mcx-1029",
@@ -8565,57 +8565,57 @@
       "id": "mcx-2000",
       "domain": "I-C",
       "topic": "Operations",
-      "question": "Per E1.6-3, who must perform a risk assessment before each lift?",
+      "question": "A lift has a hazard your crew has not dealt with before. The competent person is doing the risk assessment. What should they do?",
       "options": [
-        "The venue manager, before the doors open",
-        "The venue's house electrician, for powered lifts only",
-        "The hoist operator, and only for lifts over 1 ton or over the audience",
-        "A designated competent person, with a qualified person consulted for complex hazards"
+        "Go ahead slowly and watch closely",
+        "Leave it to the hoist operator to judge",
+        "Lower the hoist speed and skip the assessment",
+        "Bring in a qualified person"
       ],
       "answerIndex": 3,
-      "explanation": "E1.6-3 requires the designated competent person to perform risk reduction before each lift, bringing in a qualified person for complex hazards. Source: ANSI E1.6-3-2019 §5.1, §5.2."
+      "explanation": "A designated competent person assesses every lift and consults a qualified person when the hazards are complex. Source: ANSI E1.6-3-2019 §5.1, §5.2."
     },
     {
       "id": "mcx-2001",
       "domain": "I-C",
       "topic": "Operations",
-      "question": "Per E1.6-3, the hook latch of a chain hoist may support the load?",
+      "question": "As the load comes tight, you see the sling riding on the hook's latch. What do you do?",
       "options": [
-        "Yes, if a qualified person is present",
-        "Only for loads under 500 lb (227 kg)",
-        "No - the hook latch shall not be used to support the load",
-        "Yes - the hook latch may support up to 50% of the rated load"
+        "Lift slowly, since the latch will hold it",
+        "Wire the latch shut and keep going",
+        "Lower it and seat the sling in the hook",
+        "Push the sling over while the load is tight"
       ],
       "answerIndex": 2,
-      "explanation": "E1.6-3 states the hook latch shall not support the load. The latch is a safety retainer, not a load-bearing component. Source: ANSI E1.6-3-2019 §3.4.8."
+      "explanation": "The latch only keeps slack slings in the hook. It must never carry load. Source: ANSI E1.6-3-2019 §3.4.8."
     },
     {
       "id": "mcx-2002",
       "domain": "I-C",
       "topic": "Operations",
-      "question": "Per E1.6-3, the load chain of a chain hoist in use must be:",
+      "question": "Before a lift you notice a twist in a hoist's load chain. What do you do?",
       "options": [
-        "Kept at full extension so the chain bag can never overfill during a lift",
-        "Not twisted, knotted, or choked, with a straight path between attachment points",
-        "Wrapped once around the load as a choke for extra grip",
-        "Lubricated between every lift during the show"
+        "Lift, since the load will pull it straight",
+        "Clear the twist before lifting",
+        "Lift at slow speed only",
+        "Add a swivel under the load and lift"
       ],
       "answerIndex": 1,
-      "explanation": "E1.6-3 requires the load chain to be free of twists, knots, and chokes, and the hoist to travel in a straight path unless a qualified person approves redirection. Source: ANSI E1.6-3-2019 §3.4.4, §3.4.5."
+      "explanation": "The load chain must not be twisted, knotted or choked. A twisted chain can jam or break. Source: ANSI E1.6-3-2019 §3.4.4, §3.4.5."
     },
     {
       "id": "mcx-2003",
       "domain": "I-C",
       "topic": "Operations",
-      "question": "Per E1.6-3, what is an anticipated load?",
+      "question": "A point has a 1,500 lb static load. You add 25% for starting and stopping. What anticipated load do you use to pick the hoist?",
       "options": [
-        "The static load plus dynamic factors applied to it",
-        "Only the static weight of the load",
-        "The load estimated by the client",
-        "The maximum load the hoist could ever carry"
+        "1,875 lb",
+        "1,500 lb",
+        "1,525 lb",
+        "1,125 lb"
       ],
       "answerIndex": 0,
-      "explanation": "E1.6-3 defines anticipated load as the static load plus dynamic factors, used for hoist selection along with the calculated and design loads. Source: ANSI E1.6-3-2019 §2.15."
+      "explanation": "Anticipated load is the static load plus dynamic effects: 1,500 × 1.25 = 1,875 lb. Source: ANSI E1.6-3-2019 §2.15."
     },
     {
       "id": "mcx-2004",
@@ -8635,29 +8635,29 @@
       "id": "mcx-2005",
       "domain": "I-C",
       "topic": "Operations",
-      "question": "Per E1.6-3, who is responsible for hoist maintenance and repair?",
+      "question": "A rented hoist's brake slips during setup. You take it out of service. Who is responsible for the repair?",
       "options": [
+        "The operator who found it",
         "The production rigger",
-        "The stagehand who notices the fault",
-        "The hoist owner",
-        "The hoist operator"
+        "The hoist's owner",
+        "The venue's house crew"
       ],
       "answerIndex": 2,
-      "explanation": "E1.6-3 assigns maintenance and repair to the hoist owner. Selection and use sit with the hoist user; calculations with the production rigger. Source: ANSI E1.6-3-2019 §4.1."
+      "explanation": "Maintenance and repair belong to the hoist owner. The user is responsible for selecting and using it properly. Source: ANSI E1.6-3-2019 §4.1."
     },
     {
       "id": "mcx-2006",
       "domain": "I-C",
       "topic": "Operations",
-      "question": "Per E1.6-3, when may electrical connections be made or disconnected on a hoist system?",
+      "question": "You need to swap a hoist's power cable during setup. What comes first?",
       "options": [
-        "Only during a show",
-        "Only when the system is de-energized",
-        "At any time if gloves are worn",
-        "Whenever time is short"
+        "Press the E-stop and pull the plug",
+        "Turn the power off",
+        "Run the hoist to its lower limit",
+        "Loosen the connector to see if it sparks"
       ],
       "answerIndex": 1,
-      "explanation": "E1.6-3 operating precautions prohibit making or breaking electrical connections while energized. Source: ANSI E1.6-3-2019 §9.1.3."
+      "explanation": "Electrical connections are never made or broken while energized. An E-stop does not turn off the feed. Source: ANSI E1.6-3-2019 §9.1.3."
     },
     {
       "id": "mcx-2007",
@@ -8677,43 +8677,43 @@
       "id": "mcx-2008",
       "domain": "I-C",
       "topic": "Operations",
-      "question": "Per E1.6-5, when must commissioning be performed on portable hoist control systems?",
+      "question": "Your controller and hoists were commissioned in the last city. Today you set up the same gear in a new venue. What do you do?",
       "options": [
-        "Only once at manufacture",
-        "Only when the venue changes ownership",
-        "Commissioning is optional",
-        "After each installation"
+        "Nothing, since the gear has not changed",
+        "Commission it only if a hoist was replaced",
+        "Commission it at the end of the tour",
+        "Commission the system again"
       ],
       "answerIndex": 3,
-      "explanation": "E1.6-5 Section 9 requires commissioning after each installation, including verification that hoists have been inspected per E1.6-2. Source: ANSI E1.6-5-2022 §9.9."
+      "explanation": "Commissioning is done after each installation, because the power, wiring and layout are new. Source: ANSI E1.6-5-2022 §9.9."
     },
     {
       "id": "mcx-2009",
       "domain": "I-C",
       "topic": "Operations",
-      "question": "Per E1.6-5, what happens to power removal on a multichannel control system?",
+      "question": "Twelve hoists run on one multichannel controller. One snags, and you hit the power removal button. What stops?",
       "options": [
-        "Power removal stops only the hoist that is selected",
-        "Multichannel systems have no power removal function",
-        "Power removal removes power to all hoists on the system",
-        "Power removal sounds an alarm but leaves hoists on"
+        "Only the snagged hoist",
+        "The snagged hoist and the ones next to it",
+        "All twelve hoists",
+        "Only the hoists going up"
       ],
       "answerIndex": 2,
-      "explanation": "E1.6-5 defines multichannel systems as single GO/RUN plus a single power removal that cuts power to all hoists. Source: ANSI E1.6-5-2022 §6.2."
+      "explanation": "A multichannel system has one power removal device, and it cuts power to every hoist. Source: ANSI E1.6-5-2022 §6.2."
     },
     {
       "id": "mcx-2010",
       "domain": "I-C",
       "topic": "Operations",
-      "question": "Per E1.6-4, when should a pickle (single-channel controller) be inspected?",
+      "question": "A pickle was inspected before this morning's load-in. The work is done and it is going back to storage. What does it need?",
       "options": [
-        "Before and after each period of use, and on return to storage",
-        "Annually, by the manufacturer only",
-        "Only when it is visibly damaged",
-        "Annually, by the manufacturer, and whenever it is visibly damaged"
+        "Another inspection",
+        "Nothing until the next show",
+        "A new cable",
+        "An inspection only if someone reports a problem"
       ],
       "answerIndex": 0,
-      "explanation": "E1.6-4 Section 10 requires inspection before and after each period of use plus return to storage: cover condition, labels, cable jacket, connectors, interlock, up/down function, power removal. Source: ANSI E1.6-4-2022 §10.3.2."
+      "explanation": "A pickle is checked before and after each period of use, so damage is found before the next crew picks it up. Source: ANSI E1.6-4-2022 §10.3.2."
     },
     {
       "id": "mcx-2011",
@@ -8747,15 +8747,15 @@
       "id": "mcx-2013",
       "domain": "I-C",
       "topic": "Operations",
-      "question": "Per E1.6-4, how does a GO/RUN control behave?",
+      "question": "You let go of GO and the button stays down. What do you do?",
       "options": [
-        "It is a rotary switch",
-        "It must be actively held to operate the hoist",
-        "It toggles on with one press until pressed again",
-        "It works by a timer"
+        "Keep going and pull it back up each time",
+        "Stop using the controller",
+        "Tape it so it cannot stick",
+        "Use the UP and DOWN buttons instead"
       ],
       "answerIndex": 1,
-      "explanation": "E1.6-4 requires GO/RUN controls to be actively held (momentary), so releasing the button removes motor power. Source: ANSI E1.6-4-2022 §7.1."
+      "explanation": "GO must be held to move a hoist, and letting go must stop it. A button that sticks has lost that protection. Source: ANSI E1.6-4-2022 §7.1."
     },
     {
       "id": "mcx-2014",
@@ -8775,43 +8775,43 @@
       "id": "mcx-2015",
       "domain": "I-C",
       "topic": "Operations",
-      "question": "Per E1.6-5, what kind of portable cable is required for hoist control cables?",
+      "question": "While laying out cable you find a hoist control cable with its jacket cut and wires showing. What do you do?",
       "options": [
-        "Any cable rated for indoor use",
-        "Speaker cable",
-        "Cat5 data cable",
-        "Extra hard usage portable cable"
+        "Wrap it with electrical tape",
+        "Use it on the hoist with the lightest load",
+        "Turn the cut side away from the floor",
+        "Take it out of service"
       ],
       "answerIndex": 3,
-      "explanation": "E1.6-5 Section 8.5 requires extra hard usage portable cable, inspected before each use, with damaged cables removed from service. Source: ANSI E1.6-5-2022 §8.5.2."
+      "explanation": "Cables are inspected before each use, and a damaged one comes out of service. Source: ANSI E1.6-5-2022 §8.5.2."
     },
     {
       "id": "mcx-2016",
       "domain": "I-C",
       "topic": "Operations",
-      "question": "Per E1.6-5, which pin usage is expressly prohibited in control connectors?",
+      "question": "A signal wire in a hoist control cable is broken. Someone suggests using the ground pin to carry the signal. What do you say?",
       "options": [
-        "Using keyed connectors on control cables",
-        "Using the same pinout as the hoist maker",
-        "Using grounding pins to carry signals",
-        "Using more than three pins for control"
+        "Yes, for one show only",
+        "Yes, if the truss is grounded",
+        "No, never use the ground pin for a signal",
+        "Yes, if the voltage is low"
       ],
       "answerIndex": 2,
-      "explanation": "E1.6-5 Section 8.4 prohibits using grounding pins for signals, requires strain relief and pinout compatibility, and requires connector inspection before use. Source: ANSI E1.6-5-2022 §8.4.1."
+      "explanation": "The ground pin is there for safety. Using it for a signal removes that protection and can put voltage where people touch. Source: ANSI E1.6-5-2022 §8.4.1."
     },
     {
       "id": "mcx-2017",
       "domain": "I-C",
       "topic": "Operations",
-      "question": "Per E1.6-5, how is damaged control equipment handled?",
+      "question": "You pull a faulty controller from service. Besides locking it out, what do you put on it?",
       "options": [
-        "Marked with tape and kept as a spare",
-        "Removed from service, locked out, and labeled with date, reason, and technician",
-        "Marked with tape and kept in use at reduced capacity until it can be repaired",
-        "Used at reduced capacity with a warning label"
+        "A strip of red tape",
+        "The date, the problem and your name",
+        "The name of the show",
+        "The number of hoists it runs"
       ],
       "answerIndex": 1,
-      "explanation": "E1.6-5 Section 12 requires damaged or worn components to be removed from service, locked out, and labeled with the date, reason, and technician. Source: ANSI E1.6-5-2022 §9.10."
+      "explanation": "The label tells the next person when it was pulled, why and by whom, so nobody puts it back in use by mistake. Source: ANSI E1.6-5-2022 §9.10."
     },
     {
       "id": "mcx-2018",
@@ -10567,43 +10567,43 @@
       "id": "mcx-4996",
       "domain": "I-C",
       "topic": "Rigging inspections",
-      "question": "Per the E1.47-2020 chart, how often is Level Two inspection performed on MOTORIZED rigging equipment?",
+      "question": "A motorized rigging system had its hands-on inspection right after it was installed in March. When is the next one due?",
       "options": [
-        "Every 5 years only, with no post-installation inspection",
-        "Immediately after installation only, and then every 5 years",
-        "Only when the date of the last inspection is unknown",
-        "Immediately after installation, alteration, or repair - and annually"
+        "In five years",
+        "After the next breakdown",
+        "Never, if nothing is altered",
+        "By next March"
       ],
       "answerIndex": 3,
-      "explanation": "Motorized equipment gets Level Two immediately after installation, alteration, or repair, and then annually. Level One does not apply to motorized equipment. Source: ANSI E1.47-2020 §7.2 Frequency of Inspections Chart."
+      "explanation": "Motorized equipment gets a hands-on inspection right after installation, alteration or repair, and then every year. Source: ANSI E1.47-2020 §7.2."
     },
     {
       "id": "mcx-4997",
       "domain": "I-C",
       "topic": "Rigging inspections",
-      "question": "What is the Level One vs Level Two distinction in E1.47-2020?",
+      "question": "An inspector looks over the rigging points with binoculars from the catwalk. Does that count as the hands-on inspection?",
       "options": [
-        "Level One is hands-on with access equipment; Level Two runs from accessible positions like galleries and catwalks",
-        "Level One is the annual inspection; Level Two is the monthly hands-on inspection",
-        "Level One runs from accessible positions like galleries and catwalks; Level Two is hands-on with access equipment",
-        "Level One covers motorized equipment only; Level Two covers manual equipment only"
+        "Yes, if the binoculars are strong enough",
+        "Yes, if they take photos",
+        "No, they must get up close to the equipment",
+        "Yes, a catwalk is close enough"
       ],
       "answerIndex": 2,
-      "explanation": "Level One inspections happen from accessible positions — galleries, catwalks, facility ladders, gridirons — or the stage floor. Level Two requires close-up, hands-on access using aerial platforms, man-lifts, booms, or scaffolding. Source: ANSI E1.47-2020 §7.3.1, §8.2."
+      "explanation": "Looking from catwalks, galleries or the floor is a Level One inspection. Level Two is hands-on and usually needs a lift or scaffold. Source: ANSI E1.47-2020 §7.3.1, §8.2."
     },
     {
       "id": "mcx-4998",
       "domain": "I-C",
       "topic": "Rigging inspections",
-      "question": "At a Level Two inspection of motorized rigging, what does E1.47-2020 specifically verify about the emergency stop?",
+      "question": "You test an E-stop. The control light goes out, but the motor still has power. Does it pass?",
       "options": [
-        "That the e-stop disconnects power to the control circuit, which then stops the motor",
-        "That the e-stop disconnects power to the motor and not only to the control circuit",
-        "That the e-stop works at maximum speed only",
-        "That the e-stop button is red on a yellow background"
+        "Yes, the light shows it worked",
+        "No, it must cut power to the motor",
+        "Yes, if the hoist is not moving",
+        "No, the light should stay on"
       ],
       "answerIndex": 1,
-      "explanation": "Level Two motorized checks test the emergency stops and verify they disconnect power to the motor itself, not merely the control circuit — a fail-safe wiring check, not a color check. Source: ANSI E1.47-2020 §7.3.2.2.2."
+      "explanation": "An E-stop must disconnect power to the motor itself, not only the control circuit. Source: ANSI E1.47-2020 §7.3.2.2.2."
     },
     {
       "id": "mcx-4999",
@@ -10623,15 +10623,15 @@
       "id": "mcx-5000",
       "domain": "I-C",
       "topic": "Rigging inspections",
-      "question": "During an E1.47-2020 inspection, the inspector finds a deficiency that is an immediate hazard to persons. What happens?",
+      "question": "During an inspection you find a cracked beam clamp above the stage. What do you do?",
       "options": [
-        "The venue schedules a repair within 30 days",
-        "It is noted in the report for the next annual visit",
-        "It is tagged or locked out before anything else continues",
-        "It is repaired on the spot by the inspector"
+        "Write it up and check it again next month",
+        "Leave it until after the show, then replace it",
+        "Remove it from service and replace the clamp",
+        "Cut the load on it in half and keep using it"
       ],
       "answerIndex": 2,
-      "explanation": "Any deficiency the inspector determines to be an immediate hazard is tagged or locked out by the owner before continued use - the report documents it, but the lockout happens on the spot. Source: ANSI E1.47-2020 §9.1."
+      "explanation": "A cracked clamp is an immediate hazard. Tag or lock out the point so nobody uses it, get the load off it safely, and replace the clamp before the point goes back in use. Source: ANSI E1.47-2020 §9.1."
     },
     {
       "id": "mcx-5004",

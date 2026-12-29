@@ -843,6 +843,226 @@
       ],
       "answerIndex": 0,
       "explanation": "The hazards decide the gear, so the employer assesses the workplace first. Source: OSHA 29 CFR 1910.132(d)."
+    },
+    "mcx-1023": {
+      "question": "At the bump check, five hoists go up and one goes down. What do you do?",
+      "options": [
+        "Stop and correct that hoist's phasing on its power feed",
+        "Lift with the other five and leave that one slack",
+        "Swap the UP and DOWN wires in its control cable",
+        "Run that hoist on its own with the button reversed"
+      ],
+      "answerIndex": 0,
+      "explanation": "Every hoist on a controller must move the same way for the same command. Fix direction on the power circuit, never the control circuit. Source: ANSI E1.6-5-2022 §9.8."
+    },
+    "mcx-1027": {
+      "question": "The paperwork says a point carries 900 lb. A calibrated load cell reads 1,050 lb. Which number do you go by?",
+      "options": [
+        "1,050 lb",
+        "900 lb",
+        "975 lb, the average",
+        "Whichever is under the hoist rating"
+      ],
+      "answerIndex": 0,
+      "explanation": "A load confirmed by a calibrated measuring system is a verified load. The paperwork is only an estimate, so find out where the extra weight came from. Source: ANSI E1.6-3-2019 §2.21."
+    },
+    "mcx-1028": {
+      "question": "A truss is safely parked and the hoist operator needs a break. What happens to the controls?",
+      "options": [
+        "Remove hoist power before leaving them",
+        "Leave power on so the next move is quick",
+        "Leave the pickle hanging within reach",
+        "Ask the lighting crew to keep an eye on them"
+      ],
+      "answerIndex": 0,
+      "explanation": "No power may be applied to the hoists while the operator is away from the controls. Source: ANSI E1.6-3-2019 §9.1.1."
+    },
+    "mcx-2000": {
+      "question": "A lift has a hazard your crew has not dealt with before. The competent person is doing the risk assessment. What should they do?",
+      "options": [
+        "Bring in a qualified person",
+        "Go ahead slowly and watch closely",
+        "Leave it to the hoist operator to judge",
+        "Lower the hoist speed and skip the assessment"
+      ],
+      "answerIndex": 0,
+      "explanation": "A designated competent person assesses every lift and consults a qualified person when the hazards are complex. Source: ANSI E1.6-3-2019 §5.1, §5.2."
+    },
+    "mcx-2001": {
+      "question": "As the load comes tight, you see the sling riding on the hook's latch. What do you do?",
+      "options": [
+        "Lower it and seat the sling in the hook",
+        "Lift slowly, since the latch will hold it",
+        "Wire the latch shut and keep going",
+        "Push the sling over while the load is tight"
+      ],
+      "answerIndex": 0,
+      "explanation": "The latch only keeps slack slings in the hook. It must never carry load. Source: ANSI E1.6-3-2019 §3.4.8."
+    },
+    "mcx-2002": {
+      "question": "Before a lift you notice a twist in a hoist's load chain. What do you do?",
+      "options": [
+        "Clear the twist before lifting",
+        "Lift, since the load will pull it straight",
+        "Lift at slow speed only",
+        "Add a swivel under the load and lift"
+      ],
+      "answerIndex": 0,
+      "explanation": "The load chain must not be twisted, knotted or choked. A twisted chain can jam or break. Source: ANSI E1.6-3-2019 §3.4.4, §3.4.5."
+    },
+    "mcx-2003": {
+      "question": "A point has a 1,500 lb static load. You add 25% for starting and stopping. What anticipated load do you use to pick the hoist?",
+      "options": [
+        "1,875 lb",
+        "1,500 lb",
+        "1,525 lb",
+        "1,125 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "Anticipated load is the static load plus dynamic effects: 1,500 × 1.25 = 1,875 lb. Source: ANSI E1.6-3-2019 §2.15."
+    },
+    "mcx-2005": {
+      "question": "A rented hoist's brake slips during setup. You take it out of service. Who is responsible for the repair?",
+      "options": [
+        "The hoist's owner",
+        "The operator who found it",
+        "The production rigger",
+        "The venue's house crew"
+      ],
+      "answerIndex": 0,
+      "explanation": "Maintenance and repair belong to the hoist owner. The user is responsible for selecting and using it properly. Source: ANSI E1.6-3-2019 §4.1."
+    },
+    "mcx-2006": {
+      "question": "You need to swap a hoist's power cable during setup. What comes first?",
+      "options": [
+        "Turn the power off",
+        "Press the E-stop and pull the plug",
+        "Run the hoist to its lower limit",
+        "Loosen the connector to see if it sparks"
+      ],
+      "answerIndex": 0,
+      "explanation": "Electrical connections are never made or broken while energized. An E-stop does not turn off the feed. Source: ANSI E1.6-3-2019 §9.1.3."
+    },
+    "mcx-2008": {
+      "question": "Your controller and hoists were commissioned in the last city. Today you set up the same gear in a new venue. What do you do?",
+      "options": [
+        "Commission the system again",
+        "Nothing, since the gear has not changed",
+        "Commission it only if a hoist was replaced",
+        "Commission it at the end of the tour"
+      ],
+      "answerIndex": 0,
+      "explanation": "Commissioning is done after each installation, because the power, wiring and layout are new. Source: ANSI E1.6-5-2022 §9.9."
+    },
+    "mcx-2009": {
+      "question": "Twelve hoists run on one multichannel controller. One snags, and you hit the power removal button. What stops?",
+      "options": [
+        "All twelve hoists",
+        "Only the snagged hoist",
+        "The snagged hoist and the ones next to it",
+        "Only the hoists going up"
+      ],
+      "answerIndex": 0,
+      "explanation": "A multichannel system has one power removal device, and it cuts power to every hoist. Source: ANSI E1.6-5-2022 §6.2."
+    },
+    "mcx-2010": {
+      "question": "A pickle was inspected before this morning's load-in. The work is done and it is going back to storage. What does it need?",
+      "options": [
+        "Another inspection",
+        "Nothing until the next show",
+        "A new cable",
+        "An inspection only if someone reports a problem"
+      ],
+      "answerIndex": 0,
+      "explanation": "A pickle is checked before and after each period of use, so damage is found before the next crew picks it up. Source: ANSI E1.6-4-2022 §10.3.2."
+    },
+    "mcx-2013": {
+      "question": "You let go of GO and the button stays down. What do you do?",
+      "options": [
+        "Stop using the controller",
+        "Keep going and pull it back up each time",
+        "Tape it so it cannot stick",
+        "Use the UP and DOWN buttons instead"
+      ],
+      "answerIndex": 0,
+      "explanation": "GO must be held to move a hoist, and letting go must stop it. A button that sticks has lost that protection. Source: ANSI E1.6-4-2022 §7.1."
+    },
+    "mcx-2015": {
+      "question": "While laying out cable you find a hoist control cable with its jacket cut and wires showing. What do you do?",
+      "options": [
+        "Take it out of service",
+        "Wrap it with electrical tape",
+        "Use it on the hoist with the lightest load",
+        "Turn the cut side away from the floor"
+      ],
+      "answerIndex": 0,
+      "explanation": "Cables are inspected before each use, and a damaged one comes out of service. Source: ANSI E1.6-5-2022 §8.5.2."
+    },
+    "mcx-2016": {
+      "question": "A signal wire in a hoist control cable is broken. Someone suggests using the ground pin to carry the signal. What do you say?",
+      "options": [
+        "No, never use the ground pin for a signal",
+        "Yes, for one show only",
+        "Yes, if the truss is grounded",
+        "Yes, if the voltage is low"
+      ],
+      "answerIndex": 0,
+      "explanation": "The ground pin is there for safety. Using it for a signal removes that protection and can put voltage where people touch. Source: ANSI E1.6-5-2022 §8.4.1."
+    },
+    "mcx-2017": {
+      "question": "You pull a faulty controller from service. Besides locking it out, what do you put on it?",
+      "options": [
+        "The date, the problem and your name",
+        "A strip of red tape",
+        "The name of the show",
+        "The number of hoists it runs"
+      ],
+      "answerIndex": 0,
+      "explanation": "The label tells the next person when it was pulled, why and by whom, so nobody puts it back in use by mistake. Source: ANSI E1.6-5-2022 §9.10."
+    },
+    "mcx-4996": {
+      "question": "A motorized rigging system had its hands-on inspection right after it was installed in March. When is the next one due?",
+      "options": [
+        "By next March",
+        "In five years",
+        "After the next breakdown",
+        "Never, if nothing is altered"
+      ],
+      "answerIndex": 0,
+      "explanation": "Motorized equipment gets a hands-on inspection right after installation, alteration or repair, and then every year. Source: ANSI E1.47-2020 §7.2."
+    },
+    "mcx-4997": {
+      "question": "An inspector looks over the rigging points with binoculars from the catwalk. Does that count as the hands-on inspection?",
+      "options": [
+        "No, they must get up close to the equipment",
+        "Yes, if the binoculars are strong enough",
+        "Yes, if they take photos",
+        "Yes, a catwalk is close enough"
+      ],
+      "answerIndex": 0,
+      "explanation": "Looking from catwalks, galleries or the floor is a Level One inspection. Level Two is hands-on and usually needs a lift or scaffold. Source: ANSI E1.47-2020 §7.3.1, §8.2."
+    },
+    "mcx-4998": {
+      "question": "You test an E-stop. The control light goes out, but the motor still has power. Does it pass?",
+      "options": [
+        "No, it must cut power to the motor",
+        "Yes, the light shows it worked",
+        "Yes, if the hoist is not moving",
+        "No, the light should stay on"
+      ],
+      "answerIndex": 0,
+      "explanation": "An E-stop must disconnect power to the motor itself, not only the control circuit. Source: ANSI E1.47-2020 §7.3.2.2.2."
+    },
+    "mcx-5000": {
+      "question": "During an inspection you find a cracked beam clamp above the stage. What do you do?",
+      "options": [
+        "Remove it from service and replace the clamp",
+        "Write it up and check it again next month",
+        "Leave it until after the show, then replace it",
+        "Cut the load on it in half and keep using it"
+      ],
+      "answerIndex": 0,
+      "explanation": "A cracked clamp is an immediate hazard. Tag or lock out the point so nobody uses it, get the load off it safely, and replace the clamp before the point goes back in use. Source: ANSI E1.47-2020 §9.1."
     }
   },
   "distractors": {
@@ -1071,11 +1291,6 @@
       "LOTO is not used in entertainment rigging",
       "They are the same thing under different names"
     ],
-    "mcx-1023": [
-      "Each motor is wired to its own separate circuit",
-      "Phasing only matters for hoists over 1 ton",
-      "Motors alternate direction to balance the truss"
-    ],
     "mcx-1024": [
       "Only the paint on the truss may be scratched",
       "The hoists will run at different speeds",
@@ -1085,16 +1300,6 @@
       "Use the E-stop at trim height every time",
       "Let the brake stop the load on its own",
       "Stop each hoist one at a time in sequence"
-    ],
-    "mcx-1027": [
-      "A force reported by the client's weight list",
-      "A force estimated by the crew from the plot",
-      "A force calculated by rigging software only"
-    ],
-    "mcx-1028": [
-      "Power stays on so the hoist can respond quickly",
-      "Power may stay on if the E-stop is reachable",
-      "Power may stay on if a spotter is watching"
     ],
     "mcx-1029": [
       "Continue the lift to avoid shock loading",
@@ -1161,35 +1366,10 @@
       "A load spread evenly along the length of a truss",
       "The weight of the rope or chain itself"
     ],
-    "mcx-2000": [
-      "The venue manager, before the doors open",
-      "The hoist operator, only for lifts over 1 ton",
-      "No risk assessment is required for chain hoists"
-    ],
-    "mcx-2001": [
-      "Yes, up to 50% of the hoist's rated capacity",
-      "Yes, if a qualified person is present",
-      "Only for loads under 500 lb (227 kg)"
-    ],
-    "mcx-2002": [
-      "Kept at full extension so the bag can't overfill",
-      "Lubricated between every lift during the show",
-      "Wrapped at least twice around the load as a choke"
-    ],
     "mcx-2007": [
       "Chain bag size, corrected by swapping bags if needed",
       "Brake noise level, corrected by adjusting the brake",
       "Paint and label condition, corrected before use"
-    ],
-    "mcx-2009": [
-      "Power removal sounds an alarm but leaves hoists on",
-      "Power removal stops only the hoist that is selected",
-      "Multichannel systems have no power removal function"
-    ],
-    "mcx-2010": [
-      "Annually, by the manufacturer only",
-      "Only when it is visibly damaged",
-      "Once per tour, at the first load-in"
     ],
     "mcx-2011": [
       "Only the up/down buttons and cable length",
@@ -1200,16 +1380,6 @@
       "Category 1 stop, a controlled ramp-down before power removal",
       "Category 2 stop, holding power applied after stopping",
       "A signal to the controller to slow the hoists"
-    ],
-    "mcx-2016": [
-      "Using more than three pins for control",
-      "Using keyed connectors on control cables",
-      "Using the same pinout as the hoist maker"
-    ],
-    "mcx-2017": [
-      "Repaired after the tour, kept in use until then",
-      "Used at reduced capacity with a warning label",
-      "Marked with tape and kept as a spare"
     ],
     "mcx-2018": [
       "Only the sales invoice and warranty card",
@@ -1546,30 +1716,10 @@
       "The written rescue plan alone, posted at the access point",
       "A load test certificate for the lifeline cable only"
     ],
-    "mcx-4996": [
-      "Every 5 years only, with no post-installation inspection",
-      "Annually, with no requirement after installation or repair",
-      "Only when the date of the last inspection is unknown"
-    ],
-    "mcx-4997": [
-      "Level One covers motorized equipment only; Level Two covers manual equipment only",
-      "Level Two always comes first; Level One follows as a lighter review from the floor",
-      "Level One is the annual inspection; Level Two is the monthly hands-on inspection"
-    ],
-    "mcx-4998": [
-      "That the e-stop works at maximum speed only",
-      "That the e-stop button is red on a yellow background",
-      "That the e-stop is within reach of the operator position"
-    ],
     "mcx-4999": [
       "1 year or 2,000 hours operating line sets and powered hoists during performances",
       "Any 5 years of work in the theatre industry, including stage management",
       "A current certified rigger card, regardless of hours or type of experience"
-    ],
-    "mcx-5000": [
-      "It is repaired on the spot by the inspector",
-      "The venue schedules a repair within 30 days",
-      "It is noted in the report for the next annual visit"
     ],
     "mcx-5005": [
       "A torque-witness stamp on each fastener",
@@ -5480,10 +5630,6 @@
       "They are the same thing under different names",
       "E-stop isolates energy during servicing or maintenance; LOTO is for immediate operational stops"
     ],
-    "mcx-1023": [
-      "Each motor is wired to its own separate circuit",
-      "Each motor connected to the controller is wired to its own separate circuit breaker"
-    ],
     "mcx-1024": [
       "Only the paint on the truss may be scratched",
       "The hoists will run at different speeds and finish at uneven times"
@@ -5491,14 +5637,6 @@
     "mcx-1025": [
       "Stop each hoist one at a time in sequence",
       "Release the controls and let each hoist brake stop the load on its own"
-    ],
-    "mcx-1027": [
-      "A force reported by the client's weight list",
-      "A force calculated by rigging software from the weight list"
-    ],
-    "mcx-1028": [
-      "Power stays on so the hoist can respond quickly",
-      "Power may stay applied while the operator is away if a spotter is watching"
     ],
     "mcx-1029": [
       "Reset the controller and resume if no alarm",
@@ -5544,25 +5682,9 @@
       "A load spread evenly along the length of a truss",
       "A slow, constant load applied over a long period of time"
     ],
-    "mcx-2000": [
-      "No risk assessment is required for chain hoists",
-      "The hoist operator, and only for lifts over 1 ton or over the audience"
-    ],
-    "mcx-2001": [
-      "Yes, up to 50% of the hoist's rated capacity",
-      "Yes - the hook latch may support up to 50% of the rated load"
-    ],
-    "mcx-2002": [
-      "Wrapped at least twice around the load as a choke",
-      "Kept at full extension so the chain bag can never overfill during a lift"
-    ],
     "mcx-2007": [
       "Chain bag size, corrected by swapping bags if needed",
       "Direction of movement, corrected by swapping wires in the control circuit if needed"
-    ],
-    "mcx-2010": [
-      "Once per tour, at the first load-in",
-      "Annually, by the manufacturer, and whenever it is visibly damaged"
     ],
     "mcx-2011": [
       "Only the fuse and the power indicator light",
@@ -5571,10 +5693,6 @@
     "mcx-2014": [
       "Category 1 stop, a controlled ramp-down before power removal",
       "Category 1 stop, a controlled ramp-down before power removal by relay"
-    ],
-    "mcx-2017": [
-      "Repaired after the tour, kept in use until then",
-      "Marked with tape and kept in use at reduced capacity until it can be repaired"
     ],
     "mcx-2018": [
       "Only service records from the last 12 months",
@@ -5759,18 +5877,6 @@
     "mcx-4988": [
       "The written rescue plan alone, posted at the access point",
       "The manufacturer's brochure, the rescue plan, and a load test certificate for the line"
-    ],
-    "mcx-4996": [
-      "Annually, with no requirement after installation or repair",
-      "Immediately after installation only, and then every 5 years"
-    ],
-    "mcx-4997": [
-      "Level Two always comes first; Level One follows as a lighter review from the floor",
-      "Level One is hands-on with access equipment; Level Two runs from accessible positions like galleries and catwalks"
-    ],
-    "mcx-4998": [
-      "That the e-stop is within reach of the operator position",
-      "That the e-stop disconnects power to the control circuit, which then stops the motor"
     ],
     "mcx-4999": [
       "1 year or 2,000 hours operating line sets and powered hoists during performances",
@@ -5969,29 +6075,13 @@
     "mcq-200": "Source: ANSI E1.50-1-2025 §3.3.1.7.",
     "mcx-1013": "Source: ANSI E1.4-3-2020 §6.2.4.4.2.",
     "mcx-1014": "Source: ANSI E1.4-3-2020 §6.2.4.4.1.",
-    "mcx-1023": "Source: ANSI E1.6-5-2022 §9.8.",
-    "mcx-1027": "Source: ANSI E1.6-3-2019 §2.21.",
-    "mcx-1028": "Source: ANSI E1.6-3-2019 §9.1.1.",
     "mcx-1040": "Source: ANSI E1.39-2021 §2.17.",
     "mcx-1046": "Source: ANSI E1.39-2021 §6.1.1.",
-    "mcx-2000": "Source: ANSI E1.6-3-2019 §5.1, §5.2.",
-    "mcx-2001": "Source: ANSI E1.6-3-2019 §3.4.8.",
-    "mcx-2002": "Source: ANSI E1.6-3-2019 §3.4.4, §3.4.5.",
-    "mcx-2003": "Source: ANSI E1.6-3-2019 §2.15.",
     "mcx-2004": "Source: ANSI E1.6-3-2019 §4.3.1.",
-    "mcx-2005": "Source: ANSI E1.6-3-2019 §4.1.",
-    "mcx-2006": "Source: ANSI E1.6-3-2019 §9.1.3.",
     "mcx-2007": "Source: ANSI E1.6-3-2019 §9.1.5; ANSI E1.6-5-2022 §9.8.",
-    "mcx-2008": "Source: ANSI E1.6-5-2022 §9.9.",
-    "mcx-2009": "Source: ANSI E1.6-5-2022 §6.2.",
-    "mcx-2010": "Source: ANSI E1.6-4-2022 §10.3.2.",
     "mcx-2011": "Source: ANSI E1.6-4-2022 §10.3.3.",
     "mcx-2012": "Source: ANSI E1.6-4-2022 §7.1, §7.3.2.",
-    "mcx-2013": "Source: ANSI E1.6-4-2022 §7.1.",
     "mcx-2014": "Source: ANSI E1.6-4-2022 §7.2, §7.3.4-7.3.5.",
-    "mcx-2015": "Source: ANSI E1.6-5-2022 §8.5.2.",
-    "mcx-2016": "Source: ANSI E1.6-5-2022 §8.4.1.",
-    "mcx-2017": "Source: ANSI E1.6-5-2022 §9.10.",
     "mcx-2018": "Source: ANSI E1.6-5-2022 §9.10.",
     "mcx-2019": "Source: ANSI E1.6-5-2022 §6.2.",
     "mcx-2022": "Source: ANSI E1.6-2-2020 §4.1.",
@@ -6051,11 +6141,7 @@
     "mcx-4984": "Source: ANSI E1.21-2024 §3.6.2.",
     "mcx-4985": "Source: ANSI E1.21-2024 §5.4.1.",
     "mcx-4988": "Source: ANSI E1.39-2021 §5.4.",
-    "mcx-4996": "Source: ANSI E1.47-2020 §7.2 Frequency of Inspections Chart.",
-    "mcx-4997": "Source: ANSI E1.47-2020 §7.3.1, §8.2.",
-    "mcx-4998": "Source: ANSI E1.47-2020 §7.3.2.2.2.",
     "mcx-4999": "Source: ANSI E1.47-2020 §5.1.1.",
-    "mcx-5000": "Source: ANSI E1.47-2020 §9.1.",
     "mcx-5004": "Source: ANSI E1.50-1-2025 §3.9.",
     "mcx-5005": "Source: ANSI E1.50-1-2025 §3.3.",
     "mcx-5006": "Source: ANSI E1.56-2026 §7.1.1.2, §7.1.1.3.",
@@ -6188,16 +6274,6 @@
       "mcx-1057",
       "A slow constant load applied over a long period",
       "A load that grows slowly as rain collects on a roof"
-    ],
-    [
-      "mcx-2000",
-      "The hoist operator, only for lifts over 1 ton",
-      "The venue's house electrician, for powered lifts only"
-    ],
-    [
-      "mcx-2002",
-      "Kept at full extension so the bag can't overfill",
-      "Wrapped once around the load as a choke for extra grip"
     ],
     [
       "mcx-2011",
