@@ -753,6 +753,28 @@ document.addEventListener("keydown", (e) => {
 });
 
 
+/* ---------- report a question (opens a pre-filled GitHub issue) ---------- */
+const REPORT_REPO = "https://github.com/pbcardosi/arena-rigging-study";
+function questionReportUrl(q) {
+  if (!q) return REPORT_REPO + "/issues";
+  const letters = "ABCD";
+  const body = [
+    "**What seems wrong?**",
+    "(Describe the problem: wrong answer, unclear wording, outdated number, typo... and your source if you have one.)",
+    "",
+    "",
+    "---",
+    "Question ID: `" + q.id + "`" + (q.domain ? " · Sub-domain: " + q.domain : ""),
+    "",
+    "> " + q.question,
+    "",
+    ...q.options.map((o, i) => "- " + letters[i] + ". " + o + (i === q.answerIndex ? "  **(app's answer)**" : "")),
+    "",
+    "Reported from the app on " + new Date().toISOString().slice(0, 10) + ".",
+  ].join("\n");
+  const title = "Question report: " + q.id + " - " + q.question.slice(0, 60) + (q.question.length > 60 ? "..." : "");
+  return REPORT_REPO + "/issues/new?labels=question-report&title=" + encodeURIComponent(title) + "&body=" + encodeURIComponent(body);
+}
 /* Multiple choice controls */
 $("#mcq-check").addEventListener("click", checkMCQAnswer);
 $("#mcq-prev").addEventListener("click", () => moveMCQ(-1));
@@ -1067,6 +1089,8 @@ function renderMCQ() {
     flagBtn.textContent = isFlagged ? "Flagged ✓ — tap to clear" : "Flag for review";
     flagBtn.classList.toggle("flagged-active", isFlagged);
   }
+  const reportLink = $("#mcq-report");
+  if (reportLink) { reportLink.hidden = !card; if (card) reportLink.href = questionReportUrl(card); }
   const flagNote = $("#mcq-flag-note");
   if (flagNote) {
     const nFlags = Object.keys(flagged).length;
@@ -1566,7 +1590,8 @@ function finishQuiz(timedOut) {
       + '<p class="quiz-review-ans ' + (ok ? "" : "bad") + '">Your answer: '
       + (sel === -1 ? "none" : QUIZ_LABEL(sel) + ". " + esc(q.options[sel]))
       + (ok ? " ✓" : " — Correct: " + QUIZ_LABEL(q.answerIndex) + ". " + esc(q.options[q.answerIndex]))
-      + '</p>' + (q.explanation ? '<p class="quiz-review-exp">' + esc(q.explanation) + '</p>' : "") + '</div>';
+      + '</p>' + (q.explanation ? '<p class="quiz-review-exp">' + esc(q.explanation) + '</p>' : "")
+      + '<p class="quiz-review-report"><a href="' + esc(questionReportUrl(q)) + '" target="_blank" rel="noopener" data-testid="quiz-review-report-' + i + '">Report a problem with this question</a></p></div>';
   }).join("");
 }
 function exitQuiz() {

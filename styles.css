@@ -424,3 +424,7 @@ input[type="search"], select {
 .signoff-body p { line-height: 1.6; }
 @media (max-width: 560px) { .signoff-row { grid-template-columns: 1fr; gap: 0; } }
 a.button-ghost { display: inline-block; text-decoration: none; transition: filter 0.15s ease; }
+.quiz-review-report { margin: 0.3rem 0 0; font-size: 0.85rem; }
+.quiz-review-report a { color: var(--steel); }
+@media print { #mcq-report, .quiz-review-report { display: none !important; } }
+a.button-ghost[hidden] { display: none; }
