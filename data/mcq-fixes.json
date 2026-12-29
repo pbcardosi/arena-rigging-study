@@ -5033,6 +5033,62 @@
       ],
       "answerIndex": 0,
       "explanation": "The crossbar links the two sides, so losing one load shifts the geometry and moves the other. Source: app owner's notes, citing Donovan, Entertainment Rigging."
+    },
+    {
+      "id": "mch-006",
+      "domain": "I-B",
+      "topic": "Taildowns",
+      "question": "What is a taildown?",
+      "options": [
+        "A vertical pipe clamped below a batten or truss to hang gear lower",
+        "The slack chain hanging from a hoist",
+        "A line that pulls a load sideways",
+        "A second hoist that backs up the first"
+      ],
+      "answerIndex": 0,
+      "explanation": "It puts fixtures or cable below the main hanging position without a stand on the deck. A line that pulls a load sideways is a breastline. Source: app owner's notes."
+    },
+    {
+      "id": "mch-007",
+      "domain": "I-B",
+      "topic": "Taildowns",
+      "question": "A 50 lb fixture sits 1.5 ft to one side of a taildown. How much twist does it put on the clamps?",
+      "options": [
+        "75 ft-lb",
+        "50 ft-lb",
+        "33 ft-lb",
+        "150 ft-lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "Twist = weight × distance off center = 50 × 1.5 = 75 ft-lb. A matching fixture on the other side balances it. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mch-008",
+      "domain": "I-B",
+      "topic": "Taildowns",
+      "question": "How do you check a taildown's clamps before it flies?",
+      "options": [
+        "Try to rotate it, and retighten if it moves",
+        "Hang from the pipe to load test it",
+        "Look for paint marks on the bolts",
+        "Raise it to trim and see if it settles"
+      ],
+      "answerIndex": 0,
+      "explanation": "If you can turn it by hand, an off-center fixture can turn it in the air. Reposition it, tighten the clamps and test again. Source: City Theatrical taildown safety instructions."
+    },
+    {
+      "id": "mch-009",
+      "domain": "I-B",
+      "topic": "Taildowns",
+      "question": "A taildown clears everything at show trim. What else must you check?",
+      "options": [
+        "Clearance through its full travel, including flown out",
+        "Nothing, because show trim is the only position that matters",
+        "Only that the fixture is focused",
+        "Only the clearance to the deck"
+      ],
+      "answerIndex": 0,
+      "explanation": "The pipe hangs below the batten and moves with it, so it can foul loft blocks, the grid or a neighboring set on the way. Source: app owner's notes."
     }
   ],
   "lengthen": {

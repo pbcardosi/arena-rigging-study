@@ -161,7 +161,7 @@
     ]
   },
   "lesson-ib": {
-    "add_minutes": 3,
+    "add_minutes": 5,
     "sections": [
       {
         "after": "Turnbuckles, sheaves, and fleet",
@@ -175,11 +175,21 @@
             "body": "Use the hand line to **haul and lower equipment only**, never to hold a load up. Attach hardware with a **locking carabiner**, gate closed and locked. Check the point against the plot before it leaves the floor, and keep people out from under it."
           }
         ]
+      },
+      {
+        "after": "Flown points and structures",
+        "add": [
+          {
+            "heading": "Taildowns",
+            "body": "A taildown (or tail down) is a **vertical pipe clamped to a batten, grid pipe or truss**. It lets you hang fixtures or cable **below** the main hanging position.\n**When to use one:**\n• For low side light, without a boom stand on the deck\n• To drop a fixture, speaker or cable so it clears the gear or sightlines around it\n**Watch for:**\n• **Rotation:** a fixture mounted to one side tries to twist the clamps. Twist = **weight × distance off center**. A 50 lb fixture 1.5 ft out makes **75 ft-lb**.\n• **Balance:** match the load on each side of the pipe, and allow for the added weight on the batten or truss.\n• **Clearance:** the pipe swings and travels with the batten. Check it against loft blocks, the grid and neighboring sets at every trim.\n• **Rating:** follow the manufacturer's load limit **and the arm length it applies to**.\nBefore it flies, tighten the clamps, **try to rotate it by hand**, and attach the safety cable."
+          }
+        ]
       }
     ],
     "key_points": [
       "Bowline: fixed loop. Clove hitch: around a pipe. Figure 8: stopper. Sheet bend: two different ropes",
-      "Hand lines haul equipment; they never hold a load"
+      "Hand lines haul equipment; they never hold a load",
+      "Taildown: check rotation, balance, clearance, rating and safety cable before it flies"
     ]
   },
   "lesson-ic": {
