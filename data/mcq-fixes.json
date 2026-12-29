@@ -201,7 +201,7 @@
     "mcq-087": {
       "question": "Under ANSI E1.6-2 and E1.6-3, how often is an electric chain hoist inspected and load tested?",
       "options": [
-        "Checked before each use; frequent inspection before each rental; full periodic inspection and load test at least yearly",
+        "Checked before each use; full inspection and load test yearly",
         "Checked monthly by the operator; full periodic inspection and load test every five years",
         "Checked only after a fault is reported; load tested only after a repair",
         "Load tested before each use; full periodic inspection by the manufacturer every five years"
@@ -212,10 +212,10 @@
     "mcx-1026": {
       "question": "Under E1.6-3-2019, how is load verification (monitoring hoist loads during a lift) treated?",
       "options": [
-        "Permitted as a risk reduction technique against overload, if the operator can continuously monitor loads and act before an overload occurs",
-        "Required on every multi-point lift regardless of the risk assessment, with readings logged afterward",
+        "Allowed, if the operator can watch the loads and act in time",
         "Not permitted; only calculated loads may be used to manage overload risk",
-        "Recommended only for permanent installed systems; touring lifts rely on calculations alone"
+        "Recommended only for permanent installed systems; touring lifts rely on calculations alone",
+        "Required on every multi-point lift regardless of the risk assessment, with readings logged afterward"
       ],
       "answerIndex": 0,
       "explanation": "E1.6-3 permits load verification as a risk reduction technique for overload, but only to the extent the operator can continuously monitor all hoist loads and stop before anything is overloaded. Where the operator cannot watch the display, an audible alarm or extra personnel is needed. Source: ANSI E1.6-3-2019 §7.2."
@@ -277,7 +277,14 @@
     },
     "mcx-1063": {
       "question": "What must be shown for trim height on rigging drawings?",
-      "explanation": "Rigging drawings show the required hook height (trim height) for each suspension point."
+      "explanation": "Rigging drawings show the required hook height (trim height) for each suspension point.",
+      "options": [
+        "The required hook height at each point",
+        "Only the manufacturer's highest and lowest hook positions",
+        "Trim height optional",
+        "Never shown"
+      ],
+      "answerIndex": 0
     },
     "mcq-029": {
       "question": "You are doing routine maintenance in a finished arena, on a platform 5 ft above the floor with an open edge. Is fall protection required?",
@@ -607,7 +614,7 @@
     "mcx-4954": {
       "question": "On a rented hoist package, the control cables and the power cables use the same connector and can be swapped. What do you do?",
       "options": [
-        "Do not use it; control and power connectors must not be interchangeable",
+        "Do not use it",
         "Use it, but color code the cables",
         "Use it, if one person does all the patching",
         "Use it, but plug in the power cables first"
@@ -1399,7 +1406,7 @@
     "mcx-4913": {
       "question": "A turnbuckle on a dead-hung system is missing its jaw bolt. A hardware store bolt fits. Can you use it?",
       "options": [
-        "No, do not replace its parts with common hardware",
+        "No, use only the maker's parts",
         "Yes, if it is a Grade 8 bolt",
         "Yes, if it is the same diameter",
         "Yes, until the right one arrives"
@@ -1417,6 +1424,42 @@
       ],
       "answerIndex": 0,
       "explanation": "Dead-hung systems are inspected at least every five years, even if nothing has changed. Source: ANSI E1.4-2-2021 §7.3.1."
+    },
+    "mcq-145": {
+      "options": [
+        "Environmental",
+        "Static",
+        "Dead",
+        "Shock or impact"
+      ],
+      "answerIndex": 0
+    },
+    "mcx-2011": {
+      "options": [
+        "The case, labels, cable, connectors and every function",
+        "Only the fuse and the power indicator light",
+        "Only the up/down buttons, the cable length, and the label color",
+        "Only the label and the connector color"
+      ],
+      "answerIndex": 0
+    },
+    "mcx-2018": {
+      "options": [
+        "Manuals, procedures, risk assessments and service records",
+        "Only the sales invoice and warranty card",
+        "Only the manual, kept with the controller",
+        "Only the manual and the service records from the last 12 months"
+      ],
+      "answerIndex": 0
+    },
+    "mcx-2019": {
+      "options": [
+        "Drawings, weights, procedures and a risk review",
+        "The insurance certificate and the venue contract",
+        "Hoist model numbers, the crew schedule, and the truck pack list",
+        "Truck pack list and load-in timeline"
+      ],
+      "answerIndex": 0
     }
   },
   "distractors": {
@@ -1489,11 +1532,6 @@
       "Underloading all points so the load swings",
       "Overloading the structure only during lowering",
       "Points sharing load equally, hiding a bad hoist"
-    ],
-    "mcq-145": [
-      "Static",
-      "Dead",
-      "Shock"
     ],
     "mcq-148": [
       "A concentrated load applied at midspan",
@@ -1720,25 +1758,10 @@
       "Brake noise level, corrected by adjusting the brake",
       "Paint and label condition, corrected before use"
     ],
-    "mcx-2011": [
-      "Only the up/down buttons and cable length",
-      "Only the fuse and the power indicator light",
-      "Only the label and the connector color"
-    ],
     "mcx-2014": [
       "Category 1 stop, a controlled ramp-down before power removal",
       "Category 2 stop, holding power applied after stopping",
       "A signal to the controller to slow the hoists"
-    ],
-    "mcx-2018": [
-      "Only the sales invoice and warranty card",
-      "Only the manual, kept with the controller",
-      "Only service records from the last 12 months"
-    ],
-    "mcx-2019": [
-      "Hoist model numbers and the crew schedule",
-      "The insurance certificate and venue contract",
-      "Truck pack list and load-in timeline"
     ],
     "mcx-2022": [
       "Light, Medium, and Heavy duty only",
@@ -3305,10 +3328,10 @@
       "topic": "Drawing and schedules",
       "question": "The hanging plot calls for a 2,400 lb point, but the venue allows 2,000 lb per point on that beam. What is the right move?",
       "options": [
-        "Split the load across two points with a bridle, or get the venue or engineer of record to approve it",
-        "Use a 2-ton hoist so the point is rated for the load",
+        "Split it over two points, or get it approved",
         "Hang it, since venue beam limits already include a safety factor",
-        "Add a steel safety to the point and proceed"
+        "Add a steel safety to the point and proceed",
+        "Use a 2-ton hoist so the point is rated for the load"
       ],
       "answerIndex": 0,
       "explanation": "A venue's per-point limit is the limit; a bigger hoist or a safety does not change what the beam can carry. Reduce the load on that point (for example, bridle it to two points that are each within the limit) or get written approval from the venue or its engineer of record. Outline topic: ETCP Candidate Handbook, Arena outline 1.C.2."
@@ -3333,7 +3356,7 @@
       "topic": "Drawing and schedules",
       "question": "A plot point lands directly under an HVAC duct. What do you do?",
       "options": [
-        "Offset the point with a bridle or other steel, then update the plot and recheck the loads",
+        "Offset the point, then recheck the loads",
         "Drop the chain past the duct and let it rub",
         "Hang the point from the duct's hanger rod",
         "Leave it; ducts are designed for incidental contact"
@@ -3347,9 +3370,9 @@
       "topic": "Drawing and schedules",
       "question": "A venue structural drawing labels a beam \"W14x30.\" What does that mean?",
       "options": [
-        "A wide-flange beam about 14 in deep, weighing 30 lb per foot",
+        "About 14 in deep, weighing 30 lb per foot",
         "A beam 14 ft long, weighing 30 lb",
-        "A 14 in wide flange, rated for 30 kips",
+        "A wide-flange beam 14 in deep, rated to hold 30 kips",
         "A 14-gauge beam spanning 30 ft"
       ],
       "answerIndex": 0,
@@ -3361,10 +3384,10 @@
       "topic": "Drawing and schedules",
       "question": "You know a beam's size from the venue's structural drawings. What does that tell you about how much you can hang from it?",
       "options": [
-        "Nothing by itself; get allowable rigging loads from the venue or its engineer of record",
-        "Use the steel-table capacity for that shape",
+        "Nothing by itself; ask the venue or its engineer",
         "Any wide-flange beam can take one 1-ton point",
-        "Divide the beam's weight per foot by 2"
+        "Divide the beam's weight per foot by 2",
+        "Look up that shape in a steel table and use the capacity it lists"
       ],
       "answerIndex": 0,
       "explanation": "Allowable load depends on span, connections, existing loads, and how the building was designed, not just the shape. Rigging capacities come from the venue's published limits or its engineer of record. Outline topic: ETCP Candidate Handbook, Arena outline 1.C.3."
@@ -3403,7 +3426,7 @@
       "topic": "Drawing and schedules",
       "question": "When you make a hanging plot, what must each point show so the crew and venue can check it?",
       "options": [
-        "Point ID, location from the datum, and the load on the point",
+        "Its ID, location and load",
         "The hoist serial number only",
         "The crew member assigned to the point",
         "Which truck the hoist travels in"
@@ -3431,7 +3454,7 @@
       "topic": "Drawing and schedules",
       "question": "Twelve hoists drawing 4.6 A each will run together on a 50 A three-phase feed. Is the feed adequate?",
       "options": [
-        "No; 55.2 A running already exceeds 50 A, before counting startup surge",
+        "No, 55.2 A is already over 50 A",
         "Yes; three-phase triples it to 150 A",
         "Yes; only half the hoists will run at once",
         "Yes; startup surge does not count"
@@ -3445,7 +3468,7 @@
       "topic": "Drawing and schedules",
       "question": "The truss as assembled does not match the stamped engineering drawing. What do you do?",
       "options": [
-        "Stop; do not fly it until it matches or the engineer approves the change",
+        "Do not fly it until that is resolved",
         "Fly it if it is under the truss load chart",
         "The crew chief can approve the change",
         "Add safeties and fly it"
@@ -3473,10 +3496,10 @@
       "topic": "Drawing and schedules",
       "question": "The same truss chart allows a single 900 lb point load at center span. You want to hang one 1,000 lb projector at midspan. Is it OK?",
       "options": [
-        "No; it exceeds the center point limit, even though the total is under the spread-load capacity",
+        "No, it is over the center point limit",
+        "Yes; center loads are always allowed",
         "Yes; 1,000 lb is under the 1,800 lb spread-load total",
-        "Yes, if you add a safety to the projector",
-        "Yes; center loads are always allowed"
+        "Yes, if you add a safety to the projector"
       ],
       "answerIndex": 0,
       "explanation": "A concentrated load bends a truss far more than the same weight spread out, so charts list a separate, lower center point load. 1,000 lb exceeds the 900 lb point limit. (Example chart numbers, not a real truss.) Outline topic: ETCP Candidate Handbook, Arena outline 1.C.9."
@@ -3487,8 +3510,8 @@
       "topic": "Drawing and schedules",
       "question": "During layout, a marked point is 3 ft off from the plot and lands in an audience aisle. What do you do?",
       "options": [
-        "Stop and resolve it with the production rigger and the plot before hanging",
-        "Shift it until it looks right",
+        "Stop and resolve it before hanging",
+        "Shift it until it looks right, then tell the crew to hang it",
         "Hang it as marked",
         "Fix it after the show"
       ],
@@ -3529,9 +3552,9 @@
       "topic": "Rigging attachments",
       "question": "What is a quick hitch for tying a hand line around a pipe?",
       "options": [
-        "Clove hitch, backed up with half hitches",
+        "Clove hitch with half hitches",
         "Sheet bend",
-        "Figure 8",
+        "Figure 8 pulled tight with a slip loop",
         "Square knot"
       ],
       "answerIndex": 0,
@@ -3599,10 +3622,10 @@
       "topic": "Rigging attachments",
       "question": "Per your sling chart's notes, what angle of choke do the choker ratings assume?",
       "options": [
-        "120 degrees or greater",
-        "90 degrees",
-        "60 degrees",
-        "45 degrees"
+        "120 degrees or more",
+        "60 degrees or more",
+        "45 degrees or more",
+        "Between 45 and 90 degrees"
       ],
       "answerIndex": 0,
       "explanation": "The chart notes state the angle of choke shall be 120 degrees or greater; tighter chokes reduce capacity below the listed choker rating. Source: the app's Charts page, Multi-Leg Bridle Capacities notes."
@@ -3613,10 +3636,10 @@
       "topic": "Rigging attachments",
       "question": "Per your sling chart's notes, what D/d ratio do the basket ratings assume?",
       "options": [
-        "At least 25:1",
+        "25:1",
+        "1:1",
         "5:1",
-        "10:1",
-        "1:1"
+        "10:1"
       ],
       "answerIndex": 0,
       "explanation": "The chart notes state basket capacities assume a minimum D/d ratio of 25:1. Source: the app's Charts page, Multi-Leg Bridle Capacities notes."
@@ -3627,7 +3650,7 @@
       "topic": "Rigging attachments",
       "question": "A 1/2\" wire rope sling is basketed around a 2\" pipe. What is the D/d ratio, and does the chart's basket rating apply?",
       "options": [
-        "4:1, below 25:1, so the chart's basket rating does not apply",
+        "4:1, so the rating does not apply",
         "4:1, which is fine for a basket hitch",
         "25:1, which is fine for a basket hitch",
         "D/d only matters for choker hitches"
@@ -3655,10 +3678,10 @@
       "topic": "Rigging attachments",
       "question": "How should the choke point of a choker hitch be set?",
       "options": [
-        "Let it seat naturally; never force or hammer it down",
+        "Let it seat naturally",
+        "Back it off so the sling is loose",
         "Hammer it tight against the load",
-        "Pull it down with a come-along",
-        "Back it off so the sling is loose"
+        "Pull it down with a come-along"
       ],
       "answerIndex": 0,
       "explanation": "Forcing the choke down overloads and damages the sling at the choke point. Let it seat under load. Outline topic: ETCP Arena outline 2.B.1.a."
@@ -3669,7 +3692,7 @@
       "topic": "Rigging attachments",
       "question": "Two sling legs are collected in a shackle. Where do they go?",
       "options": [
-        "In the bow, with the pin on the single hook or point",
+        "In the bow, with the pin on the hook",
         "Both on the pin",
         "One on the pin and one in the bow",
         "Anywhere, as long as the pin is tight"
@@ -3697,13 +3720,13 @@
       "topic": "Rigging attachments",
       "question": "How is a quick link installed in a dead-hung system?",
       "options": [
-        "Long axis in line with the load, with the nut threaded closed downward and fully engaged",
-        "Nut facing up so it can be checked",
+        "In line with the load, nut fully closed",
         "Any direction, as long as it is hand-tight",
-        "Loaded across its short axis"
+        "Loaded across its short axis",
+        "With the nut facing up and left one turn loose so it can be checked"
       ],
       "answerIndex": 0,
-      "explanation": "Source: ANSI E1.4-2-2021 §4.2.6.2."
+      "explanation": "Load it along its long axis, with the nut threaded closed downward and fully engaged. Source: ANSI E1.4-2-2021 §4.2.6.2."
     },
     {
       "id": "mca-016",
@@ -3739,10 +3762,10 @@
       "topic": "Rigging attachments",
       "question": "How many wire rope clips go on a termination in a dead-hung system?",
       "options": [
-        "The number the clip manufacturer specifies for that rope size",
+        "The number the clip maker specifies",
         "Always two",
         "Always five",
-        "As many as will fit"
+        "As many as will fit between the eye and the rope end"
       ],
       "answerIndex": 0,
       "explanation": "Clips are installed per the manufacturer's instructions, using the specified quantity for the cable size. Source: ANSI E1.4-2-2021 §4.3.1.5.2."
@@ -3809,10 +3832,10 @@
       "topic": "Rigging attachments",
       "question": "Where should a sling pick up an aluminum truss?",
       "options": [
-        "Where the manufacturer specifies, typically around the main chords at a node",
+        "Where the manufacturer specifies",
+        "Anywhere, as long as the sling is padded",
         "Around a single diagonal brace",
-        "Mid-span on one chord only",
-        "Anywhere, as long as the sling is padded"
+        "Mid-span on one chord only"
       ],
       "answerIndex": 0,
       "explanation": "Picking up on a brace or between nodes can bend members the truss was not designed to load that way. Follow the manufacturer's pickup guidance. Outline topic: ETCP Arena outline 2.B.3.a."
@@ -3823,7 +3846,7 @@
       "topic": "Rigging attachments",
       "question": "How should a steel safety backup be rigged?",
       "options": [
-        "With as little slack as practical, rated to catch the load",
+        "Little slack, and rated to catch the load",
         "With lots of slack so it never takes load",
         "Tied off to the hoist chain",
         "Only on loads over 1 ton"
@@ -3837,7 +3860,7 @@
       "topic": "Rigging attachments",
       "question": "A two-leg bridle's apex is off-center. Which leg carries more tension?",
       "options": [
-        "The steeper (more vertical) leg",
+        "The steeper leg",
         "The longer leg",
         "They are always equal",
         "The flatter leg"
@@ -3907,9 +3930,9 @@
       "topic": "Operations",
       "question": "What does \"floating\" the object mean?",
       "options": [
-        "Lifting it just clear of the floor to check that it hangs level and the rigging takes load evenly",
+        "Lifting it just off the floor to check it",
         "Raising it straight to trim",
-        "Raising it halfway, then stopping",
+        "Raising it halfway, then stopping while the crew clears the floor",
         "Rolling it into position on dollies"
       ],
       "answerIndex": 0,
@@ -3935,10 +3958,10 @@
       "topic": "Operations",
       "question": "What must the hoist operator have before running the hoists?",
       "options": [
-        "Acknowledgment that the hazard zone is clear and competent persons are in position to watch",
+        "Confirmation that the zone is clear and watched",
+        "A green light from the lighting console",
         "Nothing beyond a radio check",
-        "The venue manager's signature",
-        "A green light from the lighting console"
+        "The venue manager's signature on the rigging plot for that day"
       ],
       "answerIndex": 0,
       "explanation": "Operation shall not be executed until the hoist operator has received and acknowledged that the hazard zone is clear and competent persons are in position to view the lift. Source: ANSI E1.6-5-2022 §9.1."
@@ -3949,9 +3972,9 @@
       "topic": "Operations",
       "question": "What is a spotter's job during a lift?",
       "options": [
-        "Watch an assigned area or point and call a stop if something goes wrong",
+        "Watch one area and call a stop if needed",
         "Run a second hoist controller",
-        "Hold the load steady by hand",
+        "Hold the load steady by hand while the hoists are running",
         "Count chain links as they pass"
       ],
       "answerIndex": 0,
@@ -3963,8 +3986,8 @@
       "topic": "Operations",
       "question": "What should be set up before a lift starts?",
       "options": [
-        "A communication method everyone uses, including a clear stop command",
-        "Hand signals made up during the lift",
+        "One communication method with a clear stop command",
+        "Hand signals that each rigger makes up as the lift goes along",
         "Personal cell phones",
         "Nothing; the operator just watches"
       ],
@@ -3977,10 +4000,10 @@
       "topic": "Operations",
       "question": "What does a pre-movement inspection of the whole assembly check?",
       "options": [
-        "All connections, pins, and safeties are secure, and nothing is loose on the load",
-        "Only the hoist motors",
+        "Connections, pins and safeties, and nothing loose on the load",
         "Only the floor marks",
-        "Only the paperwork"
+        "Only the paperwork, since the points were checked when they were hung",
+        "Only the hoist motors"
       ],
       "answerIndex": 0,
       "explanation": "Before the load moves, the whole assembly is checked: hardware connections, shackle pins, safeties, and anything that could fall. Outline topic: ETCP Candidate Handbook, Arena outline 2.C.1.c."
@@ -3991,10 +4014,10 @@
       "topic": "Operations",
       "question": "Why recheck level while raising a truss on several hoists?",
       "options": [
-        "Hoists do not run at exactly the same speed, so the load drifts out of level and shifts weight onto some points",
+        "Hoists run at slightly different speeds",
+        "The plot requires it, but it does not affect the loads",
         "Truss stretches as it rises",
-        "Level only matters at trim",
-        "The plot requires it, but it does not affect the loads"
+        "Level only matters at trim"
       ],
       "answerIndex": 0,
       "explanation": "Small speed differences add up over a long lift; an out-of-level load shifts weight onto some hoists, which can overload them. Outline topic: ETCP Candidate Handbook, Arena outline 2.C.1.h."
@@ -4005,9 +4028,9 @@
       "topic": "Operations",
       "question": "After floating a 4-point truss, one corner is low. What do you do?",
       "options": [
-        "Bump that hoist up in small steps until level, checking the loads",
+        "Bump that hoist up in small steps",
         "Raise the other three to match it",
-        "Ignore it; it levels out at trim",
+        "Ignore it, since the truss levels out by the time it reaches trim",
         "Add a sling on that corner"
       ],
       "answerIndex": 0,
@@ -4019,7 +4042,7 @@
       "topic": "Operations",
       "question": "At trim, a load cell shows one point at 140% of its calculated load. What do you do?",
       "options": [
-        "Stop, correct the load sharing, and do not leave it overloaded",
+        "Stop and correct the load sharing",
         "Leave it; hoists have a design factor",
         "Note it and check after the show",
         "Add a safety to that point"
@@ -4047,9 +4070,9 @@
       "topic": "Operations",
       "question": "The operator cannot see the load-cell display during a move. What is needed?",
       "options": [
-        "An audible alarm or extra personnel to watch the loads",
+        "An audible alarm or extra people watching",
         "Nothing; check the loads at trim",
-        "Move faster to finish sooner",
+        "Moving faster so the load spends less time off balance",
         "Turn the load cells off"
       ],
       "answerIndex": 0,
@@ -4061,8 +4084,8 @@
       "topic": "Operations",
       "question": "During a long multi-point lift, what is good practice?",
       "options": [
-        "Stop now and then to make sure the load is moving as intended",
-        "Never stop once the load is moving",
+        "Stop now and then to check the movement",
+        "Never stop once the load is moving, so the hoists stay in step",
         "Speed up toward the end",
         "Let a spotter run the controls"
       ],
@@ -4075,10 +4098,10 @@
       "topic": "Operations",
       "question": "Something unexpected happens mid-lift. What do you do?",
       "options": [
-        "Stop, evaluate, and correct it before moving the load in any direction",
-        "Lower the load right away",
-        "Keep going to trim, then check",
-        "Raise it a bit to see if it clears"
+        "Stop and sort it out before moving again",
+        "Keep going to trim, then check it once the load is out of the way",
+        "Raise it a bit to see if it clears",
+        "Lower the load right away"
       ],
       "answerIndex": 0,
       "explanation": "Stop the lifting operation if something unexpected happens, evaluate, and implement corrective action before moving the load system in any direction. Source: ANSI E1.6-3-2019 §10.1.9."
@@ -4131,10 +4154,10 @@
       "topic": "Operations",
       "question": "A single hoist runs on a local pickle with no remote power removal. What is highly recommended?",
       "options": [
-        "A second operator within reach of a power removal switch",
-        "Nothing extra",
+        "A second person at a power removal switch",
         "Running it at half speed",
-        "Running it only from the floor"
+        "Running it only from the floor with the pickle taped to the truss",
+        "Nothing extra"
       ],
       "answerIndex": 0,
       "explanation": "If the local pickle has no way to remotely control the power removal circuit, an additional hoist operator should be positioned within reach of a power removal switch. Source: ANSI E1.6-5-2022 §6.2."
@@ -4173,10 +4196,10 @@
       "topic": "Operations",
       "question": "What is a common cause of chain jams?",
       "options": [
-        "Extra chain piling up on the hoist at the chain port",
-        "Running the hoist too slowly",
+        "Extra chain piling up at the chain port",
         "Lubricated chain",
-        "An empty chain bag"
+        "An empty chain bag",
+        "Running the hoist too slowly while the load is light"
       ],
       "answerIndex": 0,
       "explanation": "Precaution should be taken to prevent chain jams; a common cause is excess chain piling on the hoist at the chain port. Source: ANSI E1.6-3-2019 §9.1.6 and its explanatory note."
@@ -4187,10 +4210,10 @@
       "topic": "Operations",
       "question": "A chain hoist is dropped during load-in. What happens?",
       "options": [
-        "It is removed from service and inspected by a qualified person before use",
-        "Use it if it still runs",
-        "Bump test it and go",
-        "Note it in the log and keep using it"
+        "A qualified person inspects it before use",
+        "Note it in the log and keep using it",
+        "Use it if it still runs and the chain looks straight",
+        "Bump test it and go"
       ],
       "answerIndex": 0,
       "explanation": "Dropped or damaged hoists shall be removed from service and inspected by a qualified person designated by the hoist user before returning to service. Source: ANSI E1.6-3-2019 §11.2.3."
@@ -4215,10 +4238,10 @@
       "topic": "Operations",
       "question": "Before raising a load to trim, what must be checked along the travel path?",
       "options": [
-        "That it is clear of obstructions for the full travel: rigging, fixtures, scenery, and structure",
+        "The full path is clear of obstructions",
         "Only the top 10 ft",
         "Nothing, if the plot was checked",
-        "Only the floor below the load"
+        "Only the floor below the load, since the air above it is open"
       ],
       "answerIndex": 0,
       "explanation": "Verifying the travel path is part of completing the system; a load that snags on the way up can shift and overload points. Outline topic: ETCP Candidate Handbook, Arena outline 2.C.3.a."
@@ -4229,10 +4252,10 @@
       "topic": "Operations",
       "question": "Whose signals does the hoist operator follow?",
       "options": [
-        "Only designated persons, except that a stop signal from anyone is obeyed",
-        "Anyone on the crew",
+        "Designated people, plus a stop from anyone",
         "Only the production manager",
-        "Only the spotter closest to the load"
+        "Only the spotter closest to the load",
+        "Anyone on the crew who can see the load and has a radio"
       ],
       "answerIndex": 0,
       "explanation": "Respond to signals from designated persons only, except that the operator shall respond to a stop signal from anyone. Source: ANSI E1.6-3-2019 §10.1.3."
@@ -4243,10 +4266,10 @@
       "topic": "Operations",
       "question": "After a lift with a manual chain hoist, what happens to the load?",
       "options": [
-        "It is moved onto static rigging and the hoist is taken out of the load path",
+        "It moves to static rigging",
+        "The hoist stays in place with a safety added",
         "It stays on the hoist for the show",
-        "The hand chain is tied off",
-        "The hoist stays in place with a safety added"
+        "The hand chain is tied off"
       ],
       "answerIndex": 0,
       "explanation": "After the lifting operation, loads shall be transferred to a static rigging support with the manual chain hoist removed from the load path. Source: ANSI E1.67-2021 §12.1."
@@ -4397,10 +4420,10 @@
       "topic": "Layout",
       "question": "Before a point goes up on the hand line, what should the ground rigger check?",
       "options": [
-        "The point matches the plot: correct sling lengths, correct hardware, shackle pins tight",
+        "The point matches the plot and the pins are tight",
+        "That the hoist is already on the point",
         "Only that the hand line knot is tied",
-        "Nothing, since the up rigger inspects it at the beam",
-        "That the hoist is already on the point"
+        "Nothing, since the up rigger inspects it at the beam"
       ],
       "answerIndex": 0,
       "explanation": "The ground rigger is the last check before the point leaves the floor: right lengths and hardware for that point on the plot, and every shackle pin tight. Outline topics: ETCP Candidate Handbook, Arena outline 2.A.1.a, 2.B.1.b."
@@ -4411,10 +4434,10 @@
       "topic": "Truss",
       "question": "Two box trusses are the same material and span. One is 12\" and one is 20.5\". Which carries more load?",
       "options": [
-        "The 20.5\", because its chords are farther apart, so it resists bending better",
-        "Both the same, since the material is the same",
+        "The 20.5\", because it resists bending better",
         "The 12\", because it weighs less",
-        "Whichever has more connection points"
+        "Whichever has more connection points",
+        "Both the same, since the material is the same"
       ],
       "answerIndex": 0,
       "explanation": "A taller truss puts its chords farther apart, which gives far more bending strength on the same span. Height and material are the main factors in a truss's capacity. Outline topic: ETCP Candidate Handbook, Arena outline 3.B.1.a."
@@ -5391,8 +5414,8 @@
       "topic": "Pipe",
       "question": "You double the distance between supports on a pipe carrying the same load per foot. What happens to its peak bending?",
       "options": [
-        "It becomes about four times as high",
-        "It doubles",
+        "About four times as high",
+        "It doubles, the same as the distance",
         "It stays the same",
         "It drops by half"
       ],
@@ -5475,10 +5498,10 @@
       "topic": "Taildowns",
       "question": "What is a taildown?",
       "options": [
-        "A vertical pipe clamped below a batten or truss to hang gear lower",
-        "The slack chain hanging from a hoist",
-        "A line that pulls a load sideways",
-        "A second hoist that backs up the first"
+        "A vertical pipe clamped below a batten or truss",
+        "A second hoist that backs up the first",
+        "The slack chain that hangs below a hoist after the load is at trim",
+        "A line that pulls a load sideways"
       ],
       "answerIndex": 0,
       "explanation": "It puts fixtures or cable below the main hanging position without a stand on the deck. A line that pulls a load sideways is a breastline. Source: app owner's notes."
@@ -5615,7 +5638,7 @@
       "topic": "Single point",
       "question": "Why does a plumb single point put no sideways force on the beam?",
       "options": [
-        "The line hangs straight down, so all its tension is vertical",
+        "All of its tension is vertical",
         "The hoist absorbs the sideways force",
         "The load is always under the beam's limit",
         "The sling is wrapped twice"
@@ -5727,10 +5750,10 @@
       "topic": "Attaching objects",
       "question": "Why pick up a truss at its panel points?",
       "options": [
-        "The load goes into the main chords and diagonals together",
-        "It keeps the slings from getting dirty",
-        "It makes the truss lighter",
-        "It lets you skip the load chart"
+        "The load goes into chords and diagonals",
+        "It makes the truss act lighter than it really is",
+        "It lets you skip the load chart",
+        "It keeps the slings from getting dirty"
       ],
       "answerIndex": 0,
       "explanation": "A sling between nodes bends the chord, which it is not built for. Source: general trade practice."
@@ -5941,21 +5964,9 @@
       "Chain bag size, corrected by swapping bags if needed",
       "Direction of movement, corrected by swapping wires in the control circuit if needed"
     ],
-    "mcx-2011": [
-      "Only the fuse and the power indicator light",
-      "Only the up/down buttons, the cable length, and the label color"
-    ],
     "mcx-2014": [
       "Category 1 stop, a controlled ramp-down before power removal",
       "Category 1 stop, a controlled ramp-down before power removal by relay"
-    ],
-    "mcx-2018": [
-      "Only service records from the last 12 months",
-      "Only the manual and the service records from the last 12 months"
-    ],
-    "mcx-2019": [
-      "The insurance certificate and venue contract",
-      "Hoist model numbers, the crew schedule, and the truck pack list"
     ],
     "mcx-2022": [
       "Light, Medium, and Heavy duty only",
@@ -6439,16 +6450,6 @@
       "mcx-1057",
       "A slow constant load applied over a long period",
       "A load that grows slowly as rain collects on a roof"
-    ],
-    [
-      "mcx-2011",
-      "Only the up/down buttons and cable length",
-      "Only the fuse and the power indicator light"
-    ],
-    [
-      "mcx-2019",
-      "Hoist model numbers and the crew schedule",
-      "The insurance certificate and the venue contract"
     ],
     [
       "mcx-2030",
