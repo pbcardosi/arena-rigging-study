@@ -7123,15 +7123,15 @@
       "id": "mcq-133",
       "domain": "M-B",
       "topic": "Rigging materials",
-      "question": "Which ASTM standard is NOT for overhead lifting?",
+      "question": "You find a chain in a road case with no grade marks or tag. Can you use it to hang a load overhead?",
       "options": [
-        "All are for overhead lifting",
-        "ASTM A413 (Carbon Chain)",
-        "ASTM A391 (Grade 80 Alloy)",
-        "ASTM A973 (Grade 100 Alloy)"
+        "Yes, if it looks heavy enough",
+        "No, only marked alloy chain",
+        "Yes, for loads under 500 lb",
+        "Yes, if you double it up"
       ],
       "answerIndex": 1,
-      "explanation": "ASTM A413 covers Carbon Steel Chain which is NOT for overhead lifting."
+      "explanation": "Overhead chain must be alloy, Grade 80 or 100, and marked. Without marks you cannot know its grade or rating. Source: ASTM A391 and A973 cover Grade 80 and 100 chain; ASTM A413 carbon chain is not for overhead lifting."
     },
     {
       "id": "mcq-135",
@@ -8901,29 +8901,29 @@
       "id": "mcx-2027",
       "domain": "M-B",
       "topic": "Chain hoists",
-      "question": "Per E1.6-2, what inspection applies to a rental hoist before each rental?",
+      "question": "A rental hoist comes back from another show. Its yearly inspection was last month. What does it need before the next rental?",
       "options": [
-        "A full teardown after every rental",
-        "A full teardown inspection after every rental, and a load test before each new rental",
-        "Frequent inspection before the next use or rental, and periodic inspection annually",
-        "Only a cosmetic check between rentals"
+        "Nothing, the yearly inspection covers it",
+        "Only a new label",
+        "Another frequent inspection",
+        "A full load test by the manufacturer"
       ],
       "answerIndex": 2,
-      "explanation": "E1.6-2 requires rental hoists to have frequent inspection prior to the next rental and periodic inspection at least annually. Source: ANSI E1.6-2-2020 §4.1.4."
+      "explanation": "Rental hoists get a frequent inspection before each rental, plus the yearly periodic inspection. Source: ANSI E1.6-2-2020 §4.1.4."
     },
     {
       "id": "mcx-2028",
       "domain": "M-B",
       "topic": "Chain hoists",
-      "question": "Per E1.6-2, what must happen to the brake when power is lost during a lift?",
+      "question": "The venue loses power halfway through a lift. What should a chain hoist do?",
       "options": [
-        "The brake must be reset manually before the load is held",
-        "The brake stops and holds the load",
-        "The load drifts down slowly by design",
-        "The load is released"
+        "Lower the load slowly to the floor",
+        "Stop and hold the load",
+        "Let the load down until power returns",
+        "Finish the lift on its backup battery"
       ],
       "answerIndex": 1,
-      "explanation": "E1.6-2 requires the brake to stop and hold the load on power loss; loss of power shall not result in loss of control or support of the load. Source: ANSI E1.6-2-2020 §3.9.2."
+      "explanation": "The brake must stop and hold the load by itself when power is lost. Source: ANSI E1.6-2-2020 §3.9.2."
     },
     {
       "id": "mcx-2029",
@@ -8999,15 +8999,15 @@
       "id": "mcx-2036",
       "domain": "M-B",
       "topic": "Chain hoists",
-      "question": "Per E1.67, a manual hoist brake must:",
+      "question": "You are lifting with a lever hoist and let go of the lever. What should the load do?",
       "options": [
-        "Stop and hold the load when the actuating force is removed",
-        "Slip slightly so the load can settle gently",
-        "Need a locking pin to hold the load",
-        "Hold the load only in the up direction until released"
+        "Stay where it is",
+        "Lower slowly to the floor",
+        "Drop one notch, then hold",
+        "Stay up only if the hook is latched"
       ],
       "answerIndex": 0,
-      "explanation": "E1.67 requires the brake to stop and hold the load when the actuating force is removed, and the direction selector must prevent unintended lowering. Source: ANSI E1.67-2021 §3.10.1."
+      "explanation": "The brake must stop and hold the load as soon as you let go. If it creeps down, stop using the hoist. Source: ANSI E1.67-2021 §3.10.1."
     },
     {
       "id": "mcx-2037",
@@ -9027,15 +9027,15 @@
       "id": "mcx-2038",
       "domain": "M-B",
       "topic": "Chain hoists",
-      "question": "Per E1.67, what happens to a manual hoist that fails inspection with questionable or visible damage?",
+      "question": "You pick up a lever hoist and the lever is bent. It still ratchets. What do you do?",
       "options": [
-        "Repaired on site by whoever is available, then returned to use",
-        "Tagged for repair but used for light loads until the shop is ready",
-        "Removed from service and marked; repairs by a qualified person; unrepairable units permanently removed",
-        "Tagged for repair; repaired on site by any competent crew member; unrepairable units sold as scrap"
+        "Use it for light loads only",
+        "Straighten the lever and carry on",
+        "Take it out of service and mark it",
+        "Put it back for the next crew"
       ],
       "answerIndex": 2,
-      "explanation": "E1.67 Section 4.6 requires removal from service on questionable results or visible damage, marking of damaged hoists, repairs by a qualified person, and permanent removal of unrepairable units. Source: ANSI E1.67-2021 §4.6."
+      "explanation": "A bent lever is a sign of overload. Mark the hoist so nobody uses it until a qualified person repairs it. Source: ANSI E1.67-2021 §4.6."
     },
     {
       "id": "mcx-2039",
@@ -9335,15 +9335,15 @@
       "id": "mcx-3021",
       "domain": "M-B",
       "topic": "Truss structures",
-      "question": "Per E1.2, what truss conditions require rejection?",
+      "question": "During load-in you find a truss section with one bent diagonal. What do you do?",
       "options": [
-        "Cosmetic scratches, discoloration, or anodizing wear on the tubes; welds are checked only after an incident",
-        "Twisting, racking, bending, missing elements, deformities, dents, abrasion, connection or weld defects",
-        "Cosmetic scratches or discoloration of the tubes",
-        "Only broken welds; dents are acceptable if small"
+        "Put it at the end, where the load is lower",
+        "Pull the section and use another",
+        "Hang only light fixtures on it",
+        "Bend it straight and fly it"
       ],
       "answerIndex": 1,
-      "explanation": "E1.2 lists rejection criteria: twisting/racking, bending, missing elements, deformities, dents, abrasion, and connection or weld defects; unrepairable modules are permanently removed. Source: ANSI E1.2-2021 §6.3.1."
+      "explanation": "A bent member takes the whole section out of service, because it no longer carries load the way it was designed to. Source: ANSI E1.2-2021 §6.3.1."
     },
     {
       "id": "mcx-3022",
@@ -9363,15 +9363,15 @@
       "id": "mcx-3023",
       "domain": "M-B",
       "topic": "Truss structures",
-      "question": "Per E1.15, what portion of an assembly's weight may a single fixture represent on a lighting stand?",
+      "question": "A boom and base assembly weighs 200 lb. What is the heaviest single fixture you should put on it?",
       "options": [
-        "No more than 50% of the assembly weight",
-        "No more than 75% of the assembly weight",
-        "No more than 25% of the stand's rated load",
-        "No more than 35% of the assembly weight"
+        "100 lb",
+        "35 lb",
+        "200 lb",
+        "70 lb"
       ],
       "answerIndex": 3,
-      "explanation": "E1.15 allows a single fixture up to 35% of the assembly weight; multiple fixtures may total 50% evenly distributed, with design factor at least 2.5. Source: ANSI E1.15-2006 (R2021) §4.1."
+      "explanation": "One fixture should be no more than 35% of the assembly weight: 200 × 0.35 = 70 lb. Source: ANSI E1.15-2006 (R2021) §4.1."
     },
     {
       "id": "mcx-3024",
@@ -9391,15 +9391,15 @@
       "id": "mcx-3025",
       "domain": "M-B",
       "topic": "Truss structures",
-      "question": "Per E1.21, what design factor applies against overturning and sliding for outdoor ground-supported structures?",
+      "question": "Wind pushes an outdoor ground-supported structure sideways with 1,000 lb. At minimum, how much must it resist before it slides?",
       "options": [
-        "10",
-        "1.5",
-        "2.5",
-        "5"
+        "1,000 lb",
+        "1,500 lb",
+        "1,250 lb",
+        "3,000 lb"
       ],
       "answerIndex": 1,
-      "explanation": "E1.21 requires a minimum design factor of 1.5 against overturning and sliding, and also against ballast uplift and slippage. Source: ANSI E1.21-2024 §3.5.3.4, §3.9.4.1."
+      "explanation": "The minimum design factor against sliding is 1.5: 1,000 × 1.5 = 1,500 lb. Source: ANSI E1.21-2024 §3.5.3.4."
     },
     {
       "id": "mcx-4101",
@@ -9573,29 +9573,29 @@
       "id": "mcx-4306",
       "domain": "M-B",
       "topic": "Slings",
-      "question": "Per OSHA 1910.184, a wire rope sling must be removed from service with:",
+      "question": "You inspect a wire rope sling and count 11 broken wires spread through one rope lay. What do you do?",
       "options": [
-        "Ten randomly distributed broken wires in one rope lay, or five broken wires in one strand in one rope lay",
-        "Six randomly distributed broken wires in one rope lay, or three broken wires in one strand in one rope lay",
-        "Three broken wires of any kind anywhere in the sling body",
-        "Two randomly distributed broken wires in six rope diameters"
+        "Take it out of service",
+        "Keep using it, since the limit is 20",
+        "Cut its rating in half",
+        "Trim the broken ends and use it"
       ],
       "answerIndex": 0,
-      "explanation": "1910.184(f)(5)(i). Source: OSHA 29 CFR 1910.184(f)(5)(i)."
+      "explanation": "A sling comes out of service at ten broken wires spread through one lay, or five in one strand. Source: OSHA 29 CFR 1910.184(f)(5)(i)."
     },
     {
       "id": "mcx-4307",
       "domain": "M-B",
       "topic": "Slings",
-      "question": "Per OSHA 1910.184, wear or scraping of what fraction of the outside individual wire diameter triggers removal?",
+      "question": "The outside wires on a sling were 0.030 in thick when new. They are now worn to 0.018 in. Can you use it?",
       "options": [
-        "10 percent of the overall rope diameter",
-        "One-half of the original outside wire diameter",
-        "Any visible wear on the outside wires",
-        "One-third of the original outside wire diameter"
+        "Yes, more than half is left",
+        "Yes, wear does not matter if no wires are broken",
+        "No, any wear takes it out of service",
+        "No, more than one third is worn away"
       ],
       "answerIndex": 3,
-      "explanation": "1910.184(f)(5)(ii): wear or scraping of one-third the original diameter of outside individual wires. The 10 percent rule appears in 1926.251(c)(4)(iv) for broken-wire count over an 8-diameter length, not wear. Source: OSHA 29 CFR 1910.184(f)(5)(ii)."
+      "explanation": "0.012 in is gone, and one third of 0.030 is 0.010 in. At one third worn, the sling comes out of service. Source: OSHA 29 CFR 1910.184(f)(5)(ii)."
     },
     {
       "id": "mcx-4308",
@@ -9629,15 +9629,15 @@
       "id": "mcx-4312",
       "domain": "M-B",
       "topic": "Wire rope",
-      "question": "Per OSHA 1926.251(c)(4)(iv), wire rope is not to be used if, in a length of eight diameters:",
+      "question": "A rigging rope has 114 wires. You count 13 broken in a length of eight rope diameters. Can you use it?",
       "options": [
-        "Wear reaches one-third of the outside wire diameter",
-        "Total visible broken wires exceed 10 percent of the total number of wires",
-        "Total visible broken wires exceed 25 percent of the total number of wires",
-        "Any single wire is broken anywhere in the length"
+        "Yes, the limit works out to 28",
+        "No, the limit works out to 11",
+        "Yes, 13 is under 25",
+        "No, one broken wire is too many"
       ],
       "answerIndex": 1,
-      "explanation": "The eight-diameter / 10 percent rule is 1926.251's own criterion for rigging rope - distinct from 1910.184's sling counts. Source: OSHA 29 CFR 1926.251(c)(4)(iv)."
+      "explanation": "The rope is out when more than 10% of its wires are broken in eight diameters: 114 × 0.10 = 11.4, and 13 is more than that. Source: OSHA 29 CFR 1926.251(c)(4)(iv)."
     },
     {
       "id": "mcx-4313",
@@ -10231,15 +10231,15 @@
       "id": "mcx-4941",
       "domain": "M-B",
       "topic": "Chain hoist service classes",
-      "question": "Under E1.6-2-2020, which service class covers a hoist used 25 or fewer days per year but at least once?",
+      "question": "A venue's house hoist runs about 20 days a year indoors. Which service class sets its inspection schedule?",
       "options": [
-        "Normal Service",
-        "Severe Service",
-        "Rental Service",
-        "Standby Service"
+        "Normal",
+        "Severe",
+        "Out of Service",
+        "Standby"
       ],
       "answerIndex": 3,
-      "explanation": "Standby Service means 25 or fewer days per year but at least once per year. Normal Service is more than 25 days a year; Severe adds abnormal environments; Rental is driven by irregular rental use. Source: ANSI E1.6-2-2020 §4.1.3."
+      "explanation": "Standby covers 25 or fewer days a year, but at least one. More than 25 days is Normal. Source: ANSI E1.6-2-2020 §4.1.3."
     },
     {
       "id": "mcx-4942",
@@ -10287,15 +10287,15 @@
       "id": "mcx-4945",
       "domain": "M-B",
       "topic": "Chain hoist service classes",
-      "question": "A chain hoist has been idle for over a year. Before it returns to work, what does E1.6-2-2020 require?",
+      "question": "A chain hoist has sat in storage for 14 months. What does it need before you use it?",
       "options": [
-        "Tag it with the serial number; complete the frequent-inspection list only, then return it to the rental pool",
-        "Replace the load chain and brake pads before any use, then load test it",
-        "Nothing beyond a visual check by the operator before the first lift",
-        "Tag it with the serial number and removal date; complete the full periodic-inspection list before reintroduction"
+        "A quick bump test",
+        "A new load chain",
+        "Nothing, if it was stored dry",
+        "A full periodic inspection"
       ],
       "answerIndex": 3,
-      "explanation": "Out of Service means no operation for a year or longer: the hoist is tagged with its serial number and the date removed from service, and all Table 4.2.3 periodic items are inspected before reintroduction. Source: ANSI E1.6-2-2020 §4.1.5."
+      "explanation": "After a year or more without use, a hoist gets the full periodic inspection before it goes back to work. Source: ANSI E1.6-2-2020 §4.1.5."
     },
     {
       "id": "mcx-4952",
@@ -10735,29 +10735,29 @@
       "id": "mcx-5011",
       "domain": "M-B",
       "topic": "Hand and lever hoists",
-      "question": "What minimum factor of safety does E1.67-2021 require for hand and lever hoist components?",
+      "question": "A lever hoist is rated for 1,500 lb. At the minimum factor of safety, how much must its weakest part be able to take?",
       "options": [
-        "8 to 1 on the load chain only; 4 to 1 elsewhere",
-        "5 to 1 on the hook and load chain only",
-        "4 to 1 on any component under full rated load",
-        "2 to 1 on any component, assuming a competent operator"
+        "7,500 lb",
+        "4,500 lb",
+        "6,000 lb",
+        "1,875 lb"
       ],
       "answerIndex": 2,
-      "explanation": "The hoist is designed so the minimum factor of safety is no less than 4:1 on any component under full rated load, including self-weight in the stress picture. Source: ANSI E1.67-2021 §3.2.2."
+      "explanation": "Hand and lever hoists need at least 4:1: 1,500 × 4 = 6,000 lb. That margin is not extra capacity, so never load it past 1,500 lb. Source: ANSI E1.67-2021 §3.2.2."
     },
     {
       "id": "mcx-5013",
       "domain": "M-B",
       "topic": "Hand and lever hoists",
-      "question": "What does E1.67-2021 require of a hand-chain container?",
+      "question": "A hoist has 80 ft of chain, and its chain bag holds 60 ft. What do you do?",
       "options": [
-        "Designed by a qualified person or manufacturer, holding the entire chain length with attachments rated for chain plus container",
-        "Designed by the user, holding at least half the chain length, with attachments rated for the chain weight only",
-        "Any container that fits, attached with wire to the hoist body",
-        "No requirements if the container is used only briefly during the load-in"
+        "Get a bag that holds all 80 ft",
+        "Let the extra 20 ft hang over the side",
+        "Tie off the extra chain to the truss",
+        "Stop the lift before the bag fills"
       ],
       "answerIndex": 0,
-      "explanation": "Chain containers are designed by a qualified person or the hoist manufacturer, sized to hold the entire chain length, with attachment points and mounts capable of withstanding the total chain and container weight. Source: ANSI E1.67-2021 §3.13."
+      "explanation": "The bag must hold the whole chain, and its mounts must hold the chain plus the bag. Overflowing chain can fall or jam the hoist. Source: ANSI E1.67-2021 §3.13."
     },
     {
       "id": "mcx-5014",
@@ -10777,43 +10777,43 @@
       "id": "mcx-5015",
       "domain": "M-B",
       "topic": "Hand and lever hoists",
-      "question": "Under E1.67-2021, what LHZ discipline applies to loads and the load hazard zone?",
+      "question": "The quickest way to the loading dock is under a truss that is being raised. What do you tell the crew?",
       "options": [
-        "Restrict access to the LHZ only when the load is over the audience; evacuation is the venue's job",
-        "Only the operator decides who may enter the LHZ during lifts",
-        "Restrict or eliminate access to suspended loads and the LHZ, and provide emergency evacuation means",
-        "The LHZ applies only to indoor venues with an audience present"
+        "Walk through quickly, one at a time",
+        "Go through if you wear a hard hat",
+        "Go around, and keep the area clear",
+        "Go through once it is above head height"
       ],
       "answerIndex": 2,
-      "explanation": "Risk reduction includes restricting or eliminating access to suspended loads and to the load hazard zone, plus providing a means for emergency evacuation from both. Source: ANSI E1.67-2021 §10.4."
+      "explanation": "Keep people out from under suspended loads and out of the hazard zone, and keep a way out open. Source: ANSI E1.67-2021 §10.4."
     },
     {
       "id": "mcx-5016",
       "domain": "M-B",
       "topic": "Chain hoist operation",
-      "question": "Whose STOP signal must a chain hoist operator obey under E1.6-3-2019?",
+      "question": "A stagehand who is not on your rigging crew yells \"Stop!\" during a lift. What does the hoist operator do?",
       "options": [
-        "Only crew wearing radios",
-        "A stop signal from anyone",
-        "Only the production rigger",
-        "Only the hoist owner"
+        "Checks with the head rigger first",
+        "Stops right away",
+        "Keeps going, since only the crew gives signals",
+        "Slows down and looks around"
       ],
       "answerIndex": 1,
-      "explanation": "The operator responds to signals from designated persons only - but shall respond to a stop signal from anyone. Anyone can see a danger the operator has missed. Source: ANSI E1.6-3-2019 §10.1.3."
+      "explanation": "Movement signals come only from designated people, but a stop signal from anyone must be obeyed. Source: ANSI E1.6-3-2019 §10.1.3."
     },
     {
       "id": "mcx-5017",
       "domain": "M-B",
       "topic": "Chain hoist operation",
-      "question": "What bumping discipline does E1.6-3-2019 set before moving a parked load?",
+      "question": "A truss has been parked at trim since lunch, and now you need to move it. What do you do first?",
       "options": [
-        "Bump each hoist in the intended direction of travel, and avoid quick repetitive bumping - wait a few seconds between bumps",
-        "Bump only hoists rated over 1 ton, using quick repeated taps opposite to the direction of travel to confirm direction",
-        "Never bump — start the move under load so all hoists share it from the start",
-        "Run each hoist at full speed briefly, then move the load in one continuous run"
+        "Bump each hoist in the direction of travel",
+        "Run all the hoists at full speed",
+        "Tap UP and DOWN quickly several times",
+        "Release the brakes by hand"
       ],
       "answerIndex": 0,
-      "explanation": "Before moving a parked load each hoist is bumped in its intended direction of travel to confirm correct operation, and the operator avoids quick repetitive bumping by waiting a few seconds between bumps. Source: ANSI E1.6-3-2019 §9.1.4, §10.1.4."
+      "explanation": "A bump shows that each hoist works and moves the right way. Wait a few seconds between bumps. Source: ANSI E1.6-3-2019 §9.1.4, §10.1.4."
     },
     {
       "id": "mcx-5018",
@@ -10833,29 +10833,29 @@
       "id": "mcx-5019",
       "domain": "M-B",
       "topic": "Chain hoist operation",
-      "question": "How is a hoist positioned relative to its anchorage point, per E1.6-3-2019?",
+      "question": "A hoist is hooked to a load that sits 3 ft to one side of its overhead point. What will happen if you lift now?",
       "options": [
-        "Anywhere within 10 feet",
-        "Directly over the stage manager",
-        "Under the anchorage point, to prevent a swing hazard",
-        "Slightly off-center so the load clears the structure"
+        "The load will rise straight up",
+        "The hoist will correct itself",
+        "The load will swing toward the point",
+        "Nothing, if the load is light"
       ],
       "answerIndex": 2,
-      "explanation": "Ensure the load system and hoist are positioned under the anchorage point to prevent a swing hazard - an off-center hoist turns the load into a pendulum. Source: ANSI E1.6-3-2019 §9.2."
+      "explanation": "Set the hoist and load under the point before lifting. Lifting from the side turns the load into a pendulum. Source: ANSI E1.6-3-2019 §9.2."
     },
     {
       "id": "mcx-5020",
       "domain": "M-B",
       "topic": "Chain hoist operation",
-      "question": "What does E1.6-3-2019 say about hoist orientation during operation?",
+      "question": "Your crew wants to hang the hoists upside down from how they are normally used. What do you check?",
       "options": [
-        "Operate only in the orientation approved by the manufacturer",
-        "Any orientation with a tag line",
-        "Vertical only for lever hoists",
-        "Orientation does not matter for serially manufactured hoists"
+        "That the manufacturer approves that orientation",
+        "That the hoists are all the same color",
+        "That the load is under half the rating",
+        "That the chain bags still fit on"
       ],
       "answerIndex": 0,
-      "explanation": "Only operate the hoist in an orientation approved by the manufacturer - serial hoists are engineered for specific mounting attitudes, and unapproved orientations change the internal load paths. Source: ANSI E1.6-3-2019 §10.1.1."
+      "explanation": "Run a hoist only in an orientation its manufacturer approves. The wrong one can affect the brake, the oil and the chain feed. Source: ANSI E1.6-3-2019 §10.1.1."
     },
     {
       "id": "mcx-5026",

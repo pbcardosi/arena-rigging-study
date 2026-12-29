@@ -302,16 +302,40 @@
       "explanation": "Maintenance is general industry, which starts at 4 ft. Construction starts at 6 ft. Many venues use the stricter rule for everyone. Source: OSHA 29 CFR 1910.28(b)(1); 1926.501(b)(1)."
     },
     "mcx-4306": {
-      "explanation": "1910.184(f)(5)(i). The 6/3 counts belong to crane running ropes under 1926.1413(a)(2)(ii)(A), and 2-in-6-diameters belongs to rotation-resistant crane rope - don't mix them."
+      "question": "You inspect a wire rope sling and count 11 broken wires spread through one rope lay. What do you do?",
+      "options": [
+        "Take it out of service",
+        "Keep using it, since the limit is 20",
+        "Cut its rating in half",
+        "Trim the broken ends and use it"
+      ],
+      "answerIndex": 0,
+      "explanation": "A sling comes out of service at ten broken wires spread through one lay, or five in one strand. Source: OSHA 29 CFR 1910.184(f)(5)(i)."
     },
     "mcx-4307": {
-      "explanation": "1910.184(f)(5)(ii): wear or scraping of one-third the original diameter of outside individual wires. The 10 percent rule appears in 1926.251(c)(4)(iv) for broken-wire count over an 8-diameter length, not wear."
+      "question": "The outside wires on a sling were 0.030 in thick when new. They are now worn to 0.018 in. Can you use it?",
+      "options": [
+        "No, more than one third is worn away",
+        "Yes, more than half is left",
+        "Yes, wear does not matter if no wires are broken",
+        "No, any wear takes it out of service"
+      ],
+      "answerIndex": 0,
+      "explanation": "0.012 in is gone, and one third of 0.030 is 0.010 in. At one third worn, the sling comes out of service. Source: OSHA 29 CFR 1910.184(f)(5)(ii)."
     },
     "mcx-4308": {
       "explanation": "1910.184(b) definitions: proof test is a nondestructive tension test applied to verify construction and workmanship; rated capacity/WLL is the maximum load allowed."
     },
     "mcx-4312": {
-      "question": "Per OSHA 1926.251(c)(4)(iv), wire rope is not to be used if, in a length of eight diameters:"
+      "question": "A rigging rope has 114 wires. You count 13 broken in a length of eight rope diameters. Can you use it?",
+      "options": [
+        "No, the limit works out to 11",
+        "Yes, the limit works out to 28",
+        "Yes, 13 is under 25",
+        "No, one broken wire is too many"
+      ],
+      "answerIndex": 0,
+      "explanation": "The rope is out when more than 10% of its wires are broken in eight diameters: 114 × 0.10 = 11.4, and 13 is more than that. Source: OSHA 29 CFR 1926.251(c)(4)(iv)."
     },
     "mcx-4314": {
       "question": "Per OSHA 1910.147(c)(1), an energy control program consists of:"
@@ -1063,6 +1087,193 @@
       ],
       "answerIndex": 0,
       "explanation": "A cracked clamp is an immediate hazard. Tag or lock out the point so nobody uses it, get the load off it safely, and replace the clamp before the point goes back in use. Source: ANSI E1.47-2020 §9.1."
+    },
+    "mcq-133": {
+      "question": "You find a chain in a road case with no grade marks or tag. Can you use it to hang a load overhead?",
+      "options": [
+        "No, only marked alloy chain",
+        "Yes, if it looks heavy enough",
+        "Yes, for loads under 500 lb",
+        "Yes, if you double it up"
+      ],
+      "answerIndex": 0,
+      "explanation": "Overhead chain must be alloy, Grade 80 or 100, and marked. Without marks you cannot know its grade or rating. Source: ASTM A391 and A973 cover Grade 80 and 100 chain; ASTM A413 carbon chain is not for overhead lifting."
+    },
+    "mcx-2028": {
+      "question": "The venue loses power halfway through a lift. What should a chain hoist do?",
+      "options": [
+        "Stop and hold the load",
+        "Lower the load slowly to the floor",
+        "Let the load down until power returns",
+        "Finish the lift on its backup battery"
+      ],
+      "answerIndex": 0,
+      "explanation": "The brake must stop and hold the load by itself when power is lost. Source: ANSI E1.6-2-2020 §3.9.2."
+    },
+    "mcx-2027": {
+      "question": "A rental hoist comes back from another show. Its yearly inspection was last month. What does it need before the next rental?",
+      "options": [
+        "Another frequent inspection",
+        "Nothing, the yearly inspection covers it",
+        "Only a new label",
+        "A full load test by the manufacturer"
+      ],
+      "answerIndex": 0,
+      "explanation": "Rental hoists get a frequent inspection before each rental, plus the yearly periodic inspection. Source: ANSI E1.6-2-2020 §4.1.4."
+    },
+    "mcx-5011": {
+      "question": "A lever hoist is rated for 1,500 lb. At the minimum factor of safety, how much must its weakest part be able to take?",
+      "options": [
+        "6,000 lb",
+        "7,500 lb",
+        "4,500 lb",
+        "1,875 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hand and lever hoists need at least 4:1: 1,500 × 4 = 6,000 lb. That margin is not extra capacity, so never load it past 1,500 lb. Source: ANSI E1.67-2021 §3.2.2."
+    },
+    "mcx-2036": {
+      "question": "You are lifting with a lever hoist and let go of the lever. What should the load do?",
+      "options": [
+        "Stay where it is",
+        "Lower slowly to the floor",
+        "Drop one notch, then hold",
+        "Stay up only if the hook is latched"
+      ],
+      "answerIndex": 0,
+      "explanation": "The brake must stop and hold the load as soon as you let go. If it creeps down, stop using the hoist. Source: ANSI E1.67-2021 §3.10.1."
+    },
+    "mcx-2038": {
+      "question": "You pick up a lever hoist and the lever is bent. It still ratchets. What do you do?",
+      "options": [
+        "Take it out of service and mark it",
+        "Use it for light loads only",
+        "Straighten the lever and carry on",
+        "Put it back for the next crew"
+      ],
+      "answerIndex": 0,
+      "explanation": "A bent lever is a sign of overload. Mark the hoist so nobody uses it until a qualified person repairs it. Source: ANSI E1.67-2021 §4.6."
+    },
+    "mcx-3021": {
+      "question": "During load-in you find a truss section with one bent diagonal. What do you do?",
+      "options": [
+        "Pull the section and use another",
+        "Put it at the end, where the load is lower",
+        "Hang only light fixtures on it",
+        "Bend it straight and fly it"
+      ],
+      "answerIndex": 0,
+      "explanation": "A bent member takes the whole section out of service, because it no longer carries load the way it was designed to. Source: ANSI E1.2-2021 §6.3.1."
+    },
+    "mcx-3023": {
+      "question": "A boom and base assembly weighs 200 lb. What is the heaviest single fixture you should put on it?",
+      "options": [
+        "70 lb",
+        "100 lb",
+        "35 lb",
+        "200 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "One fixture should be no more than 35% of the assembly weight: 200 × 0.35 = 70 lb. Source: ANSI E1.15-2006 (R2021) §4.1."
+    },
+    "mcx-3025": {
+      "question": "Wind pushes an outdoor ground-supported structure sideways with 1,000 lb. At minimum, how much must it resist before it slides?",
+      "options": [
+        "1,500 lb",
+        "1,000 lb",
+        "1,250 lb",
+        "3,000 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "The minimum design factor against sliding is 1.5: 1,000 × 1.5 = 1,500 lb. Source: ANSI E1.21-2024 §3.5.3.4."
+    },
+    "mcx-4941": {
+      "question": "A venue's house hoist runs about 20 days a year indoors. Which service class sets its inspection schedule?",
+      "options": [
+        "Standby",
+        "Normal",
+        "Severe",
+        "Out of Service"
+      ],
+      "answerIndex": 0,
+      "explanation": "Standby covers 25 or fewer days a year, but at least one. More than 25 days is Normal. Source: ANSI E1.6-2-2020 §4.1.3."
+    },
+    "mcx-4945": {
+      "question": "A chain hoist has sat in storage for 14 months. What does it need before you use it?",
+      "options": [
+        "A full periodic inspection",
+        "A quick bump test",
+        "A new load chain",
+        "Nothing, if it was stored dry"
+      ],
+      "answerIndex": 0,
+      "explanation": "After a year or more without use, a hoist gets the full periodic inspection before it goes back to work. Source: ANSI E1.6-2-2020 §4.1.5."
+    },
+    "mcx-5013": {
+      "question": "A hoist has 80 ft of chain, and its chain bag holds 60 ft. What do you do?",
+      "options": [
+        "Get a bag that holds all 80 ft",
+        "Let the extra 20 ft hang over the side",
+        "Tie off the extra chain to the truss",
+        "Stop the lift before the bag fills"
+      ],
+      "answerIndex": 0,
+      "explanation": "The bag must hold the whole chain, and its mounts must hold the chain plus the bag. Overflowing chain can fall or jam the hoist. Source: ANSI E1.67-2021 §3.13."
+    },
+    "mcx-5015": {
+      "question": "The quickest way to the loading dock is under a truss that is being raised. What do you tell the crew?",
+      "options": [
+        "Go around, and keep the area clear",
+        "Walk through quickly, one at a time",
+        "Go through if you wear a hard hat",
+        "Go through once it is above head height"
+      ],
+      "answerIndex": 0,
+      "explanation": "Keep people out from under suspended loads and out of the hazard zone, and keep a way out open. Source: ANSI E1.67-2021 §10.4."
+    },
+    "mcx-5016": {
+      "question": "A stagehand who is not on your rigging crew yells \"Stop!\" during a lift. What does the hoist operator do?",
+      "options": [
+        "Stops right away",
+        "Checks with the head rigger first",
+        "Keeps going, since only the crew gives signals",
+        "Slows down and looks around"
+      ],
+      "answerIndex": 0,
+      "explanation": "Movement signals come only from designated people, but a stop signal from anyone must be obeyed. Source: ANSI E1.6-3-2019 §10.1.3."
+    },
+    "mcx-5017": {
+      "question": "A truss has been parked at trim since lunch, and now you need to move it. What do you do first?",
+      "options": [
+        "Bump each hoist in the direction of travel",
+        "Run all the hoists at full speed",
+        "Tap UP and DOWN quickly several times",
+        "Release the brakes by hand"
+      ],
+      "answerIndex": 0,
+      "explanation": "A bump shows that each hoist works and moves the right way. Wait a few seconds between bumps. Source: ANSI E1.6-3-2019 §9.1.4, §10.1.4."
+    },
+    "mcx-5019": {
+      "question": "A hoist is hooked to a load that sits 3 ft to one side of its overhead point. What will happen if you lift now?",
+      "options": [
+        "The load will swing toward the point",
+        "The load will rise straight up",
+        "The hoist will correct itself",
+        "Nothing, if the load is light"
+      ],
+      "answerIndex": 0,
+      "explanation": "Set the hoist and load under the point before lifting. Lifting from the side turns the load into a pendulum. Source: ANSI E1.6-3-2019 §9.2."
+    },
+    "mcx-5020": {
+      "question": "Your crew wants to hang the hoists upside down from how they are normally used. What do you check?",
+      "options": [
+        "That the manufacturer approves that orientation",
+        "That the hoists are all the same color",
+        "That the load is under half the rating",
+        "That the chain bags still fit on"
+      ],
+      "answerIndex": 0,
+      "explanation": "Run a hoist only in an orientation its manufacturer approves. The wrong one can affect the brake, the oil and the chain feed. Source: ANSI E1.6-3-2019 §10.1.1."
     }
   },
   "distractors": {
@@ -1396,11 +1607,6 @@
       "Indoor, Outdoor, and Touring only",
       "Static, Dynamic, and Overhead only"
     ],
-    "mcx-2027": [
-      "Only a cosmetic check between rentals",
-      "A full teardown after every rental",
-      "No inspection; renters inspect before use"
-    ],
     "mcx-2029": [
       "A static hold test at 200% of WLL",
       "The chain proof test at 1.5 times rated load",
@@ -1426,20 +1632,10 @@
       "5:1 versus rated load",
       "8:1 versus rated load"
     ],
-    "mcx-2036": [
-      "Hold the load only in the up direction",
-      "Need a locking pin to hold the load",
-      "Be released by hand before the chain moves"
-    ],
     "mcx-2037": [
       "Every 6 months by the operator, with the hoist left rigged in use",
       "Every 12 months by a competent person, while the hoist stays in service",
       "Only when damage is reported, by the rental company"
-    ],
-    "mcx-2038": [
-      "Kept in service at 50% of its rated load until the next annual inspection",
-      "Repaired on site by whoever is available, then returned to use",
-      "Tagged for repair but used for light loads until the shop is ready"
     ],
     "mcx-2040": [
       "The supply is single phase, since portable hoists only run on single phase",
@@ -1486,20 +1682,10 @@
       "1,000 lb per rail, or 4,000 lb combined",
       "5,000 lb per rail, or 20,000 lb combined"
     ],
-    "mcx-3021": [
-      "Cosmetic scratches or discoloration of the tubes",
-      "Only broken welds; dents are acceptable if small",
-      "Only missing ID tags; physical damage is a judgment call"
-    ],
     "mcx-3022": [
       "It stays rigged and in service while inspected",
       "Only its connectors are checked; tubes are skipped",
       "It is load tested to 150% of the load table"
-    ],
-    "mcx-3023": [
-      "No more than 50% of the assembly weight",
-      "No more than 75% of the assembly weight",
-      "No more than 25% of the stand's rated load"
     ],
     "mcx-3024": [
       "At least two",
@@ -1526,16 +1712,6 @@
       "15 feet (4.6 m) or more above a lower level",
       "Any height above the ground or floor"
     ],
-    "mcx-4306": [
-      "Six randomly distributed broken wires in one rope lay, or three in one strand",
-      "Three broken wires of any kind anywhere in the sling body",
-      "Two randomly distributed broken wires in six rope diameters"
-    ],
-    "mcx-4307": [
-      "10 percent of the overall rope diameter",
-      "One-half of the original outside wire diameter",
-      "Any visible wear on the outside wires"
-    ],
     "mcx-4308": [
       "A visual inspection by the rigger before each use",
       "A magnetic particle inspection of fittings and eyes",
@@ -1545,11 +1721,6 @@
       "By three or more clips with the saddles on the live end",
       "By any clip arrangement rated at full rope capacity",
       "By a knot, if backed up with two wire rope clips"
-    ],
-    "mcx-4312": [
-      "Two wires are broken anywhere in six rope diameters",
-      "Any single wire is broken anywhere in the length",
-      "Wear reaches one-third of the outside wire diameter"
     ],
     "mcx-4313": [
       "Any employee who works near or operates the machine or equipment being serviced",
@@ -1666,11 +1837,6 @@
       "The hook must never show deformation and is replaced on a monthly schedule",
       "The hook must have cracks weld-repaired and retested before reuse"
     ],
-    "mcx-4945": [
-      "Run the frequent-inspection list only, then return it to the rental pool",
-      "Replace the load chain and brake pads before any use, then load test it",
-      "Nothing beyond a visual check by the operator before the first lift"
-    ],
     "mcx-4952": [
       "Momentary buttons that spring back as soon as they are released, colored any color",
       "Wireless-only activation, so operators can stop hoists from anywhere in the venue",
@@ -1746,30 +1912,10 @@
       "A wire tying a hook to the load sling",
       "A type of rigging point inspection report"
     ],
-    "mcx-5011": [
-      "2 to 1 on any component, assuming a competent operator",
-      "8 to 1 on the load chain only; 4 to 1 elsewhere",
-      "5 to 1 on the hook and load chain only"
-    ],
-    "mcx-5013": [
-      "Any container that fits, attached with wire to the hoist body, sized for the slack chain",
-      "Designed by the user, holding at least half the chain length, rated for the chain only",
-      "No requirements if the container is used only briefly during the load-in"
-    ],
     "mcx-5014": [
       "A competent person; the hoist stays in service",
       "The manufacturer only; no downtime is needed",
       "The hoist owner, during normal operation"
-    ],
-    "mcx-5015": [
-      "The LHZ applies only to indoor venues with an audience present",
-      "No restriction is needed when qualified operators run the hoists",
-      "Only the operator decides who may enter the LHZ during lifts"
-    ],
-    "mcx-5017": [
-      "Run each hoist at full speed briefly to test it, then move the load in one continuous run",
-      "Never bump — start the move under load so all hoists share it from the start",
-      "Bump only hoists rated over 1 ton, using quick repeated taps to confirm direction"
     ],
     "mcx-5018": [
       "Any time, if wearing insulated gloves",
@@ -5706,10 +5852,6 @@
       "Light, Medium, and Heavy duty only",
       "Light, Normal, Heavy, Touring, and Out of Service"
     ],
-    "mcx-2027": [
-      "No inspection; renters inspect before use",
-      "A full teardown inspection after every rental, and a load test before each new rental"
-    ],
     "mcx-2030": [
       "Rated capacity and serial number only; other data goes in the manual",
       "Rated capacity, model name, purchase date, owner's name, chain length, and date of last inspection"
@@ -5722,17 +5864,9 @@
       "Static load test at 1.25X WLL only; dynamic and E-stop tests are done by the manufacturer",
       "Static load test at 1.25X WLL and dynamic test at 1.25X WLL at maximum speed only; the E-stop is tested down only"
     ],
-    "mcx-2036": [
-      "Be released by hand before the chain moves",
-      "Hold the load only in the up direction until released"
-    ],
     "mcx-2037": [
       "Every 12 months by a competent person, while the hoist stays in service",
       "Every 12 months by a competent person, with the hoist left in service during inspection"
-    ],
-    "mcx-2038": [
-      "Kept in service at 50% of its rated load until the next annual inspection",
-      "Tagged for repair; repaired on site by any competent crew member; unrepairable units sold as scrap"
     ],
     "mcx-2040": [
       "The supply is single phase, since portable hoists only run on single phase",
@@ -5754,10 +5888,6 @@
       "The venue rental agreement and house rules",
       "The audio engineer's system design and prediction notes"
     ],
-    "mcx-3021": [
-      "Only missing ID tags; physical damage is a judgment call",
-      "Cosmetic scratches, discoloration, or anodizing wear on the tubes; welds are checked only after an incident"
-    ],
     "mcx-4101": [
       "A973 for Grade 80 and A391 for Grade 100",
       "A413/A413M for Grade 80 chain and A391/A391M for Grade 100 chain"
@@ -5770,10 +5900,6 @@
       "Electric chain hoists for vertical lifting of freely suspended loads",
       "Electric and air powered wire rope hoists for lifting of freely suspended loads"
     ],
-    "mcx-4306": [
-      "Six randomly distributed broken wires in one rope lay, or three in one strand",
-      "Six randomly distributed broken wires in one rope lay, or three broken wires in one strand in one rope lay"
-    ],
     "mcx-4308": [
       "A magnetic particle inspection of fittings and eyes",
       "A destructive tension test of a sample sling performed by an independent lab"
@@ -5781,10 +5907,6 @@
     "mcx-4311": [
       "By three or more clips with the saddles on the live end",
       "By wire rope clips with the saddles on the live end, or by a knot backed up with a clip"
-    ],
-    "mcx-4312": [
-      "Two wires are broken anywhere in six rope diameters",
-      "Total visible broken wires exceed 25 percent of the total number of wires"
     ],
     "mcx-4313": [
       "Any employee who works near or operates the machine or equipment being serviced",
@@ -5850,10 +5972,6 @@
       "The hook must never show deformation and is replaced on a monthly schedule",
       "The hook must be cast steel with a rated design factor of 10:1, so it never visibly deforms before failure"
     ],
-    "mcx-4945": [
-      "Run the frequent-inspection list only, then return it to the rental pool",
-      "Tag it with the serial number; complete the frequent-inspection list only, then return it to the rental pool"
-    ],
     "mcx-4952": [
       "Momentary buttons that spring back as soon as they are released, colored any color",
       "Momentary buttons that spring back on release, so power returns automatically once the hazard is cleared"
@@ -5898,25 +6016,9 @@
       "Padding between a beam clamp and the flange",
       "A wire that ties a hook latch closed on the load sling"
     ],
-    "mcx-5013": [
-      "Any container that fits, attached with wire to the hoist body, sized for the slack chain",
-      "Designed by the user, holding at least half the chain length, with attachments rated for the chain weight only"
-    ],
     "mcx-5014": [
       "A competent person; the hoist stays in service",
       "A competent person; the hoist stays in service while inspected"
-    ],
-    "mcx-5015": [
-      "No restriction is needed when qualified operators run the hoists",
-      "Restrict access to the LHZ only when the load is over the audience; evacuation is the venue's job"
-    ],
-    "mcx-5017": [
-      "Run each hoist at full speed briefly to test it, then move the load in one continuous run",
-      "Bump only hoists rated over 1 ton, using quick repeated taps opposite to the direction of travel to confirm direction"
-    ],
-    "mcx-5019": [
-      "Slightly off-center for better lifting angle",
-      "Slightly off-center so the load clears the structure"
     ],
     "mcx-5026": [
       "It must resist tipping when a moving fixture pans at full speed on the end of the boom",
@@ -6087,15 +6189,11 @@
     "mcx-2022": "Source: ANSI E1.6-2-2020 §4.1.",
     "mcx-2024": "Source: ANSI E1.6-2-2020 §4.2.3.",
     "mcx-2025": "Source: ANSI E1.6-2-2020 §4.2.3.",
-    "mcx-2027": "Source: ANSI E1.6-2-2020 §4.1.4.",
-    "mcx-2028": "Source: ANSI E1.6-2-2020 §3.9.2.",
     "mcx-2029": "Source: ANSI E1.6-2-2020 §4.3.3.",
     "mcx-2030": "Source: ANSI E1.6-2-2020 §6.",
     "mcx-2033": "Source: ANSI E1.6-1-2021 §6.2.3.",
     "mcx-2035": "Source: ANSI E1.67-2021 §3.2.2.",
-    "mcx-2036": "Source: ANSI E1.67-2021 §3.10.1.",
     "mcx-2037": "Source: ANSI E1.67-2021 §4.4.",
-    "mcx-2038": "Source: ANSI E1.67-2021 §4.6.",
     "mcx-2039": "Source: ANSI E1.6-4-2022 §7.3.2.",
     "mcx-2040": "Source: ANSI E1.6-5-2022 §9.2.",
     "mcx-3000": "Source: ANSI E1.8-2018 (R2023) §5.3.4.",
@@ -6113,11 +6211,8 @@
     "mcx-3015": "Source: ANSI E1.1-2024 §6.1.4.",
     "mcx-3017": "Source: ANSI E1.1-2024 §7.",
     "mcx-3020": "Source: ANSI E1.2-2021 §6.3.",
-    "mcx-3021": "Source: ANSI E1.2-2021 §6.3.1.",
     "mcx-3022": "Source: ANSI E1.2-2021 §6.4.",
-    "mcx-3023": "Source: ANSI E1.15-2006 (R2021) §4.1.",
     "mcx-3024": "Source: ANSI E1.15-2006 (R2021) §6.5.5.",
-    "mcx-3025": "Source: ANSI E1.21-2024 §3.5.3.4, §3.9.4.1.",
     "mcx-4911": "Source: ANSI E1.4-2-2021 §4.3.1.5.2, §4.3.1.5.3.",
     "mcx-4912": "Source: ANSI E1.4-2-2021 §4.3.1.4.",
     "mcx-4913": "Source: ANSI E1.4-2-2021 §4.3.6.",
@@ -6128,10 +6223,8 @@
     "mcx-4931": "Source: ANSI E1.6-1-2021 §6.2.3.2, §6.2.3.3.",
     "mcx-4932": "Source: ANSI E1.6-1-2021 §6.2.3.4.",
     "mcx-4935": "Source: ANSI E1.6-1-2021 §11.3.4.",
-    "mcx-4941": "Source: ANSI E1.6-2-2020 §4.1.3.",
     "mcx-4943": "Source: ANSI E1.6-2-2020 §4.2.3.",
     "mcx-4944": "Source: ANSI E1.6-2-2020 §3.6.1.",
-    "mcx-4945": "Source: ANSI E1.6-2-2020 §4.1.5.",
     "mcx-4952": "Source: ANSI E1.6-4-2022 §7.2.2.",
     "mcx-4953": "Source: ANSI E1.6-4-2022 §7.3.1.",
     "mcx-4964": "Source: ANSI E1.6-5-2022 §9.10.",
@@ -6149,13 +6242,6 @@
     "mcx-5008": "Source: ANSI E1.56-2026 §7.2.1, §7.2.2.",
     "mcx-5009": "Source: ANSI E1.56-2026 §11.1.1.",
     "mcx-5010": "Source: ANSI E1.56-2026 §2.11.",
-    "mcx-5011": "Source: ANSI E1.67-2021 §3.2.2.",
-    "mcx-5013": "Source: ANSI E1.67-2021 §3.13.",
-    "mcx-5015": "Source: ANSI E1.67-2021 §10.4.",
-    "mcx-5016": "Source: ANSI E1.6-3-2019 §10.1.3.",
-    "mcx-5017": "Source: ANSI E1.6-3-2019 §9.1.4, §10.1.4.",
-    "mcx-5019": "Source: ANSI E1.6-3-2019 §9.2.",
-    "mcx-5020": "Source: ANSI E1.6-3-2019 §10.1.1.",
     "mcx-5026": "Source: ANSI E1.15-2006 (R2021) §4.2.2.",
     "mcx-5027": "Source: ANSI E1.15-2006 (R2021) §6.5.1.",
     "mcx-5028": "Source: ANSI E1.15-2006 (R2021) §6.1.",
@@ -6206,12 +6292,9 @@
     "mcx-4606": "Source: the app's Charts page, Quenched & Tempered Hook Ratings.",
     "mcx-4301": "Source: OSHA 29 CFR 1910.28(b)(1)(i).",
     "mcx-4302": "Source: OSHA 29 CFR 1926.501(b)(1).",
-    "mcx-4306": "Source: OSHA 29 CFR 1910.184(f)(5)(i).",
     "mcx-1004": "Source: OSHA 29 CFR 1910.184(f)(5)(i).",
-    "mcx-4307": "Source: OSHA 29 CFR 1910.184(f)(5)(ii).",
     "mcx-4308": "Source: OSHA 29 CFR 1910.184(b).",
     "mcx-4311": "Source: OSHA 29 CFR 1926.251(c)(4)(iii).",
-    "mcx-4312": "Source: OSHA 29 CFR 1926.251(c)(4)(iv).",
     "mcx-4313": "Source: OSHA 29 CFR 1910.147(b).",
     "mcx-4314": "Source: OSHA 29 CFR 1910.147(c)(1).",
     "mcx-4315": "Source: OSHA 29 CFR 1910.132(d)(1).",
@@ -6291,11 +6374,6 @@
       "WLL only; everything else is in the manual"
     ],
     [
-      "mcx-2036",
-      "Hold the load only in the up direction",
-      "Slip slightly so the load can settle gently"
-    ],
-    [
       "mcx-3010",
       "Any hardware on site that is at least rated for the enclosure weight",
       "Hardware with a 2:1 design factor, since the enclosure carries the 10:1"
@@ -6349,16 +6427,6 @@
       "mcx-4984",
       "The lifting devices shall stay engaged during the event",
       "Guy wires shall be removed once the structure is erected"
-    ],
-    [
-      "mcx-5013",
-      "Designed by the user, holding at least half the chain length, rated for the chain only",
-      "Any container that fits, attached with wire to the hoist body"
-    ],
-    [
-      "mcx-5017",
-      "Bump only hoists rated over 1 ton, using quick repeated taps to confirm direction",
-      "Run each hoist at full speed briefly, then move the load in one continuous run"
     ]
   ],
   "_note_drawings": "2026-12-11: owner decision — ICOPER is bonus material, not on the ETCP exam. ICOPER-derived drawing questions removed; mcx-1063 restored to the owner's original version.",
