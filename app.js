@@ -1851,9 +1851,11 @@ function renderLessons() {
       </article>`;
   };
   const coreLessons = f.lessons.filter((l) => CORE.has(l.id));
-  const stdLessons = f.lessons.filter((l) => !CORE.has(l.id));
+  const topicLessons = f.lessons.filter((l) => l.topic_lesson);
+  const stdLessons = f.lessons.filter((l) => !CORE.has(l.id) && !l.topic_lesson);
   list.innerHTML =
     `<h3 class="lesson-group-head">Core curriculum (${coreLessons.length})</h3>` + coreLessons.map(cardFor).join("") +
+    (topicLessons.length ? `<h3 class="lesson-group-head">Topic lessons (${topicLessons.length})</h3>` + topicLessons.map(cardFor).join("") : "") +
     (stdLessons.length ? `<h3 class="lesson-group-head">Standard deep-dives (${stdLessons.length})</h3>` + stdLessons.map(cardFor).join("") : "");
   list.querySelectorAll("[data-lesson]").forEach((b) =>
     b.addEventListener("click", () => openLesson(b.dataset.lesson)));

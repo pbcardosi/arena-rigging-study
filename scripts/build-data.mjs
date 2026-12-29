@@ -87,6 +87,13 @@ try {
   if (err.code !== "ENOENT") throw err;
 }
 
+// Append topic lessons kept in this repo (data/lessons-extra.json), skipping duplicate ids.
+if (payload.lessons) {
+  const extraLessons = JSON.parse(readFileSync(join(appDir, "data", "lessons-extra.json"), "utf8"));
+  const have = new Set(payload.lessons.lessons.map((l) => l.id));
+  payload.lessons.lessons.push(...extraLessons.filter((l) => !have.has(l.id)));
+}
+
 // Merge supplementary MCQ questions from mcq-extra.json (skipping duplicate ids).
 const mcqExtraSrc = join(appDir, "..", "etcp-arena-app-data", "mcq-extra.json");
 let extraLoaded = 0;

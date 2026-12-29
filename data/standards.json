@@ -14556,6 +14556,958 @@
       ],
       "answerIndex": 0,
       "explanation": "Formula: bending in a simple span M = w × L² ÷ 8.\nStep 1: Twice the span means L² is 4 times bigger, so bending is 4 times bigger for the same load.\nStep 2: To keep the same bending, the load per foot must drop to 1 ÷ 4.\nCheck: always use the manufacturer's load chart for real numbers. Outline topic: ETCP Candidate Handbook, Arena outline 1.A.3.e, 3.B.1.a."
+    },
+    {
+      "id": "mcb-001",
+      "domain": "P-A",
+      "topic": "High/low bridle",
+      "question": "A 2,520 lb load hangs from a bridle on beams at different heights. Leg 1: 12 ft vertical, 5 ft horizontal. Leg 2: 6 ft vertical, 8 ft horizontal. What is the tension in leg 1?",
+      "options": [
+        "2,080 lb",
+        "1,000 lb",
+        "1,365 lb",
+        "1,920 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "L1 = sqrt(12² + 5²) = 13 ft.\nT1 = W × L1 × H2 ÷ (V1H2 + V2H1) = 2,520 × 13 × 8 ÷ (96 + 30) = 2,080 lb.\nTrap: 1,920 lb is only the vertical share at beam 1. Source: worked from the ETCP Certified Rigger Formula Table."
+    },
+    {
+      "id": "mcb-002",
+      "domain": "P-A",
+      "topic": "High/low bridle",
+      "question": "A 2,520 lb load hangs from a bridle on beams at different heights. Leg 1: 12 ft vertical, 5 ft horizontal. Leg 2: 6 ft vertical, 8 ft horizontal. What is the tension in leg 2?",
+      "options": [
+        "2,080 lb",
+        "600 lb",
+        "2,100 lb",
+        "1,000 lb"
+      ],
+      "answerIndex": 3,
+      "explanation": "L2 = sqrt(6² + 8²) = 10 ft.\nT2 = W × L2 × H1 ÷ (V1H2 + V2H1) = 2,520 × 10 × 5 ÷ 126 = 1,000 lb.\nTrap: 600 lb is only the vertical share at beam 2. Source: worked from the ETCP Certified Rigger Formula Table."
+    },
+    {
+      "id": "mcb-003",
+      "domain": "P-A",
+      "topic": "High/low bridle",
+      "question": "A 2,520 lb load hangs from a bridle. Leg 1: 12 ft vertical, 5 ft horizontal. Leg 2: 6 ft vertical, 8 ft horizontal. What horizontal force does each beam feel?",
+      "options": [
+        "600 lb",
+        "1,920 lb",
+        "800 lb",
+        "1,260 lb"
+      ],
+      "answerIndex": 2,
+      "explanation": "FH = W × H1 × H2 ÷ (V1H2 + V2H1) = 2,520 × 5 × 8 ÷ 126 = 800 lb.\nThe horizontal forces are equal and opposite, even when the legs are not. Source: worked from the ETCP Certified Rigger Formula Table."
+    },
+    {
+      "id": "mcb-004",
+      "domain": "P-A",
+      "topic": "High/low bridle",
+      "question": "High steel is at 60 ft, low steel is at 54 ft, and the bridle apex is at 48 ft. The apex is 5 ft horizontally from the high steel. How long is the leg to the high steel?",
+      "options": [
+        "12.0 ft",
+        "13.0 ft",
+        "7.8 ft",
+        "17.0 ft"
+      ],
+      "answerIndex": 1,
+      "explanation": "V1 = 60 − 48 = 12 ft.\nL1 = sqrt(12² + 5²) = 13 ft.\nEach leg uses its own vertical drop; 7.8 ft comes from using the low steel's 6 ft drop. Source: worked from the ETCP Certified Rigger Formula Table."
+    },
+    {
+      "id": "mcb-005",
+      "domain": "P-A",
+      "topic": "High/low bridle",
+      "question": "On a high/low bridle, leg 1 is 12 ft vertical and 9 ft horizontal, and leg 2 is 8 ft vertical and 6 ft horizontal. How do the leg tensions compare?",
+      "options": [
+        "They are equal, because both legs are at the same angle",
+        "Leg 1 is higher, because it is the longer leg",
+        "Leg 2 is higher, because it is the shorter leg",
+        "Leg 1 is higher, because it goes to the higher beam"
+      ],
+      "answerIndex": 0,
+      "explanation": "Horizontal forces must balance, so tension depends on leg angle, not length. 9/12 and 6/8 are the same slope, so the tensions match. Source: worked from the ETCP Certified Rigger Formula Table."
+    },
+    {
+      "id": "mcb-006",
+      "domain": "P-A",
+      "topic": "Force components",
+      "question": "In any two-leg bridle hanging at rest, what is always true of the horizontal forces at the two beams?",
+      "options": [
+        "The longer leg always makes the larger one",
+        "They add up to the weight of the load",
+        "They are zero if the beams are level",
+        "They are equal and opposite"
+      ],
+      "answerIndex": 3,
+      "explanation": "If they did not balance, the apex would move sideways. The vertical forces are the ones that add up to the load. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mcb-007",
+      "domain": "P-A",
+      "topic": "3-way bridle",
+      "question": "A 3,000 lb load hangs from three equal legs spaced evenly around it. Each leg is 15 ft long with a 12 ft vertical drop. What is the tension in each leg?",
+      "options": [
+        "1,875 lb",
+        "800 lb",
+        "1,250 lb",
+        "1,000 lb"
+      ],
+      "answerIndex": 2,
+      "explanation": "Each leg takes one third vertically: 3,000 ÷ 3 = 1,000 lb.\nTension = 1,000 × 15 ÷ 12 = 1,250 lb.\nTrap: 1,000 lb leaves out the leg angle. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mcb-008",
+      "domain": "P-A",
+      "topic": "3-way bridle",
+      "question": "A leg of a three-way bridle runs 6 ft along the X axis, 8 ft along the Y axis and 24 ft vertically. How long is it?",
+      "options": [
+        "25.3 ft",
+        "26.0 ft",
+        "38.0 ft",
+        "24.7 ft"
+      ],
+      "answerIndex": 1,
+      "explanation": "L = sqrt(6² + 8² + 24²) = sqrt(676) = 26 ft.\nTrap: 25.3 ft leaves out the 6 ft X offset. Source: worked from the ETCP Certified Rigger Formula Table."
+    },
+    {
+      "id": "mcb-009",
+      "domain": "P-A",
+      "topic": "3-way bridle",
+      "question": "A 2,400 lb load hangs on three evenly spaced, equal bridle legs. Each beam attachment is 12 ft out horizontally and 16 ft above the apex. What is the tension in each leg?",
+      "options": [
+        "1,000 lb",
+        "800 lb",
+        "1,500 lb",
+        "600 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "L = sqrt(12² + 16²) = 20 ft.\nVertical share = 2,400 ÷ 3 = 800 lb.\nTension = 800 × 20 ÷ 16 = 1,000 lb. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mcb-010",
+      "domain": "P-A",
+      "topic": "3-way bridle",
+      "question": "When can you divide the load by three to get the vertical share of each leg in a three-way bridle?",
+      "options": [
+        "Whenever all three beams are at the same height",
+        "Always, because there are three legs",
+        "Only when the legs are symmetric around the load",
+        "Whenever all three legs are the same type of sling"
+      ],
+      "answerIndex": 2,
+      "explanation": "Vertical shares follow the apex position in plan view. Move the apex off center and the shares change, even with beams at one height. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mcb-011",
+      "domain": "P-A",
+      "topic": "Breastline",
+      "question": "A 1,200 lb load hangs on a line and is breasted 7 ft sideways with a horizontal line. The hanging line now drops 24 ft vertically. What is the force in the breastline?",
+      "options": [
+        "600 lb",
+        "350 lb",
+        "1,250 lb",
+        "336 lb"
+      ],
+      "answerIndex": 1,
+      "explanation": "FH = H × W ÷ V = 7 × 1,200 ÷ 24 = 350 lb.\nTrap: 336 lb divides by the 25 ft line length instead of the vertical drop. Source: worked from the ETCP Certified Rigger Formula Table."
+    },
+    {
+      "id": "mcb-012",
+      "domain": "P-A",
+      "topic": "Breastline",
+      "question": "A 1,200 lb load is breasted 7 ft sideways with a horizontal line. The hanging line drops 24 ft vertically. What is the tension in the hanging line?",
+      "options": [
+        "1,250 lb",
+        "1,200 lb",
+        "1,550 lb",
+        "350 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "L = sqrt(7² + 24²) = 25 ft.\nT = W × L ÷ V = 1,200 × 25 ÷ 24 = 1,250 lb.\nBreasting raises the tension above the weight of the load. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mcb-013",
+      "domain": "P-A",
+      "topic": "Breastline",
+      "question": "A 900 lb load is breasted 8 ft sideways with a horizontal line, and its hanging line drops 15 ft vertically. What are the breastline force and the hanging line tension?",
+      "options": [
+        "424 lb and 900 lb",
+        "480 lb and 900 lb",
+        "1,020 lb and 480 lb",
+        "480 lb and 1,020 lb"
+      ],
+      "answerIndex": 3,
+      "explanation": "Breastline = 8 × 900 ÷ 15 = 480 lb.\nL = sqrt(8² + 15²) = 17 ft, so the hanging line = 900 × 17 ÷ 15 = 1,020 lb. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mcb-014",
+      "domain": "P-A",
+      "topic": "Breastline",
+      "question": "A breastline pulls sideways and downward instead of level. What does that do to the overhead point?",
+      "options": [
+        "It changes only the horizontal force",
+        "It has no effect on the point",
+        "It adds vertical load to the point",
+        "It takes vertical load off the point"
+      ],
+      "answerIndex": 2,
+      "explanation": "The downward part of the breastline force adds to the weight the hanging line must hold. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mcb-015",
+      "domain": "P-A",
+      "topic": "Tilting an object",
+      "question": "A 1,000 lb object hangs from two plumb hoists with pick points 10 ft apart along the object. Its center of gravity is centered, 2 ft below the pick line. It is tilted so one end is 6 ft higher (8 ft horizontal spacing). What does the high hoist carry?",
+      "options": [
+        "800 lb",
+        "650 lb",
+        "350 lb",
+        "500 lb"
+      ],
+      "answerIndex": 1,
+      "explanation": "The CG swings toward the high end: 5 × 0.8 − 2 × 0.6 = 2.8 ft from the high hoist and 5.2 ft from the low one.\nHigh hoist = 1,000 × 5.2 ÷ 8 = 650 lb. The low hoist carries 350 lb. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mcb-016",
+      "domain": "P-A",
+      "topic": "Tilting an object",
+      "question": "An object hangs from two plumb hoists with its center of gravity centered and exactly in line with the pick points. You raise one end. What happens to the hoist loads?",
+      "options": [
+        "They stay equal",
+        "The high hoist picks up more load",
+        "The low hoist picks up more load",
+        "Both hoists pick up more load"
+      ],
+      "answerIndex": 0,
+      "explanation": "With the CG on the pick line, both horizontal distances shrink by the same ratio, so the 50/50 split does not change. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mcb-017",
+      "domain": "P-A",
+      "topic": "Tilting an object",
+      "question": "Two plumb hoists hold an object from pick points above its center of gravity. As you raise one end, which hoist gains load?",
+      "options": [
+        "The low one, because the load slides downhill",
+        "Neither, because the weight has not changed",
+        "Both, because tilting adds to the weight",
+        "The high one, because the CG swings toward it"
+      ],
+      "answerIndex": 3,
+      "explanation": "A CG below the pick line moves toward the high end as the object tilts. The hoist closer to the CG carries more. If the CG is above the pick line, the low hoist gains instead. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mcb-018",
+      "domain": "P-A",
+      "topic": "Tilting an object",
+      "question": "An object with pick points 20 ft apart is tilted 30 degrees. How far apart must the hoists be to stay plumb?",
+      "options": [
+        "10.0 ft",
+        "23.1 ft",
+        "17.3 ft",
+        "20.0 ft"
+      ],
+      "answerIndex": 2,
+      "explanation": "Horizontal spacing = 20 × cos 30° = 17.3 ft.\nIf the overhead points stay 20 ft apart, the hoist chains are pulled out of plumb and add horizontal force. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mcl-001",
+      "domain": "M-A",
+      "topic": "Portable ladders",
+      "question": "A portable ladder is used to reach an upper landing. How far must its side rails extend above the landing?",
+      "options": [
+        "At least 6 ft",
+        "Level with the landing",
+        "At least 3 ft",
+        "At least 1 ft"
+      ],
+      "answerIndex": 2,
+      "explanation": "The rails give the climber a handhold while stepping on and off. Source: OSHA 29 CFR 1926.1053(b)(1)."
+    },
+    {
+      "id": "mcl-002",
+      "domain": "M-A",
+      "topic": "Portable ladders",
+      "question": "A straight ladder has a 20 ft working length. About how far should its foot be from the wall?",
+      "options": [
+        "2 ft",
+        "5 ft",
+        "4 ft",
+        "10 ft"
+      ],
+      "answerIndex": 1,
+      "explanation": "The horizontal distance is about one quarter of the working length: 20 ÷ 4 = 5 ft. Source: OSHA 29 CFR 1926.1053(b)(5)(i)."
+    },
+    {
+      "id": "mcl-003",
+      "domain": "M-A",
+      "topic": "Portable ladders",
+      "question": "Which parts of a stepladder may not be used as a step?",
+      "options": [
+        "The top and the top step",
+        "Only the bottom step",
+        "Only the very top cap",
+        "Any step above the halfway point"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pick a taller ladder rather than stand on the top or top step. Source: OSHA 29 CFR 1926.1053(b)(13)."
+    },
+    {
+      "id": "mcl-004",
+      "domain": "M-A",
+      "topic": "Portable ladders",
+      "question": "You find a portable ladder with a cracked rail. What must happen?",
+      "options": [
+        "Use it only for light loads until the next inspection",
+        "Tape the crack and have a second person foot the ladder",
+        "Put it back and report it at the end of the shift",
+        "Tag it \"Do Not Use\" and take it out of service until repaired"
+      ],
+      "answerIndex": 3,
+      "explanation": "Defective ladders are marked or tagged and withdrawn from service until repaired. Source: OSHA 29 CFR 1926.1053(b)(16)."
+    },
+    {
+      "id": "mcl-005",
+      "domain": "M-A",
+      "topic": "Portable ladders",
+      "question": "A rigger on an extension ladder is 2 ft short of the work. What is the right move?",
+      "options": [
+        "Hop the ladder sideways from the top",
+        "Have the ground crew extend the fly section",
+        "Climb down, then move the ladder",
+        "Have the ground crew slide the ladder over"
+      ],
+      "answerIndex": 2,
+      "explanation": "A ladder may not be moved, shifted or extended while someone is on it. Source: OSHA 29 CFR 1926.1053(b)(11)."
+    },
+    {
+      "id": "mcl-006",
+      "domain": "M-A",
+      "topic": "Personnel lifts",
+      "question": "Working from a boom lift, where does your lanyard attach?",
+      "options": [
+        "To the ladder or structure next to you",
+        "To the boom or basket",
+        "To the nearest building steel",
+        "To the truss being worked on"
+      ],
+      "answerIndex": 1,
+      "explanation": "Tying off to an adjacent structure from an aerial lift is not permitted; if the lift moves, it can pull you out. Source: OSHA 29 CFR 1926.453(b)(2)(iii) and (v)."
+    },
+    {
+      "id": "mcl-007",
+      "domain": "M-A",
+      "topic": "Personnel lifts",
+      "question": "How often must the controls on a boom-type aerial lift be tested?",
+      "options": [
+        "Each day before use",
+        "Once a week",
+        "Once a month",
+        "Only after a repair"
+      ],
+      "answerIndex": 0,
+      "explanation": "Controls are tested each day before use to confirm they are in safe working condition. Source: OSHA 29 CFR 1926.453(b)(2)(i)."
+    },
+    {
+      "id": "mcl-008",
+      "domain": "M-A",
+      "topic": "Personnel lifts",
+      "question": "You cannot quite reach a shackle from a boom lift basket. Which action is allowed?",
+      "options": [
+        "Stand on the midrail while a coworker holds your harness",
+        "Set a plank across the rails and stand on it",
+        "Place a short stepladder in the basket",
+        "Reposition the lift and keep both feet on the basket floor"
+      ],
+      "answerIndex": 3,
+      "explanation": "Workers stand firmly on the basket floor, and may not climb on the edge or use planks or ladders for height. Source: OSHA 29 CFR 1926.453(b)(2)(iv)."
+    },
+    {
+      "id": "mcl-009",
+      "domain": "M-A",
+      "topic": "Personnel lifts",
+      "question": "Two riggers and their hardware would exceed the basket rating of a boom lift by 40 lb. What do you do?",
+      "options": [
+        "Go ahead, but keep the boom low",
+        "Go ahead, if a spotter watches the wheels",
+        "Take less weight up, or use a lift with a higher rating",
+        "Go ahead, since the rating includes a safety margin"
+      ],
+      "answerIndex": 2,
+      "explanation": "The manufacturer's boom and basket load limits may not be exceeded. Count people, tools and hardware. Source: OSHA 29 CFR 1926.453(b)(2)(vi)."
+    },
+    {
+      "id": "mcp-001",
+      "domain": "I-A",
+      "topic": "Dead haul and power assist",
+      "question": "What does \"dead haul\" mean for a powered hoist?",
+      "options": [
+        "A counterweight carries most of the load for the hoist",
+        "The hoist can lower the load but not raise it",
+        "The hoist lifts the full weight of the load",
+        "The hoist only holds a load that is already in the air"
+      ],
+      "answerIndex": 2,
+      "explanation": "With no counterweight helping, the motor and brake see the whole load. Source: general trade usage; confirm details in the hoist manual."
+    },
+    {
+      "id": "mcp-002",
+      "domain": "I-A",
+      "topic": "Dead haul and power assist",
+      "question": "A batten and its load weigh 1,000 lb. The arbor holds 800 lb of counterweight. Ignoring friction, what out-of-balance load does a power-assist hoist move?",
+      "options": [
+        "1,800 lb",
+        "200 lb",
+        "1,000 lb",
+        "800 lb"
+      ],
+      "answerIndex": 1,
+      "explanation": "1,000 − 800 = 200 lb. A dead haul hoist on the same batten would lift all 1,000 lb. Source: general trade usage; confirm details in the hoist manual."
+    },
+    {
+      "id": "mcp-003",
+      "domain": "I-A",
+      "topic": "Dead haul and power assist",
+      "question": "Scenery is removed from a power-assisted lineset, but the counterweight stays on the arbor. What is the main hazard?",
+      "options": [
+        "The out-of-balance load may exceed what the hoist and brake can hold",
+        "The motor will run backward because its phasing has changed",
+        "The hoist becomes a dead haul hoist and runs at half speed",
+        "There is none, because the batten is now lighter"
+      ],
+      "answerIndex": 0,
+      "explanation": "The hoist is sized for a limited imbalance, in either direction. Rebalance as the load changes. Source: general trade usage; confirm details in the hoist manual."
+    },
+    {
+      "id": "mcp-004",
+      "domain": "I-A",
+      "topic": "Dead haul and power assist",
+      "question": "Which describes a typical electric chain hoist lifting a truss in an arena?",
+      "options": [
+        "Power assisted",
+        "Counterweighted",
+        "Double purchase",
+        "Dead haul"
+      ],
+      "answerIndex": 3,
+      "explanation": "The chain hoist lifts the full load with no counterweight. Source: general trade usage; confirm details in the hoist manual."
+    },
+    {
+      "id": "mcv-001",
+      "domain": "P-B",
+      "topic": "Service factor",
+      "question": "A motor nameplate lists 10 HP and a service factor of 1.15. What does the service factor tell you?",
+      "options": [
+        "The motor can carry up to 11.5 HP under nameplate conditions",
+        "The motor should be limited to 8.7 HP",
+        "The motor has a 1.15:1 design factor against breaking",
+        "The motor needs 1.15 times its rated voltage"
+      ],
+      "answerIndex": 0,
+      "explanation": "Rated HP × service factor = 10 × 1.15 = 11.5 HP. Running in that margin shortens motor life. Source: NEMA MG 1 motor nameplate convention, from secondary sources."
+    },
+    {
+      "id": "mcv-002",
+      "domain": "P-B",
+      "topic": "Service factor",
+      "question": "A chain hoist is rated for 2,000 lb and its motor has a 1.15 service factor. How much may you hang on it?",
+      "options": [
+        "Up to 2,300 lb, using the service factor",
+        "Up to 1,739 lb, dividing by the service factor",
+        "Up to 10,000 lb, using a 5:1 design factor",
+        "Up to 2,000 lb, the rated capacity"
+      ],
+      "answerIndex": 3,
+      "explanation": "Service factor describes the motor, not the hoist's chain, hook or brake. It never raises the rated capacity. Source: NEMA MG 1 motor nameplate convention, from secondary sources."
+    },
+    {
+      "id": "mcv-003",
+      "domain": "P-B",
+      "topic": "Service factor",
+      "question": "How does a motor service factor differ from a design factor?",
+      "options": [
+        "Service factor applies to slings; design factor applies only to motors",
+        "Service factor is set by the rigger; design factor is set by the venue",
+        "Service factor is about motor power; design factor compares breaking strength to WLL",
+        "They are two names for breaking strength divided by WLL"
+      ],
+      "answerIndex": 2,
+      "explanation": "A 5:1 design factor is a strength ratio. A 1.15 service factor is a motor power margin. Source: NEMA MG 1 motor nameplate convention, from secondary sources."
+    },
+    {
+      "id": "mcs-001",
+      "domain": "P-C",
+      "topic": "Show plans",
+      "question": "Which show drawing is best for finding the trim height of a flown truss?",
+      "options": [
+        "Ground plan",
+        "Seating chart",
+        "Cable schedule",
+        "Section"
+      ],
+      "answerIndex": 3,
+      "explanation": "A section is a side view cut through the space, so it shows heights. A ground plan looks straight down. Source: standard drafting practice."
+    },
+    {
+      "id": "mcs-002",
+      "domain": "P-C",
+      "topic": "Show plans",
+      "question": "Which show drawing is best for checking how far upstage a truss sits?",
+      "options": [
+        "Equipment list",
+        "Wiring diagram",
+        "Ground plan",
+        "Front elevation"
+      ],
+      "answerIndex": 2,
+      "explanation": "A ground plan looks straight down, so it shows upstage/downstage and left/right positions. A front elevation cannot show depth. Source: standard drafting practice."
+    },
+    {
+      "id": "mcs-003",
+      "domain": "P-C",
+      "topic": "Show plans",
+      "question": "A ground plan is drawn at 1/4\" = 1'-0\". Two points measure 3-1/2\" apart. What is the real distance?",
+      "options": [
+        "3.5 ft",
+        "14 ft",
+        "7 ft",
+        "28 ft"
+      ],
+      "answerIndex": 1,
+      "explanation": "3.5 ÷ 0.25 = 14 ft. Source: standard drafting practice."
+    },
+    {
+      "id": "mcs-004",
+      "domain": "P-C",
+      "topic": "Show plans",
+      "question": "On a drawing at 1/8\" = 1'-0\", a truss measures 5\" long. How long is the truss?",
+      "options": [
+        "40 ft",
+        "20 ft",
+        "10 ft",
+        "80 ft"
+      ],
+      "answerIndex": 0,
+      "explanation": "5 ÷ 0.125 = 40 ft.\nTrap: 20 ft comes from reading the 1/4\" scale. Source: standard drafting practice."
+    },
+    {
+      "id": "mcs-005",
+      "domain": "P-C",
+      "topic": "Show plans",
+      "question": "You scale a point at 22 ft from center on a print, but the written dimension says 24 ft. What do you do?",
+      "options": [
+        "Use the scaled measurement, since it came from the drawing",
+        "Split the difference and mark it at 23 ft",
+        "Move the point to the nearest beam",
+        "Use the written dimension, and confirm it before rigging"
+      ],
+      "answerIndex": 3,
+      "explanation": "Prints can shrink, stretch or be resized, so written dimensions govern. A mismatch still needs an answer from whoever issued the drawing. Source: standard drafting practice."
+    },
+    {
+      "id": "mcs-006",
+      "domain": "P-C",
+      "topic": "Show plans",
+      "question": "The ground plan shows a video wall directly below a lighting truss. The section shows the wall top at 28 ft and the truss bottom at 26 ft. What have you found?",
+      "options": [
+        "A drawing scale error only",
+        "A reason to raise the video wall",
+        "A clash to resolve before load-in",
+        "A normal 2 ft clearance"
+      ],
+      "answerIndex": 2,
+      "explanation": "The wall top is 2 ft higher than the truss bottom, so they occupy the same space. Comparing plan and section is how you catch this on paper. Source: standard drafting practice."
+    },
+    {
+      "id": "mce-001",
+      "domain": "P-A",
+      "topic": "Total load",
+      "question": "A 30 ft truss weighs 10 lb/ft and hangs from two hoists at 120 lb each, chain included. It carries 8 fixtures at 20 lb each and one 0.5 lb/ft cable that runs the full truss and drops 20 ft to the floor. What is the total static load on the steel?",
+      "options": [
+        "485 lb",
+        "725 lb",
+        "700 lb",
+        "460 lb"
+      ],
+      "answerIndex": 1,
+      "explanation": "Truss 300 + hoists 240 + fixtures 160 + cable 50 ft × 0.5 = 25. Total 725 lb.\nTrap: 700 lb forgets the cable, and 485 lb forgets the hoists. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mce-002",
+      "domain": "P-A",
+      "topic": "Load distribution",
+      "question": "A 900 lb point load sits 10 ft from the left support on a 30 ft simple span. Ignoring the beam weight, what does the left support carry?",
+      "options": [
+        "600 lb",
+        "300 lb",
+        "450 lb",
+        "900 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "F1 = W × D2 ÷ S = 900 × 20 ÷ 30 = 600 lb. The nearer support carries more. Source: worked from the ETCP Certified Rigger Formula Table."
+    },
+    {
+      "id": "mce-003",
+      "domain": "P-A",
+      "topic": "Load distribution",
+      "question": "A 40 ft truss weighs 10 lb/ft and hangs from a hoist at each end. It carries 500 lb at 8 ft and 300 lb at 30 ft from the left end. What does the right hoist carry?",
+      "options": [
+        "675 lb",
+        "600 lb",
+        "325 lb",
+        "525 lb"
+      ],
+      "answerIndex": 3,
+      "explanation": "Point loads: (500 × 8 + 300 × 30) ÷ 40 = 325 lb.\nHalf the truss: 200 lb. Total 525 lb.\nCheck: the left hoist carries 675 lb, and 525 + 675 = 1,200 lb. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mce-004",
+      "domain": "P-A",
+      "topic": "Load distribution",
+      "question": "A 40 ft truss weighs 10 lb/ft. One hoist is at the left end and the other is 30 ft from it, leaving a 10 ft overhang. What does the second hoist carry?",
+      "options": [
+        "133 lb",
+        "300 lb",
+        "267 lb",
+        "200 lb"
+      ],
+      "answerIndex": 2,
+      "explanation": "The truss weight, 400 lb, acts at its center, 20 ft from the left hoist.\n400 × 20 ÷ 30 = 267 lb. The left hoist carries 133 lb. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mce-005",
+      "domain": "P-A",
+      "topic": "Load distribution",
+      "question": "You add load to the overhanging end of a truss on two hoists. What happens to the hoist at the far end?",
+      "options": [
+        "It gains half of the added load",
+        "It loses load, and can go slack",
+        "It gains the same load as the near hoist",
+        "Nothing changes at the far hoist"
+      ],
+      "answerIndex": 1,
+      "explanation": "The overhang levers the truss over the near hoist, which picks up more than the added weight while the far one unloads. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mce-006",
+      "domain": "P-A",
+      "topic": "Load distribution",
+      "question": "A stiff, uniform 1,600 lb truss hangs level from three evenly spaced points, with the outer two at its ends. In theory, what does the center point carry?",
+      "options": [
+        "1,000 lb",
+        "533 lb",
+        "800 lb",
+        "300 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "With a uniform load on two equal spans, the center carries 5/8 and each end 3/16: 1,000 lb and 300 lb.\nThis only holds if the points stay level, so use load cells. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mce-007",
+      "domain": "P-A",
+      "topic": "Center of gravity",
+      "question": "Measured from the left end of a truss, 200 lb sits at 5 ft, 300 lb at 15 ft and 500 lb at 20 ft. Ignoring the truss weight, where is the center of gravity?",
+      "options": [
+        "13.3 ft",
+        "12.5 ft",
+        "20 ft",
+        "15.5 ft"
+      ],
+      "answerIndex": 3,
+      "explanation": "(200 × 5 + 300 × 15 + 500 × 20) ÷ 1,000 = 15.5 ft.\nTrap: 13.3 ft is the average of the positions, which ignores the weights. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mce-008",
+      "domain": "P-A",
+      "topic": "Force components",
+      "question": "A sling leg has 1,000 lb of tension at 30 degrees from vertical. What are its vertical and horizontal components?",
+      "options": [
+        "500 lb vertical, 500 lb horizontal",
+        "707 lb vertical, 707 lb horizontal",
+        "866 lb vertical, 500 lb horizontal",
+        "500 lb vertical, 866 lb horizontal"
+      ],
+      "answerIndex": 2,
+      "explanation": "Vertical = 1,000 × cos 30° = 866 lb.\nHorizontal = 1,000 × sin 30° = 500 lb. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mce-009",
+      "domain": "P-A",
+      "topic": "Vectors",
+      "question": "Two lines pull on one ring at right angles, one with 300 lb and one with 400 lb. What single force does the ring feel?",
+      "options": [
+        "100 lb",
+        "500 lb",
+        "700 lb",
+        "350 lb"
+      ],
+      "answerIndex": 1,
+      "explanation": "Resultant = sqrt(300² + 400²) = 500 lb. Forces add straight up only when they pull the same way. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mce-010",
+      "domain": "P-A",
+      "topic": "Environmental loads",
+      "question": "An inch of standing water weighs about 5.2 lb per square foot. How much does 1 inch of ponded rain add to a 20 ft × 30 ft roof?",
+      "options": [
+        "600 lb",
+        "260 lb",
+        "31,200 lb",
+        "3,120 lb"
+      ],
+      "answerIndex": 3,
+      "explanation": "20 × 30 = 600 sq ft. 600 × 5.2 = 3,120 lb. This is why temporary roofs must drain. Source: weight of water, 62.4 lb per cubic foot."
+    },
+    {
+      "id": "mce-011",
+      "domain": "P-A",
+      "topic": "Single point",
+      "question": "A dead hang drops from steel at 70 ft to a hoist hook at 62 ft. The hardware takes up 1 ft. Ignoring the wrap at the beam, what sling length do you need?",
+      "options": [
+        "9 ft",
+        "6 ft",
+        "7 ft",
+        "8 ft"
+      ],
+      "answerIndex": 2,
+      "explanation": "70 − 62 − 1 = 7 ft. In a dead hang the line is plumb, so its tension is simply the weight below it. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mce-012",
+      "domain": "P-B",
+      "topic": "Efficiency",
+      "question": "A wire rope has a 14,400 lb breaking strength and an 80% efficient termination. At a 5:1 design factor, what is the WLL?",
+      "options": [
+        "11,520 lb",
+        "2,304 lb",
+        "2,880 lb",
+        "3,600 lb"
+      ],
+      "answerIndex": 1,
+      "explanation": "14,400 × 0.80 = 11,520 lb. 11,520 ÷ 5 = 2,304 lb.\nTrap: 2,880 lb leaves out the termination. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mce-013",
+      "domain": "P-B",
+      "topic": "Efficiency",
+      "question": "A 10,000 lb line loses 20% at its termination and 10% at a bend in the same spot. At a 5:1 design factor, what is a conservative WLL?",
+      "options": [
+        "1,440 lb",
+        "1,400 lb",
+        "2,000 lb",
+        "1,600 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "Multiply the efficiencies: 10,000 × 0.80 × 0.90 = 7,200 lb. 7,200 ÷ 5 = 1,440 lb. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mce-014",
+      "domain": "P-B",
+      "topic": "Strength of materials",
+      "question": "A shackle has been loaded past its yield strength but did not break. What is true of it?",
+      "options": [
+        "It has returned to its original shape and strength",
+        "It is stronger now, because it has been proof tested",
+        "It can be reused at half its WLL",
+        "It is permanently deformed and must come out of service"
+      ],
+      "answerIndex": 3,
+      "explanation": "Below yield, metal springs back. Past yield, it stays bent. Ultimate strength is where it fails. Source: basic strength of materials."
+    },
+    {
+      "id": "mce-015",
+      "domain": "P-B",
+      "topic": "Strength of materials",
+      "question": "A steel rod with a 0.5 sq in cross section holds 4,000 lb in tension. What is the stress?",
+      "options": [
+        "4,000 psi",
+        "800 psi",
+        "8,000 psi",
+        "2,000 psi"
+      ],
+      "answerIndex": 2,
+      "explanation": "Stress = force ÷ area = 4,000 ÷ 0.5 = 8,000 psi. Source: basic strength of materials."
+    },
+    {
+      "id": "mce-016",
+      "domain": "P-C",
+      "topic": "Facility plans",
+      "question": "Which facility drawing lists the circuits, breaker sizes and voltage at an electrical panel?",
+      "options": [
+        "Building section",
+        "Panel schedule",
+        "Reflected ceiling plan",
+        "Structural framing plan"
+      ],
+      "answerIndex": 1,
+      "explanation": "The panel schedule lists what each breaker feeds. A one-line diagram shows how power reaches the panel. Source: standard drafting practice."
+    },
+    {
+      "id": "mce-017",
+      "domain": "I-B",
+      "topic": "Layout",
+      "question": "To check that your floor layout is square, you mark 9 ft along one line and 12 ft along the other. What should the diagonal measure?",
+      "options": [
+        "15 ft",
+        "21 ft",
+        "13 ft",
+        "10.5 ft"
+      ],
+      "answerIndex": 0,
+      "explanation": "9-12-15 is a 3-4-5 triangle times three. If the diagonal is off, the corner is not square. Source: worked from the ETCP Certified Rigger Formula Table."
+    },
+    {
+      "id": "mce-018",
+      "domain": "I-B",
+      "topic": "Layout",
+      "question": "Why measure every floor mark from the same datum instead of from the last mark?",
+      "options": [
+        "It uses less chalk and tape",
+        "It lets you skip the hanging plot",
+        "It makes every point the same height",
+        "Small errors do not add up across the floor"
+      ],
+      "answerIndex": 3,
+      "explanation": "Chaining from mark to mark carries each error into the next one. Source: general trade practice."
+    },
+    {
+      "id": "mce-019",
+      "domain": "I-C",
+      "topic": "Shutdown",
+      "question": "The rig is at trim and the show is loaded. What should happen to the hoist control system when no moves are planned?",
+      "options": [
+        "Unplug the hoists one at a time while they run",
+        "Hand the pickle to the house electrician",
+        "Remove power and secure the controls against unplanned movement",
+        "Leave it energized so it is ready for load-out"
+      ],
+      "answerIndex": 2,
+      "explanation": "A hoist that cannot be energized by accident cannot move by accident. Source: general trade practice."
+    },
+    {
+      "id": "mce-020",
+      "domain": "I-C",
+      "topic": "Shutdown",
+      "question": "Before anyone services a hoist, why is pressing the E-stop not enough?",
+      "options": [
+        "It stops motion but does not isolate the energy source",
+        "It only works while the hoist is moving",
+        "It releases the brake after a few minutes",
+        "It resets itself when the button is touched"
+      ],
+      "answerIndex": 0,
+      "explanation": "Servicing needs lockout/tagout, so nobody can restore power. The E-stop is an operating control. Source: OSHA 29 CFR 1910.147."
+    },
+    {
+      "id": "mce-021",
+      "domain": "M-A",
+      "topic": "Rope access",
+      "question": "What is the basic backup principle in rope access work?",
+      "options": [
+        "One heavier rope in place of two lighter ones",
+        "A working line plus a spotter holding the tail",
+        "Two riggers sharing one line and one anchor",
+        "A working line plus a separately anchored safety line"
+      ],
+      "answerIndex": 3,
+      "explanation": "If the working line or its anchor fails, the second line on its own anchor holds the worker. Source: general trade practice."
+    },
+    {
+      "id": "mce-022",
+      "domain": "M-A",
+      "topic": "Rope access",
+      "question": "Which must be in place before a rope access job starts?",
+      "options": [
+        "A wire rope ladder beside the work",
+        "A chain hoist rated to lift the worker",
+        "Trained rope technicians and a rescue plan",
+        "A second climber on the same rope"
+      ],
+      "answerIndex": 2,
+      "explanation": "A worker hanging in a harness needs to be reached quickly, so rescue is planned first. Source: general trade practice."
+    },
+    {
+      "id": "mce-023",
+      "domain": "M-B",
+      "topic": "Block and fall",
+      "question": "A block and fall has four parts of line supporting the moving block. Ignoring friction, what pull holds a 600 lb load?",
+      "options": [
+        "120 lb",
+        "150 lb",
+        "300 lb",
+        "600 lb"
+      ],
+      "answerIndex": 1,
+      "explanation": "600 ÷ 4 = 150 lb. Friction in each sheave makes the real lifting pull higher. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mce-024",
+      "domain": "M-B",
+      "topic": "Block and fall",
+      "question": "A 600 lb load hangs on a four-part block and fall, and you hold it by pulling straight down with 150 lb. Ignoring friction, what does the overhead point feel?",
+      "options": [
+        "750 lb",
+        "600 lb",
+        "450 lb",
+        "150 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "The point carries the load plus your downward pull: 600 + 150 = 750 lb, plus the weight of the blocks and rope. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mce-025",
+      "domain": "M-B",
+      "topic": "Block and fall",
+      "question": "With a four-part block and fall, how much line do you pull to raise the load 5 ft?",
+      "options": [
+        "5 ft",
+        "10 ft",
+        "1.25 ft",
+        "20 ft"
+      ],
+      "answerIndex": 3,
+      "explanation": "Line pulled = 5 × 4 = 20 ft. You trade distance for force. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mce-026",
+      "domain": "M-B",
+      "topic": "Track systems",
+      "question": "A heavy scenic piece travels along an overhead track. When is the load on one hanger at its highest?",
+      "options": [
+        "When the piece is at the far end of the track",
+        "It never changes",
+        "When the piece is directly under that hanger",
+        "When the piece is halfway between two hangers"
+      ],
+      "answerIndex": 2,
+      "explanation": "The moving piece acts as a traveling point load, so every hanger must be good for its worst position. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mce-027",
+      "domain": "M-B",
+      "topic": "Track systems",
+      "question": "What sets the maximum hanger spacing for a curtain or video track?",
+      "options": [
+        "Whatever makes the track look level",
+        "The track manufacturer's data for that load",
+        "The spacing of the building steel",
+        "The width of the curtain or screen"
+      ],
+      "answerIndex": 1,
+      "explanation": "Spacing limits both strength and sag. If the steel does not line up, add supports; do not stretch the spacing. Source: general trade practice."
+    },
+    {
+      "id": "mce-028",
+      "domain": "M-B",
+      "topic": "Pipe",
+      "question": "You double the distance between supports on a pipe carrying the same load per foot. What happens to its peak bending?",
+      "options": [
+        "It becomes about four times as high",
+        "It doubles",
+        "It stays the same",
+        "It drops by half"
+      ],
+      "answerIndex": 0,
+      "explanation": "For a simple span, M = w × L² ÷ 8. Twice the span means four times the bending, and sag grows even faster. Source: statics (sum of moments and forces)."
     }
   ],
   "formulas": {
@@ -15917,6 +16869,329 @@
           "Written rescue plan BEFORE operations; daily visual inspection; FAT: 1.25× load test, 1.5× static, 1× dynamic, each brake holds 1.25× WLL"
         ],
         "beyond_outline": true
+      },
+      {
+        "id": "lesson-bridles-tilt",
+        "topic_lesson": true,
+        "domain": "P-A",
+        "module_id": "module-1-formulas-and-forces",
+        "title": "Beyond the basic bridle: high/low, 3-way, breastlines and tilt",
+        "minutes": 15,
+        "intro": "The outline goes past the level two-leg bridle. This lesson covers beams at different heights, three legs, pulling a load sideways, and tilting an object on two hoists.",
+        "sections": [
+          {
+            "heading": "Start with the horizontal force",
+            "body": "T = W / (2 × cos θ) works **only when both legs match**. For everything else, remember two rules for a load at rest:\n• The **horizontal forces cancel**.\n• The **vertical forces add up to the load**.\nThe steeper leg always carries more tension. Leg length alone decides nothing."
+          },
+          {
+            "heading": "High/low bridles",
+            "body": "When the beams are at different heights, each leg gets its own vertical drop (V) and horizontal distance (H). From the ETCP formula table:\n• **T1 = W × L1 × H2 / (V1H2 + V2H1)**\n• **T2 = W × L2 × H1 / (V1H2 + V2H1)**\n• **FH = W × H1 × H2 / (V1H2 + V2H1)**\n**Example:** 2,520 lb. Leg 1 is V 12, H 5, L 13. Leg 2 is V 6, H 8, L 10.\nBottom line of the formula: 12 × 8 + 6 × 5 = 126.\nT1 = 2,520 × 13 × 8 / 126 = **2,080 lb**.\nT2 = 2,520 × 10 × 5 / 126 = **1,000 lb**.\nFH = 2,520 × 5 × 8 / 126 = **800 lb** at each beam.\n**Check:** the vertical shares are 1,920 + 600 = 2,520 lb."
+          },
+          {
+            "heading": "3-way bridles",
+            "body": "**Leg length** needs three dimensions: L = sqrt(X² + Y² + V²). A leg 6 ft over, 8 ft back and 24 ft up is **26 ft**.\n**Even legs:** each takes a third of the load vertically, then multiply by L/V. For 3,000 lb on 15 ft legs with a 12 ft drop: 1,000 × 15 / 12 = **1,250 lb**.\n**Uneven legs:** do not divide by three. With all three beams at one height, find the vertical shares that balance in plan view.\n**Example:** 2,400 lb with a 16 ft drop. Measured from the apex, A is 12 ft north. B and C are each 4 ft south, 9 ft to either side.\nNorth and south must balance: 12 × A = 4 × (B + C). That gives A = 600 lb, and B and C = 900 lb each.\nMultiply by L/V: leg A = 600 × 20 / 16 = **750 lb**. Legs B and C = 900 × 18.79 / 16 = **1,057 lb**."
+          },
+          {
+            "heading": "Breastlines",
+            "body": "A breastline pulls a hanging load sideways off its natural plumb position. With a **horizontal** breastline:\n• Breastline force = **W × H / V**\n• Hanging line tension = **W × L / V**\n**Example:** 1,200 lb pulled 7 ft over, with a 24 ft vertical drop and a 25 ft line. The breastline holds **350 lb** and the hanging line rises to **1,250 lb**.\nV is the vertical drop **after** the pull. The load also rises: here the 25 ft line now drops only 24 ft, so trim goes up 1 ft.\nA breastline that pulls downward adds vertical load to the overhead point. Whatever it ties to must be rated for the sideways force."
+          },
+          {
+            "heading": "Tilting an object on two points",
+            "body": "Hoist loads depend on the **horizontal** distance from each hoist to the center of gravity (CG). Tilting changes those distances:\n• **CG in line with the pick points:** the split does not change.\n• **CG below the pick points:** the CG swings toward the high end, so the **high hoist gains load**.\n• **CG above the pick points:** the **low hoist gains load**.\nFor a centered CG and plumb hoists: **high hoist = W × (1/2 + h × tan θ / s)**, where h is how far the CG sits below the pick line and s is the pick spacing along the object.\n**Example:** 1,000 lb, picks 10 ft apart, CG 2 ft below, one end raised 6 ft. Horizontal spacing drops to 8 ft and tan θ = 0.75. High hoist = 1,000 × (0.5 + 2 × 0.75 / 10) = **650 lb**. The low hoist carries **350 lb**.\nThe hoists also need to move closer together to stay plumb. Secure slings and hung items so they cannot slide downhill."
+          }
+        ],
+        "key_points": [
+          "The horizontal forces in a two-leg bridle are always equal and opposite",
+          "High/low: T1 = W × L1 × H2 / (V1H2 + V2H1); swap the 1s and 2s for leg 2",
+          "Same leg angle means same tension, whatever the leg lengths",
+          "3D leg length: L = sqrt(X² + Y² + V²)",
+          "Divide by three only when a 3-way bridle is symmetric",
+          "Horizontal breastline force = W × H / V, and breasting raises the hanging line tension",
+          "Tilt with the CG below the picks: the high hoist gains load"
+        ],
+        "outline_refs": [
+          "1.A.3.b-c (vectors, components of force)",
+          "1.A.3.k (tilt a 2-point object)",
+          "1.A.5.c (3-way bridle)",
+          "1.A.5.d (high/low bridle)",
+          "1.A.5.e (breast-lines)"
+        ]
+      },
+      {
+        "id": "lesson-lifts-ladders",
+        "topic_lesson": true,
+        "domain": "M-A",
+        "module_id": "module-6-access-fall-protection-and-law",
+        "title": "Personnel lifts and portable ladders",
+        "minutes": 7,
+        "intro": "The outline lists personnel lifts and ladders as ways to get to the work. This lesson covers the OSHA construction rules for boom-type aerial lifts and portable ladders.",
+        "sections": [
+          {
+            "heading": "Boom-type aerial lifts (29 CFR 1926.453)",
+            "body": "• Only **authorized persons** operate the lift.\n• Test the controls **each day before use**.\n• Attach your lanyard to the **boom or basket**, never to an adjacent pole, structure or equipment.\n• Keep your feet **on the basket floor**. Do not sit or climb on the edge, or use planks or ladders for height.\n• Stay within the **manufacturer's boom and basket load limits**. Count people, tools and hardware.\n• Do not move an aerial lift truck with the boom raised and people in the basket, unless the equipment is designed for it."
+          },
+          {
+            "heading": "Portable ladders (29 CFR 1926.1053)",
+            "body": "• Side rails extend **at least 3 ft** above an upper landing.\n• Set a straight ladder at about **1 to 4**: a 20 ft working length puts the foot 5 ft out.\n• Do not use the **top or top step** of a stepladder as a step.\n• Never move, shift or extend a ladder **while someone is on it**.\n• **Face the ladder** and keep at least one hand on it while climbing. Do not carry anything that could cost you your balance; haul it up on a hand line.\n• Tag a defective ladder **\"Do Not Use\"** and take it out of service until repaired."
+          },
+          {
+            "heading": "Choosing the access method",
+            "body": "Ask four questions: How high is the work? How long will it take? Do you need both hands? Will the floor carry the equipment? A ladder suits short, light work. A lift suits longer or two-handed work, if the floor capacity and overhead clearance allow it. Follow the manufacturer's manual, and any stricter venue or local rule."
+          },
+          {
+            "heading": "Rope access",
+            "body": "Rope access workers hang on a **working line** and are backed up by a **safety line on its own anchor**. It takes trained rope technicians, a check of both anchors and a **rescue plan** before anyone leaves the ground. Use it where a lift or ladder cannot reach."
+          }
+        ],
+        "key_points": [
+          "Boom lift: tie off to the boom or basket, never to the building",
+          "Test lift controls each day before use",
+          "Feet stay on the basket floor",
+          "Ladder rails extend at least 3 ft above the landing",
+          "Straight ladder angle is about 1 to 4",
+          "Never move a ladder with someone on it",
+          "Rope access: two lines, separate anchors, rescue plan first"
+        ],
+        "outline_refs": [
+          "3.A.1.a (personnel lifts)",
+          "3.A.1.b (ladders)",
+          "3.A.1.c (rope access)"
+        ]
+      },
+      {
+        "id": "lesson-powered-systems",
+        "topic_lesson": true,
+        "domain": "I-A",
+        "module_id": "module-3-plots-structures-and-power",
+        "title": "Dead haul, power assist and service factor",
+        "minutes": 6,
+        "intro": "Two ways a motor can lift a load, and what the service factor on a motor nameplate does and does not mean.",
+        "sections": [
+          {
+            "heading": "Dead haul",
+            "body": "The hoist lifts the **full weight** of the load. Nothing balances it, so the motor, brake and lifting line see everything. An arena chain hoist is dead haul. Its rated capacity must cover the whole load on that point."
+          },
+          {
+            "heading": "Power assisted",
+            "body": "A motor drives a set that also has **counterweight**. The motor moves only the **out-of-balance** part.\n**Example:** 1,000 lb on the batten and 800 lb on the arbor leaves **200 lb** for the hoist.\nThe motor can be smaller, but the balance matters. If you add or remove load without rebalancing, the imbalance can exceed what the hoist and brake can hold, in either direction.\nThe overhead structure still carries the load **and** the counterweight."
+          },
+          {
+            "heading": "Electrical checks",
+            "body": "Both types need the same four checks from the outline: **voltage, phasing, connections and system capacity**. For the same load and speed, a dead haul hoist needs more motor power than a power-assisted one."
+          },
+          {
+            "heading": "Service factor",
+            "body": "On a motor nameplate, service factor is a **multiplier on rated horsepower**. A 10 HP motor with a 1.15 service factor can carry 10 × 1.15 = **11.5 HP** under nameplate conditions, at the cost of shorter motor life.\n**It never raises a hoist's rated capacity.** The chain, hook and brake have their own limits.\nDo not confuse it with **design factor**, which is breaking strength ÷ WLL.\nThe Arena outline says only \"service factor\". The ETCP handbook's Theatre outline says \"motor service factor\", so this lesson teaches that meaning."
+          },
+          {
+            "heading": "Shutdown",
+            "body": "When the load is at trim and no moves are planned, **remove power** and secure the controls so nothing can move by accident. For servicing, an E-stop is **not enough**: use lockout/tagout to isolate the energy source."
+          }
+        ],
+        "key_points": [
+          "Dead haul: the hoist lifts the full load",
+          "Power assisted: the hoist moves only the out-of-balance load",
+          "Changing the load on a power-assisted set means rebalancing it",
+          "Service factor × rated HP = the motor's permitted load under nameplate conditions",
+          "Service factor never raises a hoist's rated capacity",
+          "E-stop stops motion; lockout/tagout isolates energy"
+        ],
+        "outline_refs": [
+          "2.A.2 (powered system requirements)",
+          "1.B.1.e (service factor)",
+          "2.C.2.b (start-up and shut-down)"
+        ]
+      },
+      {
+        "id": "lesson-show-plans",
+        "topic_lesson": true,
+        "domain": "P-C",
+        "module_id": "module-3-plots-structures-and-power",
+        "title": "Reading show plans",
+        "minutes": 6,
+        "intro": "Show plans tell you what the production wants in the air. Read them against the venue drawings and the hanging plot. ETCP recommends bringing an architect's scale rule to the exam.",
+        "sections": [
+          {
+            "heading": "Which drawing answers which question",
+            "body": "• **Ground plan:** looks straight down. Use it for left/right and upstage/downstage positions.\n• **Section:** a side view cut through the space. Use it for **trim heights** and clearances.\n• **Front elevation:** looks at the show from the front. Use it for heights and widths, not depth.\n• **Light plot:** shows fixture positions and types. Use it to build up truss loads.\n• **Hanging plot:** shows the points, their loads and locations. This is the one you rig from."
+          },
+          {
+            "heading": "Using scale",
+            "body": "Divide the measured inches by the scale fraction to get feet.\n• At **1/4\" = 1'-0\"**, 3-1/2\" is 3.5 ÷ 0.25 = **14 ft**.\n• At **1/8\" = 1'-0\"**, 5\" is 5 ÷ 0.125 = **40 ft**.\n• At **1/2\" = 1'-0\"**, 6\" is 6 ÷ 0.5 = **12 ft**.\nCheck the scale bar first, because a resized print no longer matches its stated scale. **Written dimensions govern over scaled ones.**"
+          },
+          {
+            "heading": "What to check before load-in",
+            "body": "1. The plans share the same **datum** and centerline as the venue drawing.\n2. Every drawing has the **same revision date**.\n3. Nothing in the plan and section occupies the same space, including HVAC, scoreboards and sightlines.\n4. Trim heights leave room for the hoist, slings and bridles below the steel.\n5. Every flown item on the show plans has points on the hanging plot.\nIf two drawings disagree, **stop and ask** whoever issued them."
+          },
+          {
+            "heading": "Electrical facility plans",
+            "body": "A **one-line diagram** shows how power reaches each panel. A **panel schedule** lists circuits, breaker sizes and voltage. Use both to find out whether the venue can feed your hoists."
+          }
+        ],
+        "key_points": [
+          "Ground plan for position, section for height",
+          "Real feet = measured inches ÷ scale fraction",
+          "Check the scale bar before you trust a print",
+          "Written dimensions govern over scaled ones",
+          "Compare plan, section and venue drawings to catch clashes early",
+          "Panel schedule: circuits, breaker sizes and voltage"
+        ],
+        "outline_refs": [
+          "1.C.4 (interpret show plans)",
+          "1.C.3 (interpret facility plans)",
+          "1.C.7 (adequate electrical power)"
+        ]
+      },
+      {
+        "id": "lesson-loads-cg",
+        "topic_lesson": true,
+        "domain": "P-A",
+        "module_id": "module-1-formulas-and-forces",
+        "title": "Total weight, center of gravity and beam loading",
+        "minutes": 12,
+        "intro": "Most force problems start the same way: add up the weight, find where it acts, then work out what each support carries.",
+        "sections": [
+          {
+            "heading": "Add up everything",
+            "body": "Count the truss, fixtures, hoists, chain, rigging hardware and cable. **Cable that drops to the floor still hangs on the truss.**\n**Example:** 30 ft truss at 10 lb/ft = 300. Two hoists at 120 = 240. Eight fixtures at 20 = 160. A 0.5 lb/ft cable, 30 ft along the truss plus a 20 ft drop = 25. Total **725 lb** on the steel."
+          },
+          {
+            "heading": "Center of gravity",
+            "body": "CG = sum of (weight × distance) ÷ total weight, with every distance measured from the same end.\n**Example:** 200 lb at 5 ft, 300 lb at 15 ft and 500 lb at 20 ft. (1,000 + 4,500 + 10,000) ÷ 1,000 = **15.5 ft**."
+          },
+          {
+            "heading": "Two supports",
+            "body": "For each point load, the support's share is **W × distance to the other support ÷ span**. Work each load alone, then add.\n**Example:** 40 ft truss at 10 lb/ft, with 500 lb at 8 ft and 300 lb at 30 ft. The right hoist gets (500 × 8 + 300 × 30) ÷ 40 = 325, plus 200 for half the truss = **525 lb**. The left gets **675 lb**. Check that they add up to 1,200 lb."
+          },
+          {
+            "heading": "Overhangs",
+            "body": "Load past a support levers the truss over it. The near hoist carries **more** than the added weight, and the far hoist **unloads**.\n**Example:** 40 ft truss at 10 lb/ft, with hoists at 0 and 30 ft. They carry 133 and 267 lb. Add 300 lb at the 40 ft end and they carry **33 and 667 lb**."
+          },
+          {
+            "heading": "Three or more supports",
+            "body": "These are **indeterminate**. For a uniform load on three level, evenly spaced points, theory gives the center **5/8** of the load and each end **3/16**. A small height difference changes that a lot, so measure with load cells."
+          },
+          {
+            "heading": "Components and vectors",
+            "body": "A line at angle θ from vertical has a vertical part of **T × cos θ** and a horizontal part of **T × sin θ**. Two forces at right angles combine to **sqrt(A² + B²)**: 300 lb and 400 lb make 500 lb."
+          }
+        ],
+        "key_points": [
+          "Count hoists, chain and cable drops in the total",
+          "CG = sum of (weight × distance) ÷ total weight",
+          "The support nearer the load carries more",
+          "An overhang adds load to the near point and unloads the far one",
+          "Uniform load on three level points: 5/8 center, 3/16 each end",
+          "Vertical = T × cos θ and horizontal = T × sin θ, with θ from vertical"
+        ],
+        "outline_refs": [
+          "1.A.3.b-c (vectors, components of force)",
+          "1.A.3.f (indeterminate load)",
+          "1.A.4.b (object weight)",
+          "1.B.1.h (center of gravity)",
+          "1.B.1.i (load distribution)"
+        ]
+      },
+      {
+        "id": "lesson-efficiency",
+        "topic_lesson": true,
+        "domain": "P-B",
+        "module_id": "module-2-principles-and-ratings",
+        "title": "Termination efficiency and strength of materials",
+        "minutes": 6,
+        "intro": "A line is only as strong as its weakest detail. This lesson covers how terminations and bends reduce strength, and what yield and ultimate mean.",
+        "sections": [
+          {
+            "heading": "Efficiency",
+            "body": "Efficiency is the share of the rope's strength that is left at a termination or bend. Get the number from the manufacturer.\n**WLL = breaking strength × efficiency ÷ design factor**\n**Example:** 14,400 lb rope with an 80% termination at 5:1. 14,400 × 0.80 ÷ 5 = **2,304 lb**.\nWhen two reductions act at the same place, multiply them: 0.80 × 0.90 = 0.72."
+          },
+          {
+            "heading": "Stress",
+            "body": "Stress = **force ÷ area**. 4,000 lb on 0.5 sq in is 8,000 psi. The same load on a thinner part means more stress."
+          },
+          {
+            "heading": "Elastic, yield and ultimate",
+            "body": "• **Elastic:** the part stretches and springs back.\n• **Yield:** it bends and stays bent. Take it out of service.\n• **Ultimate:** the most it can take before it fails.\n**Ductile** materials stretch before they break, which gives warning. **Brittle** materials can snap without any."
+          }
+        ],
+        "key_points": [
+          "WLL = breaking strength × efficiency ÷ design factor",
+          "Multiply reductions that act at the same place",
+          "Stress = force ÷ area",
+          "Past yield means permanent deformation: remove it from service"
+        ],
+        "outline_refs": [
+          "1.B.1.c (efficiency)",
+          "1.B.1.d (strength of materials)"
+        ]
+      },
+      {
+        "id": "lesson-handlines-layout",
+        "topic_lesson": true,
+        "domain": "I-B",
+        "module_id": "module-4-installation-sequence",
+        "title": "Hand lines, knots and floor marking",
+        "minutes": 6,
+        "intro": "What goes up on the hand line, how it is tied, and how you mark where it goes.",
+        "sections": [
+          {
+            "heading": "Knots",
+            "body": "• **Bowline:** a fixed loop that will not slip and unties after loading.\n• **Clove hitch:** a quick hitch around a pipe or object. Back it up with half hitches.\n• **Figure 8:** a stopper that keeps a line from running back through a pulley.\n• **Sheet bend:** joins two ropes of different diameters.\nEvery knot reduces rope strength. Dress it, set it and leave a tail."
+          },
+          {
+            "heading": "Hand line rules",
+            "body": "Use the hand line to **haul and lower equipment only**, never to hold a load up. Attach hardware with a **locking carabiner**, gate closed and locked. Check the point against the plot before it leaves the floor, and keep people out from under it."
+          },
+          {
+            "heading": "Marking the floor",
+            "body": "1. Find the **datum** and centerline shown on the plot.\n2. Measure every point **from the datum**, not from the last mark.\n3. Check for square with a 3-4-5 triangle, such as 9-12-15 ft.\n4. Write the point ID, load and hoist size at each mark.\n5. Transfer marks to the steel with a laser or plumb bob.\nIf a mark lands somewhere it should not, stop and check the plot."
+          }
+        ],
+        "key_points": [
+          "Bowline: fixed loop. Clove hitch: around a pipe. Figure 8: stopper. Sheet bend: two different ropes",
+          "Hand lines haul equipment; they never hold a load",
+          "Measure every mark from the datum",
+          "Check square with a 3-4-5 triangle"
+        ],
+        "outline_refs": [
+          "2.A.1.b (mark floor/grid)",
+          "2.B.2.a (knots)",
+          "2.B.2.c (carabiners)"
+        ]
+      },
+      {
+        "id": "lesson-blocks-tracks",
+        "topic_lesson": true,
+        "domain": "M-B",
+        "module_id": "module-5-hardware-inspection",
+        "title": "Block and fall, track systems and pipe",
+        "minutes": 6,
+        "intro": "Three pieces of equipment the outline lists by name, and the math behind them.",
+        "sections": [
+          {
+            "heading": "Block and fall",
+            "body": "Count the **parts of line supporting the moving block**. Ignoring friction:\n• **Holding pull = load ÷ parts.** 600 lb on four parts is 150 lb.\n• **Line pulled = lift × parts.** Raising it 5 ft takes 20 ft of line.\n• **Overhead point = load + downward pull.** Here that is 600 + 150 = 750 lb, plus blocks and rope."
+          },
+          {
+            "heading": "Track systems",
+            "body": "Curtain, scenic and video tracks carry **moving loads**. Each hanger sees its highest load when the piece is right under it.\n• Follow the manufacturer's hanger spacing for that load.\n• Support splices as the manufacturer directs.\n• Fit end stops so carriers cannot run off.\n• Allow for starting and stopping forces on powered tracks."
+          },
+          {
+            "heading": "Pipe",
+            "body": "Pipe bends and sags as spans grow. With the same load per foot, **twice the span means four times the bending**. Use rated tables or an engineer for allowable loads, and place heavy items near the supports."
+          }
+        ],
+        "key_points": [
+          "Holding pull = load ÷ parts of line",
+          "The overhead point carries the load plus your downward pull",
+          "A moving load peaks at each hanger as it passes",
+          "Twice the span means four times the bending"
+        ],
+        "outline_refs": [
+          "3.B.1.d (block and fall)",
+          "3.B.1.h (track systems)",
+          "3.B.1.b (support structures)"
+        ]
       }
     ]
   }
