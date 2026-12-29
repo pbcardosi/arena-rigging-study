@@ -15634,6 +15634,76 @@
       ],
       "answerIndex": 2,
       "explanation": "The pipe hangs below the batten and moves with it, so it can foul loft blocks, the grid or a neighboring set on the way. Source: app owner's notes."
+    },
+    {
+      "id": "mch-010",
+      "domain": "I-B",
+      "topic": "Cable pullers",
+      "question": "A come-along's handle won't move any further. What do you do?",
+      "options": [
+        "Stop and use a puller with a higher rating",
+        "Slide a pipe over the handle for leverage",
+        "Have a second person help pull",
+        "Bounce the handle to free it"
+      ],
+      "answerIndex": 0,
+      "explanation": "A handle that won't move means the load is too big for the tool. A cheater bar can overload the gears or brake. Source: Rigging Resource, manual hoist guidance."
+    },
+    {
+      "id": "mch-011",
+      "domain": "I-B",
+      "topic": "Cable pullers",
+      "question": "How do you attach a cable puller to a load?",
+      "options": [
+        "By wrapping its cable around the load and hooking it back",
+        "By tying its cable off with a clove hitch",
+        "By clamping its cable with one wire rope clip",
+        "With a sling or rated hardware on its hook"
+      ],
+      "answerIndex": 3,
+      "explanation": "The puller's own line is never wrapped around the load, because that kinks and weakens it. Source: Rigging Resource, manual hoist guidance."
+    },
+    {
+      "id": "mch-012",
+      "domain": "I-B",
+      "topic": "Cable pullers",
+      "question": "A cable puller is rated 1 ton on a single line. What is it typically rated on a double line, and how far does it pull?",
+      "options": [
+        "1 ton, over half the distance",
+        "4 tons, over the same distance",
+        "2 tons, over half the distance",
+        "2 tons, over twice the distance"
+      ],
+      "answerIndex": 2,
+      "explanation": "Two parts of line share the load, so capacity doubles and travel is cut in half. Always check the rating tag for the setup you are using. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mch-013",
+      "domain": "I-B",
+      "topic": "Cable pullers",
+      "question": "You tensioned a guy line using a wire grip. What comes next?",
+      "options": [
+        "Tape the grip closed",
+        "Terminate the line properly and remove the grip",
+        "Leave the grip on as the permanent termination",
+        "Add a second grip and leave both"
+      ],
+      "answerIndex": 1,
+      "explanation": "Wire grips hold temporary tension only. They are not a permanent anchorage. Source: Klein Tools wire grip instructions."
+    },
+    {
+      "id": "mch-014",
+      "domain": "I-B",
+      "topic": "Cable pullers",
+      "question": "What must match when you choose a wire grip?",
+      "options": [
+        "The cable's type and diameter",
+        "Only the cable's color code",
+        "Only the puller's brand",
+        "The length of the cable"
+      ],
+      "answerIndex": 0,
+      "explanation": "A grip of the wrong size or type can slip or damage the cable. Source: Klein Tools wire grip instructions."
     }
   ],
   "formulas": {
@@ -16128,7 +16198,7 @@
         "domain": "I-B",
         "module_id": "module-5-hardware-inspection",
         "title": "Rigging Attachments",
-        "minutes": 18,
+        "minutes": 20,
         "intro": "25 scored questions: slings, hardware, and the points where the loads land.",
         "sections": [
           {
@@ -16152,6 +16222,10 @@
             "body": "Use the hand line to **haul and lower equipment only**, never to hold a load up. Attach hardware with a **locking carabiner**, gate closed and locked. Check the point against the plot before it leaves the floor, and keep people out from under it."
           },
           {
+            "heading": "Cable pullers and wire grips",
+            "body": "A cable puller (come-along) is a **hand-operated ratchet lever tool** that takes up slack or tensions a line. A **wire grip**, such as a Chicago or Haven's grip, clamps onto the cable so the puller has something to pull.\n**Using a puller:**\n• Pull in a **straight line** from hook to hook. No side pulls.\n• Attach the load with a sling or rated hardware. **Never wrap the puller's own line around the load.**\n• **No cheater bars.** If the handle won't move, the load is too big for the tool.\n• Never lift or support **people**, and never leave a suspended load unattended.\n• Many wire rope pullers can run a **double line** through a block. That doubles the capacity and halves the pull distance. Know which setup the rating is for.\n**Using a wire grip:**\n• Match the grip to the cable's **type and diameter**. The wrong size can slip or damage the cable.\n• It is for **temporary tension only**. Terminate the line properly, then take the grip off.\n**Take it out of service for:** a bent lever, a slipping brake or pawl, kinked or crushed cable, a bent, twisted or opened hook, a missing latch, or a missing rating tag."
+          },
+          {
             "heading": "Flown points and structures",
             "body": "E1.8 (flown loudspeakers) requires no fewer than **two suspension points** per overhead application, enclosure design factor 10 as tested, hardware 5:1, corrosion-resistant materials where moisture lives, and traceable serialization on the load path. Ground-supported towers live under E1.21 numbers: DF 1.5 against overturning and sliding, ballast against uplift at the same factor, guy wires at least three unless a qualified person approves fewer."
           },
@@ -16173,6 +16247,7 @@
           "Fleet angle: 1.5 degrees smooth, 2 degrees grooved (E1.4-3)",
           "Bowline: fixed loop. Clove hitch: around a pipe. Figure 8: stopper. Sheet bend: two different ropes",
           "Hand lines haul equipment; they never hold a load",
+          "Cable puller: straight pull, no cheater bar, never wrap its line around the load. Wire grips are temporary",
           "Taildown: check rotation, balance, clearance, rating and safety cable before it flies"
         ]
       },

@@ -5089,6 +5089,76 @@
       ],
       "answerIndex": 0,
       "explanation": "The pipe hangs below the batten and moves with it, so it can foul loft blocks, the grid or a neighboring set on the way. Source: app owner's notes."
+    },
+    {
+      "id": "mch-010",
+      "domain": "I-B",
+      "topic": "Cable pullers",
+      "question": "A come-along's handle won't move any further. What do you do?",
+      "options": [
+        "Stop and use a puller with a higher rating",
+        "Slide a pipe over the handle for leverage",
+        "Have a second person help pull",
+        "Bounce the handle to free it"
+      ],
+      "answerIndex": 0,
+      "explanation": "A handle that won't move means the load is too big for the tool. A cheater bar can overload the gears or brake. Source: Rigging Resource, manual hoist guidance."
+    },
+    {
+      "id": "mch-011",
+      "domain": "I-B",
+      "topic": "Cable pullers",
+      "question": "How do you attach a cable puller to a load?",
+      "options": [
+        "With a sling or rated hardware on its hook",
+        "By wrapping its cable around the load and hooking it back",
+        "By tying its cable off with a clove hitch",
+        "By clamping its cable with one wire rope clip"
+      ],
+      "answerIndex": 0,
+      "explanation": "The puller's own line is never wrapped around the load, because that kinks and weakens it. Source: Rigging Resource, manual hoist guidance."
+    },
+    {
+      "id": "mch-012",
+      "domain": "I-B",
+      "topic": "Cable pullers",
+      "question": "A cable puller is rated 1 ton on a single line. What is it typically rated on a double line, and how far does it pull?",
+      "options": [
+        "2 tons, over half the distance",
+        "2 tons, over twice the distance",
+        "1 ton, over half the distance",
+        "4 tons, over the same distance"
+      ],
+      "answerIndex": 0,
+      "explanation": "Two parts of line share the load, so capacity doubles and travel is cut in half. Always check the rating tag for the setup you are using. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mch-013",
+      "domain": "I-B",
+      "topic": "Cable pullers",
+      "question": "You tensioned a guy line using a wire grip. What comes next?",
+      "options": [
+        "Terminate the line properly and remove the grip",
+        "Leave the grip on as the permanent termination",
+        "Add a second grip and leave both",
+        "Tape the grip closed"
+      ],
+      "answerIndex": 0,
+      "explanation": "Wire grips hold temporary tension only. They are not a permanent anchorage. Source: Klein Tools wire grip instructions."
+    },
+    {
+      "id": "mch-014",
+      "domain": "I-B",
+      "topic": "Cable pullers",
+      "question": "What must match when you choose a wire grip?",
+      "options": [
+        "The cable's type and diameter",
+        "Only the cable's color code",
+        "Only the puller's brand",
+        "The length of the cable"
+      ],
+      "answerIndex": 0,
+      "explanation": "A grip of the wrong size or type can slip or damage the cable. Source: Klein Tools wire grip instructions."
     }
   ],
   "lengthen": {

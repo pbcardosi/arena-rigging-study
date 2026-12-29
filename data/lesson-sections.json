@@ -161,7 +161,7 @@
     ]
   },
   "lesson-ib": {
-    "add_minutes": 5,
+    "add_minutes": 7,
     "sections": [
       {
         "after": "Turnbuckles, sheaves, and fleet",
@@ -173,6 +173,10 @@
           {
             "heading": "Hand line rules",
             "body": "Use the hand line to **haul and lower equipment only**, never to hold a load up. Attach hardware with a **locking carabiner**, gate closed and locked. Check the point against the plot before it leaves the floor, and keep people out from under it."
+          },
+          {
+            "heading": "Cable pullers and wire grips",
+            "body": "A cable puller (come-along) is a **hand-operated ratchet lever tool** that takes up slack or tensions a line. A **wire grip**, such as a Chicago or Haven's grip, clamps onto the cable so the puller has something to pull.\n**Using a puller:**\n• Pull in a **straight line** from hook to hook. No side pulls.\n• Attach the load with a sling or rated hardware. **Never wrap the puller's own line around the load.**\n• **No cheater bars.** If the handle won't move, the load is too big for the tool.\n• Never lift or support **people**, and never leave a suspended load unattended.\n• Many wire rope pullers can run a **double line** through a block. That doubles the capacity and halves the pull distance. Know which setup the rating is for.\n**Using a wire grip:**\n• Match the grip to the cable's **type and diameter**. The wrong size can slip or damage the cable.\n• It is for **temporary tension only**. Terminate the line properly, then take the grip off.\n**Take it out of service for:** a bent lever, a slipping brake or pawl, kinked or crushed cable, a bent, twisted or opened hook, a missing latch, or a missing rating tag."
           }
         ]
       },
@@ -189,6 +193,7 @@
     "key_points": [
       "Bowline: fixed loop. Clove hitch: around a pipe. Figure 8: stopper. Sheet bend: two different ropes",
       "Hand lines haul equipment; they never hold a load",
+      "Cable puller: straight pull, no cheater bar, never wrap its line around the load. Wire grips are temporary",
       "Taildown: check rotation, balance, clearance, rating and safety cable before it flies"
     ]
   },
