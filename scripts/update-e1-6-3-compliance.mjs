@@ -1,8 +1,8 @@
 // One-shot: fold ANSI E1.6-3-2019 (selection and use of serially manufactured chain
 // hoists) into the app as a structured lesson mirroring the standard's layout, plus
 // cards/MCQs for the operating precautions and responsibilities the data lacked.
-// Anchored against the saved published-text extract (licensed user copy; the PDF was
-// owner-restricted and decrypted locally with its empty default user password).
+// Anchored against the owner's licensed copy of the published text (kept locally,
+// not in this repo).
 // Idempotent. Run: node scripts/update-e1-6-3-compliance.mjs
 import { readFileSync, writeFileSync } from "node:fs";
 import { join, dirname } from "node:path";
@@ -138,7 +138,7 @@ const sPath = join(dataFolder, "standards.json");
 const std = JSON.parse(readFileSync(sPath, "utf8"));
 const e63 = std.standards.find((s) => s.id === "ansi-e1-6-3");
 if (e63 && !e63.edition_status.includes("compliance lesson")) {
-  e63.edition_status += "; compliance lesson and operating-practice cards verified clause-by-clause against the published ANSI E1.6-3-2019 text (licensed user copy, decrypted locally; extract in research_notes) December 2026";
+  e63.edition_status += "; compliance lesson and operating-practice cards verified clause-by-clause against the published ANSI E1.6-3-2019 text (licensed user copy) December 2026";
 }
 
 writeFileSync(lPath, JSON.stringify(lessons, null, 2) + "\n", "utf8");

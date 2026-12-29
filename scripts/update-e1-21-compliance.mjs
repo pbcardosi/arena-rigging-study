@@ -155,7 +155,7 @@ const sPath = join(dataFolder, "standards.json");
 const std = JSON.parse(readFileSync(sPath, "utf8"));
 const e21 = std.standards.find((s) => s.id === "ansi-e1-21");
 if (e21 && !e21.edition_status.includes("compliance lesson")) {
-  e21.edition_status += "; compliance lesson and wind/seismic/use-phase cards verified clause-by-clause against the published ANSI E1.21-2024 text (licensed user copy; extract in research_notes) December 2026";
+  e21.edition_status += "; compliance lesson and wind/seismic/use-phase cards verified clause-by-clause against the published ANSI E1.21-2024 text (licensed user copy) December 2026";
 }
 
 writeFileSync(lPath, JSON.stringify(lessons, null, 2) + "\n", "utf8");

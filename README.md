@@ -57,8 +57,8 @@ Regeneration for the appended MCQ pool lives in `scripts/gen-mcq-extra*.mjs` (th
 ## Verification trail
 
 - A monthly automation ("ESTA standards watch: E1.70 + E1.81", id `aut_25450635c001BqOmmPbTrA88dX`) checks the TSP published-standards pages and news feed on the 7th; it flags here when E1.70 or E1.81 are officially published and deactivates once both are found.
-- `research_notes/ETCP Arena Rigging standards/` - extracted standard texts supplied by the owner (E1.28-2022, E1.66-2026, ES1.7-2021, ...) plus the ETCP Candidate Handbook and Formula Table extracts.
-- `research_notes/OSHA/` - eCFR federal regulation text fetched via `scripts/fetch-osha-ecfr.ps1` (1910.28/.132/.140/.147/.184, 1926.501/.502/.251/.1413).
+- Licensed standard texts (ANSI E1.x, ES1.7) and ETCP Candidate Handbook extracts are the owner's private copies. They are used locally for verification and are **not** included in this repository; the app paraphrases them and cites the clause.
+- `research_notes/OSHA/` (local, not committed) - public-domain eCFR federal regulation text fetched via `scripts/fetch-osha-ecfr.ps1` (1910.28/.132/.140/.147/.184, 1926.501/.502/.251/.1413).
 - Every data update ran a one-shot script in `scripts/archive/` that **asserted anchor claims against the source text before writing anything**. These scripts are the auditable record of how each data change was made; re-running them is safe (idempotent) but unnecessary.
 - `etcp-arena-app-data/re-verification-checklist.md` - the verification ledger: 10 of 11 items closed; open items are blocked on external sources (BSR E1.70/E1.81 drafts awaiting publication; NFPA 101 code text).
 - 2026-12-11: the question bank was checked against the owner's copies of 20 ANSI E1 standards and the ETCP Candidate Handbook. Verified questions carry a "Source:" section reference in their explanation; corrections and citations live in `data/mcq-fixes.json`.

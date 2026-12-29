@@ -54,7 +54,7 @@ const sPath2 = join(dataFolder, "standards.json");
 const std = JSON.parse(readFileSync(sPath2, "utf8"));
 std.metadata = std.metadata || {};
 if (!std.metadata.handbook_verification) {
-  std.metadata.handbook_verification = "Verified against the ETCP Candidate Handbook - Certified Rigger (Arena and Theatre), effective February 2016: exam 3 hours, 165 questions (150 scored + 15 pretest), pass point by the Angoff method. Arena outline weights (P 50 / I 60 / M&E 40 = 150 scored, 9 sub-domains) match this app's exam simulation exactly. Deep-dive lessons carry the outline items they serve; three lessons (E1.43 performer flying, E1.22 fire curtains, E1.50-1 display structures) are marked beyond the published outline as enrichment. Verified December 2026; handbook extract in research_notes.";
+  std.metadata.handbook_verification = "Verified against the ETCP Candidate Handbook - Certified Rigger (Arena and Theatre), effective February 2016: exam 3 hours, 165 questions (150 scored + 15 pretest), pass point by the Angoff method. Arena outline weights (P 50 / I 60 / M&E 40 = 150 scored, 9 sub-domains) match this app's exam simulation exactly. Deep-dive lessons carry the outline items they serve; three lessons (E1.43 performer flying, E1.22 fire curtains, E1.50-1 display structures) are marked beyond the published outline as enrichment. Verified December 2026.";
   writeFileSync(sPath2, JSON.stringify(std, null, 2) + "\n", "utf8");
   console.log("metadata: handbook_verification stamped");
 }

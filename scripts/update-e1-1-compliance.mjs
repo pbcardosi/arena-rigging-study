@@ -169,7 +169,7 @@ const sPath = join(dataFolder, "standards.json");
 const std = JSON.parse(readFileSync(sPath, "utf8"));
 const e11 = std.standards.find((s) => s.id === "ansi-e1-1");
 if (e11 && !e11.edition_status.includes("published ANSI E1.1-2024 text")) {
-  e11.edition_status += "; compliance summary verified clause-by-clause against the published ANSI E1.1-2024 text (licensed user copy; extract in research_notes) December 2026; OSHA cross-refs incl. CPL 03-00-025";
+  e11.edition_status += "; compliance summary verified clause-by-clause against the published ANSI E1.1-2024 text (licensed user copy) December 2026; OSHA cross-refs incl. CPL 03-00-025";
 }
 if (e11 && e11.source_url !== "https://tsp.esta.org/tsp/documents/published_docs.php") {
   e11.source_url = "https://tsp.esta.org/tsp/documents/published_docs.php";

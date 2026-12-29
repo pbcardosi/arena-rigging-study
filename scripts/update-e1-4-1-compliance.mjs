@@ -173,7 +173,7 @@ const sPath = join(dataFolder, "standards.json");
 const std = JSON.parse(readFileSync(sPath, "utf8"));
 const e41 = std.standards.find((s) => s.id === "ansi-e1-4-1");
 if (e41 && !e41.edition_status.includes("compliance summary")) {
-  e41.edition_status += "; compliance lesson and operational cards verified clause-by-clause against the published ANSI E1.4-1-2022 text (licensed user copy; extract in research_notes) December 2026";
+  e41.edition_status += "; compliance lesson and operational cards verified clause-by-clause against the published ANSI E1.4-1-2022 text (licensed user copy) December 2026";
 }
 if (e41 && !e41.source_url) {
   e41.source_url = "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.4-1-2022.pdf";
