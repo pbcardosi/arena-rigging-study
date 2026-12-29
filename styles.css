@@ -461,3 +461,6 @@ a.button-ghost[hidden] { display: none; }
 .d-t { fill: var(--ink); font: 13px var(--font-sans); }
 .d-b { font-weight: 700; }
 .d-f { fill: var(--accent); font-weight: 700; }
+.diagram-scroll { overflow-x: auto; }
+.diagram.wide svg { width: 1060px; max-width: none; margin: 0; }
+@media print { .diagram.wide svg { width: 100%; } }

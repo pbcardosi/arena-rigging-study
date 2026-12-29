@@ -2087,7 +2087,7 @@ function populateDeckSelect() {
 // Drawings live in diagrams.js; a section without one just shows its text.
 function diagramFor(lessonId, heading) {
   const d = (window.DIAGRAMS || {})[lessonId + "|" + heading];
-  return d ? `<figure class="diagram">${d.svg}<figcaption>${esc(d.caption)}</figcaption></figure>` : "";
+  return d ? `<figure class="diagram${d.wide ? " wide" : ""}"><div class="diagram-scroll"${d.wide ? ' tabindex="0"' : ""}>${d.svg}</div><figcaption>${esc(d.caption)}</figcaption></figure>` : "";
 }
 function openLesson(id) {
   const f = data.lessons;

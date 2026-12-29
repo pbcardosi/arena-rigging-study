@@ -15061,7 +15061,7 @@
         "sections": [
           {
             "heading": "The rigging plot carries the facts",
-            "body": "Per E1.4-2, a rigging drawing shows a **datum** with axis lines, coordinates measured from that datum, and stated units. Every suspension point carries a designation, its location, the static load, the peak dynamic load, identification of moving or varying loads, and the total static load. **Trim height** (the required hook height) is shown for each point."
+            "body": "Per E1.4-2, a rigging drawing shows a **datum** with axis lines, coordinates measured from that datum, and stated units. Every suspension point carries a designation, its location, the static load, the peak dynamic load, identification of moving or varying loads, and the total static load. **Trim height** (the required hook height) is shown for each point, or in a trim list.\n**Common motor symbols:**\n• **Square:** 2-ton\n• **Circle:** 1-ton\n• **Triangle:** 1/2-ton\n• **Diamond:** 1/4-ton\nCheck the legend on every plot before you rely on the symbols."
           },
           {
             "heading": "Fitting the plot to the building",
