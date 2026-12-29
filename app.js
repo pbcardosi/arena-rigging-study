@@ -2084,6 +2084,11 @@ function populateDeckSelect() {
   }).join("");
   if (prev && (prev === "all" || stds.includes(prev))) sel.value = prev;
 }
+// Drawings live in diagrams.js; a section without one just shows its text.
+function diagramFor(lessonId, heading) {
+  const d = (window.DIAGRAMS || {})[lessonId + "|" + heading];
+  return d ? `<figure class="diagram">${d.svg}<figcaption>${esc(d.caption)}</figcaption></figure>` : "";
+}
 function openLesson(id) {
   const f = data.lessons;
   const l = f && f.lessons.find((x) => x.id === id);
@@ -2100,7 +2105,7 @@ function openLesson(id) {
   const chipsEl = $("#lesson-outline");
   if (chipsEl) chipsEl.innerHTML = outlineChipsFor(l) || "";
   $("#lesson-sections").innerHTML = l.sections.map((s) =>
-    `<h3>${esc(s.heading)}</h3><p>${formatCard(s.body)}</p>`).join("");
+    `<h3>${esc(s.heading)}</h3>${diagramFor(l.id, s.heading)}<p>${formatCard(s.body)}</p>`).join("");
   $("#lesson-keys").innerHTML = l.key_points.map((k) => `<li>${formatCard(k)}</li>`).join("");
   const read = Boolean(lessonProgress[l.id]);
   const btn = $("#lesson-mark-read");

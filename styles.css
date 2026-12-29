@@ -444,3 +444,20 @@ a.button-ghost[hidden] { display: none; }
 @keyframes streak-pop { 0% { transform: scale(0.7); opacity: 0; } 70% { transform: scale(1.08); opacity: 1; } 100% { transform: scale(1); } }
 @media (prefers-reduced-motion: reduce) { .streak-main strong { animation: none; } }
 @media (max-width: 480px) { .streak-card { flex-direction: column; align-items: flex-start; } .streak-main { flex-direction: row; gap: 0.5rem; align-items: baseline; } }
+
+/* lesson diagrams */
+.diagram { margin: var(--space-1) 0 var(--space-2); padding: var(--space-2); background: var(--surface-soft); border: 1px solid var(--line); border-radius: var(--radius-small); break-inside: avoid; }
+.diagram svg { display: block; width: 100%; max-width: 30rem; height: auto; margin: 0 auto; }
+.diagram figcaption { margin-top: var(--space-1); font-size: 0.88rem; color: var(--muted); text-align: center; }
+.d-line { stroke: var(--steel); stroke-width: 2.5; stroke-linecap: round; }
+.d-dim { stroke: var(--muted); stroke-width: 1.2; stroke-dasharray: 4 4; fill: none; }
+.d-force { stroke: var(--accent); stroke-width: 2.5; }
+.d-head, .d-dot { fill: var(--accent); }
+.d-beam { fill: var(--ink); }
+.d-load { fill: var(--surface); stroke: var(--ink); stroke-width: 1.8; }
+.d-block { fill: var(--steel-soft); stroke: var(--steel); stroke-width: 2; }
+.d-truss { fill: none; stroke: var(--steel); stroke-width: 1.8; stroke-linejoin: round; }
+.d-cg { fill: var(--surface); stroke: var(--accent); stroke-width: 3; }
+.d-t { fill: var(--ink); font: 13px var(--font-sans); }
+.d-b { font-weight: 700; }
+.d-f { fill: var(--accent); font-weight: 700; }
