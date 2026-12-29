@@ -3757,7 +3757,7 @@
         "3 and 4 only"
       ],
       "answerIndex": 0,
-      "explanation": "Never side load a round pin shackle. To collect slings, use a screw pin or bolt-type shackle, stay within 120 degrees included angle, and follow the manufacturer's reduced rating for any side load. A screw pin is tightened fully before each lift, never backed off. For permanent or long-term installations use a bolt-type shackle, with its nut and cotter pin in place. Source: the app's Charts page, Shackle Working Load Limits."
+      "explanation": "Keep the load in line and avoid side loading any shackle. A round pin shackle must never be side loaded. If a side load on a screw pin or bolt-type shackle can't be avoided, reduce its rating per the manufacturer's table. To collect slings, use a screw pin or bolt type, with the slings in the bow and within 120 degrees. Tighten a screw pin fully before each lift; never back it off. For permanent or long-term installations use a bolt type, with its nut and cotter pin in place. Source: the app's Charts page, Shackle Working Load Limits, and Crosby shackle guidance."
     },
     {
       "id": "mcg-002",
