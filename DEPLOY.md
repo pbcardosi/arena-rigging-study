@@ -20,7 +20,7 @@ The ready-to-upload package is **`etcp-arena-site.zip`** (one level up, next to 
 
 ## Progress on two devices
 
-Desktop progress and phone progress are separate. Use the app menu > **Save backup** on one device, then **Open backup** on the other to merge. Do it before you start studying on the phone, so your review schedule travels.
+Desktop progress and phone progress are separate. Use the app menu > **Save backup** on one device, then **Open backup** on the other and choose **Combine**. Do it before you start studying on the phone, so your review schedule travels.
 
 ## Updating later
 

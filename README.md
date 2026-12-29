@@ -10,7 +10,7 @@ It is plain HTML, CSS and JavaScript. There is no build step, nothing to install
 
 - **Open the link** above in any modern browser.
 - **Install it on a phone or tablet.** Open the link once, then use "Add to Home screen" or "Install app" from the browser menu. After the first visit it works fully offline.
-- **Your progress stays in your browser** on this device. Nothing is sent anywhere. Use the app menu (the shackle icon) and choose **Save backup** to keep a copy or move it to another device, then **Open backup** on the other device.
+- **Your progress stays in your browser** on this device. Nothing is sent anywhere. Use the app menu (the shackle icon) and choose **Save backup** to keep a copy or move it to another device, then **Open backup** on the other device. Choose **Combine** to keep the progress from both devices.
 - **Keep a study streak.** The home screen counts the days in a row you study (any answered question, rated flashcard, read lesson or finished test counts).
 - **Bring proof of study to class.** Go to *Test → Item analytics → Print practice summary for class*.
 - **The 69% pass mark is an estimate.** ETCP sets the real pass point by an Angoff study and does not publish it.

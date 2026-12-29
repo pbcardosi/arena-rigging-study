@@ -158,7 +158,47 @@ function exportBackup() {
 }
 // Restore from a backup string. Writes the known keys, leaves unknown keys alone,
 // and returns a summary for display (caller reloads the page afterwards).
-function importBackup(text) {
+// Combining keeps work from both devices. Every rule picks or unites and never adds, so
+// opening the same backup twice changes nothing the second time.
+const UNDO_COMBINE_KEY = "etcp-arena-before-combine-v1";
+function combineSaved(key, mine, theirs, backup) {
+  if (mine === null || mine === undefined) mine = Array.isArray(theirs) ? [] : {};
+  if (key === "etcp-arena-history-v1") {
+    const seen = new Set();
+    return [...mine, ...theirs]
+      .filter((h) => { const k = JSON.stringify([h && h.at, h && h.mode, h && h.correct, h && h.total]); if (!h || seen.has(k)) return false; seen.add(k); return true; })
+      .sort((a, b) => new Date(a.at) - new Date(b.at)).slice(-60);
+  }
+  const pick = {
+    // Marked "still learning" on either device stays "still learning".
+    [STORE_KEY]: (a, b) => (a === "learning" || b === "learning" ? "learning" : a || b),
+    // The most recent real rating wins; entries the app made by itself never beat one.
+    "etcp-arena-srs-v1": (a, b, id) => {
+      if (!id.startsWith("mistake-") && srsWasRated(a) !== srsWasRated(b)) return srsWasRated(a) ? a : b;
+      return (b.last || 0) > (a.last || 0) ? b : a;
+    },
+    "etcp-arena-mistakes-v1": (a, b) => ((b.wrongCount || 0) > (a.wrongCount || 0) ? b : a),
+    [ITEMSTATS_KEY]: (a, b) => {
+      const top = (b.a || 0) > (a.a || 0) || ((b.a || 0) === (a.a || 0) && (b.last || 0) > (a.last || 0)) ? b : a;
+      return { ...top, last: Math.max(a.last || 0, b.last || 0) || undefined };
+    },
+  }[key] || ((a, b) => a || b);
+  const out = { ...mine };
+  for (const [id, val] of Object.entries(theirs)) {
+    if (val === null || val === undefined) continue;
+    out[id] = out[id] === null || out[id] === undefined ? val : pick(out[id], val, id);
+  }
+  if (key === STUDY_DAYS_KEY) {
+    // Older backups have no study days, so also count the days their activity shows.
+    const stamps = [];
+    Object.values(backup[ITEMSTATS_KEY] || {}).forEach((v) => v && v.last && stamps.push(v.last));
+    Object.values(backup["etcp-arena-lessons-v1"] || {}).forEach((v) => typeof v === "number" && stamps.push(v));
+    (backup["etcp-arena-history-v1"] || []).forEach((h) => h && h.at && stamps.push(h.at));
+    stamps.forEach((s) => { out[dayKey(s)] = true; });
+  }
+  return out;
+}
+function importBackup(text, combine = false) {
   let parsed;
   try { parsed = JSON.parse(text); } catch { return { ok: false, error: "That file is not valid JSON." }; }
   if (!parsed || typeof parsed !== "object" || parsed.app !== "etcp-arena-study" || typeof parsed.data !== "object") {
@@ -172,24 +212,35 @@ function importBackup(text) {
   const summary = {};
   const writes = [];
   for (const key of Object.keys(BACKUP_KEYS)) {
-    const val = parsed.data[key];
-    if (val === null || val === undefined) { writes.push([key, null]); continue; }
     const type = BACKUP_KEYS[key];
+    let val = parsed.data[key];
+    if (combine && key === STUDY_DAYS_KEY && !val) val = {};
+    if (val === null || val === undefined) { if (!combine) writes.push([key, null]); continue; }
     const typeOk = type === "object" ? (typeof val === "object" && !Array.isArray(val)) : Array.isArray(val);
     if (!typeOk) return { ok: false, error: "Unexpected shape for " + key + "; nothing was changed." };
+    if (combine) {
+      let mine = null;
+      try { mine = JSON.parse(localStorage.getItem(key) || "null"); } catch { /* unreadable: use the backup's */ }
+      if (mine !== null && (typeof mine !== "object" || Array.isArray(mine) !== (type === "array"))) mine = null;
+      try { val = combineSaved(key, mine, val, parsed.data); } catch { return { ok: false, error: "That backup could not be combined; nothing was changed." }; }
+    }
     const payload = JSON.stringify(val);
     if (payload.length > 4_000_000) return { ok: false, error: "Backup entry too large for this browser (" + key + "); nothing was changed." };
     writes.push([key, payload]);
     summary[key] = type === "array" ? val.length : Object.keys(val).length;
   }
+  // Opening the same backup again changes nothing, so it must not replace the undo copy.
+  if (combine && writes.some(([key, payload]) => localStorage.getItem(key) !== payload)) writes.push([UNDO_COMBINE_KEY, buildBackup()], [STUDY_DAYS_SEEDED_KEY, "1"]);
   const before = {};
   try { for (const [key] of writes) before[key] = localStorage.getItem(key); } catch { return { ok: false, error: "Saving failed (private mode); nothing was changed." }; }
   try {
     for (const [key, payload] of writes) {
       if (payload === null) localStorage.removeItem(key); else localStorage.setItem(key, payload);
     }
-    localStorage.removeItem(QUIZ_SAVE_KEY_GLOBAL);
-    localStorage.removeItem("etcp-arena-days-seeded-v2");
+    if (!combine) {
+      localStorage.removeItem(QUIZ_SAVE_KEY_GLOBAL);
+      localStorage.removeItem("etcp-arena-days-seeded-v2");
+    }
   } catch {
     for (const key of Object.keys(before)) {
       try { if (before[key] === null) localStorage.removeItem(key); else localStorage.setItem(key, before[key]); } catch { /* best effort */ }
@@ -198,12 +249,22 @@ function importBackup(text) {
   }
   return { ok: true, summary };
 }
+// Puts back the progress saved just before the last combine.
+function undoCombine() {
+  const text = localStorage.getItem(UNDO_COMBINE_KEY);
+  if (!text) return;
+  if (!window.confirm("Undo the last combine? This device goes back to how it was before, and anything studied here since then is lost.")) return;
+  const result = importBackup(text);
+  if (!result.ok) { window.alert("Undo failed: " + result.error); return; }
+  try { localStorage.setItem(STUDY_DAYS_SEEDED_KEY, "1"); localStorage.removeItem(UNDO_COMBINE_KEY); } catch { /* private mode */ }
+  location.reload();
+}
 // App menu wiring. One capture-phase controller owns the menu state; every
 // open/close is idempotent, so duplicated listeners cannot corrupt the state.
 function resetAllData() {
   if (!window.confirm("Delete ALL saved progress: marks, review schedule, missed-question cards, and quiz history? Consider saving a backup first.")) return;
   if (!window.confirm("This cannot be undone. Really reset everything?")) return;
-  for (const key of [...Object.keys(BACKUP_KEYS), QUIZ_SAVE_KEY_GLOBAL]) {
+  for (const key of [...Object.keys(BACKUP_KEYS), QUIZ_SAVE_KEY_GLOBAL, UNDO_COMBINE_KEY]) {
     try { localStorage.removeItem(key); } catch { /* private mode */ }
   }
   location.reload();
@@ -232,6 +293,7 @@ document.addEventListener("click", (e) => {
     const action = item.dataset.menu;
     if (action === "save") exportBackup();
     else if (action === "open") $("#backup-import").click();
+    else if (action === "undo-combine") undoCombine();
     else if (action === "reset") resetAllData();
     else if (action === "print") window.print();
   }
@@ -279,16 +341,26 @@ function closeMenuIfOutside(e) {
 document.addEventListener("pointerdown", closeMenuIfOutside, true);
 document.addEventListener("mousedown", closeMenuIfOutside, true);
 document.addEventListener("wheel", closeMenuIfOutside, { capture: true, passive: true });
+try { $("[data-menu='undo-combine']").hidden = !localStorage.getItem(UNDO_COMBINE_KEY); } catch { /* private mode */ }
 $("#backup-import").addEventListener("change", (e) => {
   const file = e.target.files && e.target.files[0];
   e.target.value = "";
   if (!file) return;
   const reader = new FileReader();
   reader.onload = () => {
-    if (!window.confirm("Importing replaces your saved progress (marks, review schedule, missed-question cards, quiz history) with the backup. Continue?")) return;
-    const result = importBackup(String(reader.result || ""));
-    if (result.ok) { window.alert("Backup imported. The page will reload."); location.reload(); }
-    else window.alert("Import failed: " + result.error);
+    const text = String(reader.result || "");
+    const dialog = $("#import-dialog");
+    dialog.returnValue = "";
+    dialog.onclose = () => {
+      const how = dialog.returnValue;
+      if (how !== "combine" && how !== "replace") return;
+      if (how === "replace" && !window.confirm("Replace erases the progress on this device and uses only the backup. Continue?")) return;
+      const result = importBackup(text, how === "combine");
+      if (!result.ok) { window.alert("Import failed: " + result.error); return; }
+      window.alert(how === "combine" ? "Progress combined. The page will reload." : "Backup opened. The page will reload.");
+      location.reload();
+    };
+    dialog.showModal();
   };
   reader.onerror = () => window.alert("Could not read that file.");
   reader.readAsText(file);

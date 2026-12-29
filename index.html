@@ -14,7 +14,7 @@
 <title>ETCP Arena Rigging Study Aid</title>
 <meta name="description" content="Study modules, flashcards, and a searchable standards library for the ETCP Arena Rigging certification exam.">
 <link rel="stylesheet" href="tokens.css?v=8">
-<link rel="stylesheet" href="styles.css?v=36">
+<link rel="stylesheet" href="styles.css?v=37">
 </head>
 <body>
 <header class="site-header">
@@ -38,11 +38,24 @@
     <div id="search-results" hidden></div>
     <button type="button" data-menu="save">Save backup</button>
     <button type="button" data-menu="open">Open backup</button>
+    <button type="button" data-menu="undo-combine" hidden>Undo last combine</button>
     <button type="button" data-menu="print">Print this view</button>
     <button type="button" data-menu="reset">Reset all data</button>
   </div>
   <div id="group-menu" class="app-menu" hidden></div>
   <input type="file" id="backup-import" accept="application/json,.json" hidden>
+  <dialog id="import-dialog" class="import-dialog" aria-labelledby="import-dialog-title">
+    <form method="dialog">
+      <h2 id="import-dialog-title">Open backup</h2>
+      <p><strong>Combine</strong> keeps the progress on this device and adds what is in the backup.</p>
+      <p><strong>Replace</strong> erases the progress on this device and uses only the backup.</p>
+      <div class="import-actions">
+        <button class="button-primary" value="combine">Combine</button>
+        <button class="button-ghost" value="replace">Replace</button>
+        <button class="button-ghost" value="cancel">Cancel</button>
+      </div>
+    </form>
+  </dialog>
 </header>
 <main class="container">
   <section class="hero" id="top">
@@ -581,6 +594,6 @@
 <script src="data.js?v=76"></script>
 <script src="signoff.js?v=1"></script>
 <script src="diagrams.js?v=2"></script>
-<script src="app.js?v=52"></script>
+<script src="app.js?v=53"></script>
 </body>
 </html>
