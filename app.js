@@ -1728,12 +1728,15 @@ $("#quiz-drill-weak").addEventListener("click", () => {
 // Turns the dense researched strings into readably structured HTML: bullet
 // lists where the text is semicolon-delimited, paragraphs elsewhere.
 function readableList(text) {
-  return (text || "").split(/(?<=\.)\s+/).map((para) => {
+  // Never split inside a **bold** phrase, or its markers show up as plain asterisks.
+  const held = (text || "").replace(/\*\*[^*]+\*\*/g, (b) => b.replace(/([.;])[^\S\n]+/g, "$1\u0001"));
+  const free = (s) => formatCard(s.replace(/\u0001/g, " "));
+  return held.split(/(?<=\.)\s+/).map((para) => {
     const segs = para.split(/;\s+/).filter((s) => s.trim());
     if (segs.length >= 3) {
-      return `<ul>${segs.map((s) => `<li>${formatCard(s.replace(/;\s*$/, ""))}</li>`).join("")}</ul>`;
+      return `<ul>${segs.map((s) => `<li>${free(s.replace(/;\s*$/, ""))}</li>`).join("")}</ul>`;
     }
-    return `<p>${formatCard(para)}</p>`;
+    return `<p>${free(para)}</p>`;
   }).join("");
 }
 function filteredStandards() {
