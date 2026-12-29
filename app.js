@@ -8,6 +8,7 @@ const FLAGGED_KEY = "etcp-arena-flagged-v1";
 const ITEMSTATS_KEY = "etcp-arena-itemstats-v1";
 const ASTASK_KEY = "etcp-arena-assignments-v1";
 const STUDENT_KEY = "etcp-arena-student-v1";
+const QUIZ_SAVE_KEY_GLOBAL = "etcp-arena-quiz-inprogress-v1"; // same as QUIZ_SAVE_KEY, needed before it is declared
 let itemStats = {};
 try { itemStats = JSON.parse(localStorage.getItem(ITEMSTATS_KEY) || "{}") || {}; } catch { /* private mode */ }
 function saveItemStats() { try { localStorage.setItem(ITEMSTATS_KEY, JSON.stringify(itemStats)); } catch { /* private mode */ } }
@@ -100,16 +101,26 @@ function streakHtml() {
 function renderStreak() {
   $$("[data-streak]").forEach((el) => { el.innerHTML = streakHtml(); });
 }
+const STUDY_DAYS_SEEDED_KEY = "etcp-arena-days-seeded-v2";
+// A schedule entry the learner actually rated (not one the app created on opening Flashcards).
+// Older rated entries have no `r` flag: first ratings give reps >= 1 with ivl 1 or 4, while
+// app-created entries are reps 0, or reps 1 with ivl 7 for "known" standards.
+function srsWasRated(c) { return !!c && (c.r === 1 || c.reps >= 2 || (c.reps === 1 && c.ivl !== 7)); }
 function seedStudyDays() {
-  // Fill in days from activity recorded before streaks existed.
+  // One-time rebuild of study days from recorded activity. It runs once per browser
+  // (and again after a backup import), so app-created timestamps never add fake days.
+  try { if (localStorage.getItem(STUDY_DAYS_SEEDED_KEY)) return; } catch { return; }
+  studyDays = {};
   const stamps = [];
   Object.values(itemStats).forEach((v) => v && v.last && stamps.push(v.last));
-  Object.values(srs).forEach((v) => v && v.last && stamps.push(v.last));
+  Object.values(srs).forEach((v) => srsWasRated(v) && v.last && stamps.push(v.last));
   Object.values(lessonProgress).forEach((v) => typeof v === "number" && stamps.push(v));
   quizHistory.forEach((h) => h && h.at && stamps.push(h.at));
-  let added = false;
-  stamps.forEach((t) => { const k = dayKey(t); if (!studyDays[k]) { studyDays[k] = true; added = true; } });
-  if (added) { try { localStorage.setItem(STUDY_DAYS_KEY, JSON.stringify(studyDays)); } catch { /* private mode */ } }
+  stamps.forEach((t) => { studyDays[dayKey(t)] = true; });
+  try {
+    localStorage.setItem(STUDY_DAYS_KEY, JSON.stringify(studyDays));
+    localStorage.setItem(STUDY_DAYS_SEEDED_KEY, "1");
+  } catch { /* private mode */ }
 }
 
 /* ---------- backup / restore ---------- */
@@ -156,18 +167,34 @@ function importBackup(text) {
   if (parsed.version !== 1) {
     return { ok: false, error: "Unsupported backup version (" + parsed.version + ")." };
   }
+  // Validate everything first, then replace all saved progress in one pass; if any
+  // write fails, put every key back the way it was.
   const summary = {};
+  const writes = [];
   for (const key of Object.keys(BACKUP_KEYS)) {
-    if (!(key in parsed.data) || parsed.data[key] === null || parsed.data[key] === undefined) continue;
-    const type = BACKUP_KEYS[key];
     const val = parsed.data[key];
+    if (val === null || val === undefined) { writes.push([key, null]); continue; }
+    const type = BACKUP_KEYS[key];
     const typeOk = type === "object" ? (typeof val === "object" && !Array.isArray(val)) : Array.isArray(val);
     if (!typeOk) return { ok: false, error: "Unexpected shape for " + key + "; nothing was changed." };
     const payload = JSON.stringify(val);
-    const sizeOk = payload.length <= 4_000_000; // stay well under the 5 MB localStorage cap
-    if (!sizeOk) return { ok: false, error: "Backup entry too large for this browser (" + key + ")." };
-    try { localStorage.setItem(key, payload); } catch { return { ok: false, error: "Saving failed (private mode or storage full)." }; }
+    if (payload.length > 4_000_000) return { ok: false, error: "Backup entry too large for this browser (" + key + "); nothing was changed." };
+    writes.push([key, payload]);
     summary[key] = type === "array" ? val.length : Object.keys(val).length;
+  }
+  const before = {};
+  try { for (const [key] of writes) before[key] = localStorage.getItem(key); } catch { return { ok: false, error: "Saving failed (private mode); nothing was changed." }; }
+  try {
+    for (const [key, payload] of writes) {
+      if (payload === null) localStorage.removeItem(key); else localStorage.setItem(key, payload);
+    }
+    localStorage.removeItem(QUIZ_SAVE_KEY_GLOBAL);
+    localStorage.removeItem("etcp-arena-days-seeded-v2");
+  } catch {
+    for (const key of Object.keys(before)) {
+      try { if (before[key] === null) localStorage.removeItem(key); else localStorage.setItem(key, before[key]); } catch { /* best effort */ }
+    }
+    return { ok: false, error: "Saving failed (storage full); your previous progress was kept." };
   }
   return { ok: true, summary };
 }
@@ -176,7 +203,7 @@ function importBackup(text) {
 function resetAllData() {
   if (!window.confirm("Delete ALL saved progress: marks, review schedule, missed-question cards, and quiz history? Consider saving a backup first.")) return;
   if (!window.confirm("This cannot be undone. Really reset everything?")) return;
-  for (const key of Object.keys(BACKUP_KEYS)) {
+  for (const key of [...Object.keys(BACKUP_KEYS), QUIZ_SAVE_KEY_GLOBAL]) {
     try { localStorage.removeItem(key); } catch { /* private mode */ }
   }
   location.reload();
@@ -365,14 +392,13 @@ function ensureSrs(card) {
   if (srs[card.id]) return srs[card.id];
   const known = progress[card.standard_id || card.id] === "known";
   srs[card.id] = known
-    ? { e: 2.5, ivl: 7, reps: 1, due: Date.now() + 7 * DAY, last: Date.now() }
-    : { e: 2.5, ivl: 0, reps: 0, due: Date.now(), last: Date.now() };
+    ? { e: 2.5, ivl: 7, reps: 1, due: Date.now() + 7 * DAY }
+    : { e: 2.5, ivl: 0, reps: 0, due: Date.now() };
   saveSrs();
   return srs[card.id];
 }
 // Rate a card. g: 0 again, 1 hard, 2 good, 3 easy. Returns the new due timestamp.
 function srsRate(card, g) {
-  markStudyDay();
   const c = ensureSrs(card);
   if (g === 0) {
     c.e = Math.max(1.3, c.e - 0.2);
@@ -394,6 +420,7 @@ function srsRate(card, g) {
     c.due = Date.now() + c.ivl * DAY;
   }
   c.last = Date.now();
+  c.r = 1;
   saveSrs();
   return c.due;
 }
@@ -739,6 +766,7 @@ function gradeCard(g) {
   const card = queue[index];
   if (!card || !reviewMode || !flipped) return;
   srsRate(card, g);
+  markStudyDay();
   const c = srs[card.id];
   reviewStats.rated += 1;
   if (g === 0) reviewStats.again += 1;
@@ -1101,7 +1129,12 @@ function renderAssignments() {
     buildMCQQueue();
   }));
   el.querySelectorAll("[data-achart]").forEach((b) => b.addEventListener("click", () => showView("charts")));
-  el.querySelectorAll("[data-aq]").forEach((b) => b.addEventListener("click", () => { showView("quiz"); startQuiz(b.dataset.aq); }));
+  el.querySelectorAll("[data-aq]").forEach((b) => b.addEventListener("click", () => {
+    if (loadQuizProgress() && !window.confirm("You have a test in progress. Starting a new one discards it. Continue?")) return;
+    clearQuizProgress();
+    showView("quiz");
+    startQuiz(b.dataset.aq);
+  }));
   el.querySelectorAll("[data-adone]").forEach((chk) => chk.addEventListener("change", () => {
     assignDone[chk.dataset.adone] = chk.checked ? new Date().toISOString() : undefined;
     if (!chk.checked) delete assignDone[chk.dataset.adone];
@@ -1523,9 +1556,13 @@ function renderQuizQuestion() {
   saveQuizProgress();
 }
 function selectQuizOption(index) {
+  const firstAnswer = quizState.answers[quizState.index] === -1;
   quizState.answers[quizState.index] = index;
+  markStudyDay();
   if (quizState.cfg.immediateFeedback) {
     const cur = quizState.questions[quizState.index];
+    // Practice tests lock the answer with instant feedback: count it once, like a drill answer.
+    if (cur && firstAnswer) recordItemResult(cur, index === cur.answerIndex);
     if (cur && index !== cur.answerIndex) captureMistake(cur);
     renderQuizQuestion();
     return;
@@ -1609,6 +1646,8 @@ function finishQuiz(timedOut) {
   if (!quizState.cfg.immediateFeedback) {
     quizState.questions.forEach((q, i) => {
       if (quizState.answers[i] !== q.answerIndex) captureMistake(q);
+      // Exam answers count toward per-question stats when graded (unanswered ones are skipped).
+      if (quizState.answers[i] !== -1) recordItemResult(q, quizState.answers[i] === q.answerIndex);
     });
   }
   const domains = {};

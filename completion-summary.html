@@ -91,7 +91,7 @@
     var name = (nameObj && nameObj.name) || "";
     var lessonsRead = lessons.filter(function (l) { return lessonsDone[l.id]; }).length;
     var cardsKnown = Object.keys(progress).filter(function (k) { return progress[k] === "known"; }).length;
-    var cardsStudied = Object.keys(srs).length;
+    var cardsStudied = Object.keys(srs).filter(function (k) { var c = srs[k]; return c && (c.r === 1 || c.reps >= 2 || (c.reps === 1 && c.ivl !== 7)); }).length;
     var seen = d.mcq.filter(function (q) { return stats[q.id] && stats[q.id].a; });
     var att = seen.reduce(function (n, q) { return n + (stats[q.id].a || 0); }, 0);
     var cor = seen.reduce(function (n, q) { return n + (stats[q.id].c || 0); }, 0);

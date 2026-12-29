@@ -1,7 +1,7 @@
 /* Service worker for the ETCP Arena Rigging study app.
    Cache-first app shell with runtime caching for everything fetched later.
    Registration is guarded in app.js: this file only loads over http(s), never file://. */
-const CACHE = "etcp-arena-study-v55";
+const CACHE = "etcp-arena-study-v56";
 const ASSETS = [
   "index.html",
   "app.js",
@@ -52,12 +52,16 @@ self.addEventListener("fetch", (event) => {
           caches.open(CACHE).then((cache) => cache.put(event.request, copy)).catch(() => {});
           return resp;
         })
-        .catch(() => caches.match("index.html"))
+        // Offline: the cached copy of this page (summary, checklist...), else the app shell.
+        .catch(() => caches.match(event.request, { ignoreSearch: true })
+          .then((hit) => hit || caches.match("index.html")))
     );
     return;
   }
   event.respondWith(
-    caches.match(event.request).then((hit) => {
+    // The page asks for versioned files (app.js?v=48); the precache stores app.js.
+    // ignoreSearch lets those match, so the app works offline from the very first visit.
+    caches.match(event.request, { ignoreSearch: true }).then((hit) => {
       if (hit) return hit;
       return fetch(event.request)
         .then((resp) => {
@@ -67,7 +71,8 @@ self.addEventListener("fetch", (event) => {
           }
           return resp;
         })
-        .catch(() => caches.match("index.html"));
+        // Never answer a script or image request with the HTML page.
+        .catch(() => Response.error());
     })
   );
 });
