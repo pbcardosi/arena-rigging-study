@@ -154,6 +154,10 @@ import { applyFlashcardFixes, applyMcqFixes, loadMcqFixes } from "./mcq-fixes.mj
   payload.mcq = mcq;
 }
 
+// Take out material outside the Arena outline.
+import { applyScopeRemovals, loadScopeRemovals } from "./scope-removals.mjs";
+applyScopeRemovals(payload, loadScopeRemovals());
+
 // Deterministically rotate each question's options so the correct answer is not
 // always in the same slot (writer convention was answerIndex 0). Rotation amount
 // comes from the question id, so builds are reproducible.

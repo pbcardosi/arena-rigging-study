@@ -395,7 +395,7 @@ function renderDueStrip() {
     ? "Nothing due. You are caught up."
     : `${d.total} card${d.total === 1 ? "" : "s"} due now (${d.new_} new`;
   if (d.total !== 0) {
-    const missDue = Object.keys(mistakes).length;
+    const missDue = mistakeCards().length;
     text += missDue ? `, includes quiz misses` : "";
     text += ")";
   }
@@ -412,7 +412,8 @@ let quizHistory = [];
 try { quizHistory = JSON.parse(localStorage.getItem(HISTORY_KEY) || "[]") || []; } catch { quizHistory = []; }
 function saveMistakes() { try { localStorage.setItem(MISTAKES_KEY, JSON.stringify(mistakes)); } catch { /* private mode */ } }
 function saveQuizHistory() { try { localStorage.setItem(HISTORY_KEY, JSON.stringify(quizHistory)); } catch { /* private mode */ } }
-function mistakeCards() { return Object.values(mistakes).map((m) => m.card); }
+// Misses on questions that have since been removed no longer come up in review.
+function mistakeCards() { return Object.values(mistakes).filter((m) => data.mcq.some((q) => q.id === m.mcqId)).map((m) => m.card); }
 function allReviewCards() { return data.flashcards.concat(mistakeCards()); }
 // Wrong on an MCQ (drill or quiz) upserts a review card seeded as due now. A repeat
 // miss drags the ease down and re-due's immediately so the question comes back soon.
@@ -511,7 +512,7 @@ function renderAbout() {
   if (!el || !data.metadata) return;
   const lc = data.metadata.library_check || {};
   if (data.metadata.handbook_verification && !$("#about-body .about-handbook")) {
-    el.insertAdjacentHTML("afterbegin", `<p class="about-handbook"><strong>Verified against the ETCP Candidate Handbook:</strong> the Arena outline weights (P 50 / I 60 / M&E 40 = 150 scored), the 165/150+15 pretest structure, and the Angoff pass-point method match this app's exam simulation; deep-dive lessons carry the outline items they serve, and enrichment lessons are labeled beyond the published outline. Verified December 2026.</p>`);
+    el.insertAdjacentHTML("afterbegin", `<p class="about-handbook"><strong>Verified against the ETCP Candidate Handbook:</strong> the Arena outline weights (P 50 / I 60 / M&E 40 = 150 scored), the 165/150+15 pretest structure, and the Angoff pass-point method match this app's exam simulation; deep-dive lessons carry the outline items they serve. Verified December 2026.</p>`);
   }
   const counts = {
     standards: data.standards.length,
@@ -969,12 +970,10 @@ const ASSIGNMENTS = [
     { t: "lesson", id: "lesson-e47", label: "Rigging inspections (E1.47)" },
     { t: "mcq", dom: "I-C", label: "I-C questions" },
     { t: "quiz", mode: "practice1", label: "Benchmark: Practice Form 1" }] },
-  { id: "w7", week: "Week 7", focus: "Personnel Access, PFAS, and Fire Curtains", tasks: [
+  { id: "w7", week: "Week 7", focus: "Personnel Access and PFAS", tasks: [
     { t: "lesson", id: "lesson-ma", label: "Access, PPE, and Fall Protection lesson" },
     { t: "lesson", id: "lesson-e39", label: "PFAS on portable structures (E1.39)" },
     { t: "lesson", id: "lesson-e11", label: "Wire rope ladders (E1.1)" },
-    { t: "lesson", id: "lesson-e22", label: "Fire safety curtains (E1.22)" },
-    { t: "lesson", id: "lesson-e143", label: "Performer flying — enrichment (E1.43)" },
     { t: "mcq", dom: "M-A", label: "M-A questions" }] },
   { id: "w8", week: "Week 8", focus: "Rigging Materials, Hoists, and Final Benchmark", tasks: [
     { t: "lesson", id: "lesson-mb", label: "Rigging Materials and Hoists lesson" },
@@ -1880,14 +1879,10 @@ const TRACK_MAP = [
   { lessonId: "lesson-e8", stdId: "ansi-e1-8", code: "E1.8" },
   { lessonId: "lesson-e15", stdId: "ansi-e1-15", code: "E1.15" },
   { lessonId: "lesson-e21", stdId: "ansi-e1-21", code: "E1.21" },
-  { lessonId: "lesson-e22", stdId: "ansi-e1-22", code: "E1.22" },
   { lessonId: "lesson-e39", stdId: "ansi-e1-39", code: "E1.39" },
-  { lessonId: "lesson-e41", stdId: "ansi-e1-4-1", code: "E1.4-1" },
   { lessonId: "lesson-e42", stdId: "ansi-e1-4-2", code: "E1.4-2" },
   { lessonId: "lesson-e43", stdId: "ansi-e1-4-3", code: "E1.4-3" },
-  { lessonId: "lesson-e143", stdId: "ansi-e1-43", code: "E1.43" },
   { lessonId: "lesson-e47", stdId: "ansi-e1-47", code: "E1.47" },
-  { lessonId: "lesson-e50", stdId: "ansi-e1-50-1", code: "E1.50-1" },
   { lessonId: "lesson-e56", stdId: "ansi-e1-56", code: "E1.56" },
   { lessonId: "lesson-e61", stdId: "ansi-e1-6-1", code: "E1.6-1" },
   { lessonId: "lesson-e62", stdId: "ansi-e1-6-2", code: "E1.6-2" },

@@ -1,0 +1,160 @@
+{
+  "_note": "Material outside the ETCP Arena outline, removed at the owner's request. ICOPER stays as a reference page only: no questions are based on it.",
+  "lessons": [
+    "lesson-e143",
+    "lesson-e22",
+    "lesson-e50",
+    "lesson-e41"
+  ],
+  "flashcards": [
+    "card-e1-43-01",
+    "card-e1-43-02",
+    "card-e1-43-03",
+    "card-e1-43-04",
+    "card-e1-4-1-04",
+    "card-e1-4-1-05",
+    "card-e1-4-1-06",
+    "card-e1-4-1-07",
+    "card-e1-4-1-08"
+  ],
+  "standards": [
+    "ansi-es1-7",
+    "ansi-e1-4-1",
+    "ansi-e1-43",
+    "ansi-e1-22",
+    "ansi-e1-28-e1-66",
+    "ansi-e1-57",
+    "ansi-e1-44",
+    "ansi-e1-42",
+    "asme-b30-2",
+    "asme-b30-17",
+    "asme-b30-11",
+    "asme-b30-8",
+    "osha-1910-179",
+    "osha-1926-subpart-cc-1926-1400-1409-1413",
+    "nfpa-70-art-530"
+  ],
+  "modules": [
+    "peripheral-contrast-deck"
+  ],
+  "conflicts": [
+    "b30-11-withdrawn"
+  ],
+  "standard_modules": {
+    "ansi-e1-4-3": [
+      "module-5-hardware-inspection"
+    ]
+  },
+  "text": [
+    [
+      "metadata",
+      " three lessons (E1.43 performer flying, E1.22 fire curtains, E1.50-1 display structures) are marked beyond the published outline as enrichment.",
+      " lessons beyond the published outline have been removed."
+    ],
+    [
+      "lesson-pb",
+      " (E1.4-1 theatre contrast)",
+      ""
+    ],
+    [
+      "lesson-pc",
+      " (E1.66-2026 makes this explicit for temporary positions)",
+      ""
+    ],
+    [
+      "lesson-ib",
+      " (sling versus crane rope counts differ)",
+      ""
+    ],
+    [
+      "lesson-ic",
+      " Where a fall-arrest anchorage also restrains equipment, E1.66-2026 requires it to carry **both loads simultaneously**.",
+      ""
+    ],
+    [
+      "lesson-ic",
+      "; shared anchorages carry fall arrest + restraint simultaneously (E1.66)",
+      ""
+    ],
+    [
+      "lesson-ic",
+      "Outdoor followspot positions: evacuate when lightning threatens (E1.66-2026)",
+      ""
+    ],
+    [
+      "lesson-ic",
+      ", pickle inspections before and after every period of use, and lightning: outdoor positions evacuate when thunderstorms threaten (E1.66-2026).",
+      ", and pickle inspections before and after every period of use."
+    ],
+    [
+      "lesson-ma",
+      " (E1.66 references both for followspot platforms)",
+      ""
+    ],
+    [
+      "lesson-mb",
+      " crane running rope discards at **six in one lay or three in one strand** (1926.1413(c)(6)); rotation-resistant crane rope at **two in six diameters or four in 30 diameters**;",
+      ""
+    ],
+    [
+      "lesson-mb",
+      "between 1910.184, 1926.1413, and 1926.251",
+      "between 1910.184 and 1926.251"
+    ],
+    [
+      "lesson-mb",
+      " crane running rope 6/3 (1926.1413); rotation-resistant 2-in-6 / 4-in-30;",
+      ""
+    ],
+    [
+      "lesson-e47",
+      "• **Fire safety curtain (manual)**: same cadence as manual equipment\n",
+      ""
+    ],
+    [
+      "lesson-e47",
+      " (incl. motorized fire curtain)",
+      ""
+    ],
+    [
+      "card-e1-47-01",
+      "**Fire safety curtain (manual)**: same as manual.\n",
+      ""
+    ],
+    [
+      "card-e1-47-01",
+      " (incl. motorized fire curtain)",
+      ""
+    ],
+    [
+      "mcx-4306",
+      " The 6/3 counts belong to crane running ropes under 1926.1413(a)(2)(ii)(A), and 2-in-6-diameters belongs to rotation-resistant crane rope - don't mix them.",
+      ""
+    ],
+    [
+      "mcx-4312",
+      "1910.184's sling counts and 1926.1413's crane-rope counts",
+      "1910.184's sling counts"
+    ],
+    [
+      "card-osha-det-03",
+      "\n**Crane wire rope (1926.1413(c)(6)) uses different counts**: running ropes at **six** randomly distributed broken wires in one lay or **three** in one strand in one lay; rotation-resistant ropes at **two in six rope diameters** or **four in 30 rope diameters**.\nExam trap: don't quote 1910.184 numbers for a crane's running rope, or .1413 numbers for a sling. Identify the equipment first.",
+      ""
+    ],
+    [
+      "card-osha-det-03",
+      " / 1926.1413",
+      ""
+    ],
+    [
+      "card-osha-det-01",
+      " E1.28/E1.66 lean construction-style, arena maintenance ",
+      " arena maintenance "
+    ],
+    [
+      "mcx-4996",
+      " (including motorized fire safety curtains)",
+      ""
+    ]
+  ]
+}

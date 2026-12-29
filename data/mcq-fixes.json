@@ -97,7 +97,59 @@
     "mcx-4710",
     "mcx-4915",
     "mcx-4608",
-    "mcq-063"
+    "mcq-063",
+    "mcq-195",
+    "mcx-4991",
+    "mcx-4992",
+    "mcx-4993",
+    "mcx-4994",
+    "mcx-4995",
+    "mcr-015",
+    "mcq-197",
+    "mcq-198",
+    "mcx-5021",
+    "mcx-5022",
+    "mcx-5023",
+    "mcx-5024",
+    "mcx-5025",
+    "mcr-013",
+    "mcx-4001",
+    "mcx-4002",
+    "mcx-4003",
+    "mcx-4004",
+    "mcx-4005",
+    "mcx-4006",
+    "mcx-4007",
+    "mcx-4008",
+    "mcx-4009",
+    "mcx-4010",
+    "mcx-4401",
+    "mcx-4402",
+    "mcx-4403",
+    "mcx-4404",
+    "mcx-4405",
+    "mcx-4406",
+    "mcx-4407",
+    "mcx-4408",
+    "mcx-4409",
+    "mcr-020",
+    "mcx-4901",
+    "mcx-4902",
+    "mcx-4903",
+    "mcx-4905",
+    "mcr-002",
+    "mcx-4309",
+    "mcx-4310",
+    "mcx-4316",
+    "mcx-5001",
+    "mcx-5002",
+    "mcx-5003",
+    "mcq-077",
+    "mcq-073",
+    "mcq-136",
+    "mcq-137",
+    "mcx-1030",
+    "mcq-097"
   ],
   "domain": {
     "mcq-081": "P-C"
@@ -163,17 +215,6 @@
     "mcx-2034": {
       "question": "Per E1.6-1-2021, what load tests must a powered hoist system pass when it is tested after installation, a mishap, repair, or modification?",
       "explanation": "Systems are tested after installation, mishap, repair, or modification (the yearly requirement is an inspection, not a load test). Testing includes a static load test at a minimum of 1X WLL, a dynamic load test at a minimum of 1X WLL at minimum and maximum rated speed and acceleration, and an emergency stop test at 1X WLL and maximum speed in both directions. Source: ANSI E1.6-1-2021 §11.1.3, §11.2.1, §11.3."
-    },
-    "mcx-4905": {
-      "question": "Per E1.4-1-2022 annex guidance, what are arbor stop battens NOT intended to do?",
-      "options": [
-        "Stop uncontrolled movement, such as a runaway arbor",
-        "Prevent metal-to-metal contact at the ends of arbor travel",
-        "Reduce operating noise from arbor contact at the ends of travel",
-        "Minimize impact loads that occur during normal operation"
-      ],
-      "answerIndex": 0,
-      "explanation": "Stop battens prevent metal-to-metal contact, reduce operating noise, and minimize impact loads from normal operation. They are not meant to prevent structural damage from unanticipated shock loads or to stop uncontrolled movement such as a runaway arbor. Source: ANSI E1.4-1-2022 Annex A.4.6.1."
     },
     "mcx-5032": {
       "question": "After welding, a weld on an aluminum truss module does not appear sound in the visual inspection. What does E1.2-2021 require next?",
@@ -258,21 +299,11 @@
     "mcx-4308": {
       "explanation": "1910.184(b) definitions: proof test is a nondestructive tension test applied to verify construction and workmanship; rated capacity/WLL is the maximum load allowed."
     },
-    "mcx-4309": {
-      "question": "Per OSHA 1926.1413, a crane's running wire rope must have its rope lay replaced when:",
-      "explanation": "1926.1413(a)(2)(ii)(A)(1) covers running wire ropes: six randomly distributed broken wires in one lay or three in one strand in one lay. The 10/5 counts are slings (1910.184); 2-in-6 and 4-in-30 are rotation-resistant crane rope."
-    },
-    "mcx-4310": {
-      "question": "For rotation-resistant rope on a crane, OSHA 1926.1413(a)(2)(ii)(A)(2) discards the rope at:"
-    },
     "mcx-4312": {
       "question": "Per OSHA 1926.251(c)(4)(iv), wire rope is not to be used if, in a length of eight diameters:"
     },
     "mcx-4314": {
       "question": "Per OSHA 1910.147(c)(1), an energy control program consists of:"
-    },
-    "mcx-4316": {
-      "explanation": "Different rules have different counts: slings under 1910.184(f)(5)(i); crane running rope under 1926.1413(a)(2)(ii)(A)(1); rotation-resistant rope even tighter (2-in-6 / 4-in-30). Identify the equipment, then the paragraph."
     },
     "mcx-4311": {
       "question": "Per OSHA 1926.251(c)(4)(iii), which is true of eyes in wire rope bridles, slings, or bull wires?",
@@ -373,9 +404,6 @@
       "question": "Per the trade chart, a 1/2\" wire rope sling rates 2.5 tons vertical. What basket hitch (vertical legs) capacity does the same chart give?",
       "explanation": "A basket hitch with vertical legs about doubles the vertical rating. Read the same 1/2\" row, basket column: 5.1 t."
     },
-    "mcx-4995": {
-      "question": "When a flying operator's view of the flight path is obstructed, what does E1.43-2025 permit?"
-    },
     "mcx-1010": {
       "question": "How should an eyebolt without a shoulder be loaded?",
       "options": [
@@ -453,11 +481,6 @@
       "The production manager's approved hanging plot",
       "Manufacturer catalog ratings for the hoists only",
       "The previous tour's venue advance notes"
-    ],
-    "mcq-136": [
-      "One of several regulatory examples listed",
-      "A reference for Canadian venues only",
-      "Not mentioned; only ANSI standards are named"
     ],
     "mcq-138": [
       "5:1 for all components, including supplemental structure",
@@ -574,21 +597,6 @@
       "Weekly by the user; no annual inspection",
       "Only after a fault or a dropped controller"
     ],
-    "mcq-195": [
-      "Performer flying systems, including flying audience members",
-      "Automated performer flying systems only; manual are excluded",
-      "Statically hung performer systems only; mechanized excluded"
-    ],
-    "mcq-197": [
-      "25-50 mm/sec (1-2 in/sec)",
-      "1,000-1,500 mm/sec (39-59 in/sec)",
-      "Free fall, then braked over the last 8 ft"
-    ],
-    "mcq-198": [
-      "At least weekly, regardless of performances",
-      "At least annually, by the curtain manufacturer",
-      "Once every 100 performances or every 12 months"
-    ],
     "mcq-200": [
       "Not less than 8 based on ultimate strength or 3 based on yield",
       "Not less than 3 based on ultimate strength or 1.5 based on yield",
@@ -693,11 +701,6 @@
       "Continue the lift to avoid shock loading",
       "Detach the safety backup and re-try",
       "Reset the controller and resume if no alarm"
-    ],
-    "mcx-1030": [
-      "Verifying cable connections",
-      "Verifying supply voltage",
-      "Verifying motor phasing"
     ],
     "mcx-1031": [
       "The controller has been tested by the venue",
@@ -1014,21 +1017,6 @@
       "At least four",
       "At least six"
     ],
-    "mcx-4005": [
-      "20 A, 120 V with a NEMA 5-20 receptacle",
-      "20 A, 208 or 240 V with a NEMA L6-20 receptacle",
-      "60 A, 480 V three-phase, hardwired"
-    ],
-    "mcx-4007": [
-      "Designed by the lighting crew chief; no evaluation is needed",
-      "Designed by the rental house; evaluated by the client",
-      "Designed and built by the venue electrician alone"
-    ],
-    "mcx-4010": [
-      "MEWP access only; ladders and stairs need no fall arrest",
-      "No fall arrest is required on followspot platforms",
-      "Stair access only; ladders are not permitted"
-    ],
     "mcx-4102": [
       "Slings made with Grade 100 chain",
       "Proof testing of finished assemblies",
@@ -1074,16 +1062,6 @@
       "A magnetic particle inspection of fittings and eyes",
       "A destructive test of a sample sling to failure"
     ],
-    "mcx-4309": [
-      "Four randomly distributed broken wires appear in 30 rope diameters",
-      "Ten randomly distributed broken wires appear in one rope lay",
-      "Two randomly distributed broken wires appear in six rope diameters"
-    ],
-    "mcx-4310": [
-      "Ten randomly distributed broken wires in one rope lay",
-      "Five broken wires in one strand in one rope lay",
-      "Six randomly distributed broken wires in one rope lay"
-    ],
     "mcx-4311": [
       "By three or more clips with the saddles on the live end",
       "By any clip arrangement rated at full rope capacity",
@@ -1108,41 +1086,6 @@
       "Buy standard PPE for every worker, then adjust after the first incident or complaint",
       "Let each employee choose PPE based on what they have used on other jobs",
       "Delegate PPE selection to the venue, since it controls the work site"
-    ],
-    "mcx-4316": [
-      "Both: six in one lay or three in one strand",
-      "Sling: six in one lay or three in one strand. Crane rope: ten in one lay or five in one strand",
-      "Both: ten in one lay or five in one strand"
-    ],
-    "mcx-4403": [
-      "15 minutes have passed with no thunder heard from the stage",
-      "The rain stops and the lightning detector shows fewer strikes",
-      "10 minutes have passed and the stage manager approves"
-    ],
-    "mcx-4405": [
-      "Whoever is nearest the stage when the hazard is spotted",
-      "The headliner's stage manager, on advice from the promoter",
-      "The local fire marshal, who must be on site for any outdoor event"
-    ],
-    "mcx-4406": [
-      "The vendors and concession staff",
-      "The performers and their crews",
-      "The insurance carrier and promoter"
-    ],
-    "mcx-4407": [
-      "For events that last under one hour and have a single stage",
-      "When cell phones are prohibited for staff during the show",
-      "When the forecast shows less than a 20 percent chance of storms"
-    ],
-    "mcx-4408": [
-      "Wind has stayed below the trigger thresholds for at least 10 minutes",
-      "Wind drops to half of the trigger threshold for any period",
-      "The rigging crew re-inspects the roof and agrees to resume"
-    ],
-    "mcx-4409": [
-      "Using the ambient air temperature forecast",
-      "Using the heat index from the local weather service",
-      "Using the relative humidity reading alone"
     ],
     "mcx-4503": [
       "About 2,600 lb, twice vertical",
@@ -1203,21 +1146,6 @@
       "A fixed guardrail at the top landing of the ladder",
       "A second climber at the base to spot the climber",
       "A safety net rigged beneath the full height of the ladder"
-    ],
-    "mcx-4901": [
-      "Whenever any weight at all is added to the batten",
-      "When the batten load differs from the counterweight by more than 5 kg (10 lbs)",
-      "When the batten is not level at its working trim"
-    ],
-    "mcx-4902": [
-      "A 1:1 ratio with twice the mechanical advantage",
-      "Half the counterweight needed for the same batten load",
-      "Twice the line speed of a single-purchase system"
-    ],
-    "mcx-4903": [
-      "Nothing if the bridge is below 6 feet above the stage floor",
-      "Railings on every side including arbor access, with no exceptions",
-      "Toe plates only, at least 2 in (5 cm) high, with no railings"
     ],
     "mcx-4911": [
       "Malleable clips, if used for lighter loads",
@@ -1389,31 +1317,6 @@
       "Any rated static kernmantle line",
       "Any rope of the diameter on the device"
     ],
-    "mcx-4991": [
-      "One deliberate action, with the hardware normally closed",
-      "A countdown delay built into an electronic release",
-      "A key held by the flying safety supervisor"
-    ],
-    "mcx-4992": [
-      "A gearbox alone qualifies as a load securing device rated at 1.25X WLL",
-      "One securing device is enough when the hoist has a rated motor brake",
-      "At least two securing devices are needed, each rated to 2X the peak load"
-    ],
-    "mcx-4993": [
-      "Only the venue and the authority having jurisdiction",
-      "Only the rigging crew who operate the system",
-      "Only the production manager and the director"
-    ],
-    "mcx-4994": [
-      "Static at 4X WLL; dynamic at 5X WLL at maximum speed",
-      "Static at 1X WLL; dynamic at 2X WLL at minimum speed",
-      "Both static and dynamic at 2X the peak load"
-    ],
-    "mcx-4995": [
-      "Flying from memory of the path, after rehearsal sign-off",
-      "Hand signals from any crew member who can see the performer",
-      "Slowing the flight to half speed with no other measure"
-    ],
     "mcx-4996": [
       "Every 5 years only, with no post-installation inspection",
       "Annually, with no requirement after installation or repair",
@@ -1438,21 +1341,6 @@
       "It is repaired on the spot by the inspector",
       "The venue schedules a repair within 30 days",
       "It is noted in the report for the next annual visit"
-    ],
-    "mcx-5001": [
-      "No lateral load is required for indoor systems",
-      "5 psf over the screen area only",
-      "10 psf over the full height of the tower"
-    ],
-    "mcx-5002": [
-      "One sample per shipment, regardless of size",
-      "All units in the first production batch",
-      "5% of each batch, with no minimum count"
-    ],
-    "mcx-5003": [
-      "Performed by the LED manufacturer only, once per product line, and kept on file",
-      "Done verbally at the site by the crew chief; no written record is required",
-      "Documented only for outdoor installations; indoor sites need no assessment"
     ],
     "mcx-5005": [
       "A torque-witness stamp on each fastener",
@@ -1513,21 +1401,6 @@
       "Any time, if wearing insulated gloves",
       "Only by the hoist owner or rental house",
       "During low-speed operation only"
-    ],
-    "mcx-5022": [
-      "By the operator controlling the hand line, slowing the curtain by feel",
-      "By letting the curtain land on a bumper at full speed, then braking",
-      "By removing counterweight or adding curtain-side weight to slow the fall"
-    ],
-    "mcx-5023": [
-      "Two-person operation with key switches",
-      "Hand-line-only operation, never powered",
-      "Unattended push-button operation allowed"
-    ],
-    "mcx-5024": [
-      "At least once a year, during the annual qualified-person inspection",
-      "At least weekly, regardless of the number of performances",
-      "Only after a fire event or a false alarm closes the curtain"
     ],
     "mcx-5026": [
       "It must resist tipping when a moving fixture pans at full speed on the end of the boom",
@@ -2137,20 +2010,6 @@
       "explanation": "ANSI E1.2 is Design, Manufacture and Use of Aluminum Portable Structures (trusses, towers, and related hardware). Source: title of ANSI E1.2-2021."
     },
     {
-      "id": "mcr-002",
-      "domain": "P-B",
-      "topic": "Which standard applies",
-      "question": "Which standard covers manual counterweight rigging systems?",
-      "options": [
-        "ANSI E1.4-1",
-        "ANSI E1.4-2",
-        "ANSI E1.4-3",
-        "ANSI E1.6-1"
-      ],
-      "answerIndex": 0,
-      "explanation": "ANSI E1.4-1 covers manual counterweight rigging systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.4-1-2022."
-    },
-    {
       "id": "mcr-003",
       "domain": "P-B",
       "topic": "Which standard applies",
@@ -2291,20 +2150,6 @@
       "explanation": "ANSI E1.21 covers temporary structures for outdoor entertainment events. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.21-2024."
     },
     {
-      "id": "mcr-013",
-      "domain": "P-B",
-      "topic": "Which standard applies",
-      "question": "Which standard covers fire safety curtain systems?",
-      "options": [
-        "ANSI E1.22",
-        "ANSI E1.4-1",
-        "ANSI E1.71",
-        "ANSI E1.47"
-      ],
-      "answerIndex": 0,
-      "explanation": "ANSI E1.22 covers fire safety curtain systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.22-2022."
-    },
-    {
       "id": "mcr-014",
       "domain": "M-A",
       "topic": "Which standard applies",
@@ -2317,20 +2162,6 @@
       ],
       "answerIndex": 0,
       "explanation": "ANSI E1.39 covers personal fall arrest systems on portable structures used in entertainment. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.39-2021."
-    },
-    {
-      "id": "mcr-015",
-      "domain": "P-B",
-      "topic": "Which standard applies",
-      "question": "Which standard covers performer flying systems?",
-      "options": [
-        "ANSI E1.43",
-        "ANSI E1.6-1",
-        "ANSI E1.42",
-        "ANSI E1.4-3"
-      ],
-      "answerIndex": 0,
-      "explanation": "ANSI E1.43 covers performer flying systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.43-2025."
     },
     {
       "id": "mcr-016",
@@ -2387,20 +2218,6 @@
       ],
       "answerIndex": 0,
       "explanation": "ANSI E1.15 covers the assembly and use of theatrical boom and base assemblies. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.15-2006 (R2021)."
-    },
-    {
-      "id": "mcr-020",
-      "domain": "P-B",
-      "topic": "Which standard applies",
-      "question": "Which standard covers weather preparedness for events?",
-      "options": [
-        "ANSI ES1.7",
-        "ANSI ES1.18",
-        "ANSI E1.21",
-        "ANSI ES1.19"
-      ],
-      "answerIndex": 0,
-      "explanation": "ANSI ES1.7 covers weather preparedness for events. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI ES1.7-2021, Event Safety Requirements - Weather Preparedness."
     },
     {
       "id": "mcr-021",
@@ -5414,14 +5231,6 @@
       "Every 5 years; rental units only before storage",
       "Every 5 years or manufacturer frequency; rental units inspected only before they go into storage"
     ],
-    "mcq-195": [
-      "Automated performer flying systems only; manual are excluded",
-      "Automated and mechanized performer flying systems only; manually driven and static hung systems are excluded"
-    ],
-    "mcq-198": [
-      "At least annually, by the curtain manufacturer",
-      "At least once every 100 performances but not less than once every 12 months"
-    ],
     "mcx-1004": [
       "Six broken wires in one lay or three in one strand",
       "Six broken wires in one rope lay or three broken wires in one strand"
@@ -5682,30 +5491,6 @@
       "Only missing ID tags; physical damage is a judgment call",
       "Cosmetic scratches, discoloration, or anodizing wear on the tubes; welds are checked only after an incident"
     ],
-    "mcx-4003": [
-      "There is no pan angle guidance in E1.28",
-      "90 degrees, or less where the stage is narrow and fully visible"
-    ],
-    "mcx-4004": [
-      "100 psf distributed, plus a 2,000 lb point load applied at the same time",
-      "100 psf distributed, plus a 2,000 lb point load within a 1 sq ft area applied concurrently"
-    ],
-    "mcx-4006": [
-      "500 psf, concentrated at the operator position",
-      "50 psf, the same as a permanent E1.28 position"
-    ],
-    "mcx-4007": [
-      "Designed by the lighting crew chief; no evaluation is needed",
-      "Designed by the rental house, evaluated by the client's production manager"
-    ],
-    "mcx-4008": [
-      "To carry 50% of each load, since they never occur together",
-      "Twice the fall-arrest load, with no allowance for equipment"
-    ],
-    "mcx-4010": [
-      "MEWP access only; ladders and stairs need no fall arrest",
-      "Wire rope ladders only; other vertical access systems need no fall arrest system"
-    ],
     "mcx-4101": [
       "A973 for Grade 80 and A391 for Grade 100",
       "A413/A413M for Grade 80 chain and A391/A391M for Grade 100 chain"
@@ -5726,14 +5511,6 @@
       "A magnetic particle inspection of fittings and eyes",
       "A destructive tension test of a sample sling performed by an independent lab"
     ],
-    "mcx-4309": [
-      "Four randomly distributed broken wires appear in 30 rope diameters",
-      "Ten randomly distributed broken wires appear in one rope lay, or five in one strand in one lay"
-    ],
-    "mcx-4310": [
-      "Ten randomly distributed broken wires in one rope lay",
-      "Six randomly distributed broken wires in one rope lay, or three in one strand in one lay"
-    ],
     "mcx-4311": [
       "By three or more clips with the saddles on the live end",
       "By wire rope clips with the saddles on the live end, or by a knot backed up with a clip"
@@ -5753,22 +5530,6 @@
     "mcx-4315": [
       "Buy standard PPE for every worker, then adjust after the first incident or complaint",
       "Let each employee choose the PPE they used on other jobs, then review it after the first incident or complaint"
-    ],
-    "mcx-4403": [
-      "The rain stops and the lightning detector shows fewer strikes",
-      "15 minutes have passed with no thunder heard at the stage, or the stage manager approves the restart"
-    ],
-    "mcx-4406": [
-      "The insurance carrier and promoter",
-      "The performers and their touring crews"
-    ],
-    "mcx-4407": [
-      "When the forecast shows less than a 20 percent chance of storms",
-      "When the event lasts under one hour and has a single stage and a single radio channel"
-    ],
-    "mcx-4408": [
-      "Wind has stayed below the trigger thresholds for at least 10 minutes",
-      "Wind has dropped to half of the trigger thresholds for any period, or the stage manager approves the restart"
     ],
     "mcx-4503": [
       "About 650 lb, exactly half of vertical",
@@ -5793,18 +5554,6 @@
     "mcx-4802": [
       "A safety net rigged beneath the full height of the ladder",
       "A fixed guardrail at the top landing and a spotter at the base"
-    ],
-    "mcx-4901": [
-      "When the batten load differs from the counterweight by more than 5 kg (10 lbs)",
-      "When the batten load differs from its counterweight equipment by more than 45 kg (100 lbs)"
-    ],
-    "mcx-4902": [
-      "Half the counterweight needed for the same batten load",
-      "A 1:2 counterweight-to-load ratio and an arbor that travels twice the batten distance — a 2:1 mechanical advantage"
-    ],
-    "mcx-4903": [
-      "Railings on every side including arbor access, with no exceptions",
-      "Toe plates at least 2 in (5 cm) high only; railings are not required on loading or operating bridges"
     ],
     "mcx-4904": [
       "Torque, track diameter, drum diameter",
@@ -5922,22 +5671,6 @@
       "Any rope of the diameter on the device",
       "Any rated static line with a 5,000 lb rating"
     ],
-    "mcx-4991": [
-      "One deliberate action, with the hardware normally closed",
-      "One deliberate action, plus a visual check by the flying supervisor"
-    ],
-    "mcx-4992": [
-      "At least two securing devices are needed, each rated to 2X the peak load",
-      "A gearbox alone qualifies as a load securing device, and securing devices rate 1.1X WLL"
-    ],
-    "mcx-4994": [
-      "Static at 4X WLL; dynamic at 5X WLL at maximum speed",
-      "Static at 1.25X WLL; dynamic at minimum rated speed with 1.5X WLL"
-    ],
-    "mcx-4995": [
-      "Hand signals from any crew member who can see the performer",
-      "Slowing the flight to half speed and relying on the performer's own signals"
-    ],
     "mcx-4996": [
       "Annually, with no requirement after installation or repair",
       "Immediately after installation only, and then every 5 years"
@@ -5953,14 +5686,6 @@
     "mcx-4999": [
       "1 year or 2,000 hours operating line sets and powered hoists during performances",
       "3 years or 5,000 hours of any rigging experience, including operating line sets and hoists during performances"
-    ],
-    "mcx-5002": [
-      "One sample per shipment, regardless of size",
-      "Not less than 5% or 10 pieces, whichever is smaller"
-    ],
-    "mcx-5003": [
-      "Performed by the LED manufacturer only, once per product line, and kept on file",
-      "Documented once per product line by the manufacturer; any single competent person may update it for each site"
     ],
     "mcx-5006": [
       "Any point welded on site by a certified welder, and points on existing building steel",
@@ -6001,22 +5726,6 @@
     "mcx-5019": [
       "Slightly off-center for better lifting angle",
       "Slightly off-center so the load clears the structure"
-    ],
-    "mcx-5021": [
-      "The e-stop pauses the closing until reset",
-      "The e-stop must override and cancel the emergency closing"
-    ],
-    "mcx-5022": [
-      "By removing counterweight or adding curtain-side weight to slow the fall",
-      "By an operator slowing the curtain with the hand line, or by removing counterweight before the last 8 ft"
-    ],
-    "mcx-5023": [
-      "Unattended push-button operation allowed",
-      "Two-person operation with key-switch controls"
-    ],
-    "mcx-5024": [
-      "At least once a year, during the annual qualified-person inspection",
-      "At least once every 100 performances, but no less than once every 12 months"
     ],
     "mcx-5026": [
       "It must resist tipping when a moving fixture pans at full speed on the end of the boom",
@@ -6193,9 +5902,6 @@
     "mcq-190": "Source: ANSI E1.6-2-2020 §3.2.2.",
     "mcq-191": "Source: ANSI E1.6-2-2020 §4.3.2.",
     "mcq-193": "Source: ANSI E1.6-5-2022 §12.4.",
-    "mcq-195": "Source: ANSI E1.43-2025 §1.",
-    "mcq-197": "Source: ANSI E1.22-2022 §12.11.",
-    "mcq-198": "Source: ANSI E1.22-2022 §13.3.",
     "mcq-200": "Source: ANSI E1.50-1-2025 §3.3.1.7.",
     "mcx-1013": "Source: ANSI E1.4-3-2020 §6.2.4.4.2.",
     "mcx-1014": "Source: ANSI E1.4-3-2020 §6.2.4.4.1.",
@@ -6276,8 +5982,6 @@
     "mcx-3024": "Source: ANSI E1.15-2006 (R2021) §6.5.5.",
     "mcx-3025": "Source: ANSI E1.21-2024 §3.5.3.4, §3.9.4.1.",
     "mcx-4802": "Source: ANSI E1.1-2024 §7.",
-    "mcx-4901": "Source: ANSI E1.4-1-2022 §2.35.",
-    "mcx-4903": "Source: ANSI E1.4-1-2022 §9.1, §9.1.2, §9.1.3.1.",
     "mcx-4911": "Source: ANSI E1.4-2-2021 §4.3.1.5.2, §4.3.1.5.3.",
     "mcx-4912": "Source: ANSI E1.4-2-2021 §4.3.1.4.",
     "mcx-4913": "Source: ANSI E1.4-2-2021 §4.3.6.",
@@ -6320,18 +6024,11 @@
     "mcx-4988": "Source: ANSI E1.39-2021 §5.4.",
     "mcx-4989": "Source: ANSI E1.39-2021 §6.8.1.",
     "mcx-4990": "Source: ANSI E1.39-2021 §6.9.1, §6.9.2.",
-    "mcx-4991": "Source: ANSI E1.43-2025 §8.4.1, §8.4.2.",
-    "mcx-4992": "Source: ANSI E1.43-2025 §6.5.2.3, §6.5.2.4.",
-    "mcx-4993": "Source: ANSI E1.43-2025 §5.10.",
-    "mcx-4994": "Source: ANSI E1.43-2025 §9.4.5.1, §9.4.5.2.",
     "mcx-4996": "Source: ANSI E1.47-2020 §7.2 Frequency of Inspections Chart.",
     "mcx-4997": "Source: ANSI E1.47-2020 §7.3.1, §8.2.",
     "mcx-4998": "Source: ANSI E1.47-2020 §7.3.2.2.2.",
     "mcx-4999": "Source: ANSI E1.47-2020 §5.1.1.",
     "mcx-5000": "Source: ANSI E1.47-2020 §9.1.",
-    "mcx-5001": "Source: ANSI E1.50-1-2025 §3.2.3.3.",
-    "mcx-5002": "Source: ANSI E1.50-1-2025 Annex A.3.3.2.",
-    "mcx-5003": "Source: ANSI E1.50-1-2025 §3.6.1.",
     "mcx-5004": "Source: ANSI E1.50-1-2025 §3.9.",
     "mcx-5005": "Source: ANSI E1.50-1-2025 §3.3.",
     "mcx-5006": "Source: ANSI E1.56-2026 §7.1.1.2, §7.1.1.3.",
@@ -6347,9 +6044,6 @@
     "mcx-5017": "Source: ANSI E1.6-3-2019 §9.1.4, §10.1.4.",
     "mcx-5019": "Source: ANSI E1.6-3-2019 §9.2.",
     "mcx-5020": "Source: ANSI E1.6-3-2019 §10.1.1.",
-    "mcx-5021": "Source: ANSI E1.22-2022 §10.6.3.",
-    "mcx-5022": "Source: ANSI E1.22-2022 §12.12.",
-    "mcx-5024": "Source: ANSI E1.22-2022 §13.3.",
     "mcx-5026": "Source: ANSI E1.15-2006 (R2021) §4.2.2.",
     "mcx-5027": "Source: ANSI E1.15-2006 (R2021) §6.5.1.",
     "mcx-5028": "Source: ANSI E1.15-2006 (R2021) §6.1.",
@@ -6365,20 +6059,12 @@
     "mcq-183": "Source: ETCP Candidate Handbook, Arena outline 2.C.1.e-f.",
     "mcq-070": "Source: ETCP Candidate Handbook, Arena outline 2.C.1.h.",
     "mcq-072": "Source: ETCP Candidate Handbook, Arena outline 2.A.2.a-d.",
-    "mcq-073": "Source: ETCP Candidate Handbook, Arena outline 2.A.2.a-d.",
-    "mcx-1030": "Source: ETCP Candidate Handbook, Arena outline 2.A.2.a-d.",
-    "mcq-136": "Source: ETCP Candidate Handbook, Arena outline 1.B.1.m.",
-    "mcq-137": "Source: ETCP Candidate Handbook, Arena outline 1.B.1.k, 2.A.1.c, 2.B.1.d, 3.A.1.d.",
     "mcx-1021": "Source: ETCP Candidate Handbook, Arena outline 2.C.3.a-b.",
     "mcq-152": "Source: ETCP Candidate Handbook, Arena outline 2.C.1.d.",
     "mcx-4942": "Source: ANSI E1.6-2-2020 §4.2.2, Table 4.2.2.",
     "mcx-4965": "Source: ANSI E1.6-5-2022 §9.9.",
-    "mcx-4995": "Source: ANSI E1.43-2025 §12.8.2.1.",
     "mcx-5014": "Source: ANSI E1.67-2021 §4.4.",
     "mcx-5018": "Source: ANSI E1.6-3-2019 §9.1.1, §9.1.3.",
-    "mcx-5023": "Source: ANSI E1.22-2022 §12.8, §12.9.",
-    "mcx-5025": "Source: ANSI E1.22-2022 §6.11.",
-    "mcx-4902": "Source: ANSI E1.4-1-2022 §2.15.",
     "mcx-4904": "Source: ANSI E1.4-1-2022 §8.4, §2.58.",
     "mcx-1019": "Source: ANSI E1.6-3-2019 §2.2, §9.1.4; ETCP Candidate Handbook, Arena outline 2.C.1.",
     "mcq-069": "Source: ETCP Candidate Handbook, Arena outline 2.C.1; ANSI E1.6-3-2019 §9.1.4.",
@@ -6420,8 +6106,6 @@
     "mcx-1004": "Source: OSHA 29 CFR 1910.184(f)(5)(i).",
     "mcx-4307": "Source: OSHA 29 CFR 1910.184(f)(5)(ii).",
     "mcx-4308": "Source: OSHA 29 CFR 1910.184(b).",
-    "mcx-4309": "Source: OSHA 29 CFR 1926.1413(a)(2)(ii)(A)(1).",
-    "mcx-4310": "Source: OSHA 29 CFR 1926.1413(a)(2)(ii)(A)(2).",
     "mcx-4311": "Source: OSHA 29 CFR 1926.251(c)(4)(iii).",
     "mcx-4312": "Source: OSHA 29 CFR 1926.251(c)(4)(iv).",
     "mcx-4313": "Source: OSHA 29 CFR 1910.147(b).",
@@ -6429,34 +6113,13 @@
     "mcx-4315": "Source: OSHA 29 CFR 1910.132(d)(1).",
     "mcx-1050": "Source: OSHA 29 CFR 1910.132(d).",
     "mcq-186": "Source: OSHA 29 CFR 1910.132.",
-    "mcx-4316": "Source: OSHA 29 CFR 1910.184(f)(5)(i); 1926.1413(a)(2)(ii)(A).",
     "mcq-153": "Source: OSHA 29 CFR 1910.147.",
     "mcx-1022": "Source: OSHA 29 CFR 1910.147.",
     "mcx-4801": "Source: OSHA directive CPL 03-00-025, National Emphasis Program - Falls (2023).",
     "mcq-034": "Source: ASME B30.10 hook removal criteria (5%, not to exceed 1/4 in, or per manufacturer).",
     "mcq-062": "Source: ASME B30.10 hook removal criteria (5%, not to exceed 1/4 in, or per manufacturer).",
-    "mcq-097": "Source: ASME B30.11 is withdrawn; its content was incorporated into ASME B30.17.",
     "mcq-184": "Source: ANSI E1.46-2018 (R2023) title, ESTA published documents list.",
-    "mcx-4103": "Source: NEC 525.1 and 525.3; Article 590 points carnival, circus, and fair installations to Article 525.",
-    "mcx-4001": "Source: ANSI E1.28-2022 §3.1–3.3, §4.2.1–4.2.3.",
-    "mcx-4002": "Source: ANSI E1.28-2022 §4.1.1.",
-    "mcx-4003": "Source: ANSI E1.28-2022 §4.1.2.",
-    "mcx-4004": "Source: ANSI E1.28-2022 §5.1.1.",
-    "mcx-4005": "Source: ANSI E1.28-2022 §6.1.3.",
-    "mcx-4006": "Source: ANSI E1.66-2026 §3.5.1–3.5.1.2.",
-    "mcx-4007": "Source: ANSI E1.66-2026 §3.1, §3.6.",
-    "mcx-4008": "Source: ANSI E1.66-2026 §3.7.1.",
-    "mcx-4009": "Source: ANSI E1.66-2026 §6.3, §6.4.",
-    "mcx-4010": "Source: ANSI E1.66-2026 §3.8.1.1–3.8.1.2.1.",
-    "mcx-4401": "Source: ANSI ES1.7-2021 §3.2.",
-    "mcx-4402": "Source: ANSI ES1.7-2021 §6.",
-    "mcx-4403": "Source: ANSI ES1.7-2021 §8.2.2.",
-    "mcx-4404": "Source: ANSI ES1.7-2021 §6.2.1.2.",
-    "mcx-4405": "Source: ANSI ES1.7-2021 §4.1.",
-    "mcx-4406": "Source: ANSI ES1.7-2021 §5.4.",
-    "mcx-4407": "Source: ANSI ES1.7-2021 §5.2.1.",
-    "mcx-4408": "Source: ANSI ES1.7-2021 §8.2.1.",
-    "mcx-4409": "Source: ANSI ES1.7-2021 §9.1, §9.2."
+    "mcx-4103": "Source: NEC 525.1 and 525.3; Article 590 points carnival, circus, and fair installations to Article 525."
   },
   "_note_verification": "2026-12-11: questions checked against the owner's copies of 20 ANSI E1 standards and the ETCP Candidate Handbook; \"cite\" appends the supporting section to each explanation.",
   "tweak": [
@@ -6591,34 +6254,9 @@
       "Dirt on the rungs that wipes off"
     ],
     [
-      "mcx-4007",
-      "Designed by the rental house; evaluated by the client",
-      "Designed by the production electrician; evaluated by the AHJ on show day"
-    ],
-    [
       "mcx-4102",
       "Slings made with Grade 100 chain",
       "Slings used at normal indoor temperatures"
-    ],
-    [
-      "mcx-4309",
-      "Ten randomly distributed broken wires appear in one rope lay",
-      "Four randomly distributed broken wires appear in 30 rope diameters"
-    ],
-    [
-      "mcx-4310",
-      "Six randomly distributed broken wires in one rope lay",
-      "Ten randomly distributed broken wires in one rope lay"
-    ],
-    [
-      "mcx-4403",
-      "15 minutes have passed with no thunder heard from the stage",
-      "The lightning detector shows fewer strikes than before"
-    ],
-    [
-      "mcx-4406",
-      "The performers and their crews",
-      "The vendors and concession staff"
     ],
     [
       "mcx-4503",
@@ -6691,25 +6329,11 @@
       "Run each hoist at full speed briefly, then move the load in one continuous run"
     ],
     [
-      "mcx-5023",
-      "Two-person operation with key switches",
-      "Automatic operation from the fire alarm panel only"
-    ],
-    [
       "mcx-5034",
       "Weld quality along the main chords",
       "Straightness of the diagonals between panel points"
-    ],
-    [
-      "mcx-4406",
-      "The performers and their crews",
-      "Ticket holders already waiting in the parking lots"
-    ],
-    [
-      "mcx-4006",
-      "50 psf over the entire platform surface",
-      "75 psf over the entire platform surface"
     ]
   ],
-  "_note_drawings": "2026-12-11: owner decision — ICOPER is bonus material, not on the ETCP exam. ICOPER-derived drawing questions removed; mcx-1063 restored to the owner's original version."
+  "_note_drawings": "2026-12-11: owner decision — ICOPER is bonus material, not on the ETCP exam. ICOPER-derived drawing questions removed; mcx-1063 restored to the owner's original version.",
+  "_note_scope": "Owner decision: questions outside the ETCP Arena outline removed. The other out-of-scope material is listed in data/scope-removals.json."
 }

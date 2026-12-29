@@ -4,15 +4,15 @@
     "source_report": "reports/ETCP Arena Rigging standards.md",
     "generated_by": "etcp-arena-app-data/build_app_data.py",
     "note": "Paraphrased scopes/titles only; no standard text reproduced. Verify editions and fixed numbers in licensed/current publisher listings before scoring items.",
-    "standard_count": 83,
+    "standard_count": 68,
     "etcp_official_count": 5,
-    "needs_reverification_count": 8,
+    "needs_reverification_count": 3,
     "library_check": {
       "checked": "2026-12-07",
       "next_review": "2027-03-07",
       "note": "Re-verify at TSP public-review notices (tsp.esta.org/news) and publisher listings (ASTM, ASME, eCFR). Tracked in re-verification-checklist.md."
     },
-    "handbook_verification": "Verified against the ETCP Candidate Handbook - Certified Rigger (Arena and Theatre), effective February 2016: exam 3 hours, 165 questions (150 scored + 15 pretest), pass point by the Angoff method. Arena outline weights (P 50 / I 60 / M&E 40 = 150 scored, 9 sub-domains) match this app's exam simulation exactly. Deep-dive lessons carry the outline items they serve; three lessons (E1.43 performer flying, E1.22 fire curtains, E1.50-1 display structures) are marked beyond the published outline as enrichment. Verified December 2026; handbook extract in research_notes."
+    "handbook_verification": "Verified against the ETCP Candidate Handbook - Certified Rigger (Arena and Theatre), effective February 2016: exam 3 hours, 165 questions (150 scored + 15 pretest), pass point by the Angoff method. Arena outline weights (P 50 / I 60 / M&E 40 = 150 scored, 9 sub-domains) match this app's exam simulation exactly. Deep-dive lessons carry the outline items they serve; lessons beyond the published outline have been removed. Verified December 2026; handbook extract in research_notes."
   },
   "exam_outline": {
     "presented_items": 165,
@@ -94,10 +94,9 @@
         "ASME B30.9",
         "ASME B30.26"
       ],
-      "standard_count": 5,
+      "standard_count": 4,
       "standard_ids": [
         "ansi-e1-21",
-        "ansi-es1-7",
         "asme-b30-9",
         "osha-1910-184",
         "ibc-ch-31-asce-7-aisc-360-adm-by-reference"
@@ -154,7 +153,7 @@
         "ANSI E1.56",
         "ANSI E1.50-1"
       ],
-      "standard_count": 23,
+      "standard_count": 20,
       "standard_ids": [
         "ansi-e1-1",
         "ansi-e1-2",
@@ -166,14 +165,11 @@
         "ansi-es1-18",
         "ansi-e1-50-1",
         "ansi-es1-19",
-        "ansi-es1-7",
-        "ansi-e1-28-e1-66",
         "osha-1910-subpart-d-1910-140",
         "osha-1910-subpart-s-1910-301-335",
         "osha-1926-subpart-m-1926-500-503",
         "nfpa-70-art-520",
         "nfpa-70-art-525",
-        "nfpa-70-art-530",
         "nfpa-70-art-590",
         "nfpa-101",
         "nfpa-70e",
@@ -197,7 +193,7 @@
         "ANSI E1.47",
         "ANSI ES1.18"
       ],
-      "standard_count": 27,
+      "standard_count": 26,
       "standard_ids": [
         "ansi-e1-2",
         "ansi-e1-8",
@@ -211,7 +207,6 @@
         "ansi-e1-50-1",
         "ansi-e1-53",
         "ansi-e1-4-2",
-        "ansi-e1-44",
         "ansi-e1-71-e1-72",
         "ansi-e1-76",
         "bsr-e1-81",
@@ -246,7 +241,7 @@
         "ASTM A391/A391M",
         "ASTM A973/A973M"
       ],
-      "standard_count": 41,
+      "standard_count": 38,
       "standard_ids": [
         "ansi-e1-2",
         "ansi-e1-8",
@@ -258,9 +253,7 @@
         "ansi-e1-50-1",
         "ansi-e1-53",
         "ansi-es1-19",
-        "ansi-e1-42",
         "ansi-e1-62",
-        "ansi-e1-28-e1-66",
         "bsr-e1-70",
         "asme-b30-16",
         "asme-b30-9",
@@ -284,11 +277,10 @@
         "astm-a906-a952",
         "fed-rr-w-410",
         "fed-rr-c-271",
-        "osha-1910-179",
         "osha-1910-184",
         "osha-1926-subparts-e-k-l-x-1926-251",
-        "osha-1926-subpart-cc-1926-1400-1409-1413",
-        "wrtb-manufacturer-manuals-catalogues-cmco-crosby-kito-crosby-hoist-o-m"
+        "wrtb-manufacturer-manuals-catalogues-cmco-crosby-kito-crosby-hoist-o-m",
+        "ansi-e1-4-3"
       ]
     },
     {
@@ -305,59 +297,18 @@
         "ANSI E1.39",
         "ANSI/ASSP Z359 family"
       ],
-      "standard_count": 12,
+      "standard_count": 10,
       "standard_ids": [
         "ansi-e1-1",
         "ansi-e1-39",
-        "ansi-e1-42",
         "ansi-e1-62",
         "ansi-e1-46",
-        "ansi-e1-57",
         "osha-1910-subpart-d-1910-140",
         "osha-1910-132-1910-138",
         "osha-1926-subpart-m-1926-500-503",
         "osha-1926-subparts-e-k-l-x-1926-251",
         "ansi-assp-z359-family-z359-0-18-parts-z459-1",
         "ansi-a10-8-a14-x-a92-x-a1264-1"
-      ]
-    },
-    {
-      "id": "peripheral-contrast-deck",
-      "number": 7,
-      "title": "Peripheral Contrast Deck (sidebar)",
-      "exam_weight": "cross-domain boundary traps",
-      "domain_codes": [],
-      "deck_type": "Theatre-vs-Arena cards; performer-flying recognise-and-refer; withdrawn B30.11 trap; draft BSR watchlist; negative distractors (e.g. ASTM A413)",
-      "anchor_standards": [
-        "ANSI E1.4-1",
-        "ANSI E1.43",
-        "ASME B30.17"
-      ],
-      "standard_count": 23,
-      "standard_ids": [
-        "ansi-e1-15",
-        "ansi-es1-7",
-        "ansi-e1-4-1",
-        "ansi-e1-4-3",
-        "ansi-e1-43",
-        "ansi-e1-22",
-        "ansi-e1-44",
-        "ansi-e1-42",
-        "ansi-e1-71-e1-72",
-        "ansi-e1-76",
-        "ansi-e1-62",
-        "ansi-e1-46",
-        "ansi-e1-57",
-        "ansi-e1-28-e1-66",
-        "bsr-e1-70",
-        "bsr-e1-81",
-        "asme-b30-2",
-        "asme-b30-17",
-        "asme-b30-11",
-        "asme-b30-23",
-        "asme-b30-8",
-        "astm-a413-a413m",
-        "nfpa-70-art-530"
       ]
     }
   ],
@@ -440,8 +391,7 @@
         "M-B"
       ],
       "module_ids": [
-        "module-5-hardware-inspection",
-        "peripheral-contrast-deck"
+        "module-5-hardware-inspection"
       ],
       "app_use": "Boom-and-base overturning and ballast basics cards; scope: ground-supported variable/fixed-height lighting fixture suspension devices (excludes towers, lift structures, tripod stands, caster-based stands, non-ground-supported); outdoor use only if evaluated by qualified person; acceptable uses: single fixture ≤35% of assembly weight, multiple fixtures ≤50% of assembly weight evenly distributed; design factor ≥2.5 (stress-to-failure); stability: 5-degree slope test, horizontal force test (tip min 10° off vertical without damage); supplementary stabilizing: base fastening, supplementary base weights, guy wires (≥3 unless qualified person approves fewer); inspection: competent person performs periodic inspections (as recommended by manufacturer or as determined by competent person); removal from use: fails to meet requirements, unsuitable, requires repair, repaired component fails requirements, poses unacceptable risk; labeling: ANSI Z535.3/Z535.4, weight label if component self-weight represents lifting hazard, permanently affixed label on bases and vertical members instructing to read safety documentation",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
@@ -766,45 +716,6 @@
       "needs_reverification": false
     },
     {
-      "id": "ansi-es1-7",
-      "designation": "ANSI ES1.7",
-      "title": "Event Safety – Weather Preparedness",
-      "edition_status": "ES1.7-2021 current; verified against ES1.7-2021 text supplied by user (approved by ANSI BSR 08 March 2021). A draft revision (BSR ES1.7) is among the 2026 public review documents; watch the TSP newsroom for publication.",
-      "tier": "Peripheral",
-      "tier_raw": "Peripheral (ES1)",
-      "etcp_official": false,
-      "domains_raw": "P-A environmental; I-A safety guidelines",
-      "domain_codes": [
-        "P-A",
-        "I-A"
-      ],
-      "module_ids": [
-        "module-1-formulas-and-forces",
-        "module-3-plots-structures-and-power",
-        "peripheral-contrast-deck"
-      ],
-      "app_use": "Weather preparedness plan and action-threshold cards; scope covers public-access events (indoor and outdoor). Verified requirements: site climate profile gathering weather history within an event radius of not less than 8 miles (section 3.2); event-specific weather risk assessment defining mitigation times and monitoring/alerting/trigger radius boundaries (section 3.5); a designated person for weather hazard response decisions (section 4.1); communication redundancy with unaided-voice exception (section 5.2), security and crowd management notified before the public (section 5.4), systems tested before the site opens (section 5.5); forecasting plus on-site monitoring required with data assessed only by professional meteorologists (section 6), high-precision lightning monitoring within the plan radius (6.2.1.1), anemometers located per ANSI E1.21 (6.2.1.2); show stop with resume rules: wind below thresholds for at least 30 minutes and lightning 30 minutes with no new strikes in the alert radius, each subject to professional meteorologist approval (8.2.1/8.2.2); heatstroke and dehydration evaluated with the WBGT hazard table in Annex C (9).",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false
-    },
-    {
-      "id": "ansi-e1-4-1",
-      "designation": "ANSI E1.4-1",
-      "title": "Entertainment Technology – Manual Counterweight Rigging Systems",
-      "edition_status": "E1.4-1-2022 current; verified against E1.4-1-2022 text supplied by user (approved by ANSI BSR 27 October 2022); compliance lesson and operational cards verified clause-by-clause against the published ANSI E1.4-1-2022 text (licensed user copy; extract in research_notes) December 2026",
-      "tier": "Peripheral",
-      "tier_raw": "Peripheral for Arena (core for Theatre)",
-      "etcp_official": false,
-      "domains_raw": "Contrast only — Arena vs Theatre definition",
-      "domain_codes": [],
-      "module_ids": [
-        "peripheral-contrast-deck"
-      ],
-      "app_use": "Theatre-boundary recognition cards; §7 inspections: initial after installation before first use, regular annually or as determined by qualified person; Table 1 design factors: wire rope 8:1, fleet angle max 1.5°, terminating hardware 5:1, trim chain 5:1, batten clamps 5:1, fiber rope 10:1 (16 mm min diameter), operating lines min 21,600 N (4,860 lb) new; batten design 45 kg/m (30 lbs/ft), max deflection 1/180 span",
-      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.4-1-2022.pdf",
-      "needs_reverification": false
-    },
-    {
       "id": "ansi-e1-4-3",
       "designation": "ANSI E1.4-3",
       "title": "Entertainment Technology – Manually Operated Hoist Rigging Systems",
@@ -815,86 +726,10 @@
       "domains_raw": "Contrast vs E1.67 portable hoists",
       "domain_codes": [],
       "module_ids": [
-        "peripheral-contrast-deck"
+        "module-5-hardware-inspection"
       ],
       "app_use": "Permanent manual-hoist vs portable serial-hoist distinction card; scope: permanently installed manual hoists only — excludes performer flying and powered rigging; design factors: yield min 3X shear, 1.58X bearing, ultimate min 4X static (power transmission); load-securing devices: at least two, one auto-engaging, each holds 125% static load; hoist frames: yield min 2X characteristic, ultimate min 3X characteristic and 2X peak; fleet angle: grooved drum max 2°, smooth drum max 1.5°; inspections: annual by qualified person, static load test min 1X WLL after install/mishap/repair/modification, comply with E1.47-2017",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false
-    },
-    {
-      "id": "ansi-e1-43",
-      "designation": "ANSI E1.43",
-      "title": "Entertainment Technology – Performer Flying Systems",
-      "edition_status": "E1.43-2025 current; verified against E1.43-2025 text supplied by user (approved by ANSI BSR 02 April 2025); substantial revision of 2016; compliance lesson and performer-flying cards verified clause-by-clause against the published ANSI E1.43-2025 text (licensed user copy; extract in research_notes) December 2026",
-      "tier": "Peripheral",
-      "tier_raw": "Peripheral (specialist)",
-      "etcp_official": false,
-      "domains_raw": "Excluded from E1.6-1, E1.47, ES1.18",
-      "domain_codes": [],
-      "module_ids": [
-        "peripheral-contrast-deck"
-      ],
-      "app_use": "\"Recognise and refer\" flying-boundary cards only; scope: statically hung, manually driven, mechanized, automated performer flying systems; exclusions: flying general public, performer strength-reliant systems, bungee cord, non-overhead/non-boom suspension; design: qualified person, RA/RR, redundancy, increased design factor for single points; load securing devices: at least two independent, each holds ≥1.25 X WLL, gearbox alone not sufficient; E-stop: each axis, redundant signals, single-failure tolerant, reset requires separate unique action; load tests: FAT all components 1.25 X WLL, hoist static 1.5 X WLL, hoist dynamic 1 X WLL max speed, brakes hold 1.25 X WLL; commissioning: load securing device proof 1.25 X WLL, static proof 1.5 X WLL, dynamic proof 1 X WLL Cat 1 stop full speed both directions, power loss proof 1 X WLL Cat 0 stop full speed both directions; inspection: daily by competent person, periodic by competent person, daily testing by qualified person, periodic testing by qualified person; removal: failed inspection/testing → removed from service and marked, damaged beyond repair → permanently removed; rescue: written rescue plan, designated rescue team rehearses periodically; harnesses: inspected by competent person before each use, assigned to named performer",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false
-    },
-    {
-      "id": "ansi-e1-22",
-      "designation": "ANSI E1.22",
-      "title": "Entertainment Technology – Fire Safety Curtain Systems",
-      "edition_status": "E1.22-2022 current; verified against E1.22-2022 text supplied by user (approved by ANSI BSR 25 April 2022); compliance lesson and closing/testing cards verified clause-by-clause against the published ANSI E1.22-2022 text (licensed user copy; extract in research_notes) December 2026",
-      "tier": "Peripheral",
-      "tier_raw": "Peripheral",
-      "etcp_official": false,
-      "domains_raw": "Theatre contrast",
-      "domain_codes": [],
-      "module_ids": [
-        "peripheral-contrast-deck"
-      ],
-      "app_use": "One-line recognition card; inspection covers rigging only; scope: design, materials, fabrication, installation, operation, testing, maintenance of fire safety curtain systems for proscenium opening protection; Qualified Person required for plans/specs, installation, inspection, testing; label: manufacturer, fabric/style, date of manufacture, fire tests, testing agency; rigging designed by Qualified Person, certified by third party, installed/supervised by AHJ-certified person; components comply with E1.4-2016 and E1.6-1-2021; secondary suspension (stay chains) required; emergency closing: automatic (heat detectors/sprinkler flow) or manual (≥2 stations, both sides of proscenium, red device per Z535.1); closing speed 152-610 mm/sec (6-24 in/sec), last 2.44m (8ft) minimum 5 seconds, deceleration by dashpot/mechanical brake; Pre-Acceptance Testing: emergency closing demonstrated ≥3 consecutive times; Periodic User Testing: ≥once every 30 performances but not less than once every 3 months; Annual Inspection: Qualified Person inspects at least once yearly, complete visual inspection of curtain/rigging/release devices, emergency manual closing tested each device at least once, log reviewed, AHJ notified; Maintenance: finite life devices replaced per manufacturer (batteries, lubricants, fluids, organic fiber lines); Repairs: deficiencies affecting emergency closing repaired and user-tested before audience occupancy; other deficiencies within 30 days",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false
-    },
-    {
-      "id": "ansi-e1-44",
-      "designation": "ANSI E1.44",
-      "title": "Common Show File Exchange Format for Entertainment Industry Automation Control Systems – Stage Machinery",
-      "edition_status": "E1.44-2014 (R2024)",
-      "tier": "Peripheral",
-      "tier_raw": "Peripheral",
-      "etcp_official": false,
-      "domains_raw": "I-C automation interface",
-      "domain_codes": [
-        "I-C"
-      ],
-      "module_ids": [
-        "module-4-installation-sequence",
-        "peripheral-contrast-deck"
-      ],
-      "app_use": "Hoist inventory/show-file transfer recognition card",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false
-    },
-    {
-      "id": "ansi-e1-42",
-      "designation": "ANSI E1.42",
-      "title": "Entertainment Technology – Safety Standard for Entertainment Lifts",
-      "edition_status": "E1.42-2023 current",
-      "tier": "Peripheral",
-      "tier_raw": "Peripheral",
-      "etcp_official": false,
-      "domains_raw": "M-A/M-B machinery contrast",
-      "domain_codes": [
-        "M-A",
-        "M-B"
-      ],
-      "module_ids": [
-        "module-6-access-fall-protection-and-law",
-        "module-5-hardware-inspection",
-        "peripheral-contrast-deck"
-      ],
-      "app_use": "Lift vs hoist boundary cards",
-      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.42-2023.pdf",
       "needs_reverification": false
     },
     {
@@ -910,8 +745,7 @@
         "I-C"
       ],
       "module_ids": [
-        "module-4-installation-sequence",
-        "peripheral-contrast-deck"
+        "module-4-installation-sequence"
       ],
       "app_use": "\"Floor/curtain machine is not an E1.6 hoist\" cards",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
@@ -930,8 +764,7 @@
         "I-B"
       ],
       "module_ids": [
-        "module-4-installation-sequence",
-        "peripheral-contrast-deck"
+        "module-4-installation-sequence"
       ],
       "app_use": "Overhead working-platform recognition cards",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
@@ -952,8 +785,7 @@
       ],
       "module_ids": [
         "module-6-access-fall-protection-and-law",
-        "module-5-hardware-inspection",
-        "peripheral-contrast-deck"
+        "module-5-hardware-inspection"
       ],
       "app_use": "Portable deck/riser payload and sideways-force cards",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
@@ -972,52 +804,9 @@
         "M-A"
       ],
       "module_ids": [
-        "module-6-access-fall-protection-and-law",
-        "peripheral-contrast-deck"
+        "module-6-access-fall-protection-and-law"
       ],
       "app_use": "Stage-edge fall-plan cards, distinct from worker PFAS",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false
-    },
-    {
-      "id": "ansi-e1-57",
-      "designation": "ANSI E1.57",
-      "title": "Recommendations to Prevent Falls on or Off Movable Parade Floats, Movable Stages, and Similar Moving Platforms",
-      "edition_status": "E1.57-2016 (R2021)",
-      "tier": "Peripheral",
-      "tier_raw": "Peripheral",
-      "etcp_official": false,
-      "domains_raw": "M-A niche access",
-      "domain_codes": [
-        "M-A"
-      ],
-      "module_ids": [
-        "module-6-access-fall-protection-and-law",
-        "peripheral-contrast-deck"
-      ],
-      "app_use": "Parade/mobile-stage fall-recognition card",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false
-    },
-    {
-      "id": "ansi-e1-28-e1-66",
-      "designation": "ANSI E1.28 / E1.66",
-      "title": "Guidance on Planning Followspot Positions in Places of Public Assembly / Safety Standard for Followspot Positions Erected for Short-Term Use in Entertainment Venues",
-      "edition_status": "E1.28-2022 current; verified against E1.28-2022 text supplied by user (BSR approved 05 January 2023; supersedes E1.28-2011, R2016). E1.66-2026 current; verified against E1.66-2026 text supplied by user (BSR approved 15 July 2026; supersedes E1.66-2020)",
-      "tier": "Peripheral",
-      "tier_raw": "Peripheral",
-      "etcp_official": false,
-      "domains_raw": "P-C positions; M-B structures",
-      "domain_codes": [
-        "P-C",
-        "M-B"
-      ],
-      "module_ids": [
-        "module-3-plots-structures-and-power",
-        "module-5-hardware-inspection",
-        "peripheral-contrast-deck"
-      ],
-      "app_use": "Followspot planning and temporary-position safety cards; E1.28: position types by throw distance (Type 1 up to 80 ft, Type 2 80 to 150 ft, Type 3 over 150 ft), planning area per spot and operator (48/66/100 sq ft), arena tilt 30 to 55 degrees, arena pan 135 degrees minimum, live load 50 psf with 2,000 lb point load in 1 sq ft, deflection live span/600 and total span/480, fall restraint per OSHA 29 CFR 1926.751/760 when railings are removable or openings are unprotected, railings per OSHA 1910.23(c), power by type (Type 1: 120 V 20 A NEMA 5-20/L5-20; Type 2: 208/240 V 20 A NEMA L6-20; Type 3: 208/240 V 30 A NEMA L6-30), overcurrent at the position for Types 2 and 3, comfort zone 50 to 90 F, heat load from all supplied power plus operator. E1.66-2026: positions designed by qualified persons and evaluated by a registered design professional, temporary platforms 100 psf minimum, earth-anchor proof tests at each installation, shared anchorage must carry fall arrest and equipment restraint simultaneously, PFAS mandatory with all vertical access (wire rope ladders per E1.1), edge protection per OSHA with performance-side exception, fall restraint alternative per Z359.3, cabling per NEC Article 520, indoor-rated gear outdoors per E1.58 with 30 mA ground-fault protection recommended, operate per the OMP, evacuate outdoor positions when lightning threatens, inspections before first use.",
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false
     },
@@ -1034,8 +823,7 @@
         "M-B"
       ],
       "module_ids": [
-        "module-5-hardware-inspection",
-        "peripheral-contrast-deck"
+        "module-5-hardware-inspection"
       ],
       "app_use": "Watchlist card only: \"no current E1 winch-stand standard yet\"",
       "source_url": "https://plsn.com/newsroom/all-news/estas-technical-standards-program-documents-in-public-review",
@@ -1056,8 +844,7 @@
       ],
       "module_ids": [
         "module-2-principles-and-ratings",
-        "module-4-installation-sequence",
-        "peripheral-contrast-deck"
+        "module-4-installation-sequence"
       ],
       "app_use": "Watchlist card only; signage currently lives inside other standards",
       "source_url": "https://plsn.com/newsroom/all-news/estas-technical-standards-program-documents-in-public-review",
@@ -1255,57 +1042,6 @@
       "needs_reverification": false
     },
     {
-      "id": "asme-b30-2",
-      "designation": "ASME B30.2",
-      "title": "Overhead and Gantry Cranes",
-      "edition_status": "B30.2-2022 current",
-      "tier": "Peripheral",
-      "tier_raw": "Peripheral",
-      "etcp_official": false,
-      "domains_raw": "Dock/crane context",
-      "domain_codes": [],
-      "module_ids": [
-        "peripheral-contrast-deck"
-      ],
-      "app_use": "\"Rig under it, do not operate as a chain-motor point\" cards",
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/b30-2-overhead-gantry-cranes",
-      "needs_reverification": false
-    },
-    {
-      "id": "asme-b30-17",
-      "designation": "ASME B30.17",
-      "title": "Cranes and Monorails (With Underhung Trolley or Bridge)",
-      "edition_status": "B30.17-2026 current; absorbed B30.11",
-      "tier": "Peripheral",
-      "tier_raw": "Peripheral",
-      "etcp_official": false,
-      "domains_raw": "Venue monorail/track context",
-      "domain_codes": [],
-      "module_ids": [
-        "peripheral-contrast-deck"
-      ],
-      "app_use": "Monorail runway recognition; supersedes B30.11 citations",
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/b30-17-cranes-monorails",
-      "needs_reverification": false
-    },
-    {
-      "id": "asme-b30-11",
-      "designation": "ASME B30.11",
-      "title": "Monorails and Underhung Cranes",
-      "edition_status": "B30.11-2010 withdrawn",
-      "tier": "Peripheral",
-      "tier_raw": "Peripheral — withdrawn",
-      "etcp_official": false,
-      "domains_raw": "None current",
-      "domain_codes": [],
-      "module_ids": [
-        "peripheral-contrast-deck"
-      ],
-      "app_use": "Historical-citation trap card: answer is B30.17",
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/b30-11-monorail-hoists",
-      "needs_reverification": false
-    },
-    {
       "id": "asme-b30-23",
       "designation": "ASME B30.23",
       "title": "Personnel Lifting Systems",
@@ -1318,28 +1054,10 @@
         "P-B"
       ],
       "module_ids": [
-        "module-2-principles-and-ratings",
-        "peripheral-contrast-deck"
+        "module-2-principles-and-ratings"
       ],
       "app_use": "\"Material hoist ≠ personnel hoist\" boundary deck",
       "source_url": "https://www.asme.org/codes-standards/find-codes-standards/b30-23-personnel-lifting-systems",
-      "needs_reverification": false
-    },
-    {
-      "id": "asme-b30-8",
-      "designation": "ASME B30.8",
-      "title": "Floating Cranes and Floating Derricks",
-      "edition_status": "B30.8-2020 (R2026)",
-      "tier": "Peripheral",
-      "tier_raw": "Peripheral",
-      "etcp_official": false,
-      "domains_raw": "None",
-      "domain_codes": [],
-      "module_ids": [
-        "peripheral-contrast-deck"
-      ],
-      "app_use": "Scope-out card only; do not build exam items from it",
-      "source_url": "https://www.asme.org/codes-standards/find-codes-standards/b30-8-floating-cranes-floating-derricks",
       "needs_reverification": false
     },
     {
@@ -1545,8 +1263,7 @@
         "M-B"
       ],
       "module_ids": [
-        "module-5-hardware-inspection",
-        "peripheral-contrast-deck"
+        "module-5-hardware-inspection"
       ],
       "app_use": "\"Not for overhead lifting\" trap flashcards",
       "source_url": "https://store.astm.org/a0413_a0413m-21.html",
@@ -1671,25 +1388,6 @@
       "needs_reverification": false
     },
     {
-      "id": "osha-1910-179",
-      "designation": "OSHA 1910.179",
-      "title": "Overhead and Gantry Cranes",
-      "edition_status": "Current CFR",
-      "tier": "Core-adjacent",
-      "tier_raw": "Core-adjacent (law, by analogy)",
-      "etcp_official": false,
-      "domains_raw": "M-B crane concepts",
-      "domain_codes": [
-        "M-B"
-      ],
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ],
-      "app_use": "Rated-load and hook-criteria-by-analogy cards; not chain-motor law",
-      "source_url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.179",
-      "needs_reverification": false
-    },
-    {
       "id": "osha-1910-184",
       "designation": "OSHA 1910.184",
       "title": "Slings",
@@ -1780,25 +1478,6 @@
       "needs_reverification": false
     },
     {
-      "id": "osha-1926-subpart-cc-1926-1400-1409-1413",
-      "designation": "OSHA 1926 Subpart CC (1926.1400, .1409, .1413)",
-      "title": "Cranes and Derricks in Construction; Power-Line Safety; Wire Rope Inspection",
-      "edition_status": "Current CFR; only these anchors verified in notes",
-      "tier": "Core-adjacent",
-      "tier_raw": "Core-adjacent (law)",
-      "etcp_official": false,
-      "domains_raw": "M-B crane picks",
-      "domain_codes": [
-        "M-B"
-      ],
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ],
-      "app_use": "Mobile-crane pick discipline; avoid mis-citing .1409 as slings",
-      "source_url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1400",
-      "needs_reverification": false
-    },
-    {
       "id": "osha-act-5-a-1-1910-12-b-classification",
       "designation": "OSHA Act §5(a)(1); 1910.12(b) classification",
       "title": "General Duty Clause; Construction-Work Definition",
@@ -1853,26 +1532,6 @@
       ],
       "app_use": "Festival/touring portable-power article-choice scenarios",
       "source_url": "https://up.codes/s/portable-wiring-and-equipment",
-      "needs_reverification": false
-    },
-    {
-      "id": "nfpa-70-art-530",
-      "designation": "NFPA 70 Art. 530",
-      "title": "Motion Picture and Television Studios and Similar Locations",
-      "edition_status": "NEC edition as adopted",
-      "tier": "Peripheral",
-      "tier_raw": "Peripheral",
-      "etcp_official": false,
-      "domains_raw": "I-A broadcast/studio power",
-      "domain_codes": [
-        "I-A"
-      ],
-      "module_ids": [
-        "module-3-plots-structures-and-power",
-        "peripheral-contrast-deck"
-      ],
-      "app_use": "Studio/broadcast distro recognition cards",
-      "source_url": "https://up.codes/s/motion-picture-and-television-studios-and-similar-locations",
       "needs_reverification": false
     },
     {
@@ -2096,13 +1755,6 @@
       "conflict": "Not a true conflict - two regimes. Entertainment is generally general industry; construction-class work falls under 1926. State Plans may be stricter.",
       "teach_rule": "Tag every fall card with its regime (1910 or 1926).",
       "app_handling": "Dual-regime tagging in Module 6."
-    },
-    {
-      "id": "b30-11-withdrawn",
-      "title": "ASME B30.11 withdrawn into B30.17",
-      "conflict": "Older books cite B30.11-2010 as current; it is withdrawn, requirements in latest B30.17.",
-      "teach_rule": "Answer is B30.17; B30.11 only as a historical-citation trap.",
-      "app_handling": "Peripheral trap card."
     },
     {
       "id": "hst-5-edition",
@@ -2903,7 +2555,7 @@
         "fall-protection",
         "triggers"
       ],
-      "back": "General industry: employees on walking-working surfaces with any side or edge **4 feet (1.2 m) or more above a lower level** must be protected (1910.28(b)(1)(i)).\nConstruction: **6 feet (1.8 m) or more above a lower level** triggers protection (1926.501(b)(1)).\nExam habit: identify the regime first (fixed facility vs show build), then the number. The ETCP arena exam blends both regimes; E1.28/E1.66 lean construction-style, arena maintenance leans general industry.\nRelated numbers: SRLs that automatically limit free fall are rated with a **2 feet** free-fall distance notion (1910.140(c)) and free fall in a PFAS must never exceed **6 feet (1.8 m)** nor allow lower-level contact (1926.502(d)(16)(iii)).",
+      "back": "General industry: employees on walking-working surfaces with any side or edge **4 feet (1.2 m) or more above a lower level** must be protected (1910.28(b)(1)(i)).\nConstruction: **6 feet (1.8 m) or more above a lower level** triggers protection (1926.501(b)(1)).\nExam habit: identify the regime first (fixed facility vs show build), then the number. The ETCP arena exam blends both regimes; arena maintenance leans general industry.\nRelated numbers: SRLs that automatically limit free fall are rated with a **2 feet** free-fall distance notion (1910.140(c)) and free fall in a PFAS must never exceed **6 feet (1.8 m)** nor allow lower-level contact (1926.502(d)(16)(iii)).",
       "module_ids": [
         "module-6-access-fall-protection-and-law"
       ]
@@ -2927,7 +2579,7 @@
     {
       "id": "card-osha-det-03",
       "standard_id": "osha-1910-184",
-      "designation": "OSHA 1910.184 / 1926.1413",
+      "designation": "OSHA 1910.184",
       "front": "When must slings and wire rope be removed from service under OSHA, and why do the numbers differ between rules?",
       "tags": [
         "core",
@@ -2936,7 +2588,7 @@
         "slings",
         "discard"
       ],
-      "back": "**Slings (1910.184(a)(9)(i)-(vi))**: remove for **ten randomly distributed broken wires in one rope lay, or five broken wires in one strand in one rope lay**; wear or scraping of **one-third the original diameter of outside individual wires**; kinking, crushing, bird caging; damage from acids/corrosive environments; heat damage; missing/illegible tags.\n**Proof test** is defined as a nondestructive tension test by the manufacturer or equivalent entity.\n**Crane wire rope (1926.1413(c)(6)) uses different counts**: running ropes at **six** randomly distributed broken wires in one lay or **three** in one strand in one lay; rotation-resistant ropes at **two in six rope diameters** or **four in 30 rope diameters**.\nExam trap: don't quote 1910.184 numbers for a crane's running rope, or .1413 numbers for a sling. Identify the equipment first.",
+      "back": "**Slings (1910.184(a)(9)(i)-(vi))**: remove for **ten randomly distributed broken wires in one rope lay, or five broken wires in one strand in one rope lay**; wear or scraping of **one-third the original diameter of outside individual wires**; kinking, crushing, bird caging; damage from acids/corrosive environments; heat damage; missing/illegible tags.\n**Proof test** is defined as a nondestructive tension test by the manufacturer or equivalent entity.",
       "module_ids": [
         "module-5-hardware-inspection"
       ]
@@ -3169,107 +2821,6 @@
       ]
     },
     {
-      "id": "card-e1-4-1-04",
-      "standard_id": "ansi-e1-4-1",
-      "designation": "ANSI E1.4-1-2022",
-      "front": "What is the E1.4-1 out-of-balance condition, and how do loading bridges prevent it?",
-      "tags": [
-        "core",
-        "etcp-official",
-        "m-b",
-        "counterweight",
-        "loading"
-      ],
-      "back": "**Out-of-balance condition**: the batten load differs from its counterweight equipment by **more than 23 kg (50 lbs)**.\nEvery **new** system **shall have a loading bridge** that lets crews load and unload counterweights without creating an unbalanced system — placed near the arbors and at an elevation where the arbor is reachable **with the batten at low trim**.\nBridges post **counterweight storage limits** (kg/m² / lb/ft²) as signage.",
-      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.4-1-2022.pdf",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection",
-        "peripheral-contrast-deck"
-      ]
-    },
-    {
-      "id": "card-e1-4-1-05",
-      "standard_id": "ansi-e1-4-1",
-      "designation": "ANSI E1.4-1-2022",
-      "front": "Single reeve vs double reeve counterweight systems — ratios, travel, and mechanical advantage?",
-      "tags": [
-        "core",
-        "etcp-official",
-        "m-b",
-        "counterweight",
-        "reeving"
-      ],
-      "back": "**Single reeve**: counterweights balance the batten at **1:1** — the arbor travels the same distance as the batten.\n**Double reeve (double purchase)**: **2:1 counterweight-to-batten load ratio**. It provides **no mechanical advantage** — the operational advantage is that the **arbor travels half** the batten travel distance. It needs extra sheave assemblies at the **top and bottom** of the arbor.",
-      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.4-1-2022.pdf",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection",
-        "peripheral-contrast-deck"
-      ]
-    },
-    {
-      "id": "card-e1-4-1-06",
-      "standard_id": "ansi-e1-4-1",
-      "designation": "ANSI E1.4-1-2022",
-      "front": "Which parts make up the load suspension, operating, and guide systems of a counterweight lineset?",
-      "tags": [
-        "core",
-        "etcp-official",
-        "m-b",
-        "counterweight",
-        "anatomy"
-      ],
-      "back": "**Load suspension**: batten, lift lines, lift line connections, loft blocks, head block, arbor, counterweights.\n**Operating**: locking rail, rope lock, operating line, tension block.\n**Guide**: rigid guide rails or tensioned wire guides plus the arbor attachments — the attachments count as guide components, **not** load suspension.",
-      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.4-1-2022.pdf",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection",
-        "peripheral-contrast-deck"
-      ]
-    },
-    {
-      "id": "card-e1-4-1-07",
-      "standard_id": "ansi-e1-4-1",
-      "designation": "ANSI E1.4-1-2022",
-      "front": "What does E1.4-1-2022 require for plumb lines, rope locks, tension blocks, and travel limits?",
-      "tags": [
-        "core",
-        "etcp-official",
-        "m-b",
-        "counterweight",
-        "operating-line"
-      ],
-      "back": "**Plumb**: the upper and lower arbor attachment portion of the operating line must be **plumb**; non-plumb is allowed only through the rope-lock portion, minimizing friction/lateral load/wear.\n**Rope lock**: holds an operating line of a **balanced** set, preventing unintended movement.\n**Tension block**: removes slack; adjustment **without tools**; **no lubrication** on its mountings unless designed for it.\n**Travel limits**: a method to limit arbor travel to the design intent is required.",
-      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.4-1-2022.pdf",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection",
-        "peripheral-contrast-deck"
-      ]
-    },
-    {
-      "id": "card-e1-4-1-08",
-      "standard_id": "ansi-e1-4-1",
-      "designation": "ANSI E1.4-1-2022",
-      "front": "What is the sheave radial bearing pressure formula, and what does each symbol mean?",
-      "tags": [
-        "core",
-        "etcp-official",
-        "m-b",
-        "counterweight",
-        "formula",
-        "sheave"
-      ],
-      "back": "**P = 2T ÷ (D × d)** — average unit radial bearing pressure.\n**T** = wire rope tension; **D** = sheave **tread diameter** (measured at the bottom of the groove); **d** = wire rope **nominal diameter**.\nReading it: doubling tension doubles bearing pressure; a larger tread diameter (bigger D/d) lowers the pressure the bearing must carry.",
-      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.4-1-2022.pdf",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection",
-        "peripheral-contrast-deck"
-      ]
-    },
-    {
       "id": "card-e1-4-3-04",
       "standard_id": "ansi-e1-4-3",
       "designation": "ANSI E1.4-3-2020",
@@ -3285,8 +2836,7 @@
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
-        "module-5-hardware-inspection",
-        "peripheral-contrast-deck"
+        "module-5-hardware-inspection"
       ]
     },
     {
@@ -3305,8 +2855,7 @@
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
-        "module-5-hardware-inspection",
-        "peripheral-contrast-deck"
+        "module-5-hardware-inspection"
       ]
     },
     {
@@ -3325,8 +2874,7 @@
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
-        "module-5-hardware-inspection",
-        "peripheral-contrast-deck"
+        "module-5-hardware-inspection"
       ]
     },
     {
@@ -3345,8 +2893,7 @@
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
-        "module-5-hardware-inspection",
-        "peripheral-contrast-deck"
+        "module-5-hardware-inspection"
       ]
     },
     {
@@ -3365,8 +2912,7 @@
       "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
       "needs_reverification": false,
       "module_ids": [
-        "module-5-hardware-inspection",
-        "peripheral-contrast-deck"
+        "module-5-hardware-inspection"
       ]
     },
     {
@@ -3856,83 +3402,6 @@
       ]
     },
     {
-      "id": "card-e1-43-01",
-      "standard_id": "ansi-e1-43",
-      "designation": "ANSI E1.43-2025",
-      "front": "What are the quick-connect and flying-harness rules in E1.43-2025?",
-      "tags": [
-        "core",
-        "m-a",
-        "performer-flying",
-        "quick-connect"
-      ],
-      "back": "**Quick-connect hardware**: the **default state in use is closed/locked**, and it **requires at least two actions to open/unlock** — simultaneous or sequential.\n**Flying harness**: designed or selected **by a qualified person solely for creating flying effects** — support matches the intended flight position (upright, prone, inverted) and the performer's capabilities; harness-imposed loads follow **ASTM F2291-20 acceleration limits**, with higher loads only when RA/RR validates them for trained performers.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-6-access-fall-protection-and-law",
-        "peripheral-contrast-deck"
-      ]
-    },
-    {
-      "id": "card-e1-43-02",
-      "standard_id": "ansi-e1-43",
-      "designation": "ANSI E1.43-2025",
-      "front": "What design factors does E1.43-2025 assign by component class?",
-      "tags": [
-        "core",
-        "m-a",
-        "performer-flying",
-        "design-factor"
-      ],
-      "back": "From the Section 8 table (values as printed):\n• **Flexible lifting medium** (characteristic + peak confirmed): **5 · 2**\n• **In-view flexible lifting medium**: **5 · 3 · 1.5**\n• **Rigid lifting medium**: **8 · 5 · 2** — considering yield: **3 · 1.5**\n• **Static load bearing components**: **6.5 · 4 · 2** — including yield: **2.5 · 1.25**\n• **Other load bearing hardware**: **10 · 6 · 3**\nLoad securing devices: **1.25× WLL**; two independent devices per E1.6-1 — **a gearbox alone is not a load securing device**.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-6-access-fall-protection-and-law",
-        "module-2-principles-and-ratings",
-        "peripheral-contrast-deck"
-      ]
-    },
-    {
-      "id": "card-e1-43-03",
-      "standard_id": "ansi-e1-43",
-      "designation": "ANSI E1.43-2025",
-      "front": "What does the Factory Acceptance Test battery include per E1.43-2025?",
-      "tags": [
-        "core",
-        "m-a",
-        "performer-flying",
-        "testing"
-      ],
-      "back": "**FAT**:\n• **All components load tested at 1.25× WLL**\n• Each hoist **static load test at 1.5× WLL**\n• Each hoist **dynamic load test at maximum rated speed with 1× WLL**\n• **Each hoist brake, tested individually, holds 1.25× WLL**\n• Emergency stop function tested (per the automation sequence)",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-6-access-fall-protection-and-law",
-        "peripheral-contrast-deck"
-      ]
-    },
-    {
-      "id": "card-e1-43-04",
-      "standard_id": "ansi-e1-43",
-      "designation": "ANSI E1.43-2025",
-      "front": "What does E1.43-2025 require for rescue planning and daily inspection on a performer flying system?",
-      "tags": [
-        "core",
-        "m-a",
-        "performer-flying",
-        "rescue"
-      ],
-      "back": "The **flying safety supervisor prepares a written rescue plan BEFORE performer flying operations** — disseminated to all flying personnel and relevant venue staff; covering **safe, prompt retrieval across the whole flight path** and integration with venue emergency response. The rescue **system** is designed by a qualified person, and the plan transports the performer to a safe position promptly (limiting suspension trauma).\n**Daily visual inspection, preferably before each use** — rehearsals and performances both. The flying system designer determines the inspection schedule with the safety supervisor and user per RA/RR.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-6-access-fall-protection-and-law",
-        "peripheral-contrast-deck"
-      ]
-    },
-    {
       "id": "card-e1-47-01",
       "standard_id": "ansi-e1-47",
       "designation": "ANSI E1.47-2020",
@@ -3943,7 +3412,7 @@
         "inspection",
         "frequency-chart"
       ],
-      "back": "**Manually operated equipment**: Level One **annually**; Level Two immediately after install/alter/repair, **no less than every 5 years** (or per qualified person), and **whenever the last inspection date is unknown**.\n**Fire safety curtain (manual)**: same as manual.\n**Motorized equipment (incl. motorized fire curtain)**: Level One N/A; Level Two **immediately + annually**.\n**Statically suspended rigging**: Level Two **immediately + one year after installation**; **every 5 years** minimum.",
+      "back": "**Manually operated equipment**: Level One **annually**; Level Two immediately after install/alter/repair, **no less than every 5 years** (or per qualified person), and **whenever the last inspection date is unknown**.\n**Motorized equipment**: Level One N/A; Level Two **immediately + annually**.\n**Statically suspended rigging**: Level Two **immediately + one year after installation**; **every 5 years** minimum.",
       "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.47-2020.pdf",
       "needs_reverification": false,
       "module_ids": [
@@ -5805,7 +5274,7 @@
         "fall-protection",
         "triggers"
       ],
-      "back": "General industry: employees on walking-working surfaces with any side or edge **4 feet (1.2 m) or more above a lower level** must be protected (1910.28(b)(1)(i)).\nConstruction: **6 feet (1.8 m) or more above a lower level** triggers protection (1926.501(b)(1)).\nExam habit: identify the regime first (fixed facility vs show build), then the number. The ETCP arena exam blends both regimes; E1.28/E1.66 lean construction-style, arena maintenance leans general industry.\nRelated numbers: SRLs that automatically limit free fall are rated with a **2 feet** free-fall distance notion (1910.140(c)) and free fall in a PFAS must never exceed **6 feet (1.8 m)** nor allow lower-level contact (1926.502(d)(16)(iii)).",
+      "back": "General industry: employees on walking-working surfaces with any side or edge **4 feet (1.2 m) or more above a lower level** must be protected (1910.28(b)(1)(i)).\nConstruction: **6 feet (1.8 m) or more above a lower level** triggers protection (1926.501(b)(1)).\nExam habit: identify the regime first (fixed facility vs show build), then the number. The ETCP arena exam blends both regimes; arena maintenance leans general industry.\nRelated numbers: SRLs that automatically limit free fall are rated with a **2 feet** free-fall distance notion (1910.140(c)) and free fall in a PFAS must never exceed **6 feet (1.8 m)** nor allow lower-level contact (1926.502(d)(16)(iii)).",
       "module_ids": [
         "module-6-access-fall-protection-and-law"
       ]
@@ -5829,7 +5298,7 @@
     {
       "id": "card-osha-det-03",
       "standard_id": "osha-1910-184",
-      "designation": "OSHA 1910.184 / 1926.1413",
+      "designation": "OSHA 1910.184",
       "front": "When must slings and wire rope be removed from service under OSHA, and why do the numbers differ between rules?",
       "tags": [
         "core",
@@ -5838,7 +5307,7 @@
         "slings",
         "discard"
       ],
-      "back": "**Slings (1910.184(a)(9)(i)-(vi))**: remove for **ten randomly distributed broken wires in one rope lay, or five broken wires in one strand in one rope lay**; wear or scraping of **one-third the original diameter of outside individual wires**; kinking, crushing, bird caging; damage from acids/corrosive environments; heat damage; missing/illegible tags.\n**Proof test** is defined as a nondestructive tension test by the manufacturer or equivalent entity.\n**Crane wire rope (1926.1413(c)(6)) uses different counts**: running ropes at **six** randomly distributed broken wires in one lay or **three** in one strand in one lay; rotation-resistant ropes at **two in six rope diameters** or **four in 30 rope diameters**.\nExam trap: don't quote 1910.184 numbers for a crane's running rope, or .1413 numbers for a sling. Identify the equipment first.",
+      "back": "**Slings (1910.184(a)(9)(i)-(vi))**: remove for **ten randomly distributed broken wires in one rope lay, or five broken wires in one strand in one rope lay**; wear or scraping of **one-third the original diameter of outside individual wires**; kinking, crushing, bird caging; damage from acids/corrosive environments; heat damage; missing/illegible tags.\n**Proof test** is defined as a nondestructive tension test by the manufacturer or equivalent entity.",
       "module_ids": [
         "module-5-hardware-inspection"
       ]
@@ -6064,102 +5533,6 @@
       "needs_reverification": false,
       "module_ids": [
         "module-6-access-fall-protection-and-law"
-      ]
-    },
-    {
-      "id": "card-e1-4-1-04",
-      "standard_id": "ansi-e1-4-1",
-      "designation": "ANSI E1.4-1-2022",
-      "front": "What is the E1.4-1 out-of-balance condition, and how do loading bridges prevent it?",
-      "tags": [
-        "core",
-        "etcp-official",
-        "m-b",
-        "counterweight",
-        "loading"
-      ],
-      "back": "**Out-of-balance condition**: the batten load differs from its counterweight equipment by **more than 23 kg (50 lbs)**.\nEvery **new** system **shall have a loading bridge** that lets crews load and unload counterweights without creating an unbalanced system — placed near the arbors and at an elevation where the arbor is reachable **with the batten at low trim**.\nBridges post **counterweight storage limits** (kg/m² / lb/ft²) as signage.",
-      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.4-1-2022.pdf",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-4-1-05",
-      "standard_id": "ansi-e1-4-1",
-      "designation": "ANSI E1.4-1-2022",
-      "front": "Single reeve vs double reeve counterweight systems — ratios, travel, and mechanical advantage?",
-      "tags": [
-        "core",
-        "etcp-official",
-        "m-b",
-        "counterweight",
-        "reeving"
-      ],
-      "back": "**Single reeve**: counterweights balance the batten at **1:1** — the arbor travels the same distance as the batten.\n**Double reeve (double purchase)**: **2:1 counterweight-to-batten load ratio**. It provides **no mechanical advantage** — the operational advantage is that the **arbor travels half** the batten travel distance. It needs extra sheave assemblies at the **top and bottom** of the arbor.",
-      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.4-1-2022.pdf",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-4-1-06",
-      "standard_id": "ansi-e1-4-1",
-      "designation": "ANSI E1.4-1-2022",
-      "front": "Which parts make up the load suspension, operating, and guide systems of a counterweight lineset?",
-      "tags": [
-        "core",
-        "etcp-official",
-        "m-b",
-        "counterweight",
-        "anatomy"
-      ],
-      "back": "**Load suspension**: batten, lift lines, lift line connections, loft blocks, head block, arbor, counterweights.\n**Operating**: locking rail, rope lock, operating line, tension block.\n**Guide**: rigid guide rails or tensioned wire guides plus the arbor attachments — the attachments count as guide components, **not** load suspension.",
-      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.4-1-2022.pdf",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-4-1-07",
-      "standard_id": "ansi-e1-4-1",
-      "designation": "ANSI E1.4-1-2022",
-      "front": "What does E1.4-1-2022 require for plumb lines, rope locks, tension blocks, and travel limits?",
-      "tags": [
-        "core",
-        "etcp-official",
-        "m-b",
-        "counterweight",
-        "operating-line"
-      ],
-      "back": "**Plumb**: the upper and lower arbor attachment portion of the operating line must be **plumb**; non-plumb is allowed only through the rope-lock portion, minimizing friction/lateral load/wear.\n**Rope lock**: holds an operating line of a **balanced** set, preventing unintended movement.\n**Tension block**: removes slack; adjustment **without tools**; **no lubrication** on its mountings unless designed for it.\n**Travel limits**: a method to limit arbor travel to the design intent is required.",
-      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.4-1-2022.pdf",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
-      ]
-    },
-    {
-      "id": "card-e1-4-1-08",
-      "standard_id": "ansi-e1-4-1",
-      "designation": "ANSI E1.4-1-2022",
-      "front": "What is the sheave radial bearing pressure formula, and what does each symbol mean?",
-      "tags": [
-        "core",
-        "etcp-official",
-        "m-b",
-        "counterweight",
-        "formula",
-        "sheave"
-      ],
-      "back": "**P = 2T ÷ (D × d)** — average unit radial bearing pressure.\n**T** = wire rope tension; **D** = sheave **tread diameter** (measured at the bottom of the groove); **d** = wire rope **nominal diameter**.\nReading it: doubling tension doubles bearing pressure; a larger tread diameter (bigger D/d) lowers the pressure the bearing must carry.",
-      "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.4-1-2022.pdf",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-5-hardware-inspection"
       ]
     },
     {
@@ -6744,78 +6117,6 @@
       ]
     },
     {
-      "id": "card-e1-43-01",
-      "standard_id": "ansi-e1-43",
-      "designation": "ANSI E1.43-2025",
-      "front": "What are the quick-connect and flying-harness rules in E1.43-2025?",
-      "tags": [
-        "core",
-        "m-a",
-        "performer-flying",
-        "quick-connect"
-      ],
-      "back": "**Quick-connect hardware**: the **default state in use is closed/locked**, and it **requires at least two actions to open/unlock** — simultaneous or sequential.\n**Flying harness**: designed or selected **by a qualified person solely for creating flying effects** — support matches the intended flight position (upright, prone, inverted) and the performer's capabilities; harness-imposed loads follow **ASTM F2291-20 acceleration limits**, with higher loads only when RA/RR validates them for trained performers.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-6-access-fall-protection-and-law"
-      ]
-    },
-    {
-      "id": "card-e1-43-02",
-      "standard_id": "ansi-e1-43",
-      "designation": "ANSI E1.43-2025",
-      "front": "What design factors does E1.43-2025 assign by component class?",
-      "tags": [
-        "core",
-        "m-a",
-        "performer-flying",
-        "design-factor"
-      ],
-      "back": "From the Section 8 table (values as printed):\n• **Flexible lifting medium** (characteristic + peak confirmed): **5 · 2**\n• **In-view flexible lifting medium**: **5 · 3 · 1.5**\n• **Rigid lifting medium**: **8 · 5 · 2** — considering yield: **3 · 1.5**\n• **Static load bearing components**: **6.5 · 4 · 2** — including yield: **2.5 · 1.25**\n• **Other load bearing hardware**: **10 · 6 · 3**\nLoad securing devices: **1.25× WLL**; two independent devices per E1.6-1 — **a gearbox alone is not a load securing device**.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-6-access-fall-protection-and-law"
-      ]
-    },
-    {
-      "id": "card-e1-43-03",
-      "standard_id": "ansi-e1-43",
-      "designation": "ANSI E1.43-2025",
-      "front": "What does the Factory Acceptance Test battery include per E1.43-2025?",
-      "tags": [
-        "core",
-        "m-a",
-        "performer-flying",
-        "testing"
-      ],
-      "back": "**FAT**:\n• **All components load tested at 1.25× WLL**\n• Each hoist **static load test at 1.5× WLL**\n• Each hoist **dynamic load test at maximum rated speed with 1× WLL**\n• **Each hoist brake, tested individually, holds 1.25× WLL**\n• Emergency stop function tested (per the automation sequence)",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-6-access-fall-protection-and-law"
-      ]
-    },
-    {
-      "id": "card-e1-43-04",
-      "standard_id": "ansi-e1-43",
-      "designation": "ANSI E1.43-2025",
-      "front": "What does E1.43-2025 require for rescue planning and daily inspection on a performer flying system?",
-      "tags": [
-        "core",
-        "m-a",
-        "performer-flying",
-        "rescue"
-      ],
-      "back": "The **flying safety supervisor prepares a written rescue plan BEFORE performer flying operations** — disseminated to all flying personnel and relevant venue staff; covering **safe, prompt retrieval across the whole flight path** and integration with venue emergency response. The rescue **system** is designed by a qualified person, and the plan transports the performer to a safe position promptly (limiting suspension trauma).\n**Daily visual inspection, preferably before each use** — rehearsals and performances both. The flying system designer determines the inspection schedule with the safety supervisor and user per RA/RR.",
-      "source_url": "https://tsp.esta.org/tsp/documents/published_docs.php",
-      "needs_reverification": false,
-      "module_ids": [
-        "module-6-access-fall-protection-and-law"
-      ]
-    },
-    {
       "id": "card-e1-47-01",
       "standard_id": "ansi-e1-47",
       "designation": "ANSI E1.47-2020",
@@ -6826,7 +6127,7 @@
         "inspection",
         "frequency-chart"
       ],
-      "back": "**Manually operated equipment**: Level One **annually**; Level Two immediately after install/alter/repair, **no less than every 5 years** (or per qualified person), and **whenever the last inspection date is unknown**.\n**Fire safety curtain (manual)**: same as manual.\n**Motorized equipment (incl. motorized fire curtain)**: Level One N/A; Level Two **immediately + annually**.\n**Statically suspended rigging**: Level Two **immediately + one year after installation**; **every 5 years** minimum.",
+      "back": "**Manually operated equipment**: Level One **annually**; Level Two immediately after install/alter/repair, **no less than every 5 years** (or per qualified person), and **whenever the last inspection date is unknown**.\n**Motorized equipment**: Level One N/A; Level Two **immediately + annually**.\n**Statically suspended rigging**: Level Two **immediately + one year after installation**; **every 5 years** minimum.",
       "source_url": "https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.47-2020.pdf",
       "needs_reverification": false,
       "module_ids": [
@@ -7785,20 +7086,6 @@
       "explanation": "ETCP Arena requires verifying voltage, phasing, connections, and system capacity for powered rigging systems. Source: ETCP Candidate Handbook, Arena outline 2.A.2.a-d."
     },
     {
-      "id": "mcq-073",
-      "domain": "I-A",
-      "topic": "Electrical verification",
-      "question": "What is NOT included in ETCP Arena electrical verification?",
-      "options": [
-        "Verify phasing",
-        "Verify connections",
-        "DMX programming",
-        "Verify voltage"
-      ],
-      "answerIndex": 2,
-      "explanation": "ETCP Arena electrical verification is limited to voltage, phasing, connections, and system capacity. DMX programming is not included. Source: ETCP Candidate Handbook, Arena outline 2.A.2.a-d."
-    },
-    {
       "id": "mcq-074",
       "domain": "I-A",
       "topic": "NEC articles",
@@ -7839,20 +7126,6 @@
       ],
       "answerIndex": 3,
       "explanation": "NEC Article 590 covers temporary installations."
-    },
-    {
-      "id": "mcq-077",
-      "domain": "I-A",
-      "topic": "NEC articles",
-      "question": "Which NEC article covers motion picture and television studios?",
-      "options": [
-        "Article 525",
-        "Article 590",
-        "Article 530",
-        "Article 520"
-      ],
-      "answerIndex": 2,
-      "explanation": "NEC Article 530 covers motion picture and television studios."
     },
     {
       "id": "mcq-081",
@@ -7923,20 +7196,6 @@
       ],
       "answerIndex": 1,
       "explanation": "E1.6-2 requires periodic inspection records to be retained for a minimum of 36 months. Source: ANSI E1.6-2-2020 §4.2.3."
-    },
-    {
-      "id": "mcq-097",
-      "domain": "P-B",
-      "topic": "Rigging materials",
-      "question": "Which B30 standard is withdrawn and no longer current?",
-      "options": [
-        "B30.11",
-        "B30.9",
-        "B30.10",
-        "B30.26"
-      ],
-      "answerIndex": 0,
-      "explanation": "ASME B30.11-2010 is withdrawn. Its requirements are found in the latest B30.17. Source: ASME B30.11 is withdrawn; its content was incorporated into ASME B30.17."
     },
     {
       "id": "mcq-099",
@@ -8035,34 +7294,6 @@
       ],
       "answerIndex": 3,
       "explanation": "The Drawing and Schedules domain lists verifying the assembly and integrity of objects to be lifted using stamped engineer drawings and allowable load charts. Source: ETCP Candidate Handbook, Arena outline 1.C.8-9."
-    },
-    {
-      "id": "mcq-136",
-      "domain": "P-B",
-      "topic": "Risk management",
-      "question": "What is OSHA/OHSA cited as in the ETCP Arena outline?",
-      "options": [
-        "A reference for Canadian venues only",
-        "Not mentioned; only ANSI standards are named",
-        "The sole named regulatory example",
-        "One of several regulatory examples listed"
-      ],
-      "answerIndex": 2,
-      "explanation": "OSHA/OHSA is the only named regulatory example in the ETCP Arena outline. Source: ETCP Candidate Handbook, Arena outline 1.B.1.m."
-    },
-    {
-      "id": "mcq-137",
-      "domain": "P-B",
-      "topic": "Fall protection",
-      "question": "In which ETCP domains is fall protection and rescue a distributed task?",
-      "options": [
-        "Only Materials and Equipment",
-        "All three domains",
-        "Only Installation",
-        "Only Planning and Engineering"
-      ],
-      "answerIndex": 1,
-      "explanation": "Fall protection and rescue design procedures appear in four separate task statements across all three ETCP Arena domains. Source: ETCP Candidate Handbook, Arena outline 1.B.1.k, 2.A.1.c, 2.B.1.d, 3.A.1.d."
     },
     {
       "id": "mcq-138",
@@ -8737,48 +7968,6 @@
       "explanation": "E1.6-5 requires annual minimum inspection or manufacturer frequency; frequently moved/rental equipment inspected before storage and before distribution/use. Source: ANSI E1.6-5-2022 §12.4."
     },
     {
-      "id": "mcq-195",
-      "domain": "P-B",
-      "topic": "Performer flying",
-      "question": "What is the E1.43 scope regarding who can fly?",
-      "options": [
-        "Statically hung performer systems only; mechanized excluded",
-        "Static hung, manually driven, mechanized, and automated performer flying systems; excludes flying the general public",
-        "Performer flying systems, including flying audience members",
-        "Automated and mechanized performer flying systems only; manually driven and static hung systems are excluded"
-      ],
-      "answerIndex": 1,
-      "explanation": "E1.43 covers statically hung, manually driven, mechanized, and automated performer flying systems; excludes flying the general public. Source: ANSI E1.43-2025 §1."
-    },
-    {
-      "id": "mcq-197",
-      "domain": "P-B",
-      "topic": "Fire safety",
-      "question": "Per E1.22, what is the emergency closing speed for fire safety curtains?",
-      "options": [
-        "25-50 mm/sec (1-2 in/sec)",
-        "1,000-1,500 mm/sec (39-59 in/sec)",
-        "Free fall, then braked over the last 8 ft",
-        "152-610 mm/sec (6-24 in/sec)"
-      ],
-      "answerIndex": 3,
-      "explanation": "E1.22 specifies emergency closing speed of 152-610 mm/sec (6-24 in/sec), last 8 ft minimum 5 seconds. Source: ANSI E1.22-2022 §12.11."
-    },
-    {
-      "id": "mcq-198",
-      "domain": "P-B",
-      "topic": "Fire safety",
-      "question": "Per E1.22, how often is periodic user testing of fire safety curtain emergency closings?",
-      "options": [
-        "At least once every 100 performances but not less than once every 12 months",
-        "Once every 100 performances or every 12 months",
-        "At least once every 30 performances but not less than once every 3 months",
-        "At least weekly, regardless of performances"
-      ],
-      "answerIndex": 2,
-      "explanation": "E1.22 requires periodic user testing at least once every 30 performances but not less than once every 3 months. Source: ANSI E1.22-2022 §13.3."
-    },
-    {
       "id": "mcq-200",
       "domain": "P-B",
       "topic": "Displays",
@@ -9169,20 +8358,6 @@
       ],
       "answerIndex": 3,
       "explanation": "Unexpected stoppage must be investigated and resolved before continuing to lift."
-    },
-    {
-      "id": "mcx-1030",
-      "domain": "I-A",
-      "topic": "Electrical verification",
-      "question": "What is NOT an ETCP Arena electrical verification task?",
-      "options": [
-        "Verifying motor phasing",
-        "Programming the lighting console",
-        "Verifying cable connections",
-        "Verifying supply voltage"
-      ],
-      "answerIndex": 1,
-      "explanation": "ETCP Arena electrical verification is limited to voltage, phasing, connections, capacity. Console programming is excluded. Source: ETCP Candidate Handbook, Arena outline 2.A.2.a-d."
     },
     {
       "id": "mcx-1031",
@@ -10501,146 +9676,6 @@
       "explanation": "E1.21 requires a minimum design factor of 1.5 against overturning and sliding, and also against ballast uplift and slippage. Source: ANSI E1.21-2024 §3.5.3.4, §3.9.4.1."
     },
     {
-      "id": "mcx-4001",
-      "domain": "P-C",
-      "topic": "Followspot planning",
-      "question": "Per ANSI E1.28, a followspot position uses a light source 100 feet from the stage. Which position type applies, and roughly how much area should be planned per followspot and operator?",
-      "options": [
-        "Type 2, about 66 sq ft per followspot and operator",
-        "Type 1, about 48 sq ft per followspot and operator",
-        "Type 3, about 100 sq ft per followspot and operator",
-        "Type 2, about 100 sq ft; area does not change with type"
-      ],
-      "answerIndex": 0,
-      "explanation": "E1.28 types: Type 1 up to 80 ft, Type 2 from 80 to 150 ft, Type 3 over 150 ft. Planning area per spot and operator is about 48, 66, and 100 sq ft for Types 1, 2, and 3 respectively, adjusted up when the stage is brightly lit. Source: ANSI E1.28-2022 §3.1–3.3, §4.2.1–4.2.3."
-    },
-    {
-      "id": "mcx-4002",
-      "domain": "P-C",
-      "topic": "Followspot planning",
-      "question": "Per ANSI E1.28, which downward tilt angle range does the standard recommend when locating a followspot position for an arena?",
-      "options": [
-        "25 to 55 degrees",
-        "0 to 30 degrees",
-        "45 to 90 degrees",
-        "30 to 55 degrees"
-      ],
-      "answerIndex": 3,
-      "explanation": "E1.28 tilt guidance: arenas 30 to 55 degrees down; theatres and similar venues 25 to 55 degrees. Steeper or shallower angles are allowed when needed, with advice from a qualified lighting specialist. Source: ANSI E1.28-2022 §4.1.1."
-    },
-    {
-      "id": "mcx-4003",
-      "domain": "P-C",
-      "topic": "Followspot planning",
-      "question": "For an arena, what minimum pan angle does ANSI E1.28 recommend a followspot position cover?",
-      "options": [
-        "180 degrees in all cases",
-        "90 degrees, or less where the stage is narrow and fully visible",
-        "135 degrees, or more if needed to cover the whole performance space",
-        "90 degrees"
-      ],
-      "answerIndex": 2,
-      "explanation": "E1.28 requires a minimum 135 degree pan for arenas and similar venues, or as necessary to include the entire performance space, whichever is greater. In theatres, the beam should simply reach from one side of the stage to the other unobstructed. Source: ANSI E1.28-2022 §4.1.2."
-    },
-    {
-      "id": "mcx-4004",
-      "domain": "P-C",
-      "topic": "Followspot planning",
-      "question": "Per ANSI E1.28, what minimum live load and point load should the design of a permanent followspot position assume?",
-      "options": [
-        "50 psf plus a 5,000 lb point load acting concurrently",
-        "50 psf distributed, and a 2,000 lb point load within a 1 sq ft area not concurrent with the live load",
-        "100 psf distributed, plus a 2,000 lb point load within a 1 sq ft area applied concurrently",
-        "25 psf distributed only"
-      ],
-      "answerIndex": 1,
-      "explanation": "E1.28 structural guidance: live load at least 50 psf (244 kg/m2) over the entire floor, and a point load of 2,000 lb within a 1 sq ft area. Point loads need not be considered concurrently with the distributed live load. (100 psf is the E1.66 temporary-platform figure, a common distractor.) Source: ANSI E1.28-2022 §5.1.1."
-    },
-    {
-      "id": "mcx-4005",
-      "domain": "P-C",
-      "topic": "Followspot planning",
-      "question": "Which dedicated circuit and receptacle does ANSI E1.28 recommend at each Type 3 followspot position?",
-      "options": [
-        "30 A, 208 or 240 V single-phase with a NEMA L6-30 receptacle",
-        "20 A, 120 V with a NEMA 5-20 receptacle",
-        "20 A, 208 or 240 V with a NEMA L6-20 receptacle",
-        "60 A, 480 V three-phase, hardwired"
-      ],
-      "answerIndex": 0,
-      "explanation": "E1.28 power guidance by type: Type 1 gets a dedicated 120 V 20 A circuit (NEMA 5-20 or L5-20), Type 2 gets 208/240 V 20 A (L6-20), Type 3 gets 208/240 V 30 A (L6-30). Types 2 and 3 also allow an optional 120 V 20 A circuit. Source: ANSI E1.28-2022 §6.1.3."
-    },
-    {
-      "id": "mcx-4006",
-      "domain": "M-B",
-      "topic": "Temporary structures",
-      "question": "Per ANSI E1.66-2026, temporary followspot platforms must be designed for an allowable capacity of at least:",
-      "options": [
-        "75 psf over the entire platform surface",
-        "50 psf, the same as a permanent E1.28 position",
-        "There is no minimum capacity requirement",
-        "100 pounds per square foot over the entire platform surface"
-      ],
-      "answerIndex": 3,
-      "explanation": "E1.66-2026 section 3.5.1.2 requires temporary followspot platforms to be designed for an allowable capacity of not less than 100 psf for the entire platform surface, and such platforms are restricted- or controlled-access only, never public access. Source: ANSI E1.66-2026 §3.5.1–3.5.1.2."
-    },
-    {
-      "id": "mcx-4007",
-      "domain": "M-B",
-      "topic": "Temporary structures",
-      "question": "Per ANSI E1.66-2026, who designs temporary followspot positions and who evaluates them?",
-      "options": [
-        "Designed by the production electrician; evaluated by the AHJ on show day",
-        "Designed and built by the venue electrician alone",
-        "Designed by qualified persons, evaluated by a registered design professional",
-        "Designed by the rental house, evaluated by the client's production manager"
-      ],
-      "answerIndex": 2,
-      "explanation": "E1.66-2026 section 3.1 requires temporary followspot positions be designed by qualified persons and evaluated by a registered design professional for structural capacity and suitability. Anchorage systems are further designed by a registered design professional and implemented by a competent person. Source: ANSI E1.66-2026 §3.1, §3.6."
-    },
-    {
-      "id": "mcx-4008",
-      "domain": "M-B",
-      "topic": "Temporary structures",
-      "question": "Per ANSI E1.66-2026, where a fall-arrest anchorage also restrains followspot equipment, how must it be rated?",
-      "options": [
-        "No rating requirement applies to shared anchorages",
-        "To carry the fall-arrest load and the equipment restraint load simultaneously",
-        "Twice the fall-arrest load, with no allowance for equipment",
-        "To carry whichever load is larger at any moment"
-      ],
-      "answerIndex": 1,
-      "explanation": "E1.66-2026 section 3.7.1 states that where fall arrest anchorages are also used for equipment restraint, the anchorage shall be designed for the fall arrest load and the equipment restraining load applied simultaneously. Source: ANSI E1.66-2026 §3.7.1."
-    },
-    {
-      "id": "mcx-4009",
-      "domain": "I-C",
-      "topic": "Operations",
-      "question": "Per ANSI E1.66-2026, what is required of outdoor followspot positions when lightning or thunderstorms threaten?",
-      "options": [
-        "The position must be evacuated",
-        "Operators may stay if wearing rubber-soled boots",
-        "Only the spotlights must be powered down; operators remain",
-        "Operations continue under an approved wet-weather plan"
-      ],
-      "answerIndex": 0,
-      "explanation": "E1.66-2026 section 6.3 requires outdoor followspot positions to be evacuated when the threat of lightning or thunderstorms exists. The OMP must also define triggers for de-energizing the position's power supply. Source: ANSI E1.66-2026 §6.3, §6.4."
-    },
-    {
-      "id": "mcx-4010",
-      "domain": "M-A",
-      "topic": "Fall protection",
-      "question": "Per ANSI E1.66-2026, personal fall arrest systems are required with which access method to a temporary followspot platform?",
-      "options": [
-        "No fall arrest is required on followspot platforms",
-        "Stair access only; ladders are not permitted",
-        "All vertical access systems, including wire rope ladders conforming to ANSI E1.1",
-        "Wire rope ladders only; other vertical access systems need no fall arrest system"
-      ],
-      "answerIndex": 2,
-      "explanation": "E1.66-2026 section 3.8 requires PFAS with all vertical access systems. Wire rope ladder access is permitted only when the ladder conforms to ANSI E1.1. Stair access is also permitted with OSHA-conforming treads, rise, run, and railings. Source: ANSI E1.66-2026 §3.8.1.1–3.8.1.2.1."
-    },
-    {
       "id": "mcx-4101",
       "domain": "M-B",
       "topic": "Slings",
@@ -10820,7 +9855,7 @@
         "Two randomly distributed broken wires in six rope diameters"
       ],
       "answerIndex": 0,
-      "explanation": "1910.184(f)(5)(i). The 6/3 counts belong to crane running ropes under 1926.1413(a)(2)(ii)(A), and 2-in-6-diameters belongs to rotation-resistant crane rope - don't mix them. Source: OSHA 29 CFR 1910.184(f)(5)(i)."
+      "explanation": "1910.184(f)(5)(i). Source: OSHA 29 CFR 1910.184(f)(5)(i)."
     },
     {
       "id": "mcx-4307",
@@ -10851,34 +9886,6 @@
       "explanation": "1910.184(b) definitions: proof test is a nondestructive tension test applied to verify construction and workmanship; rated capacity/WLL is the maximum load allowed. Source: OSHA 29 CFR 1910.184(b)."
     },
     {
-      "id": "mcx-4309",
-      "domain": "M-B",
-      "topic": "Wire rope",
-      "question": "Per OSHA 1926.1413, a crane's running wire rope must have its rope lay replaced when:",
-      "options": [
-        "Two randomly distributed broken wires appear in six rope diameters",
-        "Six randomly distributed broken wires appear in one rope lay, or three in one strand in one lay",
-        "Ten randomly distributed broken wires appear in one rope lay, or five in one strand in one lay",
-        "Four randomly distributed broken wires appear in 30 rope diameters"
-      ],
-      "answerIndex": 1,
-      "explanation": "1926.1413(a)(2)(ii)(A)(1) covers running wire ropes: six randomly distributed broken wires in one lay or three in one strand in one lay. The 10/5 counts are slings (1910.184); 2-in-6 and 4-in-30 are rotation-resistant crane rope. Source: OSHA 29 CFR 1926.1413(a)(2)(ii)(A)(1)."
-    },
-    {
-      "id": "mcx-4310",
-      "domain": "M-B",
-      "topic": "Wire rope",
-      "question": "For rotation-resistant rope on a crane, OSHA 1926.1413(a)(2)(ii)(A)(2) discards the rope at:",
-      "options": [
-        "Six randomly distributed broken wires in one rope lay, or three in one strand in one lay",
-        "Five broken wires in one strand in one rope lay",
-        "Ten randomly distributed broken wires in one rope lay",
-        "Two randomly distributed broken wires in six rope diameters or four in 30 rope diameters"
-      ],
-      "answerIndex": 3,
-      "explanation": "Rotation-resistant rope gets a tighter count: two in six rope diameters or four in 30 rope diameters, because a broken wire in this construction is structurally more significant. Source: OSHA 29 CFR 1926.1413(a)(2)(ii)(A)(2)."
-    },
-    {
       "id": "mcx-4311",
       "domain": "I-B",
       "topic": "Rigging hardware",
@@ -10904,7 +9911,7 @@
         "Any single wire is broken anywhere in the length"
       ],
       "answerIndex": 1,
-      "explanation": "The eight-diameter / 10 percent rule is 1926.251's own criterion for rigging rope - distinct from 1910.184's sling counts and 1926.1413's crane-rope counts. Source: OSHA 29 CFR 1926.251(c)(4)(iv)."
+      "explanation": "The eight-diameter / 10 percent rule is 1926.251's own criterion for rigging rope - distinct from 1910.184's sling counts. Source: OSHA 29 CFR 1926.251(c)(4)(iv)."
     },
     {
       "id": "mcx-4313",
@@ -10947,146 +9954,6 @@
       ],
       "answerIndex": 2,
       "explanation": "1910.132(d)(1): the employer assesses the workplace; if PPE is required, the employer selects it, communicates the choice, and requires use. Source: OSHA 29 CFR 1910.132(d)(1)."
-    },
-    {
-      "id": "mcx-4316",
-      "domain": "M-B",
-      "topic": "Wire rope",
-      "question": "A show's 1910.184 wire rope sling and a mobile crane's running rope both show damage. Which numbers govern each?",
-      "options": [
-        "Both: ten in one lay or five in one strand",
-        "Sling: ten in one lay or five in one strand. Crane rope: six in one lay or three in one strand",
-        "Both: six in one lay or three in one strand",
-        "Sling: six in one lay or three in one strand. Crane rope: ten in one lay or five in one strand"
-      ],
-      "answerIndex": 1,
-      "explanation": "Different rules have different counts: slings under 1910.184(f)(5)(i); crane running rope under 1926.1413(a)(2)(ii)(A)(1); rotation-resistant rope even tighter (2-in-6 / 4-in-30). Identify the equipment, then the paragraph. Source: OSHA 29 CFR 1910.184(f)(5)(i); 1926.1413(a)(2)(ii)(A)."
-    },
-    {
-      "id": "mcx-4401",
-      "domain": "P-A",
-      "topic": "Weather preparedness",
-      "question": "Per ANSI ES1.7, the site climate profile gathers weather history (winds, temperatures, precipitation, lightning) within an event radius of:",
-      "options": [
-        "Not less than 8 miles",
-        "Exactly 5 miles",
-        "Not less than 1 mile",
-        "Whatever the promoter chooses"
-      ],
-      "answerIndex": 0,
-      "explanation": "ES1.7 section 3.2: the site climate profile gathers history of winds, temperatures, precipitation, and lightning within an event radius of not less than 8 miles. Source: ANSI ES1.7-2021 §3.2."
-    },
-    {
-      "id": "mcx-4402",
-      "domain": "P-A",
-      "topic": "Weather preparedness",
-      "question": "Per ES1.7 section 6, who may assess the monitoring data used for forecasting purposes?",
-      "options": [
-        "The designated weather person",
-        "Any ETCP-certified rigger",
-        "The production electrician",
-        "Professional meteorologists only"
-      ],
-      "answerIndex": 3,
-      "explanation": "ES1.7 section 6: weather forecasting and on-site monitoring are required, and monitoring data used for forecasting shall only be assessed by professional meteorologists. Source: ANSI ES1.7-2021 §6."
-    },
-    {
-      "id": "mcx-4403",
-      "domain": "P-A",
-      "topic": "Weather preparedness",
-      "question": "Per ES1.7 section 8.2.2, a show stopped for lightning may resume when:",
-      "options": [
-        "15 minutes have passed with no thunder heard at the stage, or the stage manager approves the restart",
-        "10 minutes have passed and the stage manager approves",
-        "30 minutes have passed with no new strikes in the alert radius, or a professional meteorologist approves",
-        "The lightning detector shows fewer strikes than before"
-      ],
-      "answerIndex": 2,
-      "explanation": "ES1.7 8.2.2: resume only after 30 minutes with no new strikes within the alert radius, or upon a professional meteorologist using NOAA's Lightning Safety Toolkit guidance. Source: ANSI ES1.7-2021 §8.2.2."
-    },
-    {
-      "id": "mcx-4404",
-      "domain": "P-A",
-      "topic": "Weather preparedness",
-      "question": "Per ES1.7 section 6.2.1.2, where are anemometers installed?",
-      "options": [
-        "Anywhere within the venue",
-        "In accordance with ANSI E1.21 (current edition)",
-        "Next to the FOH audio desk",
-        "At the nearest roof edge regardless of obstructions"
-      ],
-      "answerIndex": 1,
-      "explanation": "ES1.7 6.2.1.2 requires anemometers be placed per ANSI E1.21 (current edition); without production structures, per the manufacturer or a qualified person. Source: ANSI ES1.7-2021 §6.2.1.2."
-    },
-    {
-      "id": "mcx-4405",
-      "domain": "P-B",
-      "topic": "Risk management",
-      "question": "Per ES1.7 section 4.1, weather hazard response decisions belong to:",
-      "options": [
-        "Individual(s) clearly identified in the plan's organizational structure",
-        "Whoever is nearest the stage when the hazard is spotted",
-        "The headliner's stage manager, on advice from the promoter",
-        "The local fire marshal, who must be on site for any outdoor event"
-      ],
-      "answerIndex": 0,
-      "explanation": "ES1.7 4.1: the organizational structure shall clearly identify the individual(s) responsible for weather response decisions, with defined roles in the decision process. Life safety is the highest priority. Source: ANSI ES1.7-2021 §4.1."
-    },
-    {
-      "id": "mcx-4406",
-      "domain": "P-B",
-      "topic": "Risk management",
-      "question": "Per ES1.7 section 5.4, which group is notified before the public when a weather hazard plan activates?",
-      "options": [
-        "The vendors and concession staff",
-        "Ticket holders already waiting in the parking lots",
-        "The performers and their touring crews",
-        "Security and crowd management personnel"
-      ],
-      "answerIndex": 3,
-      "explanation": "5.4: security and crowd management personnel shall be notified prior to public notification, yet the sequence must never delay public communication of the hazard. Source: ANSI ES1.7-2021 §5.4."
-    },
-    {
-      "id": "mcx-4407",
-      "domain": "P-B",
-      "topic": "Risk management",
-      "question": "Per ES1.7 section 5.2, when is communication redundancy NOT required?",
-      "options": [
-        "When cell phones are prohibited for staff during the show",
-        "When the event lasts under one hour and has a single stage and a single radio channel",
-        "When everyone is within earshot and unaided voice reaches all participants reliably",
-        "For events that last under one hour and have a single stage"
-      ],
-      "answerIndex": 2,
-      "explanation": "5.2.1 exception: redundancy drops away only where all event participants are within earshot and emergency communication can be quickly and reliably delivered by unaided voice. Source: ANSI ES1.7-2021 §5.2.1."
-    },
-    {
-      "id": "mcx-4408",
-      "domain": "I-C",
-      "topic": "Operations",
-      "question": "Per ES1.7 section 8.2.1, after a wind-caused show stop, normal operations resume when:",
-      "options": [
-        "The rigging crew re-inspects the roof and agrees to resume",
-        "Wind has stayed below the trigger thresholds for at least 30 minutes, or a professional meteorologist approves",
-        "Wind has dropped to half of the trigger thresholds for any period, or the stage manager approves the restart",
-        "Wind drops to half of the trigger threshold for any period"
-      ],
-      "answerIndex": 1,
-      "explanation": "8.2.1: wind speeds must sit below the triggering thresholds for not less than thirty minutes, or a professional meteorologist approves resumption. Source: ANSI ES1.7-2021 §8.2.1."
-    },
-    {
-      "id": "mcx-4409",
-      "domain": "I-C",
-      "topic": "Operations",
-      "question": "Per ES1.7 section 9, heatstroke and dehydration hazards are evaluated:",
-      "options": [
-        "Using the WBGT hazard table in Annex C",
-        "Using the ambient air temperature forecast",
-        "Using the heat index from the local weather service",
-        "Using the relative humidity reading alone"
-      ],
-      "answerIndex": 0,
-      "explanation": "ES1.7 section 9: heatstroke and dehydration risks shall be evaluated using the WBGT (wet bulb globe temperature) hazard table in Annex C. Source: ANSI ES1.7-2021 §9.1, §9.2."
     },
     {
       "id": "mcx-4501",
@@ -11453,48 +10320,6 @@
       "explanation": "E1.1 requires a retractable lifeline per ANSI/ASSE Z359 adjacent to the ladder, so a fall below triggers arrest without needing a separate system rigged to the ladder. Source: ANSI E1.1-2024 §7."
     },
     {
-      "id": "mcx-4901",
-      "domain": "M-B",
-      "topic": "Counterweight systems",
-      "question": "Per E1.4-1-2022, when is a counterweight lineset out of balance?",
-      "options": [
-        "Whenever any weight at all is added to the batten",
-        "When the batten load differs from its counterweight equipment by more than 45 kg (100 lbs)",
-        "When the batten is not level at its working trim",
-        "When the batten load differs from its counterweight equipment by more than 23 kg (50 lbs)"
-      ],
-      "answerIndex": 3,
-      "explanation": "E1.4-1 defines the out-of-balance condition as a batten load differing from its counterweight equipment by more than 23 kg (50 lbs) — the line that separates trim work from a live hazard. Source: ANSI E1.4-1-2022 §2.35."
-    },
-    {
-      "id": "mcx-4902",
-      "domain": "M-B",
-      "topic": "Counterweight systems",
-      "question": "What does a double-reeve (double purchase) counterweight system give you?",
-      "options": [
-        "A 1:2 counterweight-to-load ratio and an arbor that travels twice the batten distance — a 2:1 mechanical advantage",
-        "Twice the line speed of a single-purchase system",
-        "A 2:1 counterweight-to-load ratio and an arbor that travels half the batten distance — no mechanical advantage",
-        "A 1:1 ratio with twice the mechanical advantage"
-      ],
-      "answerIndex": 2,
-      "explanation": "Double reeve runs 2:1 counterweight-to-batten load with extra sheaves top and bottom of the arbor. It provides no mechanical advantage — the operational advantage is half the arbor travel distance. Source: ANSI E1.4-1-2022 §2.15."
-    },
-    {
-      "id": "mcx-4903",
-      "domain": "M-B",
-      "topic": "Counterweight systems",
-      "question": "Per E1.4-1-2022, what edge protection do loading and operating bridges require?",
-      "options": [
-        "Toe plates only, at least 2 in (5 cm) high, with no railings",
-        "OSHA-compliant railings and toe plates at least 4 in (10 cm) high — or the height of stored objects if greater",
-        "Nothing if the bridge is below 6 feet above the stage floor",
-        "Toe plates at least 2 in (5 cm) high only; railings are not required on loading or operating bridges"
-      ],
-      "answerIndex": 1,
-      "explanation": "Bridges carry OSHA-compliant railings and toe plates from the walking surface up at least 4 inches (10 cm), or higher than the tallest objects stored. Fixed railings are not required on the arbor-access side when other protection meets OSHA intent. Source: ANSI E1.4-1-2022 §9.1, §9.1.2, §9.1.3.1."
-    },
-    {
       "id": "mcx-4904",
       "domain": "M-B",
       "topic": "Sheave ratings",
@@ -11507,20 +10332,6 @@
       ],
       "answerIndex": 0,
       "explanation": "P is average unit radial bearing pressure; T is wire rope tension, D is sheave tread diameter (at the groove bottom), and d is the rope's nominal diameter. Bigger D/d means less bearing pressure. Source: ANSI E1.4-1-2022 §8.4, §2.58."
-    },
-    {
-      "id": "mcx-4905",
-      "domain": "M-B",
-      "topic": "Counterweight systems",
-      "question": "Per E1.4-1-2022 annex guidance, what are arbor stop battens NOT intended to do?",
-      "options": [
-        "Prevent metal-to-metal contact at the ends of arbor travel",
-        "Reduce operating noise from arbor contact at the ends of travel",
-        "Minimize impact loads that occur during normal operation",
-        "Stop uncontrolled movement, such as a runaway arbor"
-      ],
-      "answerIndex": 3,
-      "explanation": "Stop battens prevent metal-to-metal contact, reduce operating noise, and minimize impact loads from normal operation. They are not meant to prevent structural damage from unanticipated shock loads or to stop uncontrolled movement such as a runaway arbor. Source: ANSI E1.4-1-2022 Annex A.4.6.1."
     },
     {
       "id": "mcx-4911",
@@ -12139,76 +10950,6 @@
       "explanation": "Only lines approved by the fall-arrester manufacturer may serve as vertical lifelines; a competent person ensures an approved line is used with the device prior to use. Source: ANSI E1.39-2021 §6.9.1, §6.9.2."
     },
     {
-      "id": "mcx-4991",
-      "domain": "M-A",
-      "topic": "Performer flying",
-      "question": "Under E1.43-2025, what does quick-connect hardware that joins a flying performer to the lifting medium require to open?",
-      "options": [
-        "At least two actions, simultaneous or sequential, with a closed/locked default state",
-        "One deliberate action, plus a visual check by the flying supervisor",
-        "A countdown delay built into an electronic release",
-        "A key held by the flying safety supervisor"
-      ],
-      "answerIndex": 0,
-      "explanation": "All quick-connect hardware defaults to closed/locked in use and requires at least two actions to open or unlock — simultaneous or sequential — defeating accidental single-flick disconnects with a performer on the hook. Source: ANSI E1.43-2025 §8.4.1, §8.4.2."
-    },
-    {
-      "id": "mcx-4992",
-      "domain": "M-A",
-      "topic": "Performer flying",
-      "question": "Under E1.43-2025, which statement about load securing devices on performer flying hoists is correct?",
-      "options": [
-        "A gearbox alone qualifies as a load securing device rated at 1.25X WLL",
-        "One securing device is enough when the hoist has a rated motor brake",
-        "A gearbox alone qualifies as a load securing device, and securing devices rate 1.1X WLL",
-        "A gearbox alone is not considered a load securing device, and securing devices rate 1.25X WLL"
-      ],
-      "answerIndex": 3,
-      "explanation": "Per E1.43-2025, referencing E1.6-1-2021: hoists include at least two independently functioning load-securing devices, each rated to hold at any position — but a gearbox alone shall not be considered a load securing device. Devices rate 1.25X WLL. Source: ANSI E1.43-2025 §6.5.2.3, §6.5.2.4."
-    },
-    {
-      "id": "mcx-4993",
-      "domain": "M-A",
-      "topic": "Performer flying",
-      "question": "Who must give informed consent under the E1.43-2025 risk process?",
-      "options": [
-        "Only the rigging crew who operate the system",
-        "Only the production manager and the director",
-        "All involved parties, including the flying performers",
-        "Only the venue and the authority having jurisdiction"
-      ],
-      "answerIndex": 2,
-      "explanation": "All involved parties — flying performers included — are informed of and consent to the RA/RR outcomes: what they mean for normal operation, abnormal conditions, and the consequences of every kind of stop. Source: ANSI E1.43-2025 §5.10."
-    },
-    {
-      "id": "mcx-4994",
-      "domain": "M-A",
-      "topic": "Performer flying",
-      "question": "At what loads does the E1.43-2025 Factory Acceptance Test the hoist static and dynamic?",
-      "options": [
-        "Both static and dynamic at 2X the peak load",
-        "Static at 1.5X WLL; dynamic at maximum rated speed with 1X WLL",
-        "Static at 1.25X WLL; dynamic at minimum rated speed with 1.5X WLL",
-        "Static at 1X WLL; dynamic at 2X WLL at minimum speed"
-      ],
-      "answerIndex": 1,
-      "explanation": "FAT: each hoist undergoes a static load test at 1.5X WLL and a dynamic load test at maximum rated speed with 1X WLL; every component is load-tested at 1.25X WLL and each hoist brake, individually, holds 1.25X WLL. Source: ANSI E1.43-2025 §9.4.5.1, §9.4.5.2."
-    },
-    {
-      "id": "mcx-4995",
-      "domain": "M-A",
-      "topic": "Performer flying",
-      "question": "When a flying operator's view of the flight path is obstructed, what does E1.43-2025 permit?",
-      "options": [
-        "Cameras and monitors, trained spotters, or infrared devices as determined by RA/RR",
-        "Flying from memory of the path, after rehearsal sign-off",
-        "Slowing the flight to half speed and relying on the performer's own signals",
-        "Slowing the flight to half speed with no other measure"
-      ],
-      "answerIndex": 0,
-      "explanation": "Flying operators need an unobstructed view of the performer's flight path; when that fails, cameras and monitors, trained spotters, or infrared devices are acceptable substitutes as determined by the RA/RR process. Source: ANSI E1.43-2025 §12.8.2.1."
-    },
-    {
       "id": "mcx-4996",
       "domain": "I-C",
       "topic": "Rigging inspections",
@@ -12220,7 +10961,7 @@
         "Immediately after installation, alteration, or repair - and annually"
       ],
       "answerIndex": 3,
-      "explanation": "Motorized equipment (including motorized fire safety curtains) gets Level Two immediately after installation, alteration, or repair, and then annually. Level One does not apply to motorized equipment. Source: ANSI E1.47-2020 §7.2 Frequency of Inspections Chart."
+      "explanation": "Motorized equipment gets Level Two immediately after installation, alteration, or repair, and then annually. Level One does not apply to motorized equipment. Source: ANSI E1.47-2020 §7.2 Frequency of Inspections Chart."
     },
     {
       "id": "mcx-4997",
@@ -12277,48 +11018,6 @@
       ],
       "answerIndex": 2,
       "explanation": "Any deficiency the inspector determines to be an immediate hazard is tagged or locked out by the owner before continued use - the report documents it, but the lockout happens on the spot. Source: ANSI E1.47-2020 §9.1."
-    },
-    {
-      "id": "mcx-5001",
-      "domain": "P-C",
-      "topic": "Display structures",
-      "question": "What minimum lateral load must an INDOOR display system resist under E1.50-1-2025?",
-      "options": [
-        "10 psf over the full height of the tower",
-        "2 psf over the largest vertically projected area",
-        "No lateral load is required for indoor systems",
-        "5 psf over the screen area only"
-      ],
-      "answerIndex": 1,
-      "explanation": "Indoor systems are designed for a minimum lateral load of 2 psf applied to the system's largest vertically projected area - and don't forget that indoor pressure differentials from HVAC and open doors can mimic wind effects. Source: ANSI E1.50-1-2025 §3.2.3.3."
-    },
-    {
-      "id": "mcx-5002",
-      "domain": "P-C",
-      "topic": "Display structures",
-      "question": "What minimum sample size does E1.50-1-2025 set for display component testing?",
-      "options": [
-        "Not less than 1% or 3 pieces, whichever is greater",
-        "Not less than 5% or 10 pieces, whichever is smaller",
-        "All units in the first production batch",
-        "5% of each batch, with no minimum count"
-      ],
-      "answerIndex": 0,
-      "explanation": "Testing samples should not be less than 1% or 3 pieces, whichever is greater - and results must be repeatable across all material batches of individual components. Source: ANSI E1.50-1-2025 Annex A.3.3.2."
-    },
-    {
-      "id": "mcx-5003",
-      "domain": "P-C",
-      "topic": "Display structures",
-      "question": "What does E1.50-1-2025 require of a display-system risk assessment?",
-      "options": [
-        "Documented once per product line by the manufacturer; any single competent person may update it for each site",
-        "Done verbally at the site by the crew chief; no written record is required",
-        "Documented only for outdoor installations; indoor sites need no assessment",
-        "Documented per installation site, preferably by 2 or more competent persons; a single assessor must be a qualified person"
-      ],
-      "answerIndex": 3,
-      "explanation": "A risk assessment is performed and documented for all installation sites, preferably by a group of 2 or more competent persons - and when a single individual does it, that individual must be a qualified person. Source: ANSI E1.50-1-2025 §3.6.1."
     },
     {
       "id": "mcx-5004",
@@ -12557,76 +11256,6 @@
       ],
       "answerIndex": 0,
       "explanation": "Only operate the hoist in an orientation approved by the manufacturer - serial hoists are engineered for specific mounting attitudes, and unapproved orientations change the internal load paths. Source: ANSI E1.6-3-2019 §10.1.1."
-    },
-    {
-      "id": "mcx-5021",
-      "domain": "M-B",
-      "topic": "Fire safety curtains",
-      "question": "Per E1.22-2022, what happens to the emergency closing function when an operator activates the emergency stop?",
-      "options": [
-        "The e-stop locks the curtain in place",
-        "The e-stop must override and cancel the emergency closing",
-        "Nothing - fire curtains have no e-stops",
-        "The e-stop must NOT disable the emergency closing"
-      ],
-      "answerIndex": 3,
-      "explanation": "Emergency stop activation shall not disable the emergency closing functionality - fire protection outranks every other stop; the hoist even carries a sensor that disables the prime mover once closing starts. Source: ANSI E1.22-2022 §10.6.3."
-    },
-    {
-      "id": "mcx-5022",
-      "domain": "M-B",
-      "topic": "Fire safety curtains",
-      "question": "How is deceleration accomplished in the last 2.44 m (8 ft) of fire curtain travel, per E1.22-2022?",
-      "options": [
-        "By letting the curtain land on a bumper at full speed, then braking",
-        "By an operator slowing the curtain with the hand line, or by removing counterweight before the last 8 ft",
-        "By dashpot, mechanical brake, or another device - never by removing curtain-side weight or adding counterweight",
-        "By the operator controlling the hand line, slowing the curtain by feel"
-      ],
-      "answerIndex": 2,
-      "explanation": "Deceleration over the last 2.44 m (8 feet) of travel is done by a dashpot, mechanical brake, or other device. Removing weight from the curtain side or adding weight to the counterweight side is expressly not permitted. Source: ANSI E1.22-2022 §12.12."
-    },
-    {
-      "id": "mcx-5023",
-      "domain": "M-B",
-      "topic": "Fire safety curtains",
-      "question": "What control discipline governs powered non-emergency operation of a fire safety curtain?",
-      "options": [
-        "Two-person operation with key-switch controls",
-        "Single-person operation with hold-to-run controls",
-        "Automatic operation from the fire alarm panel only",
-        "Hand-line-only operation, never powered"
-      ],
-      "answerIndex": 1,
-      "explanation": "Non-emergency operation shall be accomplished by a single person, and powered non-emergency operation incorporates hold-to-run controls - the operator stays at the controls the whole time. Source: ANSI E1.22-2022 §12.8, §12.9."
-    },
-    {
-      "id": "mcx-5024",
-      "domain": "M-B",
-      "topic": "Fire safety curtains",
-      "question": "How often must a fire safety curtain be user-tested per E1.22-2022?",
-      "options": [
-        "At least once every 30 performances, but no less than once every three months",
-        "At least once every 100 performances, but no less than once every 12 months",
-        "At least weekly, regardless of the number of performances",
-        "Only after a fire event or a false alarm closes the curtain"
-      ],
-      "answerIndex": 0,
-      "explanation": "Periodic user testing runs at least once every 30 performances but not less than once every three months, on top of the annual qualified-person inspection with the AHJ notified. Source: ANSI E1.22-2022 §13.3."
-    },
-    {
-      "id": "mcx-5025",
-      "domain": "M-B",
-      "topic": "Fire safety curtains",
-      "question": "What pressure differential must unframed fire curtain guides withstand while maintaining proscenium overlap?",
-      "options": [
-        "8 Pa",
-        "0.5 psf",
-        "100 Pa with a safety factor of 2",
-        "95.8 Pa (2 psf)"
-      ],
-      "answerIndex": 3,
-      "explanation": "Guides on unframed curtains are designed and installed to withstand forces from a 95.8 Pa (2 psf) pressure differential applied to the curtain while maintaining overlap of the proscenium wall. Source: ANSI E1.22-2022 §6.11."
     },
     {
       "id": "mcx-5026",
@@ -13329,20 +11958,6 @@
       "explanation": "ANSI E1.2 is Design, Manufacture and Use of Aluminum Portable Structures (trusses, towers, and related hardware). Source: title of ANSI E1.2-2021."
     },
     {
-      "id": "mcr-002",
-      "domain": "P-B",
-      "topic": "Which standard applies",
-      "question": "Which standard covers manual counterweight rigging systems?",
-      "options": [
-        "ANSI E1.4-2",
-        "ANSI E1.4-3",
-        "ANSI E1.6-1",
-        "ANSI E1.4-1"
-      ],
-      "answerIndex": 3,
-      "explanation": "ANSI E1.4-1 covers manual counterweight rigging systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.4-1-2022."
-    },
-    {
       "id": "mcr-003",
       "domain": "P-B",
       "topic": "Which standard applies",
@@ -13483,20 +12098,6 @@
       "explanation": "ANSI E1.21 covers temporary structures for outdoor entertainment events. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.21-2024."
     },
     {
-      "id": "mcr-013",
-      "domain": "P-B",
-      "topic": "Which standard applies",
-      "question": "Which standard covers fire safety curtain systems?",
-      "options": [
-        "ANSI E1.4-1",
-        "ANSI E1.71",
-        "ANSI E1.47",
-        "ANSI E1.22"
-      ],
-      "answerIndex": 3,
-      "explanation": "ANSI E1.22 covers fire safety curtain systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.22-2022."
-    },
-    {
       "id": "mcr-014",
       "domain": "M-A",
       "topic": "Which standard applies",
@@ -13509,20 +12110,6 @@
       ],
       "answerIndex": 2,
       "explanation": "ANSI E1.39 covers personal fall arrest systems on portable structures used in entertainment. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.39-2021."
-    },
-    {
-      "id": "mcr-015",
-      "domain": "P-B",
-      "topic": "Which standard applies",
-      "question": "Which standard covers performer flying systems?",
-      "options": [
-        "ANSI E1.4-3",
-        "ANSI E1.43",
-        "ANSI E1.6-1",
-        "ANSI E1.42"
-      ],
-      "answerIndex": 1,
-      "explanation": "ANSI E1.43 covers performer flying systems. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.43-2025."
     },
     {
       "id": "mcr-016",
@@ -13579,20 +12166,6 @@
       ],
       "answerIndex": 1,
       "explanation": "ANSI E1.15 covers the assembly and use of theatrical boom and base assemblies. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI E1.15-2006 (R2021)."
-    },
-    {
-      "id": "mcr-020",
-      "domain": "P-B",
-      "topic": "Which standard applies",
-      "question": "Which standard covers weather preparedness for events?",
-      "options": [
-        "ANSI ES1.18",
-        "ANSI E1.21",
-        "ANSI ES1.19",
-        "ANSI ES1.7"
-      ],
-      "answerIndex": 3,
-      "explanation": "ANSI ES1.7 covers weather preparedness for events. Knowing which standard to reach for is tested; the Library has each standard's scope and edition. Source: title of ANSI ES1.7-2021, Event Safety Requirements - Weather Preparedness."
     },
     {
       "id": "mcr-021",
@@ -16896,7 +15469,7 @@
           },
           {
             "heading": "The design factor ladder",
-            "body": "Know the ratings by instrument: wire rope **8:1** (E1.4-1 theatre contrast), shackles **5:1** (B30.26), loudspeaker enclosures **10:1** with hardware **5:1** (E1.8), manual hoists **4:1** (E1.67), and hoist drive components at ultimate **4x static** with motor starting torque **1.5x static** (E1.6-1). Termination efficiency matters too: knots degrade everything, and a field-clip eye is never a rated termination."
+            "body": "Know the ratings by instrument: wire rope **8:1**, shackles **5:1** (B30.26), loudspeaker enclosures **10:1** with hardware **5:1** (E1.8), manual hoists **4:1** (E1.67), and hoist drive components at ultimate **4x static** with motor starting torque **1.5x static** (E1.6-1). Termination efficiency matters too: knots degrade everything, and a field-clip eye is never a rated termination."
           },
           {
             "heading": "Termination efficiency",
@@ -16976,7 +15549,7 @@
           },
           {
             "heading": "Verification against engineering",
-            "body": "The ETCP outline requires hanging plots to be verified against **stamped engineering drawings** and allowable load charts. Verbal approval and email are not evidence. When permits are needed, construction documents are submitted scaled and dimensionally accurate (E1.66-2026 makes this explicit for temporary positions)."
+            "body": "The ETCP outline requires hanging plots to be verified against **stamped engineering drawings** and allowable load charts. Verbal approval and email are not evidence. When permits are needed, construction documents are submitted scaled and dimensionally accurate."
           },
           {
             "heading": "Reading a truss load chart",
@@ -17102,7 +15675,7 @@
           },
           {
             "heading": "What the exam asks",
-            "body": "Hitch factors by picture, removal criteria by component, eyebolt loading direction, clip orientation, why two points per flown assembly, and whose numbers govern the rope you are looking at (sling versus crane rope counts differ)."
+            "body": "Hitch factors by picture, removal criteria by component, eyebolt loading direction, clip orientation, why two points per flown assembly, and whose numbers govern the rope you are looking at."
           }
         ],
         "key_points": [
@@ -17133,7 +15706,7 @@
           },
           {
             "heading": "Safety backups",
-            "body": "Secondary safeties exist so a single primary failure cannot drop the load. They attach before the load travels and stay until the rig is off. On flying points the same principle powers E1.8's two-point rule. Where a fall-arrest anchorage also restrains equipment, E1.66-2026 requires it to carry **both loads simultaneously**."
+            "body": "Secondary safeties exist so a single primary failure cannot drop the load. They attach before the load travels and stay until the rig is off. On flying points the same principle powers E1.8's two-point rule."
           },
           {
             "heading": "Operations discipline",
@@ -17149,16 +15722,15 @@
           },
           {
             "heading": "What the exam asks",
-            "body": "Sequence-order questions (what comes after floating?), who is where for each duty, the LOTO versus E-stop distinction (isolation for servicing versus operational stop), pickle inspections before and after every period of use, and lightning: outdoor positions evacuate when thunderstorms threaten (E1.66-2026)."
+            "body": "Sequence-order questions (what comes after floating?), who is where for each duty, the LOTO versus E-stop distinction (isolation for servicing versus operational stop), and pickle inspections before and after every period of use."
           }
         ],
         "key_points": [
           "Sequence: float, inspect system, pre-movement check, clear the zone, bump check, level, recheck through the move, verify trim and travel path",
-          "Safety backups catch a primary failure; shared anchorages carry fall arrest + restraint simultaneously (E1.66)",
+          "Safety backups catch a primary failure",
           "No power while the operator is away; bump proves direction and brake before a full lift",
           "Frequent (competent, each use) vs periodic (qualified, annual) inspections; records 36 months; 125% test after load-bearing repair",
           "LOTO isolates energy for servicing; E-stop is an operational stop control",
-          "Outdoor followspot positions: evacuate when lightning threatens (E1.66-2026)",
           "E-stop stops motion; lockout/tagout isolates energy"
         ]
       },
@@ -17204,7 +15776,7 @@
           },
           {
             "heading": "PPE and the hazard assessment",
-            "body": "Before selecting PPE, the employer performs a hazard assessment (1910.132(d)(1)); the employer selects, communicates, and requires use. Rigging at height means hard hat, eye protection, gloves, and the fall protection the trigger heights demand. MEWP work follows ANSI/SAIA A92.22 with training per A92.24 (E1.66 references both for followspot platforms)."
+            "body": "Before selecting PPE, the employer performs a hazard assessment (1910.132(d)(1)); the employer selects, communicates, and requires use. Rigging at height means hard hat, eye protection, gloves, and the fall protection the trigger heights demand. MEWP work follows ANSI/SAIA A92.22 with training per A92.24."
           },
           {
             "heading": "What the exam asks",
@@ -17262,7 +15834,7 @@
           },
           {
             "heading": "Wire rope and sling counts",
-            "body": "Sling wire rope discards at **ten randomly distributed broken wires in one lay or five in one strand** (1910.184); crane running rope discards at **six in one lay or three in one strand** (1926.1413(c)(6)); rotation-resistant crane rope at **two in six diameters or four in 30 diameters**; 1926.251 pulls rigging rope at more than **10 percent broken wires in an eight-diameter length**. Wear on a sling removes it at one-third of the outside wire diameter. Truss modules (E1.2) reject for twisting, racking, bending, missing elements, dents, abrasion, and weld defects."
+            "body": "Sling wire rope discards at **ten randomly distributed broken wires in one lay or five in one strand** (1910.184); 1926.251 pulls rigging rope at more than **10 percent broken wires in an eight-diameter length**. Wear on a sling removes it at one-third of the outside wire diameter. Truss modules (E1.2) reject for twisting, racking, bending, missing elements, dents, abrasion, and weld defects."
           },
           {
             "heading": "Test counts and records",
@@ -17270,14 +15842,14 @@
           },
           {
             "heading": "What the exam asks",
-            "body": "Label requirements, brake-on-power-loss behaviour, the two-device rule and its 1.1x holding figure, frequent versus periodic owners, test percentages, and the discard-number matching game between 1910.184, 1926.1413, and 1926.251."
+            "body": "Label requirements, brake-on-power-loss behaviour, the two-device rule and its 1.1x holding figure, frequent versus periodic owners, test percentages, and the discard-number matching game between 1910.184 and 1926.251."
           }
         ],
         "key_points": [
           "E1.6-2: stress at most 20% empirical / 15% calculated of ultimate; brake holds on power loss; hook yields visibly first",
           "E1.6-1: two independent load-securing devices, one auto-engaging, each holds 1.1x static; motor starting torque 1.5x static",
           "E1.67: FoS 4:1, hand chain 3x, annual qualified inspection out of service",
-          "Discard counts: slings 10/5 (1910.184); crane running rope 6/3 (1926.1413); rotation-resistant 2-in-6 / 4-in-30; rigging rope >10% in 8 diameters (1926.251)",
+          "Discard counts: slings 10/5 (1910.184); rigging rope >10% in 8 diameters (1926.251)",
           "Dynamic test 125% WLL after load-bearing repair; tests at least annually; records 36 months",
           "Block and fall: holding pull = load ÷ parts of line; the overhead point carries load plus pull",
           "Twice the span means four times the bending",
@@ -17326,49 +15898,6 @@
           "3.A.1.b (ladders)",
           "3.A.1.d (fall protection)",
           "1.B.1.k (fall protection and rescue design)"
-        ]
-      },
-      {
-        "id": "lesson-e41",
-        "domain": "M-B",
-        "module_id": "module-5-hardware-inspection",
-        "title": "Manual counterweight systems — ANSI E1.4-1-2022",
-        "minutes": 12,
-        "intro": "How permanently installed manual counterweight systems are built and run per ANSI E1.4-1-2022: the three subsystems and their reeving ratios, arbor and counterweight rules, the operating line path, loading bridges, edge protection, and the 50 lb out-of-balance line.",
-        "sections": [
-          {
-            "heading": "The three subsystems",
-            "body": "**Load suspension system**: batten, lift lines, lift line connections, loft blocks, head block, arbor, counterweights — everything that suspends and counterbalances the load.\n**Operating system**: locking rail, rope lock, operating line, tension block — the line the operator handles.\n**Guide system**: rigid guide rails or tensioned wire guides that steer the arbor. Arbor attachments connect to the guide system, not the load suspension system.\n**Reeving ratios**: a single-reeve system counterbalances the batten at **1:1** (equal load and counterweight travel). A **double reeve** (double purchase) runs a **2:1 counterweight-to-batten load ratio** — it gives **no mechanical advantage**, but the arbor travels only **half the batten travel distance**, using extra sheave assemblies at the top and bottom of the arbor."
-          },
-          {
-            "heading": "Arbors and counterweights",
-            "body": "Counterweights rest on a **uniformly flat, stable surface**; the bottom face of a weight **must not bear on any bolt, nut, or fastener**.\nSpreader/locking collars keep the arbor rods from spreading during rapid travel or impact, **preventing counterweights from falling out of the arbor**.\n**Energy arrestors/dampers are not designed to stop uncontrolled movement** — such as a runaway arbor. Nothing replaces keeping the set balanced and under control."
-          },
-          {
-            "heading": "Operating system rules",
-            "body": "**Plumb lines**: operating lines shall be installed so the upper and lower arbor attachment portion is **plumb**; non-plumb is permitted only through the rope-lock portion, and must minimize friction, lateral loading, and wear on the rope lock.\n**Rope lock**: a positioning device on the locking rail that holds an operating line of a **balanced** counterweight set and prevents unintended movement.\n**Tension block**: removes slack from the operating line; mounting lets you **adjust tension without tools**, and **lubrication is prohibited** on those mountings unless the components are designed for it.\n**Travel limits**: every operating system must include a method to **limit arbor travel** to the system's design intent."
-          },
-          {
-            "heading": "Loading bridges and edge protection",
-            "body": "Every **new** manual counterweight system **shall have a loading bridge** — sited near the arbors and at an elevation that lets you load/unload the arbor **with the batten at low trim** — so loading never creates an unbalanced system. Multiple bridges are permitted when arbor length prevents full access from one.\nBridges and pin rails post signage: line-set capacities and **counterweight storage parameters and limits** in kg/m² (lb/ft²).\n**Edge protection**: OSHA-compliant railings and toe plates on loading/operating bridges; toe plates reach **not less than 4\" (10 cm)** above the walking surface, or the height of stored objects if greater. Fixed railings are **not required on the arbor-access side** when other protection meets the OSHA intent, and railing-height exceptions are allowed for normal operation."
-          },
-          {
-            "heading": "Balance, training, and the 50 lb line",
-            "body": "**Out-of-balance condition**: the batten load differs from its counterweight equipment by **more than 23 kg (50 lbs)** — the discipline line that separates trim and setup work from a live hazard.\n**Training**: all users are trained by a **qualified person** in the operation and use of the system, including the operational information in the manual.\n**Sheave bearing pressure** (design-level): average unit radial bearing pressure follows **P = 2T ÷ (D × d)** — T is wire rope tension, D the sheave **tread diameter**, d the rope's **nominal diameter**, so bigger tread diameters and bigger D/d ratios take pressure off the sheave bearing."
-          }
-        ],
-        "key_points": [
-          "Subsystems: load suspension (batten, lift lines, blocks, arbor, weights) vs operating (locking rail, rope lock, operating line, tension block) vs guide (rails or wire)",
-          "Single reeve = 1:1; double reeve = 2:1 counterweight-to-load, no mechanical advantage, arbor travels half the batten travel",
-          "Out-of-balance condition: batten load differs from counterweight by more than 23 kg (50 lbs)",
-          "Counterweights rest on a flat stable surface, never bearing on bolts/nuts; spreaders keep rods from spreading so weights cannot fall out",
-          "Lines plumb at the arbor attachments; tension blocks adjust without tools and get no lubrication unless designed for it; arbor travel limited to design intent",
-          "All new systems shall have a loading bridge (low-trim access); OSHA railings + toe plates at least 4 in (10 cm); users trained by a qualified person"
-        ],
-        "outline_refs": [
-          "3.B.1.c (chain hoist)",
-          "2.C.2 (control system and hoist operation)",
-          "2.C.1.e (lifting/lowering zone)"
         ]
       },
       {
@@ -17769,7 +16298,7 @@
         "sections": [
           {
             "heading": "The Frequency of Inspections chart",
-            "body": "Frequencies apply **unless standards, regulations, or the manufacturer require more**:\n• **Manually operated equipment**: Level One **annually**; Level Two immediately after **installation, alteration, or repair**, **no less than every 5 years** (or as a qualified person determines), and **whenever the last inspection date is unknown**\n• **Fire safety curtain (manual)**: same cadence as manual equipment\n• **Motorized equipment (incl. motorized fire curtain)**: Level One **not applicable**; Level Two **immediately after install/alter/repair AND annually**\n• **Statically suspended rigging**: Level One N/A; Level Two **immediately after + one year after installation**, then **no less than every 5 years**"
+            "body": "Frequencies apply **unless standards, regulations, or the manufacturer require more**:\n• **Manually operated equipment**: Level One **annually**; Level Two immediately after **installation, alteration, or repair**, **no less than every 5 years** (or as a qualified person determines), and **whenever the last inspection date is unknown**\n• **Motorized equipment**: Level One **not applicable**; Level Two **immediately after install/alter/repair AND annually**\n• **Statically suspended rigging**: Level One N/A; Level Two **immediately after + one year after installation**, then **no less than every 5 years**"
           },
           {
             "heading": "Level one vs level two",
@@ -17797,42 +16326,6 @@
           "1.B.1.l (inspections)",
           "2.B.1.b (inspect assembled hardware)"
         ]
-      },
-      {
-        "id": "lesson-e50",
-        "domain": "P-C",
-        "module_id": "module-3-plots-structures-and-power",
-        "title": "Temporary display structures — ANSI E1.50-1-2025",
-        "minutes": 10,
-        "intro": "The rules behind LED walls and temporary display towers per ANSI E1.50-1-2025: documentation tied to E1.21, the 2 psf indoor lateral floor, component security, testing sampling, and the risk-assessment discipline.",
-        "sections": [
-          {
-            "heading": "Documentation and loads",
-            "body": "System designs are documented per **ANSI E1.21** sections — engineering documentation, manufacturer documentation, use and care — identifying **intended configurations, their design loads, and site-specific OMP requirements**.\nThe designer **publishes a WLL** for covered components.\n**Lateral loads**: indoor systems resist a minimum **2 psf lateral load** over the system's **largest vertically projected area**.\n**Installation conditions bite**: outdoor systems face wind — but **indoor systems face pressure differentials** from HVAC and open doors that can mimic wind loads."
-          },
-          {
-            "heading": "Component security and testing",
-            "body": "Parts exposed to possible loosening carry a **locking mechanism or method to prevent loosening or dislodging during use**.\n**Design factors** (Section 3.3.1): attachment and suspension hardware designed by a qualified person — **not less than 5 on ultimate strength, or 2 on yield** unless a qualified person approves otherwise, with **no fewer than two suspension points** for overhead work.\nCalculations or tests must show hardware strength **and fitness for purpose**; results must be **repeatable across all material batches**.\n**Testing samples**: **not less than 1% or 3 pieces, whichever is greater** — with exemplar methods like **ASTM E330** static air pressure tests and IBC §1714."
-          },
-          {
-            "heading": "Stability and planning",
-            "body": "Where systems need **positioning, breasting, or stabilizing points**, those connections and forces enter the design; **all load-bearing connections** — lateral, vertical, combined — are designed by a **qualified person**.\n**A risk assessment is performed and documented for every installation site** — ideally by a group of **2 or more competent persons**; a single assessor must be a **qualified person**.\n**Assembly, erection, use, and disassembly procedures are planned and documented per installation**, considering the environment."
-          },
-          {
-            "heading": "Erection, access, and care",
-            "body": "Assembly, erection, and disassembly follow the **system instructions and the OMP**, performed by **trained and competent persons**.\n**Personnel access**: climbing on display structures complies with **OSHA fall-protection requirements** — **ANSI E1.39** compliance is permitted; **rope access techniques are permitted when run by trained, certified rope technicians**.\n**Inspections**: prior to first use and before every subsequent use per manufacturer criteria — plus after any environmental event that could affect the system."
-          }
-        ],
-        "key_points": [
-          "Display-system documentation rides on ANSI E1.21's documentation structure, with site-specific OMP requirements per configuration",
-          "Indoor display systems still carry loads: minimum 2 psf lateral over the largest vertical projection; HVAC/door pressure differentials can mimic wind",
-          "Worn or exposed parts get locking mechanisms against loosening or dislodging; design factors 5 ultimate / 2 yield unless qualified-approved",
-          "Testing samples at least 1% or 3 pieces (greater of the two), repeatable across material batches; ASTM E330 is a cited exemplar",
-          "Risk assessment documented per site: 2 or more competent persons preferred, or a qualified person alone",
-          "Assembly/erection/disassembly follow instructions and OMP by trained, competent crews; rope access only by trained, certified technicians",
-          "Inspections before first use, before every use thereafter, and after any adverse environmental event"
-        ],
-        "beyond_outline": true
       },
       {
         "id": "lesson-e56",
@@ -17954,42 +16447,6 @@
         ]
       },
       {
-        "id": "lesson-e22",
-        "domain": "M-B",
-        "module_id": "module-5-hardware-inspection",
-        "title": "Fire safety curtain systems — ANSI E1.22-2022",
-        "minutes": 10,
-        "intro": "How proscenium fire safety curtains are rigged and run per ANSI E1.22-2022: curtain classes and materials, the emergency-closing mechanics that fire code demands, the hold-to-run discipline, and the testing cadence.",
-        "sections": [
-          {
-            "heading": "Curtain classes and materials",
-            "body": "Fire safety curtains protect the proscenium opening where codes or the AHJ require them — **unframed** (fabric, per Section 3) and **framed** (fire-resistance-rated with frames and guide assemblies, Section 4).\n**Unframed curtain fabric** must weigh at least **5.43 kg/m (3.65 lb/ft)**.\n**All lifting and load-supporting components are fabricated of noncombustible materials** (Section 10.2).\n**Guides on unframed curtains** must withstand forces from a **95.8 Pa (2 psf) pressure differential** acting on the curtain while **maintaining overlap of the proscenium wall**."
-          },
-          {
-            "heading": "Rigging and emergency closing",
-            "body": "**Non-emergency opening and closing are powered** — with an exception: under **850 ft²** proscenium opening, straight-lift unframed systems may be unpowered; where manual winches run, **the handle must not rotate during emergency closing**.\n**During emergency closing** the hoist carries a **sensor that disables the prime mover** the moment closing initiates — and **activating the e-stop shall NOT disable the emergency closing function** (fire takes precedence over every other stop).\n**Deceleration happens over the last 2.44 m (8 ft) of travel**, accomplished by **dashpot, mechanical brake, or another device** — **removing weight from the curtain side (or adding to the counterweight side) must never be the deceleration method**.\nCounterweight components follow **E1.4 / E1.6-1** where applicable."
-          },
-          {
-            "heading": "Operation",
-            "body": "**Emergency closing initiates by automatic OR manual means — independently.**\n**Non-emergency operation is single-person** and powered systems use **hold-to-run controls**.\n**The curtain stays closed except during audience events, rehearsals, or technical activity on stage that necessitates opening** — the fire curtain is the default position, not the last resort."
-          },
-          {
-            "heading": "Testing, inspection, maintenance",
-            "body": "**Periodic user testing**: at least once **every 30 performances** — but **no less than once every three months**.\n**Annual inspection**: by a **qualified person**, covering complete visual inspection of the curtain, rigging, and **both the automatic and manual initiating/release devices** — and the **AHJ is notified of the inspection's time and place**.\n**Maintenance**: finite-life devices (per the manufacturer) are replaced on their schedule; **E1.47's chart** adds the inspection cadence for manual and motorized fire safety curtains."
-          }
-        ],
-        "key_points": [
-          "Unframed curtain fabric: at least 5.43 kg/m (3.65 lb/ft); all lifting and supporting components noncombustible",
-          "Guides withstand a 95.8 Pa (2 psf) pressure differential while keeping proscenium wall overlap",
-          "Emergency closing: a sensor disables the prime mover, and an e-stop can NEVER disable the emergency closing",
-          "Deceleration over the last 2.44 m (8 ft) by dashpot or mechanical brake - never by shifting counterweight",
-          "Emergency closing initiates by automatic OR manual means independently; non-emergency is single-person with hold-to-run controls",
-          "Closed by default - open only for audience events, rehearsals, or necessitating tech activity",
-          "User testing every 30 performances (min. quarterly); annual qualified-person inspection with the AHJ notified"
-        ],
-        "beyond_outline": true
-      },
-      {
         "id": "lesson-e15",
         "domain": "M-B",
         "module_id": "module-5-hardware-inspection",
@@ -18068,47 +16525,6 @@
           "2.B.1.a (assembly)",
           "2.B.1.b (inspection)"
         ]
-      },
-      {
-        "id": "lesson-e143",
-        "domain": "M-A",
-        "module_id": "module-6-access-fall-protection-and-law",
-        "title": "Performer flying systems — ANSI E1.43-2025",
-        "minutes": 14,
-        "intro": "The standard behind the exclusions: performer flying per ANSI E1.43-2025 — roles, informed consent, design factors by component class, quick-connect discipline, harnesses, and the rescue plan that precedes every flight.",
-        "sections": [
-          {
-            "heading": "Roles, load categories, and stops",
-            "body": "Performer flying sits outside every other rigging standard — E1.43 fills that gap. The key roles: the **creative designer** sets the artistic scope; the **flight sequence programmer** (automation lead) runs the sequences; the **flying operator** executes them; the **flying safety supervisor** runs safety paperwork and inspections.\n**Load categories**: working load (WLL share plus normal inertia), characteristic load, peak load (abnormal events — e-stops, stalls, power failure), and the **performer peak load** — the version that acts on the person.\n**Stop categories**: **Category 0** — uncontrolled, immediate power removal; **Category 1** — controlled stop with power available to achieve it, then power removed; **Category 2** — controlled stop with power left available."
-          },
-          {
-            "heading": "Risk process and informed consent",
-            "body": "Every flight runs through **Risk Assessment/Risk Reduction (RA/RR)** — hazards identified, scored by severity and probability, mitigated, and documented through completion date.\n**Informed consent**: all involved parties — **including the flying performers** — are informed of and consent to the RA/RR outcomes and what they mean for their roles: normal operation, potential abnormal conditions, and every foreseeable consequence of stops of any kind."
-          },
-          {
-            "heading": "Strength: design factors by component class",
-            "body": "The design-factor table (Section 8) scales with visibility and failure mode — values by component class:\n• **Flexible lifting medium** (characteristic and peak confirmed by test/calculation): **5 · 2**\n• **In-view flexible lifting medium**: **5 · 3 · 1.5** — higher factors because visibility tempts \"invisible\" rigging\n• **Rigid lifting medium**: **8 · 5 · 2** (yield view 3 · 1.5)\n• **Static load bearing components**: **6.5 · 4 · 2** (yield view 2.5 · 1.25)\n• **Other load bearing hardware**: **10 · 6 · 3**\n**Load securing devices**: rated **1.25× WLL**; per E1.6-1, hoists carry **at least two independently functioning load-securing devices** — and **a gearbox alone is NOT a load securing device**. Where non-redundant support points are unavoidable, the designer **raises design factors** to compensate.\n**Human factors**: harness-imposed loads follow **ASTM F2291-20** acceleration limits (Figures 10-17); higher performer loads only when validated by RA/RR for properly trained performers."
-          },
-          {
-            "heading": "Harnesses and quick-connects",
-            "body": "A **flying harness is designed or selected by a qualified person, solely for flying effects** — considering the support provided relative to the intended flight body position (upright, prone, inverted) and the performer's capabilities.\n**Quick-connect hardware**: the **default state in use is closed/locked**, and opening requires **at least two distinct actions** — simultaneous or sequential (the two-action rule that kills one-flick disconnects)."
-          },
-          {
-            "heading": "Rescue and the daily rhythm",
-            "body": "**Every flight gets a written rescue plan before operations** — prepared by the flying safety supervisor, disseminated to all flying personnel including venue staff, covering **safe and prompt retrieval across the entire flight path** and integration with venue emergency response. The rescue **system itself is designed by a qualified person**, and the plan includes **transporting the performer to a safe position promptly** (mitigating restricted blood circulation / suspension trauma).\n**Inspection**: the system is **visually inspected daily, preferably before each use** — rehearsals and performances alike.\n**Flying operators need an unobstructed view of the flight path**; when sightlines fail, **cameras and monitors or trained spotters** may substitute per RA/RR.\n**Factory Acceptance Testing**: all components load-tested at **1.25× WLL**; each hoist **static-tested at 1.5× WLL** and **dynamic-tested at maximum rated speed with 1× WLL**; **each hoist brake, tested individually, holds 1.25× WLL**."
-          }
-        ],
-        "key_points": [
-          "Performer flying is excluded from other rigging standards — E1.43-2025 fills that gap (roles, harnesses, quick-connects, rescue)",
-          "Stop categories: 0 = immediate power removal (uncontrolled), 1 = controlled then power off, 2 = controlled with power left available",
-          "RA/RR runs every flight; informed consent comes from ALL involved parties including the flying performers",
-          "Design factors climb with visibility and failure mode: flexible medium 5/2, in-view 5/3/1.5, rigid 8/5/2, static 6.5/4/2, other hardware 10/6/3",
-          "Load securing devices: 1.25× WLL, two independent devices per E1.6-1 — a gearbox alone does not count",
-          "Quick-connect hardware defaults closed/locked and needs at least two actions to open",
-          "Flying harness designed/selected by a qualified person solely for flying effects; loads per ASTM F2291-20 acceleration limits",
-          "Written rescue plan BEFORE operations; daily visual inspection; FAT: 1.25× load test, 1.5× static, 1× dynamic, each brake holds 1.25× WLL"
-        ],
-        "beyond_outline": true
       }
     ]
   }

@@ -7,7 +7,7 @@ const appDir = join(dirname(fileURLToPath(import.meta.url)), "..");
 const data = JSON.parse(readFileSync(join(appDir, "data", "standards.json"), "utf8"));
 
 const fail = (msg) => { console.error("FAIL:", msg); process.exit(1); };
-if (!Array.isArray(data.standards) || data.standards.length !== 83) fail(`expected 83 standards, got ${data.standards?.length}`);
+if (!Array.isArray(data.standards) || data.standards.length !== 68) fail(`expected 68 standards, got ${data.standards?.length}`);
 if (!data.standards.some((s) => s.designation === "ICOPER")) fail("ICOPER missing from standards");
 if (!data.icoper?.sections?.length) fail("ICOPER sections missing");
 if (data.icoper.sections.length !== 11) fail(`expected 11 ICOPER sections, got ${data.icoper.sections.length}`);
