@@ -1127,7 +1127,9 @@ try { assignDone = JSON.parse(localStorage.getItem(ASTASK_KEY) || "{}") || {}; }
 function saveAssignDone() { try { localStorage.setItem(ASTASK_KEY, JSON.stringify(assignDone)); } catch { /* private mode */ } }
 const ASSIGNMENTS = [
   { id: "w1", week: "Week 1", focus: "Core — Formulas and Forces", tasks: [
-    { t: "lesson", id: "lesson-pa", label: "Formulas and Forces lesson" },
+    { t: "lesson", id: "lesson-pa", label: "Formulas and Forces 1: The basics" },
+    { t: "lesson", id: "lesson-pa2", label: "Formulas and Forces 2: Bridles" },
+    { t: "lesson", id: "lesson-pa3", label: "Formulas and Forces 3: Loads and balance" },
     { t: "cards", mid: "module-1-formulas-and-forces", label: "Module flashcards" },
     { t: "mcq", dom: "P-A", label: "P-A questions" }] },
   { id: "w2", week: "Week 2", focus: "Core — General Principles of Rigging", tasks: [
@@ -2058,7 +2060,7 @@ function renderLessons() {
   const f = data.lessons;
   const list = $("#lessons-list");
   if (!f || !list) return;
-  const CORE = new Set(["lesson-pa", "lesson-pb", "lesson-pc", "lesson-ia", "lesson-ib", "lesson-ic", "lesson-ma", "lesson-mb"]);
+  const CORE = new Set(["lesson-pa", "lesson-pa2", "lesson-pa3", "lesson-pb", "lesson-pc", "lesson-ia", "lesson-ib", "lesson-ic", "lesson-ma", "lesson-mb"]);
   const cardFor = (l) => {
     const read = Boolean(lessonProgress[l.id]);
     const mins = l.minutes ? l.minutes + " min" : "";

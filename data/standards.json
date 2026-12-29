@@ -15187,8 +15187,8 @@
         "id": "lesson-pa",
         "domain": "P-A",
         "module_id": "module-1-formulas-and-forces",
-        "title": "Formulas and Forces",
-        "minutes": 46,
+        "title": "Formulas and Forces 1: The basics",
+        "minutes": 14,
         "intro": "25 of the 150 scored exam questions land here: the heaviest single sub-domain. The official formula table is allowed material, so fluency matters more than memorising formulas.",
         "sections": [
           {
@@ -15199,6 +15199,43 @@
             "heading": "Unit conversion",
             "body": "The exam mixes imperial and metric, so conversions are pure routine. Pounds to kilograms: multiply by **0.453592**. Feet to metres: multiply by **0.3048**. Pounds to kilonewtons: multiply by **0.00444822**. One US short ton is **2,000 lb** (do not confuse with the 2,240 lb long ton or the 2,204.6 lb metric tonne). Practice with the silent, non-programmable calculator you will actually bring: ETCP checks it at the door."
           },
+          {
+            "heading": "Load types",
+            "body": "A **point load** concentrates force at one place; a **uniformly distributed load (UDL)** spreads it, and its total is length x rate (a 40 ft truss at 10 lb/ft carries 400 lb). **Indeterminate** systems have more supports than the minimum, so load distribution depends on stiffness and shifts as things deflect; that is why the exam loves them. Know the shock-load formula from the table: F = (W x D-F / D-S) + W - weight times fall distance over stopping distance, plus the static weight."
+          },
+          {
+            "heading": "Components and vectors",
+            "body": "A line at angle θ from vertical has a vertical part of **T × cos θ** and a horizontal part of **T × sin θ**. Two forces at right angles combine to **sqrt(A² + B²)**: 300 lb and 400 lb make 500 lb."
+          },
+          {
+            "heading": "Design factor and WLL",
+            "body": "Design factor = breaking strength / WLL: a 50,000 lb strap rated at 10,000 lb is 5:1. Component ratings you will see: shackles 5:1 (B30.26), loudspeaker hardware 5:1 and enclosures 10:1 (E1.8), manual hoists 4:1 (E1.67). Choker hitches derate to about **75%** of vertical rating; a true vertical-leg basket hitch gives **200%**. Tighter bends (small D/d) cut capacity; wire rope wants generous D/d (well above 20:1) and so do synthetic slings."
+          },
+          {
+            "heading": "Fleet angle and angles at points",
+            "body": "Fleet angle is the angle the rope makes with a perpendicular to the drum or sheave axis: maximum **1.5 degrees** for smooth drums and **2 degrees** for grooved drums per E1.4-3. Excessive fleet angle causes poor spooling and rapid rope wear. At anchorage points, remember the two-suspension-point habit from E1.8: no fewer than two points per flown assembly, so a single failure cannot drop it."
+          },
+          {
+            "heading": "What the exam asks",
+            "body": "Expect conversion drills, two-point geometry with trigonometry, bridle length and force questions, shock-load arithmetic, and design-factor ratings. The outline literally lists the calculation families: conversions, algebra, geometry, trigonometry, force components, point and distributed loads, and slings from single point connections up to H-bridles."
+          }
+        ],
+        "key_points": [
+          "lb to kg: x 0.453592; ft to m: x 0.3048; lb to kN: x 0.00444822; US ton: 2,000 lb",
+          "Choker hitch: about 75% of vertical; vertical-leg basket: 200%",
+          "Shock load: F = (W x fall distance / stopping distance) + W",
+          "Fleet angle max: 1.5 degrees smooth drum, 2 degrees grooved (E1.4-3)",
+          "Design factor = breaking strength / WLL"
+        ]
+      },
+      {
+        "id": "lesson-pa2",
+        "domain": "P-A",
+        "module_id": "module-1-formulas-and-forces",
+        "title": "Formulas and Forces 2: Bridles",
+        "minutes": 18,
+        "intro": "Single points, every kind of bridle, and breastlines: how long the legs are and how hard each one pulls.",
+        "sections": [
           {
             "heading": "Single point connections",
             "body": "A single point (dead hang) is one line hanging straight down from one beam.\n• Line tension = **everything below it**: the load's share, hoist, chain and hardware.\n• The line is plumb, so there is **no angle factor and no sideways pull** on the beam.\n• **Sling length** = steel height − hook height − hardware length. Allow extra for the wrap around the beam.\n**Example:** a point carries 1,000 lb of truss and a 120 lb hoist with chain. The sling holds **1,120 lb**.\nIf the spot you need is not under a beam, you need a bridle or added steel. Do not pull a dead hang sideways to reach it."
@@ -15226,11 +15263,25 @@
           {
             "heading": "Breastlines",
             "body": "A breastline pulls a hanging load sideways off its natural plumb position. With a **horizontal** breastline:\n• Breastline force = **W × H / V**\n• Hanging line tension = **W × L / V**\n**Example:** 1,200 lb pulled 7 ft over, with a 24 ft vertical drop and a 25 ft line. The breastline holds **350 lb** and the hanging line rises to **1,250 lb**.\nV is the vertical drop **after** the pull. The load also rises: here the 25 ft line now drops only 24 ft, so trim goes up 1 ft.\nA breastline that pulls downward adds vertical load to the overhead point. Whatever it ties to must be rated for the sideways force."
-          },
-          {
-            "heading": "Load types",
-            "body": "A **point load** concentrates force at one place; a **uniformly distributed load (UDL)** spreads it, and its total is length x rate (a 40 ft truss at 10 lb/ft carries 400 lb). **Indeterminate** systems have more supports than the minimum, so load distribution depends on stiffness and shifts as things deflect; that is why the exam loves them. Know the shock-load formula from the table: F = (W x D-F / D-S) + W - weight times fall distance over stopping distance, plus the static weight."
-          },
+          }
+        ],
+        "key_points": [
+          "Single point: the line holds everything below it, with no sideways pull on the beam",
+          "Two-point bridle: T = W / (2 x cos theta) from vertical; L = sqrt(V squared + H squared)",
+          "High/low bridle: T1 = W × L1 × H2 / (V1H2 + V2H1); swap the 1s and 2s for leg 2",
+          "Divide by three only when a 3-way bridle is symmetric",
+          "H-bridle: leg = W × L / V, crossbar = W × H / V, with W as the load on one side",
+          "Horizontal breastline force = W × H / V"
+        ]
+      },
+      {
+        "id": "lesson-pa3",
+        "domain": "P-A",
+        "module_id": "module-1-formulas-and-forces",
+        "title": "Formulas and Forces 3: Loads and balance",
+        "minutes": 14,
+        "intro": "Add up the weight, find where it balances, and work out what each point carries.",
+        "sections": [
           {
             "heading": "Total weight",
             "body": "Count the truss, fixtures, hoists, chain, rigging hardware and cable. **Cable that drops to the floor still hangs on the truss.**\n**Example:** 30 ft truss at 10 lb/ft = 300. Two hoists at 120 = 240. Eight fixtures at 20 = 160. A 0.5 lb/ft cable, 30 ft along the truss plus a 20 ft drop = 25. Total **725 lb** on the steel."
@@ -15252,42 +15303,15 @@
             "body": "These are **indeterminate**. For a uniform load on three level, evenly spaced points, theory gives the center **5/8** of the load and each end **3/16**. A small height difference changes that a lot, so measure with load cells."
           },
           {
-            "heading": "Components and vectors",
-            "body": "A line at angle θ from vertical has a vertical part of **T × cos θ** and a horizontal part of **T × sin θ**. Two forces at right angles combine to **sqrt(A² + B²)**: 300 lb and 400 lb make 500 lb."
-          },
-          {
             "heading": "Tilting an object on two points",
             "body": "Hoist loads depend on the **horizontal** distance from each hoist to the center of gravity (CG). Tilting changes those distances:\n• **CG in line with the pick points:** the split does not change.\n• **CG below the pick points:** the CG swings toward the high end, so the **high hoist gains load**.\n• **CG above the pick points:** the **low hoist gains load**.\nFor a centered CG and plumb hoists: **high hoist = W × (1/2 + h × tan θ / s)**, where h is how far the CG sits below the pick line and s is the pick spacing along the object.\n**Example:** 1,000 lb, picks 10 ft apart, CG 2 ft below, one end raised 6 ft. Horizontal spacing drops to 8 ft and tan θ = 0.75. High hoist = 1,000 × (0.5 + 2 × 0.75 / 10) = **650 lb**. The low hoist carries **350 lb**.\nThe hoists also need to move closer together to stay plumb. Secure slings and hung items so they cannot slide downhill."
-          },
-          {
-            "heading": "Design factor and WLL",
-            "body": "Design factor = breaking strength / WLL: a 50,000 lb strap rated at 10,000 lb is 5:1. Component ratings you will see: shackles 5:1 (B30.26), loudspeaker hardware 5:1 and enclosures 10:1 (E1.8), manual hoists 4:1 (E1.67). Choker hitches derate to about **75%** of vertical rating; a true vertical-leg basket hitch gives **200%**. Tighter bends (small D/d) cut capacity; wire rope wants generous D/d (well above 20:1) and so do synthetic slings."
-          },
-          {
-            "heading": "Fleet angle and angles at points",
-            "body": "Fleet angle is the angle the rope makes with a perpendicular to the drum or sheave axis: maximum **1.5 degrees** for smooth drums and **2 degrees** for grooved drums per E1.4-3. Excessive fleet angle causes poor spooling and rapid rope wear. At anchorage points, remember the two-suspension-point habit from E1.8: no fewer than two points per flown assembly, so a single failure cannot drop it."
-          },
-          {
-            "heading": "What the exam asks",
-            "body": "Expect conversion drills, two-point geometry with trigonometry, bridle length and force questions, shock-load arithmetic, and design-factor ratings. The outline literally lists the calculation families: conversions, algebra, geometry, trigonometry, force components, point and distributed loads, and slings from single point connections up to H-bridles."
           }
         ],
         "key_points": [
-          "lb to kg: x 0.453592; ft to m: x 0.3048; lb to kN: x 0.00444822; US ton: 2,000 lb",
-          "Two-point bridle: T = W / (2 x cos theta) from vertical; L = sqrt(V squared + H squared)",
-          "Choker hitch: about 75% of vertical; vertical-leg basket: 200%",
-          "Shock load: F = (W x fall distance / stopping distance) + W",
-          "Fleet angle max: 1.5 degrees smooth drum, 2 degrees grooved (E1.4-3)",
-          "Design factor = breaking strength / WLL",
-          "High/low bridle: T1 = W × L1 × H2 / (V1H2 + V2H1); swap the 1s and 2s for leg 2",
-          "Divide by three only when a 3-way bridle is symmetric",
-          "H-bridle: leg = W × L / V, crossbar = W × H / V, with W as the load on one side",
-          "Horizontal breastline force = W × H / V",
           "Count hoists, chain and cable drops in the total weight",
           "CG = sum of (weight × distance) ÷ total weight",
           "An overhang adds load to the near point and unloads the far one",
-          "Tilt with the CG below the picks: the high hoist gains load",
-          "Single point: the line holds everything below it, with no sideways pull on the beam"
+          "Tilt with the CG below the picks: the high hoist gains load"
         ]
       },
       {

@@ -554,5 +554,63 @@
       "lesson-e12",
       "Manufacture: welders and welding"
     ]
+  ],
+  "split_lessons": [
+    {
+      "from": "lesson-pa",
+      "title": "Formulas and Forces 1: The basics",
+      "minutes": 14,
+      "order": [
+        "The mental model",
+        "Unit conversion",
+        "Load types",
+        "Components and vectors"
+      ],
+      "parts": [
+        {
+          "id": "lesson-pa2",
+          "title": "Formulas and Forces 2: Bridles",
+          "minutes": 18,
+          "intro": "Single points, every kind of bridle, and breastlines: how long the legs are and how hard each one pulls.",
+          "sections": [
+            "Single point connections",
+            "Bridle geometry",
+            "When bridle legs do not match",
+            "High/low bridles",
+            "3-way bridles",
+            "H-bridles",
+            "Breastlines"
+          ],
+          "keys": [
+            "Single point:",
+            "Two-point bridle:",
+            "High/low bridle:",
+            "Divide by three",
+            "H-bridle:",
+            "Horizontal breastline"
+          ]
+        },
+        {
+          "id": "lesson-pa3",
+          "title": "Formulas and Forces 3: Loads and balance",
+          "minutes": 14,
+          "intro": "Add up the weight, find where it balances, and work out what each point carries.",
+          "sections": [
+            "Total weight",
+            "Center of gravity",
+            "Load on two supports",
+            "Overhangs",
+            "Three or more supports",
+            "Tilting an object on two points"
+          ],
+          "keys": [
+            "Count hoists",
+            "CG =",
+            "An overhang",
+            "Tilt with"
+          ]
+        }
+      ]
+    }
   ]
 }

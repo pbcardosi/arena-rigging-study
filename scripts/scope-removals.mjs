@@ -46,5 +46,27 @@ export function applyScopeRemovals(payload, cfg) {
     l.key_points = l.key_points.filter((k) => k);
     l.sections = l.sections.filter((s) => !(cfg.sections || []).some(([id, h]) => id === l.id && h === s.heading));
   }
+  (cfg.split_lessons || []).forEach((rule) => splitLesson(payload.lessons.lessons, rule));
   return payload;
+}
+
+// Moves named sections and key points out of one long lesson into new ones right after it.
+function splitLesson(lessons, rule) {
+  const at = lessons.findIndex((l) => l.id === rule.from);
+  if (at < 0 || lessons.some((l) => l.id === rule.parts[0].id)) return;
+  const base = lessons[at];
+  const parts = rule.parts.map((p) => {
+    const sections = p.sections.map((h) => base.sections.find((s) => s.heading === h));
+    const key_points = p.keys.map((k) => base.key_points.find((x) => x.startsWith(k)));
+    if (sections.includes(undefined) || key_points.includes(undefined)) throw new Error("split_lessons: a section or key point of " + p.id + " was not found");
+    return { ...base, id: p.id, title: p.title, minutes: p.minutes, intro: p.intro, sections, key_points };
+  });
+  const moved = new Set(parts.flatMap((p) => [...p.sections, ...p.key_points]));
+  const rest = base.sections.filter((s) => !moved.has(s));
+  const first = rule.order.map((h) => rest.find((s) => s.heading === h));
+  base.sections = [...first, ...rest.filter((s) => !first.includes(s))];
+  base.key_points = base.key_points.filter((k) => !moved.has(k));
+  base.title = rule.title;
+  base.minutes = rule.minutes;
+  lessons.splice(at + 1, 0, ...parts);
 }
