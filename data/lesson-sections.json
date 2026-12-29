@@ -1,6 +1,6 @@
 {
   "lesson-pa": {
-    "add_minutes": 30,
+    "add_minutes": 32,
     "sections": [
       {
         "after": "Bridle geometry",
@@ -59,6 +59,15 @@
             "body": "Hoist loads depend on the **horizontal** distance from each hoist to the center of gravity (CG). Tilting changes those distances:\n• **CG in line with the pick points:** the split does not change.\n• **CG below the pick points:** the CG swings toward the high end, so the **high hoist gains load**.\n• **CG above the pick points:** the **low hoist gains load**.\nFor a centered CG and plumb hoists: **high hoist = W × (1/2 + h × tan θ / s)**, where h is how far the CG sits below the pick line and s is the pick spacing along the object.\n**Example:** 1,000 lb, picks 10 ft apart, CG 2 ft below, one end raised 6 ft. Horizontal spacing drops to 8 ft and tan θ = 0.75. High hoist = 1,000 × (0.5 + 2 × 0.75 / 10) = **650 lb**. The low hoist carries **350 lb**.\nThe hoists also need to move closer together to stay plumb. Secure slings and hung items so they cannot slide downhill."
           }
         ]
+      },
+      {
+        "after": "Unit conversion",
+        "add": [
+          {
+            "heading": "Single point connections",
+            "body": "A single point (dead hang) is one line hanging straight down from one beam.\n• Line tension = **everything below it**: the load's share, hoist, chain and hardware.\n• The line is plumb, so there is **no angle factor and no sideways pull** on the beam.\n• **Sling length** = steel height − hook height − hardware length. Allow extra for the wrap around the beam.\n**Example:** a point carries 1,000 lb of truss and a 120 lb hoist with chain. The sling holds **1,120 lb**.\nIf the spot you need is not under a beam, you need a bridle or added steel. Do not pull a dead hang sideways to reach it."
+          }
+        ]
       }
     ],
     "key_points": [
@@ -69,7 +78,8 @@
       "Count hoists, chain and cable drops in the total weight",
       "CG = sum of (weight × distance) ÷ total weight",
       "An overhang adds load to the near point and unloads the far one",
-      "Tilt with the CG below the picks: the high hoist gains load"
+      "Tilt with the CG below the picks: the high hoist gains load",
+      "Single point: the line holds everything below it, with no sideways pull on the beam"
     ]
   },
   "lesson-pb": {
@@ -104,7 +114,7 @@
     ]
   },
   "lesson-pc": {
-    "add_minutes": 6,
+    "add_minutes": 12,
     "sections": [
       {
         "after": "Drawing furniture",
@@ -118,6 +128,10 @@
             "body": "Divide the measured inches by the scale fraction to get feet.\n• At **1/4\" = 1'-0\"**, 3-1/2\" is 3.5 ÷ 0.25 = **14 ft**.\n• At **1/8\" = 1'-0\"**, 5\" is 5 ÷ 0.125 = **40 ft**.\n• At **1/2\" = 1'-0\"**, 6\" is 6 ÷ 0.5 = **12 ft**.\nCheck the scale bar first, because a resized print no longer matches its stated scale. **Written dimensions govern over scaled ones.**"
           },
           {
+            "heading": "Reading structural and mechanical plans",
+            "body": "• **Column grid:** lettered and numbered lines. Use them to find where you are, such as \"beam between C4 and D4\".\n• **Beam sizes:** **W14x30** is a wide-flange beam about 14 in deep that weighs 30 lb per foot. The label does **not** tell you what you can hang from it.\n• **Bottom of steel:** the height you measure trim from.\n• **Joists:** light trusses. Load them only where and how the engineer allows, usually at panel points.\n• **HVAC and sprinkler plans:** find the **bottom height** of ducts and pipes, then compare it with your slings, hoists and trim.\nAllowable loads come from the **venue or its engineer**, never from the beam size alone."
+          },
+          {
             "heading": "What to check before load-in",
             "body": "1. The plans share the same **datum** and centerline as the venue drawing.\n2. Every drawing has the **same revision date**.\n3. Nothing in the plan and section occupies the same space, including HVAC, scoreboards and sightlines.\n4. Trim heights leave room for the hoist, slings and bridles below the steel.\n5. Every flown item on the show plans has points on the hanging plot.\nIf two drawings disagree, **stop and ask** whoever issued them."
           },
@@ -126,12 +140,33 @@
             "body": "A **one-line diagram** shows how power reaches each panel. A **panel schedule** lists circuits, breaker sizes and voltage. Use both to find out whether the venue can feed your hoists."
           }
         ]
+      },
+      {
+        "after": "The rigging plot carries the facts",
+        "add": [
+          {
+            "heading": "Fitting the plot to the building",
+            "body": "Before anything hangs, check every point on the plot against the building:\n1. **Load per point:** is it under the venue's limit for that spot?\n2. **Load per beam and for the whole roof:** several safe points can still overload one beam.\n3. **Sideways pull:** bridles also push beams together. Make sure the venue's limit allows for it.\n4. **Obstructions:** ducts, sprinklers, catwalks, scoreboards and other shows' points.\n**If a point does not fit:** bridle it to two beams, split it into more points, move it, or make the load lighter.\n**Example:** a 2,400 lb point over a 2,000 lb limit. A centered bridle puts **1,200 lb** straight down on each of two beams.\nAny change means new loads. **Update the plot, recheck the numbers and get the venue's approval.**"
+          }
+        ]
+      },
+      {
+        "after": "Verification against engineering",
+        "add": [
+          {
+            "heading": "Reading a truss load chart",
+            "body": "1. Find the chart for your **exact truss**: maker, model and how it is connected.\n2. Find your **span**, the distance between supports. If it falls between two rows, use the **longer** span, which has the lower rating.\n3. Read the right column: **uniform load** for load spread evenly, or **center point load** for one load at midspan.\n4. Check whether the numbers already allow for the **truss's own weight**.\n**Example:** a chart allows 60 lb/ft on a 40 ft span, which is 2,400 lb spread out. One load at the center bends the truss **twice as much** as the same weight spread out, so where bending controls, the center limit is about **1,200 lb**.\nThe columns are **either/or**, not both at once. Mixed loads, overhangs and three or more supports need the manufacturer or an engineer."
+          }
+        ]
       }
     ],
     "key_points": [
       "Ground plan for position, section for height",
       "Real feet = measured inches ÷ scale fraction; written dimensions govern",
-      "Panel schedule: circuits, breaker sizes and voltage"
+      "Panel schedule: circuits, breaker sizes and voltage",
+      "Check load per point, per beam and for the whole roof; any change means a new check and approval",
+      "W14x30: about 14 in deep and 30 lb per foot, not what it can hold",
+      "Truss chart: between spans, use the longer one; uniform and center limits are either/or"
     ]
   },
   "lesson-ia": {
@@ -161,7 +196,7 @@
     ]
   },
   "lesson-ib": {
-    "add_minutes": 7,
+    "add_minutes": 9,
     "sections": [
       {
         "after": "Turnbuckles, sheaves, and fleet",
@@ -177,6 +212,10 @@
           {
             "heading": "Cable pullers and wire grips",
             "body": "A cable puller (come-along) is a **hand-operated ratchet lever tool** that takes up slack or tensions a line. A **wire grip**, such as a Chicago or Haven's grip, clamps onto the cable so the puller has something to pull.\n**Using a puller:**\n• Pull in a **straight line** from hook to hook. No side pulls.\n• Attach the load with a sling or rated hardware. **Never wrap the puller's own line around the load.**\n• **No cheater bars.** If the handle won't move, the load is too big for the tool.\n• Never lift or support **people**, and never leave a suspended load unattended.\n• Many wire rope pullers can run a **double line** through a block. That doubles the capacity and halves the pull distance. Know which setup the rating is for.\n**Using a wire grip:**\n• Match the grip to the cable's **type and diameter**. The wrong size can slip or damage the cable.\n• It is for **temporary tension only**. Terminate the line properly, then take the grip off.\n**Take it out of service for:** a bent lever, a slipping brake or pawl, kinked or crushed cable, a bent, twisted or opened hook, a missing latch, or a missing rating tag."
+          },
+          {
+            "heading": "Attaching truss, lights, sound and video",
+            "body": "• **Truss:** pick it up at the **panel points (nodes)**, where the diagonals meet the main chords. Follow the maker's sling pattern.\n• **Lights:** clamp to a main chord, tighten the clamp and add a **safety cable**.\n• **Sound:** use only the maker's rigging points and hardware. Never use the carry handles.\n• **Video walls:** hang from the maker's **header bars**. Stay under the limit for how many panels can hang in one column.\n**Example:** a wall 10 panels wide and 6 high, at 20 lb each, with ten 15 lb headers weighs 1,200 + 150 = **1,350 lb**, plus cable.\nVideo walls are stiff, so the points **do not share evenly**. Keep the header level and use load cells.\nAnchor only to points that are rated or approved for that load and direction."
           }
         ]
       },
@@ -194,7 +233,8 @@
       "Bowline: fixed loop. Clove hitch: around a pipe. Figure 8: stopper. Sheet bend: two different ropes",
       "Hand lines haul equipment; they never hold a load",
       "Cable puller: straight pull, no cheater bar, never wrap its line around the load. Wire grips are temporary",
-      "Taildown: check rotation, balance, clearance, rating and safety cable before it flies"
+      "Taildown: check rotation, balance, clearance, rating and safety cable before it flies",
+      "Pick up truss at panel points; hang video walls from the maker's header bars"
     ]
   },
   "lesson-ic": {
@@ -215,7 +255,7 @@
     ]
   },
   "lesson-ma": {
-    "add_minutes": 8,
+    "add_minutes": 10,
     "sections": [
       {
         "after": "Wire rope ladders",
@@ -227,6 +267,10 @@
           {
             "heading": "Boom-type aerial lifts (29 CFR 1926.453)",
             "body": "• Only **authorized persons** operate the lift.\n• Test the controls **each day before use**.\n• Attach your lanyard to the **boom or basket**, never to an adjacent pole, structure or equipment.\n• Keep your feet **on the basket floor**. Do not sit or climb on the edge, or use planks or ladders for height.\n• Stay within the **manufacturer's boom and basket load limits**. Count people, tools and hardware.\n• Do not move an aerial lift truck with the boom raised and people in the basket, unless the equipment is designed for it."
+          },
+          {
+            "heading": "Scissor lifts",
+            "body": "OSHA covers many scissor lifts under its **scaffolding rules** (29 CFR 1926.451 and 1926.452(w)), not the boom lift rule.\n• **Guardrails** must be in place. Stand on the platform only, **never on the rails**.\n• Set up on a **firm, level surface**, away from holes, slopes and bumps.\n• Stay at least **10 ft** from power lines and other electrical sources.\n• Outdoor-rated lifts are generally limited to winds **below 28 mph**.\n• Do not drive it raised unless the maker allows it.\n• Operators must be **trained**.\nIn an arena, also check that the **floor, stage or covered ice** can hold the lift."
           },
           {
             "heading": "Rope access",
@@ -242,11 +286,12 @@
     "key_points": [
       "Portable ladder: rails 3 ft above the landing, set at about 1 to 4",
       "Boom lift: tie off to the boom or basket, never to the building",
-      "Rope access: two lines, separate anchors, rescue plan first"
+      "Rope access: two lines, separate anchors, rescue plan first",
+      "Scissor lift: guardrails up, stand on the platform only, firm level surface"
     ]
   },
   "lesson-mb": {
-    "add_minutes": 6,
+    "add_minutes": 8,
     "sections": [
       {
         "after": "Manual hoists (E1.67)",
@@ -260,6 +305,10 @@
             "body": "Curtain, scenic and video tracks carry **moving loads**. Each hanger sees its highest load when the piece is right under it.\n• Follow the manufacturer's hanger spacing for that load.\n• Support splices as the manufacturer directs.\n• Fit end stops so carriers cannot run off.\n• Allow for starting and stopping forces on powered tracks."
           },
           {
+            "heading": "Curtain and scenic track parts",
+            "body": "**Types**\n• **Walk-along:** pulled by hand.\n• **Traveler:** opened and closed with a rope or motor.\n• **Bi-parting:** two halves meet at the center and overlap.\n**Parts**\n• **Carriers** roll in the track and hold the curtain.\n• The **master carrier** leads and is attached to the operating line.\n• **Pulleys** at the ends turn the operating line around.\n• **Splices** join track sections and need support close by.\n• **Hangers** hold the track up. **End stops** keep carriers in.\nUse only parts made for that track. Heavy scenic or video tracks need the maker's or an engineer's load data."
+          },
+          {
             "heading": "Pipe",
             "body": "Pipe bends and sags as spans grow. With the same load per foot, **twice the span means four times the bending**. Use rated tables or an engineer for allowable loads, and place heavy items near the supports."
           }
@@ -268,7 +317,8 @@
     ],
     "key_points": [
       "Block and fall: holding pull = load ÷ parts of line; the overhead point carries load plus pull",
-      "Twice the span means four times the bending"
+      "Twice the span means four times the bending",
+      "Track parts: carriers, master carrier, pulleys, splices, hangers, end stops"
     ]
   }
 }

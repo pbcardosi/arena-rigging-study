@@ -5159,6 +5159,202 @@
       ],
       "answerIndex": 0,
       "explanation": "A grip of the wrong size or type can slip or damage the cable. Source: Klein Tools wire grip instructions."
+    },
+    {
+      "id": "mcn-001",
+      "domain": "P-A",
+      "topic": "Single point",
+      "question": "A single point carries 1,000 lb of truss load. The hoist and chain weigh 120 lb. What does the sling above the hoist hold?",
+      "options": [
+        "1,120 lb",
+        "1,000 lb",
+        "880 lb",
+        "560 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "The sling holds everything below it: 1,000 + 120. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mcn-002",
+      "domain": "P-A",
+      "topic": "Single point",
+      "question": "Why does a plumb single point put no sideways force on the beam?",
+      "options": [
+        "The line hangs straight down, so all its tension is vertical",
+        "The hoist absorbs the sideways force",
+        "The load is always under the beam's limit",
+        "The sling is wrapped twice"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sideways force comes from an angled line. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mcn-003",
+      "domain": "P-C",
+      "topic": "Building limits",
+      "question": "Every point on the plot is under the venue's per-point limit. What else must you check?",
+      "options": [
+        "The total on each beam and on the roof",
+        "Nothing, because each point passed",
+        "Only the color of the floor marks",
+        "Only the hoist speeds"
+      ],
+      "answerIndex": 0,
+      "explanation": "Several acceptable points can still add up to too much on one beam. Source: general trade practice."
+    },
+    {
+      "id": "mcn-004",
+      "domain": "P-C",
+      "topic": "Building limits",
+      "question": "You move a point 4 ft to clear a sprinkler main. What comes next?",
+      "options": [
+        "Update the plot, recheck the loads and get approval",
+        "Hang it, since the load itself did not change",
+        "Tell the lighting crew after load-in",
+        "Reduce the design factor to make up for it"
+      ],
+      "answerIndex": 0,
+      "explanation": "Moving a point changes the loads on nearby points and on the beam. Source: general trade practice."
+    },
+    {
+      "id": "mcn-005",
+      "domain": "P-C",
+      "topic": "Facility plans",
+      "question": "A beam is labeled W14x30 and is 20 ft long. About what does the beam itself weigh?",
+      "options": [
+        "600 lb",
+        "280 lb",
+        "420 lb",
+        "8,400 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "The second number is weight per foot: 30 × 20 = 600 lb. Source: general trade practice."
+    },
+    {
+      "id": "mcn-006",
+      "domain": "P-C",
+      "topic": "Facility plans",
+      "question": "Where on a mechanical plan do you look to see if a duct will hit your rigging?",
+      "options": [
+        "The bottom height of the duct",
+        "The airflow rate",
+        "The fan schedule",
+        "The duct's insulation type"
+      ],
+      "answerIndex": 0,
+      "explanation": "Compare the bottom of the duct with your slings, hoists and trim height. Source: general trade practice."
+    },
+    {
+      "id": "mcn-007",
+      "domain": "P-C",
+      "topic": "Load charts",
+      "question": "Your span is 36 ft. The truss chart lists 30 ft and 40 ft. Which row do you use?",
+      "options": [
+        "40 ft",
+        "30 ft",
+        "The average of the two",
+        "Either one"
+      ],
+      "answerIndex": 0,
+      "explanation": "The longer span has the lower rating, so it is the safe choice. Source: general trade practice."
+    },
+    {
+      "id": "mcn-008",
+      "domain": "P-C",
+      "topic": "Load charts",
+      "question": "A chart allows 2,400 lb spread evenly or 1,200 lb at the center. Can you hang both at once?",
+      "options": [
+        "No, each limit assumes it is the only load",
+        "Yes, they are separate limits",
+        "Yes, if the truss is new",
+        "Yes, if you add a third hoist at the center"
+      ],
+      "answerIndex": 0,
+      "explanation": "Each column uses up the truss's full strength by itself. Adding a support also changes how the truss is loaded. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mcn-009",
+      "domain": "I-B",
+      "topic": "Attaching objects",
+      "question": "A video wall is 10 panels wide and 6 high. Panels weigh 20 lb, and each of the 10 header bars weighs 15 lb. What is the total before cable?",
+      "options": [
+        "1,350 lb",
+        "1,200 lb",
+        "1,215 lb",
+        "350 lb"
+      ],
+      "answerIndex": 0,
+      "explanation": "60 panels × 20 = 1,200, plus 10 × 15 = 150. Source: statics (sum of moments and forces)."
+    },
+    {
+      "id": "mcn-010",
+      "domain": "I-B",
+      "topic": "Attaching objects",
+      "question": "Why pick up a truss at its panel points?",
+      "options": [
+        "The load goes into the main chords and diagonals together",
+        "It keeps the slings from getting dirty",
+        "It makes the truss lighter",
+        "It lets you skip the load chart"
+      ],
+      "answerIndex": 0,
+      "explanation": "A sling between nodes bends the chord, which it is not built for. Source: general trade practice."
+    },
+    {
+      "id": "mcn-011",
+      "domain": "M-A",
+      "topic": "Personnel lifts",
+      "question": "What is the main fall protection on a scissor lift?",
+      "options": [
+        "Its guardrails",
+        "A lanyard clipped to the nearest truss",
+        "A spotter on the ground",
+        "The operator's hard hat"
+      ],
+      "answerIndex": 0,
+      "explanation": "OSHA requires guardrails on scissor lifts. Source: OSHA scissor lift guidance, 29 CFR 1926.451(g)."
+    },
+    {
+      "id": "mcn-012",
+      "domain": "M-A",
+      "topic": "Personnel lifts",
+      "question": "Outdoor-rated scissor lifts are generally limited to wind speeds below:",
+      "options": [
+        "28 mph",
+        "10 mph",
+        "45 mph",
+        "60 mph"
+      ],
+      "answerIndex": 0,
+      "explanation": "OSHA's scissor lift page gives 28 mph. Always follow the lift's own manual. Source: OSHA scissor lift guidance."
+    },
+    {
+      "id": "mcn-013",
+      "domain": "M-B",
+      "topic": "Track systems",
+      "question": "What does the master carrier do on a traveler track?",
+      "options": [
+        "It leads the curtain and is driven by the operating line",
+        "It holds the track to the steel",
+        "It joins two sections of track",
+        "It stops carriers at the end of the track"
+      ],
+      "answerIndex": 0,
+      "explanation": "The other carriers follow the master carrier. Source: general trade practice."
+    },
+    {
+      "id": "mcn-014",
+      "domain": "M-B",
+      "topic": "Track systems",
+      "question": "What keeps carriers from rolling out of the track?",
+      "options": [
+        "End stops",
+        "Splices",
+        "Hangers",
+        "The curtain's weight"
+      ],
+      "answerIndex": 0,
+      "explanation": "Check that end stops are on before the curtain is loaded. Source: general trade practice."
     }
   ],
   "lengthen": {
