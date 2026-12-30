@@ -928,7 +928,7 @@
         "Push the sling over while the load is tight"
       ],
       "answerIndex": 0,
-      "explanation": "The latch only keeps slack slings in the hook. It must never carry load. Source: ANSI E1.6-3-2019 §3.4.8."
+      "explanation": "The latch only keeps slack slings in the hook. It must never carry load. Best practice is to gather the sling in a shackle and put the shackle on the hook, so the sling never sits on the hook itself. Source: ANSI E1.6-3-2019 §3.4.8 for the latch; trade practice for the shackle."
     },
     "mcx-2002": {
       "question": "Before a lift you notice a twist in a hoist's load chain. What do you do?",
@@ -6317,6 +6317,21 @@
       ],
       "answerIndex": 0,
       "explanation": "Quick links have to be marked with the maker, size and load rating. Many hardware store links aren't rated. If you can't read a rating, use a rated shackle or link. Source: ANSI E1.4-2-2021."
+    },
+    {
+      "id": "mca-032",
+      "domain": "I-B",
+      "topic": "Rigging attachments",
+      "question": "What's the best practice for connecting a sling to a hoist hook?",
+      "options": [
+        "Gather it in a shackle, then put the shackle on the hook",
+        "Put the sling eyes straight on the hook",
+        "Wrap the sling around the hook twice",
+        "Tie the latch shut over the sling"
+      ],
+      "answerIndex": 0,
+      "explanation": "The shackle keeps the sling from bunching up in the hook or riding on the latch. Source: general trade practice.",
+      "unscored": true
     }
   ],
   "lengthen": {
