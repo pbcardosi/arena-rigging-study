@@ -2173,7 +2173,7 @@ function populateDeckSelect() {
 // Drawings live in diagrams.js; a section without one just shows its text.
 function diagramFor(lessonId, heading) {
   const d = (window.DIAGRAMS || {})[lessonId + "|" + heading];
-  if (d && d.images) return d.images.map((m) => `<figure class="diagram"><img src="${esc(m.src)}" width="1000" height="${m.h}" loading="lazy" alt="Steps for tying a ${esc(m.name.toLowerCase())}"><figcaption><strong>${esc(m.name)}.</strong> ${esc(m.caption)}<br><small>${esc(m.source)}</small></figcaption></figure>`).join("");
+  if (d && d.images) return d.images.map((m) => `<figure class="diagram"><img src="${esc(m.src)}" width="1000" height="${m.h}" loading="lazy" alt="${esc(m.alt || "Steps for tying a " + m.name.toLowerCase())}"><figcaption><strong>${esc(m.name)}.</strong> ${esc(m.caption)}<br><small>${esc(m.source)}</small></figcaption></figure>`).join("");
   return d ? `<figure class="diagram${d.wide ? " wide" : ""}"><div class="diagram-scroll"${d.wide ? ' tabindex="0"' : ""}>${d.svg}</div><figcaption>${esc(d.caption)}</figcaption></figure>` : "";
 }
 // Some questions are answered from a drawing. Left alone when it is already showing, so it keeps its scroll position.

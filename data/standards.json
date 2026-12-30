@@ -15034,6 +15034,111 @@
       "answerIndex": 1,
       "explanation": "A loose or badly dressed bowline can shake apart, and a short tail can pull through. Common practice is about 6 inches of tail or more, and never less than the width of your hand. If the loop slides, it isn't a bowline. Source: general trade practice.",
       "unscored": true
+    },
+    {
+      "id": "mfm-001",
+      "domain": "I-A",
+      "topic": "Floor marks",
+      "question": "A floor mark is a triangle with a cross in it. What size motor goes there?",
+      "options": [
+        "1/2-ton",
+        "1/4-ton",
+        "1-ton",
+        "2-ton"
+      ],
+      "answerIndex": 0,
+      "explanation": "Square is 2-ton, circle is 1-ton, triangle is 1/2-ton and diamond is 1/4-ton. Marks vary by crew, so check the key. Source: general trade practice.",
+      "unscored": true
+    },
+    {
+      "id": "mfm-002",
+      "domain": "I-A",
+      "topic": "Floor marks",
+      "question": "A floor mark has 10 on the top line and 20 on the down line. What do you build?",
+      "options": [
+        "A 20' basket with a 10' stinger",
+        "A 30' choke",
+        "A bridle with a 10' leg and a 20' leg",
+        "A 10' basket with a 20' stinger"
+      ],
+      "answerIndex": 3,
+      "explanation": "The top line is the basket and the down line is the stinger. Source: general trade practice.",
+      "unscored": true
+    },
+    {
+      "id": "mfm-003",
+      "domain": "I-A",
+      "topic": "Floor marks",
+      "question": "A floor mark has 20 on the down line and no number on the top line. What is it?",
+      "options": [
+        "A 20' bridle leg",
+        "A split 20 basket",
+        "A 20' choke",
+        "A 20' basket"
+      ],
+      "answerIndex": 2,
+      "explanation": "The top line is where the basket length goes. No number there means a choke. Source: general trade practice.",
+      "unscored": true
+    },
+    {
+      "id": "mfm-004",
+      "domain": "I-A",
+      "topic": "Floor marks",
+      "question": "On a bridle mark, one leg has an extra number next to the steel length. What does it tell the ground rigger?",
+      "options": [
+        "The height of the beam in feet",
+        "How many working links of deck chain the high rigger needs",
+        "The tension in that leg, in hundreds of pounds",
+        "What size shackles to use"
+      ],
+      "answerIndex": 1,
+      "explanation": "The ground rigger sends up enough deck chain for the high rigger to have that many working links. Source: general trade practice.",
+      "unscored": true
+    },
+    {
+      "id": "mfm-005",
+      "domain": "I-A",
+      "topic": "Floor marks",
+      "question": "A bridle mark has 10 at each beam, 10 on each leg and 20 at the bottom. What steel do you pull?",
+      "options": [
+        "Four 10s and one 20",
+        "Two 10s and one 20",
+        "Two 10s and two 20s",
+        "Four 10s and two 20s"
+      ],
+      "answerIndex": 0,
+      "explanation": "Each side is a 10' basket and a 10' leg, so that is four 10s. The 20 is the stinger. Source: general trade practice.",
+      "unscored": true
+    },
+    {
+      "id": "mfm-006",
+      "domain": "I-A",
+      "topic": "Floor marks",
+      "question": "A floor mark says SP 15. What goes on the working shackle for the basket?",
+      "options": [
+        "One 15' steel",
+        "Two 15' steels",
+        "A 15' steel and 15 links of deck chain",
+        "A 10' steel and a 5' steel"
+      ],
+      "answerIndex": 3,
+      "explanation": "SP 15 is a split 15. The high rigger takes the 10 and the 5 around the beam, usually a big H beam, and connects them together. Source: general trade practice.",
+      "unscored": true
+    },
+    {
+      "id": "mfm-007",
+      "domain": "I-A",
+      "topic": "Floor marks",
+      "question": "What is the cross in the middle of a motor mark for?",
+      "options": [
+        "It means the point has been inspected",
+        "It marks where the ground rigger stands",
+        "It's the exact spot to set the laser",
+        "It shows which way the hoist faces"
+      ],
+      "answerIndex": 2,
+      "explanation": "The laser goes on the cross and shines straight up, so the high rigger can put the point exactly where the plot calls for it. Source: general trade practice.",
+      "unscored": true
     }
   ],
   "formulas": {
@@ -15550,7 +15655,7 @@
           },
           {
             "heading": "Marking the floor",
-            "body": "1. Find the **datum** and centerline shown on the plot.\n2. Measure every point **from the datum**, not from the last mark.\n3. Check for square with a 3-4-5 triangle, such as 9-12-15 ft.\n4. Write the point ID, load and hoist size at each mark.\n5. Transfer marks to the steel with a laser or plumb bob.\nIf a mark lands somewhere it should not, stop and check the plot."
+            "body": "1. Find the **datum** and centerline shown on the plot.\n2. Measure every point **from the datum**, not from the last mark.\n3. Check for square with a 3-4-5 triangle, such as 9-12-15 ft.\n4. Write the point ID, load and hoist size at each mark.\n5. Transfer marks to the steel with a laser or plumb bob.\nIf a mark lands somewhere it should not, stop and check the plot.\n\n**Reading the marks:** the shape is the motor size, and the **cross in the middle is the exact point**. Set the laser on the cross so the high rigger can see exactly where the point goes on the steel.\n• **Top line:** the basket. No number there means a choke.\n• **Down line:** the stinger.\n• **Extra number on a bridle leg:** how many working links of deck chain the high rigger needs.\n• **SP 15:** a split 15, which is a 10' and a 5' steel on the working shackle. The high rigger takes them around the beam, usually a big H beam, and connects the two together.\nMarks vary by crew, so check the key."
           },
           {
             "heading": "What the exam asks",
