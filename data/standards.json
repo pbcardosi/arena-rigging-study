@@ -4046,13 +4046,13 @@
     {
       "id": "card-core-028",
       "designation": "Core lesson: Rigging Attachments",
-      "front": "Name the use for each knot: bowline, clove hitch, figure 8, sheet bend.",
+      "front": "Name the use for each knot: bowline, clove hitch, barrel knot, figure 8, sheet bend.",
       "tags": [
         "core",
         "i-b",
         "knots"
       ],
-      "back": "**Bowline:** a fixed loop.\n**Clove hitch:** around a pipe, backed up with half hitches.\n**Figure 8:** a stopper.\n**Sheet bend:** joins two ropes of different diameters.\nBasis: general trade practice.",
+      "back": "**Bowline:** a fixed loop.\n**Clove hitch:** around a pipe, backed up with half hitches.\n**Barrel knot:** a stopper.\n**Figure 8:** also used as a stopper.\n**Sheet bend:** joins two ropes of different diameters.\nBasis: general trade practice.",
       "needs_reverification": false,
       "module_ids": [
         "module-4-installation-sequence"
@@ -12419,11 +12419,11 @@
       "options": [
         "Sheet bend",
         "Bowline",
-        "Figure 8",
+        "Barrel knot",
         "Clove hitch"
       ],
       "answerIndex": 2,
-      "explanation": "A figure 8 stopper knot at the end of a line keeps it from pulling back through a block or sheave. Outline topic: ETCP Arena outline 2.B.2.a (knots)."
+      "explanation": "A barrel knot makes a bulky stopper that won't pull back through a block or sheave. A figure 8 is also used as a stopper. Outline topic: ETCP Arena outline 2.B.2.a (knots)."
     },
     {
       "id": "mca-005",
@@ -15514,7 +15514,7 @@
           },
           {
             "heading": "Knots",
-            "body": "• **Bowline:** a fixed loop that will not slip and unties after loading.\n• **Clove hitch:** a quick hitch around a pipe or object. Back it up with half hitches.\n• **Figure 8:** a stopper that keeps a line from running back through a pulley.\n• **Sheet bend:** joins two ropes of different diameters.\nEvery knot reduces rope strength. Dress it, set it and leave a tail."
+            "body": "• **Bowline:** a fixed loop that will not slip and unties after loading.\n• **Clove hitch:** a quick hitch around a pipe or object. Back it up with half hitches.\n• **Barrel knot:** a stopper that keeps a line from running back through a pulley. A **figure 8** is also used.\n• **Sheet bend:** joins two ropes of different diameters.\nEvery knot reduces rope strength. Dress it, set it and leave a tail."
           },
           {
             "heading": "Hand line rules",
@@ -15548,7 +15548,7 @@
           "Eyebolts without a shoulder: in-line loads only; angled loads need shoulder eyebolts or swivel lifting rings, de-rated",
           "E1.8: two suspension points minimum; enclosure DF 10, hardware DF 5",
           "Fleet angle: 1.5 degrees smooth, 2 degrees grooved (E1.4-3)",
-          "Bowline: fixed loop. Clove hitch: around a pipe. Figure 8: stopper. Sheet bend: two different ropes",
+          "Bowline: fixed loop. Clove hitch: around a pipe. Barrel knot: stopper (figure 8 is also used). Sheet bend: two different ropes",
           "Hand lines haul equipment; they never hold a load",
           "Cable puller: straight pull, no cheater bar, never wrap its line around the load. Wire grips are temporary",
           "Taildown: check rotation, balance, clearance, rating and safety cable before it flies",

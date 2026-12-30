@@ -3566,13 +3566,13 @@
       "topic": "Rigging attachments",
       "question": "Which knot tied at the end of a line keeps it from running back through a pulley?",
       "options": [
-        "Figure 8",
+        "Barrel knot",
         "Clove hitch",
         "Sheet bend",
         "Bowline"
       ],
       "answerIndex": 0,
-      "explanation": "A figure 8 stopper knot at the end of a line keeps it from pulling back through a block or sheave. Outline topic: ETCP Arena outline 2.B.2.a (knots)."
+      "explanation": "A barrel knot makes a bulky stopper that won't pull back through a block or sheave. A figure 8 is also used as a stopper. Outline topic: ETCP Arena outline 2.B.2.a (knots)."
     },
     {
       "id": "mca-005",

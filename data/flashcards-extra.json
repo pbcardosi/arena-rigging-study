@@ -407,13 +407,13 @@
   {
     "id": "card-core-028",
     "designation": "Core lesson: Rigging Attachments",
-    "front": "Name the use for each knot: bowline, clove hitch, figure 8, sheet bend.",
+    "front": "Name the use for each knot: bowline, clove hitch, barrel knot, figure 8, sheet bend.",
     "tags": [
       "core",
       "i-b",
       "knots"
     ],
-    "back": "**Bowline:** a fixed loop.\n**Clove hitch:** around a pipe, backed up with half hitches.\n**Figure 8:** a stopper.\n**Sheet bend:** joins two ropes of different diameters.\nBasis: general trade practice.",
+    "back": "**Bowline:** a fixed loop.\n**Clove hitch:** around a pipe, backed up with half hitches.\n**Barrel knot:** a stopper.\n**Figure 8:** also used as a stopper.\n**Sheet bend:** joins two ropes of different diameters.\nBasis: general trade practice.",
     "needs_reverification": false,
     "module_ids": [
       "module-4-installation-sequence"
