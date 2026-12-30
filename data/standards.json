@@ -12569,7 +12569,7 @@
       "id": "mca-015",
       "domain": "I-B",
       "topic": "Rigging attachments",
-      "question": "How is a quick link installed in a dead-hung system?",
+      "question": "How is a rated quick link installed in a dead-hung system?",
       "options": [
         "Any direction, as long as it is hand-tight",
         "Loaded across its short axis",
@@ -12577,7 +12577,7 @@
         "With the nut facing up and left one turn loose so it can be checked"
       ],
       "answerIndex": 2,
-      "explanation": "Load it along its long axis, with the nut threaded closed downward and fully engaged. Source: ANSI E1.4-2-2021 §4.2.6.2."
+      "explanation": "Load it along its long axis, with the nut threaded closed downward and fully engaged. Only use a quick link that is marked with its load rating. Many are not. Source: ANSI E1.4-2-2021 §4.2.6.2."
     },
     {
       "id": "mca-016",
@@ -12737,7 +12737,7 @@
       "id": "mcc-003",
       "domain": "I-B",
       "topic": "Rigging attachments",
-      "question": "Per E1.4-2, which two describe a correctly installed quick link?\n1. Loaded across its short axis\n2. Long axis in line with the load\n3. Nut threaded closed downward and fully engaged\n4. Nut left a turn loose so it can be inspected",
+      "question": "Per E1.4-2, which two describe a correctly installed, rated quick link?\n1. Loaded across its short axis\n2. Long axis in line with the load\n3. Nut threaded closed downward and fully engaged\n4. Nut left a turn loose so it can be inspected",
       "options": [
         "3 and 4 only",
         "2 and 3 only",
@@ -12745,7 +12745,7 @@
         "1 and 4 only"
       ],
       "answerIndex": 1,
-      "explanation": "Quick links are used with the major axis in line with the load path, the coupling nut threading closed downward until fully engaged. Source: ANSI E1.4-2-2021 §4.2.6.2."
+      "explanation": "Quick links are used with the major axis in line with the load path, the coupling nut threading closed downward until fully engaged. Only use a quick link that is marked with its load rating. Many are not. Source: ANSI E1.4-2-2021 §4.2.6.2."
     },
     {
       "id": "mcc-004",
@@ -15154,6 +15154,20 @@
       "answerIndex": 1,
       "explanation": "Production sometimes moves a point after the floor is marked. The line shows where it went, and the asterisk is the new spot. Source: general trade practice.",
       "unscored": true
+    },
+    {
+      "id": "mca-031",
+      "domain": "I-B",
+      "topic": "Rigging attachments",
+      "question": "The only quick link you have has no load rating marked on it. What do you do?",
+      "options": [
+        "Don't use it, get rated hardware",
+        "Use it if it's the same size as your shackle",
+        "Use it for light loads only",
+        "Use it if the nut closes all the way"
+      ],
+      "answerIndex": 0,
+      "explanation": "Quick links have to be marked with the maker, size and load rating. Many hardware store links aren't rated. If you can't read a rating, use a rated shackle or link. Source: ANSI E1.4-2-2021."
     }
   ],
   "formulas": {
