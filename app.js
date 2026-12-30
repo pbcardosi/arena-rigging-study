@@ -1534,7 +1534,8 @@ function pickQuizQuestions(mode) {
   const rnd = mulberry32(mode === "practice1" ? 101 : mode === "practice2" ? 202 : Math.floor(Math.random() * 1e9));
   const order = mode === "weak" ? (list) => weakSpotOrder(list, rnd) : (list) => shuffled(list, rnd);
   const pools = {};
-  for (const d of Object.keys(weights)) pools[d] = order(data.mcq.filter((q) => q.domain === d));
+  // Questions marked unscored (trade practice, not from a standard) never fill a scored slot.
+  for (const d of Object.keys(weights)) pools[d] = order(data.mcq.filter((q) => q.domain === d && !q.unscored));
   const picked = [];
   for (const [domain, n] of Object.entries(weights)) {
     const take = Math.min(n, pools[domain].length);
@@ -1546,7 +1547,10 @@ function pickQuizQuestions(mode) {
   while (picked.length < target && overflow.length) picked.push(overflow.shift());
   // Like the real exam: 15 extra unscored pretest questions mixed in (165 presented, 150 scored).
   const all = picked.map((q) => ({ ...q }));
-  if (mode === "exam") for (let i = 0; i < 15 && overflow.length; i++) all.push({ ...overflow.shift(), pretest: true });
+  if (mode === "exam") {
+    const extra = shuffled([...overflow, ...data.mcq.filter((q) => q.unscored)], rnd);
+    extra.slice(0, 15).forEach((q) => all.push({ ...q, pretest: true }));
+  }
   // Weak-spot keeps the most-missed questions; every test is then shuffled so domains are mixed.
   return shuffled(all, rnd).map((q) => shuffleOptions(q, rnd));
 }

@@ -14972,7 +14972,8 @@
         "To double the strength of the rope"
       ],
       "answerIndex": 2,
-      "explanation": "The rope lifts from the clove near the bottom, so the pipe wants to tip over. The hitch near the top holds it in line with the rope. Source: general trade practice."
+      "explanation": "The rope lifts from the clove near the bottom, so the pipe wants to tip over. The hitch near the top holds it in line with the rope. Source: general trade practice.",
+      "unscored": true
     }
   ],
   "formulas": {
