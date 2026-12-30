@@ -8192,10 +8192,10 @@
         "Swap the UP and DOWN wires in the control cable",
         "Relabel the UP and DOWN buttons",
         "Turn each hoist around on its hook",
-        "Swap two phases on the power feed"
+        "Reverse phase on the distro"
       ],
       "answerIndex": 3,
-      "explanation": "When every hoist runs backward, the supply phasing is reversed. Correct it on the power circuit, never on the control circuit. Source: ANSI E1.6-5-2022 §9.8."
+      "explanation": "When every hoist runs backward, the incoming phase is reversed. Fix it at the distro, never in the control cable. Source: ANSI E1.6-5-2022 §9.8."
     },
     {
       "id": "mcx-1037",

@@ -570,13 +570,13 @@
     "mcx-1036": {
       "question": "At the bump check you press UP and every hoist goes down. What do you fix?",
       "options": [
-        "Swap two phases on the power feed",
+        "Reverse phase on the distro",
         "Swap the UP and DOWN wires in the control cable",
         "Relabel the UP and DOWN buttons",
         "Turn each hoist around on its hook"
       ],
       "answerIndex": 0,
-      "explanation": "When every hoist runs backward, the supply phasing is reversed. Correct it on the power circuit, never on the control circuit. Source: ANSI E1.6-5-2022 §9.8."
+      "explanation": "When every hoist runs backward, the incoming phase is reversed. Fix it at the distro, never in the control cable. Source: ANSI E1.6-5-2022 §9.8."
     },
     "mcx-1037": {
       "question": "You are setting up a controller and eight chain hoists. How should the system be grounded?",
