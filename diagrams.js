@@ -36,7 +36,8 @@ window.DIAGRAMS = {
     "caption": "Keep both short ends on the same side.",
     "source": "Source: drawn for this app.",
     "h": 760
-   }
+   },
+   {"src": "knots/pipe-hitch.png", "name": "Pipe hitch", "caption": "For sending a pipe up or down. The clove takes the weight and the top loop keeps the pipe upright.", "source": "Source: trade practice. Drawn for this app.", "h": 1080}
   ]
  },
  "lesson-pa2|Bridle geometry": {

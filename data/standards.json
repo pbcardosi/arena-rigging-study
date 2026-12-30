@@ -14959,6 +14959,20 @@
       ],
       "answerIndex": 3,
       "explanation": "X is the distance from centerline and Y is the distance from the origin line. Check which way is minus on every plot, because it varies. Source: general trade practice."
+    },
+    {
+      "id": "mca-026",
+      "domain": "I-B",
+      "topic": "Rigging attachments",
+      "question": "You're hauling a pipe up on end, with a clove hitch near the bottom. Why add a hitch near the top?",
+      "options": [
+        "To make the clove hitch easier to untie",
+        "To take all the weight off the clove hitch",
+        "To keep the pipe upright",
+        "To double the strength of the rope"
+      ],
+      "answerIndex": 2,
+      "explanation": "The rope lifts from the clove near the bottom, so the pipe wants to tip over. The hitch near the top holds it in line with the rope. Source: general trade practice."
     }
   ],
   "formulas": {
@@ -15514,7 +15528,7 @@
           },
           {
             "heading": "Knots",
-            "body": "• **Bowline:** a fixed loop that will not slip and unties after loading.\n• **Clove hitch:** a quick hitch around a pipe or object. Back it up with half hitches.\n• **Barrel knot:** a stopper that keeps a line from running back through a pulley. A **figure 8** is also used.\n• **Sheet bend:** joins two ropes of different diameters.\nEvery knot reduces rope strength. Dress it, set it and leave a tail."
+            "body": "• **Bowline:** a fixed loop that will not slip and unties after loading.\n• **Clove hitch:** a quick hitch around a pipe or object. Back it up with half hitches.\n• **Barrel knot:** a stopper that keeps a line from running back through a pulley. A **figure 8** is also used.\n• **Sheet bend:** joins two ropes of different diameters.\n• **Pipe hitch, for sending a pipe up or down:** tie a clove hitch near the bottom of the pipe, so the rope runs straight up out of it. About 6 inches from the top, turn the rope 180 degrees, like turning a key off, and drop the loop over the pipe. The clove takes the weight. The loop at the top keeps the pipe upright. Names vary by crew, and some books use \"pipe hitch\" for a different knot.\nEvery knot reduces rope strength. Dress it, set it and leave a tail."
           },
           {
             "heading": "Hand line rules",
