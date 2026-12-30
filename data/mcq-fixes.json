@@ -6288,6 +6288,21 @@
       "answerIndex": 0,
       "explanation": "The laser goes on the cross and shines straight up, so the high rigger can put the point exactly where the plot calls for it. Source: general trade practice.",
       "unscored": true
+    },
+    {
+      "id": "mfm-008",
+      "domain": "I-A",
+      "topic": "Floor marks",
+      "question": "A chalk line runs from a motor mark to an asterisk. What does it mean?",
+      "options": [
+        "The point has moved to the asterisk",
+        "The two points share one bridle",
+        "The motor's power cable runs that way",
+        "The point has been cut from the show"
+      ],
+      "answerIndex": 0,
+      "explanation": "Production sometimes moves a point after the floor is marked. The line shows where it went, and the asterisk is the new spot. Source: general trade practice.",
+      "unscored": true
     }
   ],
   "lengthen": {
