@@ -565,7 +565,7 @@ function captureMistake(mcq) {
     mistake: true,
     wrongCount,
     designation: "Quiz miss: " + mcq.domain + ", " + mcq.topic,
-    front: mcq.question + (mcq.figure ? "\n(Uses the practice plot in the Drawing and Schedules lesson.)" : ""),
+    front: mcq.question + (mcq.figure ? (mcq.figure.startsWith("knot|") ? "\n(See the drawings in the Knots section of the Rigging Attachments lesson.)" : "\n(Uses the practice plot in the Drawing and Schedules lesson.)") : ""),
     back: "**Correct answer: " + letter + ". " + mcq.options[mcq.answerIndex] + "**\n"
       + "**Explanation:** " + mcq.explanation + "\n"
       + "Missed " + wrongCount + (wrongCount === 1 ? " time." : " times.")

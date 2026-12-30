@@ -14974,6 +14974,66 @@
       "answerIndex": 2,
       "explanation": "The rope lifts from the clove near the bottom, so the pipe wants to tip over. The hitch near the top holds it in line with the rope. Source: general trade practice.",
       "unscored": true
+    },
+    {
+      "id": "mca-027",
+      "domain": "I-B",
+      "topic": "Rigging attachments",
+      "question": "Which knot is shown here?",
+      "options": [
+        "Clove hitch",
+        "Bowline",
+        "Sheet bend",
+        "Barrel knot"
+      ],
+      "answerIndex": 1,
+      "explanation": "A bowline makes a fixed loop that won't slip. The short end finishes inside the loop. Source: U.S. Army FM 5-125, Rigging Techniques, Procedures, and Applications (1995), Figure 2-11.",
+      "figure": "knot|q1"
+    },
+    {
+      "id": "mca-028",
+      "domain": "I-B",
+      "topic": "Rigging attachments",
+      "question": "Which knot is tied around this post?",
+      "options": [
+        "Clove hitch",
+        "Barrel knot",
+        "Bowline",
+        "Sheet bend"
+      ],
+      "answerIndex": 0,
+      "explanation": "Two turns around the post with the rope crossing over itself, and both ends tucked under the cross. Source: U.S. Army FM 5-125, Rigging Techniques, Procedures, and Applications (1995), Figure 2-26.",
+      "figure": "knot|q2"
+    },
+    {
+      "id": "mca-029",
+      "domain": "I-B",
+      "topic": "Rigging attachments",
+      "question": "Why back up a clove hitch with half hitches?",
+      "options": [
+        "It makes the rope stronger",
+        "It lets the hitch slide along the pipe",
+        "It keeps the rope from twisting",
+        "It can slip or work loose by itself"
+      ],
+      "answerIndex": 3,
+      "explanation": "A clove hitch can loosen when the load shifts, the pipe turns or the rope goes slack. Half hitches keep it from coming undone. Source: general trade practice.",
+      "unscored": true
+    },
+    {
+      "id": "mca-030",
+      "domain": "I-B",
+      "topic": "Rigging attachments",
+      "question": "You just tied a bowline. What do you check before you load it?",
+      "options": [
+        "The knot slides freely along the rope",
+        "It's dressed, snug and has at least 6 inches of tail",
+        "The loop gets smaller when you pull on it",
+        "The tail is cut flush so it can't snag on anything"
+      ],
+      "answerIndex": 1,
+      "explanation": "A loose or badly dressed bowline can shake apart, and a short tail can pull through. Common practice is about 6 inches of tail or more, and never less than the width of your hand. If the loop slides, it isn't a bowline. Source: general trade practice.",
+      "unscored": true
     }
   ],
   "formulas": {
