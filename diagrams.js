@@ -1,5 +1,44 @@
 /* Lesson diagrams, keyed by "lesson id|section heading". Colours come from tokens.css, so they follow light and dark mode. */
 window.DIAGRAMS = {
+ "lesson-ib|Knots": {
+  "images": [
+   {
+    "src": "knots/bowline.png",
+    "name": "Bowline",
+    "caption": "A fixed loop that will not slip.",
+    "source": "Source: U.S. Army FM 5-125, Rigging Techniques, Procedures, and Applications (1995), Figure 2-11, page 2-9.",
+    "h": 511
+   },
+   {
+    "src": "knots/clove-hitch.png",
+    "name": "Clove hitch",
+    "caption": "Back it up with half hitches. 1 to 4: tied in the middle of a rope. 5 and 6: tied at the end.",
+    "source": "Source: U.S. Army FM 5-125, Rigging Techniques, Procedures, and Applications (1995), Figure 2-26, page 2-19.",
+    "h": 739
+   },
+   {
+    "src": "knots/barrel-knot.png",
+    "name": "Barrel knot",
+    "caption": "A stopper. Two wraps back over the rope, then the end goes through both wraps. Use three wraps for a bigger knot.",
+    "source": "Source: drawn for this app.",
+    "h": 760
+   },
+   {
+    "src": "knots/figure-8.png",
+    "name": "Figure 8",
+    "caption": "Also used as a stopper.",
+    "source": "Source: U.S. Army FM 5-125, Rigging Techniques, Procedures, and Applications (1995), Figure 2-4, page 2-4.",
+    "h": 279
+   },
+   {
+    "src": "knots/sheet-bend.png",
+    "name": "Sheet bend",
+    "caption": "Keep both short ends on the same side.",
+    "source": "Source: drawn for this app.",
+    "h": 760
+   }
+  ]
+ },
  "lesson-pa2|Bridle geometry": {
   "svg": "<svg viewBox=\"0 0 360 262\" role=\"img\" aria-label=\"Two-leg bridle between two level beams, showing leg length L, vertical drop V, horizontal distance H and angle theta from vertical\"><line class=\"d-dim\" x1=\"180\" y1=\"44\" x2=\"180\" y2=\"184\"/><line class=\"d-dim\" x1=\"60\" y1=\"44\" x2=\"180\" y2=\"44\"/><path class=\"d-beam\" d=\"M47 28h26v4h-11v12h11v4h-26v-4h11v-12h-11z\"/><path class=\"d-beam\" d=\"M287 28h26v4h-11v12h11v4h-26v-4h11v-12h-11z\"/><line class=\"d-line\" x1=\"60\" y1=\"44\" x2=\"180\" y2=\"184\"/><line class=\"d-line\" x1=\"300\" y1=\"44\" x2=\"180\" y2=\"184\"/><line class=\"d-line\" x1=\"180\" y1=\"184\" x2=\"180\" y2=\"206\"/><circle class=\"d-dot\" cx=\"180\" cy=\"184\" r=\"4\"/><rect class=\"d-load\" x=\"145\" y=\"206\" width=\"70\" height=\"34\" rx=\"3\"/><text class=\"d-t d-b\" x=\"180\" y=\"228\" text-anchor=\"middle\">W</text><text class=\"d-t\" x=\"120\" y=\"36\" text-anchor=\"middle\">H</text><text class=\"d-t\" x=\"190\" y=\"100\" text-anchor=\"start\">V</text><text class=\"d-t\" x=\"104\" y=\"126\" text-anchor=\"end\">L</text><path class=\"d-dim\" d=\"M180 144A40 40 0 0 0 154 153.6\"/><text class=\"d-t\" x=\"166\" y=\"136\" text-anchor=\"middle\">θ</text><text class=\"d-t d-f\" x=\"284\" y=\"226\" text-anchor=\"middle\">T = W / (2 × cos θ)</text></svg>",
   "caption": "A level bridle with matching legs. L is the leg length, V the vertical drop and H the horizontal distance."
