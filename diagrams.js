@@ -1,6 +1,6 @@
 /* Lesson diagrams, keyed by "lesson id|section heading". Colours come from tokens.css, so they follow light and dark mode. */
 window.DIAGRAMS = {
- "lesson-ia|Marking the floor": {"images": [{"src": "knots/floor-marks.png", "name": "Typical floor marks", "alt": "Chart of typical floor marks for motors, baskets, chokes, bridles and a moved point", "caption": "The cross is the exact point. Set the laser there.", "source": "Source: trade practice. Redrawn for this app.", "h": 1790}]},
+ "lesson-ia|Marking the floor": {"images": [{"src": "knots/floor-marks.png", "name": "Typical floor marks", "alt": "Chart of typical floor marks for motors, baskets, chokes, bridles and a moved point", "caption": "The cross is the exact point. Set the laser there.", "source": "Source: trade practice. Redrawn for this app.", "h": 1820}]},
  "knot|q1": {"svg": "<img src=\"knots/q1.png\" width=\"640\" height=\"640\" style=\"max-width:17rem\" alt=\"Drawing of a finished knot\">", "caption": "Source: U.S. Army FM 5-125, Figure 2-11, page 2-9."},
  "knot|q2": {"svg": "<img src=\"knots/q2.png\" width=\"640\" height=\"640\" style=\"max-width:17rem\" alt=\"Drawing of a finished knot\">", "caption": "Source: U.S. Army FM 5-125, Figure 2-26, page 2-19."},
  "lesson-ib|Knots": {
